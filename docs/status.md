@@ -2,14 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started (phases 0 setup, 1 recon, 2 debug tool are done). Last build: unedited
-  repack (2026-12-26).
+- **Phase:** 4. Extract, not started (phases 0 setup, 1 recon, 2 debug tool, 3 identity build are done). Last build:
+  unedited repack (2026-12-26). `tools/build.py --identity` must keep passing: never edit `work/disc/tree/`, write
+  edited files elsewhere and point a copy of `layout.xml` at them.
 - **Done:** repo wired, tools fetched, `tools/build.py` repacks the disc byte-identical (`tests/test_identity.py`), the
   game boots to its title menu headless through `tools/run_emu.py`. Recon (`docs/re/`): all script is Shift-JIS in
   `SLPS_014.50` behind plain pointers, own 11-row font, `MIT` compression read by `tools/mit.py`, graphics text listed.
   Debug tool (`tools/debug/`, `docs/re/events.md`): warp to all 173 story events and the menus, towns, shops,
   minigames, dungeons, battle and credits from a cold boot; string viewer; save editor with boot-checked stress saves.
-- **Next:** phase 3 (the identity build and its test already exist: `tests/test_identity.py`), then phase 4 extract.
+- **Next:** phase 4 extract: the four text ranges in `docs/re/text.md` to `script/`, with a roundtrip test (the
+  `check` in `docs/status.json`).
 - **Later:** name-entry grid needs a Latin version (0xe7bf0); messages are concatenated at run time; MIT compressor
   needed for graphics; `BG5.DAT`, `DUNDAT.DAT` and the opening movie not yet surveyed. Debug tool gaps: monster rename,
   game over, long item lists (save editor lacks inventory).

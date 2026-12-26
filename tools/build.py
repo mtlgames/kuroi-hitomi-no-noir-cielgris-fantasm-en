@@ -49,8 +49,28 @@ def pack(layout, name):
     return out / f"{name}.bin"
 
 
+def tracks(cue):
+    """[(mode, {index: sector from the start of the disc})] for a cue with one or more BIN files."""
+    out, start, size = [], 0, 0
+    for line in cue.read_text(encoding="utf-8").splitlines():
+        words = line.split()
+        if not words:
+            continue
+        if words[0] == "FILE":
+            start += size
+            size = (cue.parent / line.split('"')[1]).stat().st_size // 2352
+        elif words[0] == "TRACK":
+            out.append((words[2], {}))
+        elif words[0] == "INDEX":
+            m, s, f = map(int, words[2].split(":"))
+            out[-1][1][int(words[1])] = start + (m * 60 + s) * 75 + f
+    return out
+
+
 def same_as_dump(image):
-    """The packed image is both tracks in one file."""
+    """The packed image is both tracks in one file, and its cue puts them where the dump's cue does."""
+    if tracks(image.with_suffix(".cue")) != tracks(CUE):
+        return False
     if image.stat().st_size != sum(t.stat().st_size for t in TRACKS):
         return False
     with open(image, "rb") as got:
