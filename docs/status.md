@@ -2,8 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started (phases 0-8 are done). `tools/build.py` makes the English build from
-  `script/*.json` and redraws the graphics; `--identity` must keep passing: never edit `work/disc/tree/`.
+- **Phase:** 9. Release: done (2026-12-27); all phases pass. v1.0 is built and verified, not published (D7).
+  `tools/build.py` makes the English build from `script/*.json` and redraws the graphics; `--identity` must keep
+  passing: never edit `work/disc/tree/`.
+- **Check (phase 9):** `python -X utf8 tools/release.py --version 1.0 --force` = build, check, smoke, leftover scan, QA
+  verdicts, screenshots, text coverage, width, `docs/polish.md` and `docs/bugs.md` ticked, patch of Track 1, re-apply,
+  patch audit. Writes `release/Kuroi_Hitomi_no_Noir_EN_v1.0.zip` (patch + `docs/release/README.md`; gitignored).
+  Nine agent playtesters played cold boot to Cel, scenes of every story chapter and the ending, towns, shops, menus and
+  battles; findings in `docs/bugs.md`. The zip was applied by hand to a clean dump and booted with its own `.cue`.
 - **Check (phase 8):** `python -X utf8 tools/phase8.py` = smoke + `tour.py check` + `textcover.py` + `inkbox.py` on the
   centred cards + `qa_gate.py check`. It reads the last tour in `work/qa/` (not in the repo) and fails when that is older
   than the build. After a change to text, engine or graphics: build, `tools/tour.py run`, `check`, `sheets`, `phase8.py init`, `phase8.py again`, the skill's
@@ -40,14 +46,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Width gate:** `tbl/groups.tsv` (box of each string), `docs/boxes.tsv` (what fits, with a shot), `tools/fit.py`; the
   build refuses a line that does not fit. Keep the third line of a message to 256 px: a fox sits at its end. Group
   `part` strings are glued together at run time and may use no more bytes than the Japanese.
-- **Next:** phase 9 (skill `references/pipeline.md` Release): `tools/release.py` from the skill's `assets/release.py`,
-  README with the base ROM hashes, 4 page screenshots, agent playtesters through every chapter
-  (`references/emulator-qa.md` Agent playtest), findings in `docs/bugs.md`. Never publish: the run ends at a verified zip.
+- **Next:** nothing planned. Publishing is the owner's call (skill `references/pipeline.md` Publish). After a text
+  change: the phase 8 steps above, then the release check with a new version number (and the README's status).
 - **Not a bug:** "(...Only N days left..." (006d9c/006da8) never says "1 days": 8007f2f8 shows it only from 2 days up.
 - **Unsettled:** Namama Nut (003628, 003694): note says 30 MP, effect says 40 MP, in Japanese too; the real number was
   not found in the code. Using one in the game would settle it.
 - **Later:** `DUNDAT.DAT` not surveyed for graphics text; nobody has listened to the opening movie for speech.
-- **Open bugs:** none known. The original game needs `tools/lua/seekfix.lua` to boot in PCSX-Redux.
+- **Open bugs:** none open; one waived for v1.0: a save made on the Japanese game shows 年目/月/日 in the load list
+  until saved over (D25). The original game needs `tools/lua/seekfix.lua` to boot in PCSX-Redux.
 - **Not checked:** keyboard input in the emulator's window (unattended session), and real hardware or other emulators.
 - **Waiting on the user** (nothing here stops the work):
   - The staff names in the credits are the usual readings of the kanji; only Tadanobu Inoue was backed by a source (D15).

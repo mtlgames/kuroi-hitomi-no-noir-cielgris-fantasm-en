@@ -207,7 +207,7 @@ def make_zip(patches, zpath, version):
         for patch in patches:
             z.write(patch, patch.name)
         z.writestr("README.txt", text.replace("\n", "\r\n"))
-    print(f"{zpath.relative_to(ROOT).as_posix()}: {' + '.join(p.name for p in patches)} + {Path(ZIP_README).name}")
+    print(f"{zpath.relative_to(ROOT).as_posix()}: {' + '.join(p.name for p in patches)} + README.txt")
 
 
 def main(argv=None):
