@@ -2,8 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started (phases 0-6 are done). `tools/build.py` makes the English build from
+- **Phase:** 8. QA in the emulator: not started (phases 0-7 are done). `tools/build.py` makes the English build from
   `script/*.json` and redraws the graphics; `--identity` must keep passing: never edit `work/disc/tree/`.
+- **Check (phase 7):** `python -X utf8 tools/check.py` = `batches.py lint` + tests. `tests/test_rom.py` builds its own
+  files and fails on a write outside the logged EXE writes, the small font's block and the redrawn images
+  (`tools/romdiff.py`, copied from the skill). `docs/polish.md` is fully ticked.
 - **Translation (phase 6):** 6,127 of 6,153 strings are English; the rest are digits, name-entry grid rows and strings the
   engine writes itself. Every batch (b001-b035, and b036-b042 for names, items, spells and menus) was reviewed by codex
   and its Critical and Important findings fixed or ruled on (D17); all 18 chapters passed the story review: 13 of events
@@ -22,11 +25,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `part` strings are glued together at run time and may use no more bytes than the Japanese.
 - **Run in the emulator on the English build:** all 76 screen scenes of `scenes.tsv` (no crash, one thumbnail each looked
   at, not a visual QA) and a few of the 172 events. **Not yet seen in the game:** Noir's "(...Only N days left...)" at home and Mylene's errand line (both joined from pieces, reworded last), the award screen, the card minigame's plate, the map's "Go here?" box, "Victory points", the second
-  bad-ending card, nine of the ten corrected name plates (only 032134 was).
-- **Next:** phase 7: one-command check (lint, control codes, writes outside allowed ranges with `romdiff.py`),
-  `docs/polish.md` ticked (15 small notes open). Then phase 8: the full tour on the English build (`warp.py regen --rom build/noir_en.cue`; the
-  events were never toured on it). To look at the map itself use `worldmap_en`: English has fewer pages before it, so a
-  long `worldmap` run walks back into the village.
+  bad-ending card, nine of the ten corrected name plates (only 032134 was), and the lines reworded in phase 7 (the
+  shop's quoted item name 00634c/006358/006364 is joined from pieces: look at it).
+- **Next:** phase 8: the full tour on the English build (`warp.py regen --rom build/noir_en.cue`; the events were never
+  toured on it), `qa_gate.py` manifest and visual-QA verdicts. To look at the map itself use `worldmap_en`: English has
+  fewer pages before it, so a long `worldmap` run walks back into the village.
+- **Unsettled:** Namama Nut (003628, 003694): note says 30 MP, effect says 40 MP, in Japanese too; the real number was
+  not found in the code. Using one in the game would settle it.
 - **Later:** `DUNDAT.DAT` not surveyed for graphics text; nobody has listened to the opening movie for speech. Debug tool
   gaps: monster rename (it shares the name-entry code, not seen in game yet), game over, long item lists.
 - **Open bugs:** none known. The original game needs `tools/lua/seekfix.lua` to boot in PCSX-Redux.

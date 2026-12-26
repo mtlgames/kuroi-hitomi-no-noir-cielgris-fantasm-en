@@ -301,7 +301,7 @@
  {
   "id": "035f60",
   "jp": "ええ、もう見ているだけでおなか一杯になってきちゃったから。全部あなたに[n]あげるわ",
-  "en": "Yes, just looking at it has made me feel full. You can have it all.",
+  "en": "Yes, I've had my fill just watching. You can have it all.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -311,7 +311,7 @@
  {
   "id": "035f44",
   "jp": "あ、ありがとうございます！",
-  "en": "Th-Thank you so much!",
+  "en": "Oh, thank you so much!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

@@ -727,7 +727,7 @@
  {
   "id": "00634c",
   "jp": "これは『",
-  "en": "This is []",
+  "en": "This is \"[]",
   "box": "system",
   "slots": [
    "li:06aa54/06aa58"
@@ -736,7 +736,7 @@
  {
   "id": "006358",
   "jp": "』じゃ～",
-  "en": ". Yes, indeed!",
+  "en": ".\" Yes, indeed!",
   "box": "system",
   "slots": [
    "li:06aad4/06aadc"
@@ -745,7 +745,7 @@
  {
   "id": "006364",
   "jp": "』ですね",
-  "en": ", my dear.",
+  "en": ",\" my dear.",
   "box": "system",
   "slots": [
    "li:06aae4/06aae8"
@@ -2234,7 +2234,7 @@
  {
   "id": "007538",
   "jp": "（えーっと、用があるのは…）",
-  "en": "(Let's see, the place I need to go is...)",
+  "en": "(Let's see, I'm looking for...)",
   "box": "system",
   "speaker": "ノア",
   "slots": [
@@ -5610,7 +5610,7 @@
  {
   "id": "00c750",
   "jp": "おう、嬢ちゃん！悪いんだけど今、手が離せねぇんだ…すまねっ！",
-  "en": "Hey, missy! Sorry, but I got my hands full right now... My bad!",
+  "en": "Hey, missy! Sorry, but I got my hands full right now... Forgive me, will ya?",
   "box": "system",
   "speaker": "フォルケン",
   "slots": [

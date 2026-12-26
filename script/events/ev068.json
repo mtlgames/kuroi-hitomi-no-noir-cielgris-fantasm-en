@@ -293,7 +293,7 @@
  {
   "id": "024644",
   "jp": "な、何故だ？何故我が負ける…。[n]我が一体何をしたというのだ…",
-  "en": "Wh-Why? Why do I lose...?[n]What have I ever done...?",
+  "en": "Wh-Why? Why did I lose...?[n]What have I ever done...?",
   "box": "dialogue",
   "speaker": "魔竜",
   "slots": [
@@ -1456,7 +1456,7 @@
  {
   "id": "0230b8",
   "jp": "（…ア……ノア…）",
-  "en": "(...ir... ...Noir...)",
+  "en": "(...oir... ...Noir...)",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
