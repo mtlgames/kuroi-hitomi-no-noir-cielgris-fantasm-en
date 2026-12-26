@@ -1,0 +1,88 @@
+-- The debug warp's screen scenes (everything that isn't a story event). warp.lua explains the fields:
+--   town   location index 0-7 to start in (none: the home village)   keys  "wN" waits, "button*count" presses
+--   call   game function to run after New Game, a0/a1 its arguments, before a function to run first
+--   read   string addresses: SCENE_OK once the game reads one        exec  SCENE_OK once the game runs this address
+local S = {}
+
+-- title and New Game prompt
+S.title = { title = true, keys = "w4400", exec = 0x800a6e48 }
+S.vibration = { stop_at_prompt = true, keys = "w300", read = { 0x8004c9bc } }
+
+-- home village and the pause menu (triangle)
+local VILLAGE = { 0x80016da8 }  -- どこに行こうかな？
+S.village = { keys = "w700", read = VILLAGE }
+local MENU = { 0x800167e4 }      -- パーティー
+for i, name in ipairs({ "party", "magic", "items", "requests", "memcard", "config" }) do
+  local downs = i > 1 and ("down*" .. (i - 1) .. " ") or ""
+  S[name] = { keys = "w300 triangle " .. downs .. "circle w300", read = MENU }
+end
+S.pause = { keys = "w300 triangle w300", read = MENU }
+
+-- tavern (the village menu's first entry) and the other village entries
+local TAVERN = { 0x80016224, 0x800163c8, 0x8001cffc }  -- どうしようかな
+S.tavern = { keys = "w300 circle w400", read = TAVERN }
+for i, name in ipairs({ "rumor", "stay", "request_accept", "request_abandon" }) do
+  local downs = i > 1 and ("down*" .. (i - 1) .. " ") or ""
+  S[name] = { keys = "w300 circle " .. downs .. "circle w300", read = TAVERN }
+end
+S.home = { keys = "w300 down circle w400", read = VILLAGE }
+S.destine = { keys = "w300 down*2 circle w400", read = VILLAGE }
+-- leaving the village plays Bernard's scene first; one circle too many on the map walks back into the village
+S.worldmap = { keys = "w300 down*3 circle circle*14 w900", gap = 300, exec = 0x8006f9cc }
+
+-- towns (location 2 is the home village above): the arrival card; the tavern, past the arrival scene where there is
+-- one; the town menu and its shops
+local CARDS = { [0] = 0x8001d58c, [1] = 0x8001d4dc, [3] = 0x8001d354, [4] = 0x8001d29c, [5] = 0x8001d1cc,
+                [6] = 0x8001d124, [7] = 0x8001d088 }
+local MENU_KEYS = "w800 circle w500"  -- dismisses the card; 1, 5, 6 and 7 have no arrival scene
+for t, card in pairs(CARDS) do
+  S["card" .. t] = { town = t, keys = "w800", read = { card } }
+  S["tavern" .. t] = { town = t, talk = true, read = TAVERN }
+end
+for _, t in ipairs({ 1, 5, 6, 7 }) do S["town" .. t] = { town = t, keys = MENU_KEYS, read = VILLAGE } end
+S.itemshop1 = { town = 1, keys = MENU_KEYS .. " down circle w900", read = VILLAGE }
+S.magicshop5 = { town = 5, keys = MENU_KEYS .. " down circle w900", read = VILLAGE }
+S.palace = { town = 5, keys = MENU_KEYS .. " down*2 circle w900", read = VILLAGE }
+S.magicshop7 = { town = 7, keys = MENU_KEYS .. " down circle w900", read = VILLAGE }
+-- 0, 3 and 4: circle through the arrival scene into the tavern, then leave it (its last entry)
+for t, presses in pairs({ [0] = 44, [3] = 45, [4] = 44 }) do  -- an odd one out leaves a rumor box open
+  S["town" .. t] = { town = t, keys = "circle*" .. presses .. " w400 down*4 circle w600", gap = 60, read = VILLAGE }
+end
+S.arena = { town = 4, keys = S.town4.keys .. " down*2 circle w900", gap = 60, read = VILLAGE }
+-- each shop entry of the item and magic shops
+for i, name in ipairs({ "buy", "sell", "finds", "appraise" }) do
+  local downs = i > 1 and (" down*" .. (i - 1)) or ""
+  S["item_" .. name] = { town = 1, keys = MENU_KEYS .. " down circle w900" .. downs .. " circle w900", read = VILLAGE }
+end
+S.magicshop3 = { town = 3, keys = S.town3.keys .. " down circle w900", gap = 60, read = VILLAGE }
+S.freemarket = { town = 3, keys = S.town3.keys .. " down*2 circle w900", gap = 60, read = VILLAGE }
+for i, name in ipairs({ "buy", "sell", "beast" }) do
+  local downs = i > 1 and (" down*" .. (i - 1)) or ""
+  S["magic_" .. name] = { town = 5, keys = MENU_KEYS .. " down circle w700" .. downs .. " circle w700", read = VILLAGE }
+end
+
+-- battle: the arena event's last battle
+S.battle = { call = 0x80099628, a0 = 71, keys = "circle*3 w300", gap = 300, exec = 0x8005bce8 }
+
+-- the ending: narration and credits roll (event 68)
+S.credits = { call = 0x80099628, a0 = 68, keys = "w5900", exec = 0x800a9524 }
+
+-- minigames: the arcade menu and each of its six games (instructions first)
+S.minigames = { call = 0x8009b3c4, keys = "w800", exec = 0x8009b3c4 }
+-- the first instruction line of each: dishes, orders, chickens, vegetables, laundry, fishing
+local HOWTO = { 0x8004be54, 0x8004bf84, 0x8004c138, 0x8004c2a4, 0x8004c424, 0x8004c594 }
+for i = 0, 5 do
+  local downs = i > 0 and ("down*" .. i .. " ") or ""
+  S["minigame" .. i] = { call = 0x8009b3c4, keys = "w300 " .. downs .. "circle w700", read = { HOWTO[i + 1] } }
+end
+
+-- name entry, on the first monster's name
+S.nameentry = { before = 0x80073ba4, call = 0x80074480, a0 = 0x8009a858, a1 = 0x8012a9b0, keys = "w500",
+                exec = 0x80073e18 }
+
+-- dungeons (the world map's dungeon places; 0x800f7100 lists their ids)
+for i = 0, 3 do
+  S["dungeon" .. i] = { call = 0x80068a38, a0 = i, keys = "w1200", exec = 0x8006c204 }
+end
+
+return S

@@ -8,7 +8,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Smoke:    `python -X utf8 tools/run_emu.py build/noir_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Release:  `python -X utf8 tools/release.py --version 1.0`  (not written yet: phase 9; patch + verify, never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py`  (published projects: lists rebuildable/downloadable files; `--yes` deletes)
-- Warp: not written yet (phase 2; goes in `tools/debug/`). Never ask the user to play to a scene.
+- Warp:     `python -X utf8 tools/debug/warp.py ev100|<screen>`, `... view <string addr>...`, `... regen --jobs 6` (all scenes, states in work/states/; docs/re/events.md). Never ask the user to play to a scene.
 
 ## Paths
 - Original disc: `rom/` .cue + 2 .bin tracks (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked: `work/disc/tree/` + `layout.xml`. Main EXE: `SLPS_014.50`.
