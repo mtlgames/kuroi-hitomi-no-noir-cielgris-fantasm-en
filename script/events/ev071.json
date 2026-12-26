@@ -2,7 +2,7 @@
  {
   "id": "024de8",
   "jp": "やっ！お互い悔いが残らないように[n]がんばろうねっ！",
-  "en": "",
+  "en": "Hiya! Let's both go all out, so there's no regrets!",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "024dd0",
   "jp": "えっ？ええ、もちろん！",
-  "en": "",
+  "en": "Huh? Y-Yes, of course!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "024db8",
   "jp": "さぁ～て、いっくよ～！",
-  "en": "",
+  "en": "Ready? Here I cooome!",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "024d7c",
   "jp": "へぇ、君ってなかなか強いんだね。[n]ボクびっくりしちゃった",
-  "en": "",
+  "en": "Whoa, you're pretty strong, you know that? You really surprised me!",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "024d5c",
   "jp": "ねぇ、君の名前教えてくれない？",
-  "en": "",
+  "en": "Hey, what's your name? Tell me, tell me!",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "024d44",
   "jp": "えっ！？私？私はノア",
-  "en": "",
+  "en": "Huh!? Me? I'm Noir.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "024cf0",
   "jp": "ノアっていうのか～、いい名前だね。[n]ボクはコペリーナ。みんなはコペって[n]呼んでる",
-  "en": "",
+  "en": "Noir, huh? That's a great name! I'm Coppelina. Everybody calls me Coppe.",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "024cb4",
   "jp": "これからボクはノアのことをライバル[n]だって思うからねっ！",
-  "en": "",
+  "en": "From now on, you're my rival, Noir!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "024c98",
   "jp": "えっ！？ラ、ライバル！？",
-  "en": "",
+  "en": "What!? Y-Your rival!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "024c78",
   "jp": "そういうことだから、じゃあね～",
-  "en": "",
+  "en": "So that's that! See yaaa!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "024c60",
   "jp": "ち、ちょっとコペさん！",
-  "en": "",
+  "en": "W-Wait a minute, Coppe-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "024c48",
   "jp": "（…行っちゃった…）",
-  "en": "",
+  "en": "(...And she's gone...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

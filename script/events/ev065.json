@@ -2,7 +2,7 @@
  {
   "id": "0226f8",
   "jp": "（…すごい魔力…これが魔神のパワー…）",
-  "en": "",
+  "en": "(...What incredible magic... So this is the Demon God's power...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0226e4",
   "jp": "…ん！？何者だ…",
-  "en": "",
+  "en": "...Hm!? Who is there...?",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -23,7 +23,7 @@
  {
   "id": "0226a4",
   "jp": "…魔神を…あなたを封印する者よ！もうあの時の様にはいかないわ！",
-  "en": "",
+  "en": "...The one who will seal the Demon God... who will seal you! It won't be like last time!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -34,7 +34,7 @@
  {
   "id": "022698",
   "jp": "あの時…？",
-  "en": "",
+  "en": "Last time...?",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -45,7 +45,7 @@
  {
   "id": "022660",
   "jp": "…そうあの時、私は誤ってあなたの封印を解いてしまった…",
-  "en": "",
+  "en": "...Yes. That time, I broke your seal by mistake...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -56,7 +56,7 @@
  {
   "id": "022618",
   "jp": "そしてこの長い間、あなたを封印するために色々な所を旅をしてまわったわ…",
-  "en": "",
+  "en": "And all this while, I've traveled from place to place so that I could seal you away again...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -67,7 +67,7 @@
  {
   "id": "0225f4",
   "jp": "…でも、その旅も今日で終わりよ！",
-  "en": "",
+  "en": "...But that journey ends today!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -78,7 +78,7 @@
  {
   "id": "0225b0",
   "jp": "ほう…。そうか、思い出したぞ。貴様…我を封印から解いた人の子か…",
-  "en": "",
+  "en": "Oh...? Ah, now I remember. You... You are the child of man who freed me from my seal...",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -89,7 +89,7 @@
  {
   "id": "02255c",
   "jp": "あの時は余興で生かしておいてやったが…まさか人間ごときが再び我が前に現れようとは！",
-  "en": "",
+  "en": "I let you live then, for my own amusement... but to think a mere human would dare to appear before me again!",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -100,7 +100,7 @@
  {
   "id": "022548",
   "jp": "面白い…面白いぞ",
-  "en": "",
+  "en": "Amusing... How very amusing.",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -111,7 +111,7 @@
  {
   "id": "022504",
   "jp": "私があなたなんかを…復活させなければ…そうすれば…あんなことには…",
-  "en": "",
+  "en": "If I hadn't... brought you back... then... none of that would've happened...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "0224e0",
   "jp": "…私は…絶対…あなたを許さないっ！",
-  "en": "",
+  "en": "...I will never... ever... forgive you!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "0224a8",
   "jp": "フッ、許さないだと？[n]許さないのならどうするつもりだ",
-  "en": "",
+  "en": "Heh. Never forgive me, you say?[n]And what do you intend to do about it?",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -144,7 +144,7 @@
  {
   "id": "022494",
   "jp": "…あなたを倒す！",
-  "en": "",
+  "en": "...I'm going to defeat you!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -155,7 +155,7 @@
  {
   "id": "022450",
   "jp": "ふっ…ふははは！つくづく面白い奴だ我を倒すとは大きく出たものだな",
-  "en": "",
+  "en": "Heh... Hahahaha! You never cease to amuse me. Defeat me? Those are bold words.",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -165,7 +165,7 @@
  {
   "id": "0223fc",
   "jp": "よかろう！ならば、かかって来るがよいそして人間の…自分の非力さを思い知るがいいっ！",
-  "en": "",
+  "en": "Very well! Then come at me! And learn how powerless humans are... how powerless you are!",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -176,7 +176,7 @@
  {
   "id": "0223c8",
   "jp": "どうした、人の子。我を封印するのではなかったのか？",
-  "en": "",
+  "en": "What is the matter, child of man? Were you not going to seal me?",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -186,7 +186,7 @@
  {
   "id": "022390",
   "jp": "くっ…そんな…ここまで来たのに[n]…ディスティーン……",
-  "en": "",
+  "en": "Ngh... No... After I came all this way...[n]...Destin...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -196,7 +196,7 @@
  {
   "id": "022340",
   "jp": "ふははははは！残念だったな！ここで朽ち果て、愛する者とやらの所に逝くがいい！",
-  "en": "",
+  "en": "Hahahahaha! What a pity! Rot here and join that precious love of yours!",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -206,7 +206,7 @@
  {
   "id": "022330",
   "jp": "待ちなさい！",
-  "en": "",
+  "en": "Stop right there!",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -216,7 +216,7 @@
  {
   "id": "0222f0",
   "jp": "き、貴様は…そうか、そういうことか！裏で貴様が動いていたか…",
-  "en": "",
+  "en": "Y-You...! I see. So that is how it is! You were behind this all along...",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -226,7 +226,7 @@
  {
   "id": "0222b8",
   "jp": "だが残念だったな。人間などに肩入れするとは無駄な事を",
-  "en": "",
+  "en": "But what a pity for you. Taking the side of a human was a waste of effort.",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -236,7 +236,7 @@
  {
   "id": "022274",
   "jp": "確かに今回はあなたに負けたわ。[n]…でも人は成長する。私たち以上に…",
-  "en": "",
+  "en": "It's true, you have beaten us this time.[n]...But people grow. Far more than we do...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -246,7 +246,7 @@
  {
   "id": "02223c",
   "jp": "フンッ。いくら成長しても所詮は人間。人間は我には勝てぬ",
-  "en": "",
+  "en": "Hmph. However much they grow, humans are only humans. No human can defeat me.",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -256,7 +256,7 @@
  {
   "id": "022204",
   "jp": "そう…。それなら、次は思い知るのね。この子の成長を…",
-  "en": "",
+  "en": "I see... Then next time, you will learn. You'll learn how much this child has grown...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -266,7 +266,7 @@
  {
   "id": "0221c8",
   "jp": "次？次だと？ふはははは！[n]我がもう一度見逃すと思うのか？",
-  "en": "",
+  "en": "Next time? There will be a next time? Hahahaha![n]Do you think I will let you go twice?",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -276,7 +276,7 @@
  {
   "id": "022174",
   "jp": "私の力を見くびらないことね。あなたに直接手は出せなくともこの子を守る事は出来るわ",
-  "en": "",
+  "en": "Do not underestimate my power. I may not be able to lay a hand on you, but I can protect this child.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -286,7 +286,7 @@
  {
   "id": "11a864",
   "jp": "くっ…",
-  "en": "",
+  "en": "Ngh...",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -297,7 +297,7 @@
  {
   "id": "022140",
   "jp": "今、この子をあなたに殺させるわけにはいかないのよ！",
-  "en": "",
+  "en": "I cannot let you kill this child now!",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -307,7 +307,7 @@
  {
   "id": "022130",
   "jp": "逃がすかぁ！",
-  "en": "",
+  "en": "You will not escape me!",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -317,7 +317,7 @@
  {
   "id": "022118",
   "jp": "…シエルグリスの娘か…",
-  "en": "",
+  "en": "...A daughter of Cielgris...",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -327,7 +327,7 @@
  {
   "id": "022104",
   "jp": "…ニ、ニル様。私…",
-  "en": "",
+  "en": "...N-Nil-sama. I...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -337,7 +337,7 @@
  {
   "id": "0220e8",
   "jp": "喋らないで…傷にさわるわ",
-  "en": "",
+  "en": "Don't speak... You'll make your wounds worse.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -347,7 +347,7 @@
  {
   "id": "0220c4",
   "jp": "……魔神に…魔神に勝てませんでした",
-  "en": "",
+  "en": "...The Demon God... I couldn't beat the Demon God...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -357,7 +357,7 @@
  {
   "id": "02208c",
   "jp": "大丈夫よ、ノア。まだチャンスはあります。あきらめないで",
-  "en": "",
+  "en": "It's all right, Noir. You still have a chance. Don't give up.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -367,7 +367,7 @@
  {
   "id": "02204c",
   "jp": "でも…私なんかじゃだめです…。やっぱり魔神なんかに勝てる訳が…",
-  "en": "",
+  "en": "But... it's no good, not with someone like me... There's no way I could ever beat the Demon God...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -377,7 +377,7 @@
  {
   "id": "021ff4",
   "jp": "そんなことはないわ、ノア。あなたには無限の力を感じるの。魔神に対抗できるほどの魔力を",
-  "en": "",
+  "en": "That isn't true, Noir. I feel a limitless power in you. Magic strong enough to stand against the Demon God.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -387,7 +387,7 @@
  {
   "id": "021fe8",
   "jp": "……ニル様",
-  "en": "",
+  "en": "...Nil-sama...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -397,7 +397,7 @@
  {
   "id": "021fa4",
   "jp": "でも、もうあまり時間はないわ。魔神はまだ完全に復活してはいません",
-  "en": "",
+  "en": "But there isn't much time left. The Demon God has not yet fully revived.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -407,7 +407,7 @@
  {
   "id": "021f54",
   "jp": "魔神が完全に力を取り戻す前に倒さなければ…。次の機会を逃せば勝機は無いでしょう",
-  "en": "",
+  "en": "He must be defeated before the Demon God regains all of his power... If we miss the next chance, there will be no hope of victory.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -417,7 +417,7 @@
  {
   "id": "021f34",
   "jp": "つらいでしょうけど…頑張って",
-  "en": "",
+  "en": "I know this is hard for you... but please, be strong.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -427,7 +427,7 @@
  {
   "id": "021f28",
   "jp": "は、はい！",
-  "en": "",
+  "en": "Y-Yes!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -438,7 +438,7 @@
  {
   "id": "021f08",
   "jp": "（今度こそ…絶対負けない！）",
-  "en": "",
+  "en": "(This time... I won't lose!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -449,7 +449,7 @@
  {
   "id": "021ed0",
   "jp": "…人間という生き物は本当にどうしようもないものだな…",
-  "en": "",
+  "en": "...You humans truly are hopeless creatures...",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -460,7 +460,7 @@
  {
   "id": "021ebc",
   "jp": "何故そう死に急ぐ？",
-  "en": "",
+  "en": "Why are you in such haste to die?",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -470,7 +470,7 @@
  {
   "id": "021e84",
   "jp": "あのまま逃げていれば、しばらくは生きながらえたものを…",
-  "en": "",
+  "en": "Had you simply kept running, you might have lived a while longer...",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -481,7 +481,7 @@
  {
   "id": "021e4c",
   "jp": "まさか、今度も逃げられると思っている訳ではあるまいな？",
-  "en": "",
+  "en": "Surely you do not think you will escape this time as well?",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -492,7 +492,7 @@
  {
   "id": "021e38",
   "jp": "もう…負けない…",
-  "en": "",
+  "en": "I won't lose... not again...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -503,7 +503,7 @@
  {
   "id": "021e1c",
   "jp": "あなたになんか負けないわ！",
-  "en": "",
+  "en": "I will not lose to you!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -514,7 +514,7 @@
  {
   "id": "11a85c",
   "jp": "フッ…",
-  "en": "",
+  "en": "Heh...",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -525,7 +525,7 @@
  {
   "id": "021dec",
   "jp": "よかろう！今度こそ貴様の息の根をとめてやる！",
-  "en": "",
+  "en": "Very well! This time I will put an end to your life!",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -535,7 +535,7 @@
  {
   "id": "021dd0",
   "jp": "（もう…後には引けない！）",
-  "en": "",
+  "en": "(There's... no turning back now!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -545,7 +545,7 @@
  {
   "id": "021dac",
   "jp": "フン…、人間の分際で我に勝とうなど",
-  "en": "",
+  "en": "Hmph... A mere human, thinking to defeat me.",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -555,7 +555,7 @@
  {
   "id": "021d7c",
   "jp": "おい、シエルグリスの娘！聞いているのだろう！",
-  "en": "",
+  "en": "You there, daughter of Cielgris! I know you are listening!",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -566,7 +566,7 @@
  {
   "id": "021d28",
   "jp": "今度は逃げられぬよう、結界を張らせてもらった…。貴様に邪魔されると気分が悪いのでな",
-  "en": "",
+  "en": "I have raised a barrier so that there will be no escape this time... Your meddling spoils my mood.",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -576,7 +576,7 @@
  {
   "id": "021d14",
   "jp": "（ニ、ニル様…）",
-  "en": "",
+  "en": "(N-Nil-sama...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -587,7 +587,7 @@
  {
   "id": "021d04",
   "jp": "ふははははっ！",
-  "en": "",
+  "en": "Hahahahaha!",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -598,7 +598,7 @@
  {
   "id": "021ce8",
   "jp": "（…デ、ディスティーン…）",
-  "en": "",
+  "en": "(...D-Destin...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -609,7 +609,7 @@
  {
   "id": "021cd8",
   "jp": "ではいくぞ！",
-  "en": "",
+  "en": "Now, prepare yourself!",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "011f78",
   "jp": "あれ？[n]何だ、ちびちゃんもこっちに来たのか",
-  "en": "",
+  "en": "Huh?[n]Well, what do you know. You came this way too, squirt?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "011f50",
   "jp": "あ、ベルナールさん！[n]そうみたいですね",
-  "en": "",
+  "en": "Oh, Bernard-san![n]It looks that way.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "011f24",
   "jp": "じゃあ、ここまで一緒に来れば良かったかな",
-  "en": "",
+  "en": "Guess we could've just come here together, then.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "011f04",
   "jp": "よう！ちびちゃん。また会ったな",
-  "en": "",
+  "en": "Hey, squirt! We meet again.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "011eec",
   "jp": "あ、ベルナールさん！",
-  "en": "",
+  "en": "Oh, Bernard-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -53,7 +53,7 @@
  {
   "id": "011ec8",
   "jp": "よう！ちびちゃん。久しぶりだな！",
-  "en": "",
+  "en": "Hey, squirt! Been a while!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -63,7 +63,7 @@
  {
   "id": "011eac",
   "jp": "…ちょっとそこまで歩くか",
-  "en": "",
+  "en": "...Want to walk a little ways?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -73,7 +73,7 @@
  {
   "id": "011e98",
   "jp": "えっ！？あ、はい",
-  "en": "",
+  "en": "Huh!? Oh, sure.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -83,7 +83,7 @@
  {
   "id": "011e60",
   "jp": "…そういえば、なんていう名前だっけ？ちびちゃんの恋人",
-  "en": "",
+  "en": "...By the way, what was his name again? That boyfriend of yours, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "011e00",
   "jp": "デ、ディスティーンです。あの、その…べ、別に恋人ってわけじゃないし…[n]た、ただの幼なじみですよ",
-  "en": "",
+  "en": "D-Destin. Um, I mean... he's not really my boyfriend or anything...[n]We just grew up together, that's all.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "011dec",
   "jp": "でも好きなんだろ？",
-  "en": "",
+  "en": "But you like him, don't you?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "011de0",
   "jp": "……はい",
-  "en": "",
+  "en": "...Yes.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "11a648",
   "jp": "そうか",
-  "en": "",
+  "en": "Thought so.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "011dac",
   "jp": "ああ、俺にもいるんだセリエナっていう幼なじみが…",
-  "en": "",
+  "en": "Yeah, I've got someone I grew up with, too. Name's Celiena...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "011d44",
   "jp": "でもあいつは幼なじみっていうより妹に近い存在だな、うん。これがまた強情でひねくれてて、かわいくないんだ",
-  "en": "",
+  "en": "But she's less a childhood friend, more like a little sister. Yeah. And she's stubborn, and she's contrary, and she's just not cute at all.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "011d20",
   "jp": "だぁ～れ～が～かわいくないって～？",
-  "en": "",
+  "en": "Whoooo isn't cuuute, did you saaay?",
   "box": "dialogue",
   "speaker": "お姉さん",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "011d04",
   "jp": "うわぁ！セ、セリエナ！？",
-  "en": "",
+  "en": "Whoa! C-Celiena!?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "011cd0",
   "jp": "人を呼び出しておいて、こんな所でなにしてんのよ！",
-  "en": "",
+  "en": "You ask a person to come and meet you, and what do I find you doing? Honestly!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -183,7 +183,7 @@
  {
   "id": "011ca0",
   "jp": "なにって、俺はただちびちゃんと話してるだけだぜ",
-  "en": "",
+  "en": "What? I'm just having a chat with the squirt here.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -193,7 +193,7 @@
  {
   "id": "011c38",
   "jp": "あ～そ～ですか。まっ私には関係のない事ですけど。それじゃ、私には用は無いみたいだし、これで失礼するわね",
-  "en": "",
+  "en": "Oh, are you reeeally? Not that it's any concern of mine. Well, since you clearly have no need of me, I'll be going now.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -203,7 +203,7 @@
  {
   "id": "011c00",
   "jp": "…な？かわいくないだろ？[n]あいつとはケンカばっかり…",
-  "en": "",
+  "en": "...See? Not cute, right?[n]All she and I ever do is fight...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -213,7 +213,7 @@
  {
   "id": "011bf4",
   "jp": "くすくすっ",
-  "en": "",
+  "en": "*Giggle*",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -223,7 +223,7 @@
  {
   "id": "011bd8",
   "jp": "お二人…仲がいいですねっ！",
-  "en": "",
+  "en": "You two... really get along well!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -233,7 +233,7 @@
  {
   "id": "011bc8",
   "jp": "そおかぁ～？",
-  "en": "",
+  "en": "You think sooo?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -243,7 +243,7 @@
  {
   "id": "011b80",
   "jp": "まぁ、いいや。ごめん、ちびちゃん。[n]あいつに用事があるから、あと追うわ",
-  "en": "",
+  "en": "Ah, well, never mind. Sorry, squirt.[n]I've got business with her, so I'd better go catch up.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -253,7 +253,7 @@
  {
   "id": "011b74",
   "jp": "じゃあな！",
-  "en": "",
+  "en": "See you!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [

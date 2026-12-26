@@ -2,7 +2,7 @@
  {
   "id": "03002c",
   "jp": "よう！ちびちゃんじゃないか。[n]仕事中かい？",
-  "en": "",
+  "en": "Hey! If it isn't the squirt. Out on a job?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03000c",
   "jp": "あ、ベルナールさん。こんにちは",
-  "en": "",
+  "en": "Oh, Bernard-san. Hello.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02ffe0",
   "jp": "道端で火なんか焚いて、これから食事ですか？",
-  "en": "",
+  "en": "You've got a fire going by the roadside... Are you about to eat?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02ffbc",
   "jp": "ああ、もうそろそろ日が暮れるからな",
-  "en": "",
+  "en": "Yeah, sun'll be going down soon.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02ff80",
   "jp": "そうだ、ちょうど出来たところなんだがちびちゃんもどうだい？",
-  "en": "",
+  "en": "Hey, it's just about ready. Want some, squirt?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02ff74",
   "jp": "…え…？",
-  "en": "",
+  "en": "...Huh...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02ff38",
   "jp": "（ご飯って…もしかして後ろで煮えたぎってる液体のこと…？）",
-  "en": "",
+  "en": "(By \"food,\" does he mean... that liquid boiling away behind him...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02ff08",
   "jp": "ベ、ベルナールさん…[n]その、今日の夕食って…",
-  "en": "",
+  "en": "B-Bernard-san... Um, what exactly is for dinner tonight...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02fef0",
   "jp": "ああ、今日の献立かい？",
-  "en": "",
+  "en": "Oh, you want to know what's on the menu?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "02fe9c",
   "jp": "今日はベルナール特製『イモリとネルの木の皮』鍋さ。見てくれは悪いが味は[n]格別だぞ",
-  "en": "",
+  "en": "Tonight it's Bernard's special \"newt and nelle bark\" stew. Doesn't look like much, but the taste is something else.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "02fe5c",
   "jp": "あ、あの…えっと…私はちょっと…。[n]そう！私、お腹はあんまり…",
-  "en": "",
+  "en": "Um, well... I think I'll pass...[n]That's it! I'm not really all that hungry...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "02fe48",
   "jp": "『ぎゅるる～～』",
-  "en": "",
+  "en": "*Grrrrrumble...*",
   "box": "dialogue",
   "speaker": "ノアのお腹",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "02fe38",
   "jp": "空いてるってさ",
-  "en": "",
+  "en": "Your stomach says otherwise.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "02fdf4",
   "jp": "ちびちゃん！冒険者たるもの、食える時に食えるものを食う。鉄則だぞ",
-  "en": "",
+  "en": "Squirt! An adventurer eats what she can, when she can. That's the iron rule.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "02fde0",
   "jp": "ささ、食った食った",
-  "en": "",
+  "en": "Come on, dig in, dig in.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "02fdd4",
   "jp": "は、はぁ…",
-  "en": "",
+  "en": "O-Okay...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "02fdb8",
   "jp": "ほら、そっちの…ちび助も",
-  "en": "",
+  "en": "Here, you too... pipsqueak.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "02fda8",
   "jp": "みゅぅ～………",
-  "en": "",
+  "en": "Myuuu...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -183,7 +183,7 @@
  {
   "id": "02fd98",
   "jp": "じ、じゃあ…",
-  "en": "",
+  "en": "W-Well, then...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -193,7 +193,7 @@
  {
   "id": "02fd80",
   "jp": "ほら、トトも食べようよ",
-  "en": "",
+  "en": "Come on, Toto, you eat some too.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -203,7 +203,7 @@
  {
   "id": "02fd6c",
   "jp": "みゅみゅぅ～………",
-  "en": "",
+  "en": "Mew-myuuu...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -213,7 +213,7 @@
  {
   "id": "02fd60",
   "jp": "（ぱくっ）",
-  "en": "",
+  "en": "(Chomp.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -223,7 +223,7 @@
  {
   "id": "11aa50",
   "jp": "！！！",
-  "en": "",
+  "en": "!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -233,7 +233,7 @@
  {
   "id": "02fd50",
   "jp": "…………………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -243,7 +243,7 @@
  {
   "id": "02fd0c",
   "jp": "どうだい？意外と美味いだろう。[n]また機会があったらご馳走してやるよ",
-  "en": "",
+  "en": "Well? Better than you'd think, huh? I'll treat you again next time I get the chance.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -253,7 +253,7 @@
  {
   "id": "02fce0",
   "jp": "は、はい…。[n]じゃ、じゃあ…今日はこれで…",
-  "en": "",
+  "en": "Y-Yes...[n]W-Well, then... I'll be going now...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -263,7 +263,7 @@
  {
   "id": "02fc8c",
   "jp": "ああ、気をつけてな。ちびちゃん。[n]って…お、おい、フラフラしてるけど…大丈夫か？",
-  "en": "",
+  "en": "Sure, take care, squirt.[n]Wait... H-Hey, you're wobbling all over the place... You okay?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -273,7 +273,7 @@
  {
   "id": "02fc74",
   "jp": "うう…だ、大丈夫…です",
-  "en": "",
+  "en": "Urgh... I-I'm... fine...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

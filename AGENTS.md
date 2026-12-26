@@ -7,6 +7,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Marker:   `python -X utf8 tools/build.py --marker`  -> build/marker.cue (every string shows its id; `--line ID=TEXT` sets one). Tour: `python -X utf8 tools/debug/warp.py regen --rom build/marker.cue --out work/qa/marker --jobs 10` (~30 min)
 - Width gate: `python -X utf8 tools/fit.py`  (docs/boxes.tsv; `--marker` rebuilds the marker ROM and retakes each box's shot first, ~1 min)
 - Extract:  `python -X utf8 tools/gametext.py dump`  -> `script/*.json` (keeps the English already there)
+- Graphics: `python -X utf8 tools/gfx.py`  -> previews of the redrawn images in `work/gfx/en/` (drawn by `tools/gfx_draw.py`; the build puts them in)
+- Reviews:  `python -X utf8 tools/review.py batch bNNN...|story CHAPTER.txt...` (codex); all text checks: `python -X utf8 tools/phase6.py`
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/run_emu.py build/noir_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Release:  `python -X utf8 tools/release.py --version 1.0`  (not written yet: phase 9; patch + verify, never publish without the user)

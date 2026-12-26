@@ -2,7 +2,7 @@
  {
   "id": "011b50",
   "jp": "さぁ着いた。ここが工業都市セルだ",
-  "en": "",
+  "en": "And here we are. This is Cel, the city of industry.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "011b00",
   "jp": "すご～い！大きな街！私、生まれてから一度もシャムール村を出た事がなかったから…",
-  "en": "",
+  "en": "Wooow! It's so big! I'd never been outside Chamour village before, so...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "011af4",
   "jp": "そうか…",
-  "en": "",
+  "en": "That so...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "011aac",
   "jp": "おっと、街に着いたらまずは酒場だ。[n]傷ついた体を休めなきゃいけないし",
-  "en": "",
+  "en": "Oh, right. Whenever you get to a town, first stop's the tavern.[n]You've got to rest up and heal your wounds.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "011a78",
   "jp": "依頼を受けてたら依頼を終わらせなきゃいけないしな",
-  "en": "",
+  "en": "And if you've taken on a job, that's where you go to wrap it up.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "011a44",
   "jp": "……と、ベルナール様の冒険者講座は[n]こんな所かな？",
-  "en": "",
+  "en": "...And that about does it for the great Bernard-sama's Adventurer Course, I'd say.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0119fc",
   "jp": "もうちょっと、ちびちゃんにつき合ってやりたいんだが俺も依頼を受けててな",
-  "en": "",
+  "en": "Wish I could stick with you a bit longer, squirt, but I've got a job of my own to do.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "0119dc",
   "jp": "それに、ちょっと野暮ようがな…",
-  "en": "",
+  "en": "Plus there's this little personal errand I've got to run...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0119a8",
   "jp": "まぁ、ちびちゃんなら何とかなるって。…がんばりな！",
-  "en": "",
+  "en": "Ah, you'll manage, squirt. ...Hang in there!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "01197c",
   "jp": "は、はい。あの…ありがとう[n]ございました！",
-  "en": "",
+  "en": "O-Okay. Um... thank you[n]for everything!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "011958",
   "jp": "いいって。じゃ、またどこかで会おう",
-  "en": "",
+  "en": "It's nothing. Well, see you around somewhere.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "011928",
   "jp": "ああ、そうだ。忘れてた、ちびちゃんにこれやるよ",
-  "en": "",
+  "en": "Oh, right, almost forgot. Here, squirt, this is for you.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "011914",
   "jp": "地図を手に入れた",
-  "en": "",
+  "en": "Map acquired!",
   "box": "dialogue",
   "slots": [
    "w:0ef1e4"
@@ -131,7 +131,7 @@
  {
   "id": "0118e0",
   "jp": "依頼を受けるときに目的地がわからないと困るだろ？",
-  "en": "",
+  "en": "When you take a job, you'd be stuck if you didn't know where you were going, right?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -141,7 +141,7 @@
  {
   "id": "011874",
   "jp": "地図には道も描いてあるけど、その道には従った方がいい。それ以外の所は未開地で、何があるか分からないからな",
-  "en": "",
+  "en": "It's got the roads marked on it, too, and you'd do well to stick to them. The rest is unexplored, so there's no telling what's out there.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -151,7 +151,7 @@
  {
   "id": "011828",
   "jp": "だから、近い場所同士でも道がない時は遠回りする事だ。[n]じゃ、がんばれよ！",
-  "en": "",
+  "en": "So if there's no road, go the long way around, even if two places look close.[n]See you, and good luck!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -161,7 +161,7 @@
  {
   "id": "011800",
   "jp": "（ベルナールさんっていいひとだなぁ…）",
-  "en": "",
+  "en": "(Bernard-san is such a nice person...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -171,7 +171,7 @@
  {
   "id": "0117e0",
   "jp": "バスター村に行けるようになった",
-  "en": "",
+  "en": "You can now travel to Bastor.",
   "box": "dialogue",
   "slots": [
    "w:0ef214"
@@ -180,7 +180,7 @@
  {
   "id": "0117b8",
   "jp": "商業都市ヒルヒラに行けるようになった",
-  "en": "",
+  "en": "You can now travel to Hilhira, City of Commerce.",
   "box": "dialogue",
   "slots": [
    "w:0ef21c"
@@ -189,7 +189,7 @@
  {
   "id": "011790",
   "jp": "王都ソレイラントに行けるようになった",
-  "en": "",
+  "en": "You can now travel to the Royal Capital, Soleilant.",
   "box": "dialogue",
   "slots": [
    "w:0ef224"

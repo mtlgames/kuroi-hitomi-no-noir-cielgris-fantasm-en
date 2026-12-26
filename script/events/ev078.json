@@ -2,7 +2,7 @@
  {
   "id": "026154",
   "jp": "いらっしゃい！",
-  "en": "",
+  "en": "Come on in!",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "026120",
   "jp": "こんにちは。え～っと、何かいいお仕事ありませんか？",
-  "en": "",
+  "en": "Hello. Um, do you have any good jobs for me?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "026104",
   "jp": "お、おう…。仕事…あるぜ…",
-  "en": "",
+  "en": "Y-Yeah... I've got a job, all right...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "11a8e0",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0260e0",
   "jp": "ゴ、ゴブリン退治ってーのはどうだ？",
-  "en": "",
+  "en": "H-How 'bout some goblin huntin'?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "026074",
   "jp": "ちょっと数が多いんで手こずるかもしれねぇけど…報酬は銀貨１０００枚と、少し高めになってるぜ。な？どうだ？",
-  "en": "",
+  "en": "There are a few more than usual, so they might give ya some trouble... but it pays a little extra, too. 1000 silver. How 'bout it?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "026030",
   "jp": "いいですよ。数が多くてもゴブリン[n]くらいなら大丈夫だと思うので…",
-  "en": "",
+  "en": "Sure. Even if there are a lot of them, they're just goblins. I think I'll be fine...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "025ffc",
   "jp": "そ、そうか、引き受けてくれるか。[n]それじゃ頼んだぜ",
-  "en": "",
+  "en": "Y-Yeah? You'll take it?[n]Well then, it's all yours.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "025fbc",
   "jp": "ゴ、ゴブリンは街の近くの洞窟だぜ。[n]１０日以内に何とか頼むわ…",
-  "en": "",
+  "en": "Th-The goblins are in a cave near town.[n]Try and get it done within 10 days, will ya...?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "025fa4",
   "jp": "（何か裏がありそう…）",
-  "en": "",
+  "en": "(I get the feeling there's a catch...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "025f78",
   "jp": "…あんまり自信がないので遠慮しておきます",
-  "en": "",
+  "en": "...I'm not all that sure I can do it, so I think I'll pass.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "025f34",
   "jp": "そ、そうか…そいつぁ残念だな。[n]い、いい仕事だと思ったのになぁ…",
-  "en": "",
+  "en": "Y-Yeah? Well... that's a real shame.[n]A-And here I thought it was a good job, too...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "026164",
   "jp": "引き受けない",
-  "en": "",
+  "en": "Turn it down",
   "box": "dialogue",
   "slots": [
    "w:0f7bcc"

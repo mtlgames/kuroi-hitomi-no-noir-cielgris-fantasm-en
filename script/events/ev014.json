@@ -2,7 +2,7 @@
  {
   "id": "014134",
   "jp": "（あっ、ベルナールさんだ）",
-  "en": "",
+  "en": "(Oh, it's Bernard-san.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0140f4",
   "jp": "（あっ、ベルナールさんだ。[n]そういえば最近逢ってなかったなぁ）",
-  "en": "",
+  "en": "(Oh, it's Bernard-san. Come to think of it, I haven't seen him in a while.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0140d8",
   "jp": "こんにちは。ベルナールさん",
-  "en": "",
+  "en": "Hello, Bernard-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0140c0",
   "jp": "ん？ああ、ちびちゃんか",
-  "en": "",
+  "en": "Hm? Oh, it's you, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "014084",
   "jp": "…そうだ一緒に飯でもどうだ？[n]腹減ってるだろ？ご馳走するぞ",
-  "en": "",
+  "en": "...Hey, how about we grab some food together? You're hungry, right? My treat.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "014038",
   "jp": "はい、頂きます！[n]でも逢う度にご馳走してもらっちゃって何か申し訳ないです…",
-  "en": "",
+  "en": "Yes, please![n]But I feel kind of bad, having you treat me every time we meet...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "013ff8",
   "jp": "いいってことよ。[n]ちびちゃんは俺の『かわいい後輩』[n]だからな",
-  "en": "",
+  "en": "Don't mention it. You're my \"cute little rookie,\" after all, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "013fe4",
   "jp": "（かわいい後輩…）",
-  "en": "",
+  "en": "(Cute little rookie...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "013f84",
   "jp": "さてと、俺は…豆とジャガイモのスープとソーセージ。それとパンとエール…。ちびちゃんはどうする？",
-  "en": "",
+  "en": "Now then, I'll have... the bean and potato soup and some sausage. Plus bread and an ale... What about you, squirt?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "013f24",
   "jp": "（ベルナールさんって、町で食べるときは普通の食事なんだ…[n]な、何で外だとあんなすごいものを…）",
-  "en": "",
+  "en": "(So Bernard-san eats normal food when he's in town...[n]Th-Then why does he make such awful things when he's camping?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "013ef4",
   "jp": "おい、ちびちゃん。[n]ぼさっとしてないで、注文！",
-  "en": "",
+  "en": "Hey, squirt. Quit daydreaming and order!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "013eb8",
   "jp": "あ、はい！[n]え、ええと…。私はミルクと…何か果物を下さい",
-  "en": "",
+  "en": "Oh, right! Um, let's see... I'll have some milk and... some kind of fruit, please.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "013e80",
   "jp": "そんだけか？もっと食べなきゃ。[n]冒険者は体が資本だぞ",
-  "en": "",
+  "en": "That's all? You've gotta eat more. An adventurer's gotta keep her strength up.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "013e38",
   "jp": "…っと、そういえばどうだいちびちゃん冒険者ってヤツは？もう馴れたか？",
-  "en": "",
+  "en": "...Oh, that reminds me. How's life as an adventurer, squirt? Used to it yet?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "013e00",
   "jp": "まだまだ駆け出しなので…あんまり実感がわいてこないです",
-  "en": "",
+  "en": "I'm still just starting out, so... it hasn't really sunk in yet.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "013de0",
   "jp": "はい…まだ何となく、ですけど…",
-  "en": "",
+  "en": "Yes... Sort of, I guess. A little...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "013d90",
   "jp": "そうですね！色々遺跡もまわったりして、冒険してるなって気にはなってきました！",
-  "en": "",
+  "en": "Yes, I think so! I've been to some ruins and things, and it's starting to feel like I'm on a real adventure!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "013d54",
   "jp": "はい！もう私、今は冒険者生活以外は[n]考えられませんから！",
-  "en": "",
+  "en": "Yes! By now I can't imagine living any other way than as an adventurer!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "11a6a0",
   "jp": "そうか",
-  "en": "",
+  "en": "Good to hear.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "013d34",
   "jp": "そういえばちびちゃん家族は？",
-  "en": "",
+  "en": "By the way, squirt, what about your family?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "013d00",
   "jp": "ええと、父が…。母は私が小さい頃に死んじゃって…",
-  "en": "",
+  "en": "Well, there's my father... My mother died when I was little...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "013ce0",
   "jp": "あ、あの、ベルナールさんは？",
-  "en": "",
+  "en": "U-Um, what about you, Bernard-san?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "013cb0",
   "jp": "ん？俺？ああ、俺は親父もお袋もだいぶ前にな…",
-  "en": "",
+  "en": "Hm? Me? Oh, my old man and my mom both passed on a good while back...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "013c94",
   "jp": "ご、ごめんなさい！わ、私…",
-  "en": "",
+  "en": "I-I'm sorry! I didn't...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "013c74",
   "jp": "いいって、もう何年も前の話だし",
-  "en": "",
+  "en": "It's fine. That was years ago now.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "013c60",
   "jp": "…そう、ですか…",
-  "en": "",
+  "en": "...Oh... I see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "013c08",
   "jp": "まぁ親なんていなけりゃいないで気楽なもんさ。だからって粗末にしていいモンじゃないけどな",
-  "en": "",
+  "en": "Well, life's pretty carefree without parents around. Doesn't mean you should take yours for granted, though.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "013bf8",
   "jp": "そ、そうですね",
-  "en": "",
+  "en": "Y-You're right.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -282,7 +282,7 @@
  {
   "id": "013ba0",
   "jp": "（…そういえばお父さん、家に１人だけだけど…大丈夫かな？ちゃんとご飯食べてるかなあ…）",
-  "en": "",
+  "en": "(...Come to think of it, Dad's all by himself at home... Is he okay? I wonder if he's eating properly...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

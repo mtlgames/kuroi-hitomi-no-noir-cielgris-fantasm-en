@@ -2,7 +2,7 @@
  {
   "id": "018980",
   "jp": "（あっ、ルーシアちゃんだ！）",
-  "en": "",
+  "en": "(Oh, it's Lucia-chan!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "018950",
   "jp": "こんにちは！ルーシアちゃん！[n]最近、よく逢うね",
-  "en": "",
+  "en": "Hello, Lucia-chan![n]We keep running into each other lately, don't we?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "018904",
   "jp": "こんにちは！ルーシアちゃん！[n]しばらくぶりだけど、元気にやってるみたいね",
-  "en": "",
+  "en": "Hello, Lucia-chan![n]It's been a while, but you look like you're doing well.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0188f0",
   "jp": "……お姉ちゃん…",
-  "en": "",
+  "en": "...Big Sis...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0188d0",
   "jp": "それからワーズもこんにちは！",
-  "en": "",
+  "en": "And hello to you too, Waz!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0188b0",
   "jp": "ルーシアちゃん、配達のお仕事？",
-  "en": "",
+  "en": "Are you out making a delivery, Lucia-chan?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0188a0",
   "jp": "……う、うん",
-  "en": "",
+  "en": "...Y-Yes.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "018868",
   "jp": "そっか…じゃあ、お姉ちゃんこっちだから…それじゃあね",
-  "en": "",
+  "en": "I see... Well, I'm headed this way, so... I'll see you later, okay?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "01883c",
   "jp": "ワーズ！ちゃんとルーシアちゃんを守るんだぞ",
-  "en": "",
+  "en": "Waz! You take good care of Lucia-chan, you hear?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "018820",
   "jp": "バイバイ、ルーシアちゃん！",
-  "en": "",
+  "en": "Bye-bye, Lucia-chan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "018810",
   "jp": "……バイバイ…",
-  "en": "",
+  "en": "...Bye-bye...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [

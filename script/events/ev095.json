@@ -2,7 +2,7 @@
  {
   "id": "0293a4",
   "jp": "うわさ話ねぇ～。そうそう、おもしろい話があるよ、ノアちゃん",
-  "en": "",
+  "en": "Gossip, hmm... Oh, that's right, I've got a good one for you, Noir-chan.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "029398",
   "jp": "何ですか？",
-  "en": "",
+  "en": "What is it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02936c",
   "jp": "最近村の近くで羽妖精を見たって人が[n]いるよ",
-  "en": "",
+  "en": "Folks say they've spotted a winged fairy near the village lately.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "029360",
   "jp": "羽妖精？",
-  "en": "",
+  "en": "A winged fairy?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02931c",
   "jp": "ああ、そうだよ。すごく小さい妖精で[n]花の帽子をかぶっているんだよ…",
-  "en": "",
+  "en": "That's right, dear. A teeny-tiny little fairy with a flower for a hat...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0292f8",
   "jp": "なかなか会えない珍しい妖精なんだ",
-  "en": "",
+  "en": "They're a rare sort. You hardly ever get to meet one.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [

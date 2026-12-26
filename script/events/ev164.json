@@ -2,7 +2,7 @@
  {
   "id": "03aeb4",
   "jp": "（あ、ベルナールさんとセリエナさん…）",
-  "en": "",
+  "en": "(Oh, it's Bernard-san and Celiena-san...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03ae78",
   "jp": "（そういえば、前に喧嘩していたけど、仲直りしたのかなぁ…）",
-  "en": "",
+  "en": "(Come to think of it, they were fighting before. I wonder if they ever made up...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "03ae64",
   "jp": "（あ、あれは…）",
-  "en": "",
+  "en": "(Oh, is that...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03ae1c",
   "jp": "（ベルナールさんとセリエナさん！[n]そういえば、最近会ってなかったなぁ）",
-  "en": "",
+  "en": "(It's Bernard-san and Celiena-san![n]Now that I think about it, I haven't seen them in a while.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "03adb8",
   "jp": "ねえねえ、ベルナール！あの店でケーキ食べない？前に噂で聞いたんだけど、すっごくおいしいらしいのよ！",
-  "en": "",
+  "en": "Bernard, Bernard! Why don't we have some cake at that shop? I've heard it's supposed to be absolutely delicious!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "03ad80",
   "jp": "…おいおい、さっき昼飯食ったばかりだろ…。ほら、行くぞ",
-  "en": "",
+  "en": "...Hey, hey, we only just had lunch... Come on, let's go.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "03ad30",
   "jp": "ちょ、ちょっと待ってよ！[n]いいじゃない、ベルナールは食べなくてもいいんだから…",
-  "en": "",
+  "en": "W-Wait a minute, would you![n]What's the harm? It's not as if you have to eat any, Bernard...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "03ad14",
   "jp": "…おまえなぁ…少しは……",
-  "en": "",
+  "en": "...Oh, for the love of... Would it kill you to...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "03acec",
   "jp": "（あははっ、ちゃんと仲直りしたみたい）",
-  "en": "",
+  "en": "(Ahaha, it looks like they made up, all right.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "03acd8",
   "jp": "（…良かった…）",
-  "en": "",
+  "en": "(...I'm so glad...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "03acb4",
   "jp": "（あははっ、相変わらずだな～…）",
-  "en": "",
+  "en": "(Ahaha, those two never change...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "03ac68",
   "jp": "（…って、そういえば前にケンカしていたような気が…[n]仲直り…したのかな…）",
-  "en": "",
+  "en": "(...Wait, now that I think about it, weren't they fighting before...?[n]I wonder... if they made up...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

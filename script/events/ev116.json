@@ -2,7 +2,7 @@
  {
   "id": "02f22c",
   "jp": "こんにち…",
-  "en": "",
+  "en": "Hel--",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02f21c",
   "jp": "ノ、ノアさん！",
-  "en": "",
+  "en": "N-Noir-san!",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02f1e8",
   "jp": "ミ、ミッシェルを…ミッシェルを見かけませんでした？",
-  "en": "",
+  "en": "M-Michelle... Have you seen Michelle anywhere?",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02f1bc",
   "jp": "見てないですけど…。どうかしたんですか？",
-  "en": "",
+  "en": "No, I haven't... Is something wrong?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02f154",
   "jp": "あの子が…いないんです、どこにも！[n]近所の子供たちに聞いたら、あの子が[n]村の外に行くのを見かけたって",
-  "en": "",
+  "en": "She's gone... I can't find her anywhere! I asked the children nearby, and they said they saw her leaving the village!",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02f114",
   "jp": "村の外！？大変じゃないですか、村の外には魔獣がいるんですよ！",
-  "en": "",
+  "en": "Leaving the village!? That's terrible! There are monsters out there!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02f0bc",
   "jp": "そ、そうなの。ノアさん！頼れるのは、あなただけなの。お願い！あの子を探して来て下さい！",
-  "en": "",
+  "en": "I-I know. Noir-san! You're the only one I can turn to. Please! Please go and find her!",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02f0ac",
   "jp": "（いない…）",
-  "en": "",
+  "en": "(She's not here...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02f094",
   "jp": "（ここにもいない…）",
-  "en": "",
+  "en": "(Not here, either...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "02f06c",
   "jp": "（どこにいるの？ミッシェルちゃん…）",
-  "en": "",
+  "en": "(Where are you, Michelle-chan...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "11aa34",
   "jp": "！！！",
-  "en": "",
+  "en": "!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -114,7 +114,7 @@
  {
   "id": "02f054",
   "jp": "ミ、ミッシェルちゃん！",
-  "en": "",
+  "en": "M-Michelle-chan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "02f028",
   "jp": "あ～ノアお姉ちゃん！また来てくれたんだ～！",
-  "en": "",
+  "en": "Oh, Big Sis Noir! You came to see us again!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -134,7 +134,7 @@
  {
   "id": "02f00c",
   "jp": "うん、そうよ。こんにちは",
-  "en": "",
+  "en": "Uh-huh, I sure did. Hello!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -144,7 +144,7 @@
  {
   "id": "02efe8",
   "jp": "うんと、え～っと、ノアお姉ちゃん？",
-  "en": "",
+  "en": "Ummm, let's see... Big Sis Noir?",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -154,7 +154,7 @@
  {
   "id": "02efd8",
   "jp": "え？そ、そうよ",
-  "en": "",
+  "en": "Huh? Y-Yes, that's me.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -164,7 +164,7 @@
  {
   "id": "02efbc",
   "jp": "（忘れちゃってたのかな…）",
-  "en": "",
+  "en": "(Did she forget who I was...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -174,7 +174,7 @@
  {
   "id": "02ef88",
   "jp": "ねぇねぇ見て見てきれいでしょ？[n]一生懸命作ったの",
-  "en": "",
+  "en": "Look, look! Isn't it pretty?[n]I worked really hard on it!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -184,7 +184,7 @@
  {
   "id": "02ef70",
   "jp": "これママにあげるんだ！",
-  "en": "",
+  "en": "I'm gonna give it to Mama!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -194,7 +194,7 @@
  {
   "id": "02ef54",
   "jp": "よかった…。無事みたいね",
-  "en": "",
+  "en": "Thank goodness... You're not hurt.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -204,7 +204,7 @@
  {
   "id": "02ef18",
   "jp": "ねぇ、ミッシェルちゃん、お姉ちゃんと一緒にママの所に帰ろう",
-  "en": "",
+  "en": "Hey, Michelle-chan, let's go back to your mama. I'll come with you.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -214,7 +214,7 @@
  {
   "id": "11aa2c",
   "jp": "うん！",
-  "en": "",
+  "en": "Okay!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -224,7 +224,7 @@
  {
   "id": "02ef04",
   "jp": "ママ、ただいま！",
-  "en": "",
+  "en": "Mama, I'm home!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -234,7 +234,7 @@
  {
   "id": "02eef4",
   "jp": "ミッシェル！",
-  "en": "",
+  "en": "Michelle!",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -244,7 +244,7 @@
  {
   "id": "02eed8",
   "jp": "…ノアさん、ありがとう！",
-  "en": "",
+  "en": "...Noir-san, thank you!",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -254,7 +254,7 @@
  {
   "id": "02eeb4",
   "jp": "いえ、いいんですよ、ローゼッタさん",
-  "en": "",
+  "en": "Oh, you're very welcome, Rosetta-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -264,7 +264,7 @@
  {
   "id": "02ee94",
   "jp": "…ミッシェルちゃん、バイバイ！",
-  "en": "",
+  "en": "...Bye-bye, Michelle-chan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -274,7 +274,7 @@
  {
   "id": "02ee74",
   "jp": "バイバ～イ、ノアお姉ちゃん！",
-  "en": "",
+  "en": "Bye-byeee, Big Sis Noir!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [

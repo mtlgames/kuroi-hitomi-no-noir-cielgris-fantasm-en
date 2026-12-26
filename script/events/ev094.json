@@ -2,7 +2,7 @@
  {
   "id": "0292d0",
   "jp": "それじゃ、行くよ！",
-  "en": "",
+  "en": "All right, we're going!",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0292bc",
   "jp": "準備はいいかい？",
-  "en": "",
+  "en": "You ready?",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "11a980",
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:0f91a8",
@@ -33,7 +33,7 @@
  {
   "id": "0292b0",
   "jp": "…………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:0f91b0"
@@ -42,7 +42,7 @@
  {
   "id": "11a978",
   "jp": "！！！",
-  "en": "",
+  "en": "!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "029298",
   "jp": "待ってたぜ、アトレッタ",
-  "en": "",
+  "en": "Been waitin' for ya, Atretta.",
   "box": "dialogue",
   "speaker": "盗賊",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02928c",
   "jp": "あんたは…",
-  "en": "",
+  "en": "You...!",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "029244",
   "jp": "ふっ。あんたの考えなんかはお見通しささぁ兄妹仲良くあの世に行くんだな",
-  "en": "",
+  "en": "Heh. I saw right through ya. Now you and your brother can be one big happy family in the next world.",
   "box": "dialogue",
   "speaker": "盗賊",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "029230",
   "jp": "くっ！待ち伏せか！",
-  "en": "",
+  "en": "Ghh! An ambush!",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "029204",
   "jp": "ば、馬鹿な。これだけ手練れを集めたのに…",
-  "en": "",
+  "en": "N-No way! After I rounded up all these top fighters...",
   "box": "dialogue",
   "speaker": "盗賊",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "0291e0",
   "jp": "ふん！所詮あんた小物だったのさっ！",
-  "en": "",
+  "en": "Hmph! You were small fry all along!",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "0291d0",
   "jp": "くっ、くそ…",
-  "en": "",
+  "en": "D-Damn it...",
   "box": "dialogue",
   "speaker": "盗賊",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "0291b0",
   "jp": "ノア。手伝ってくれてありがとう",
-  "en": "",
+  "en": "Noir. Thanks for your help.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "02916c",
   "jp": "おかげで兄の仇もとれたし…。これからは私が盗賊団を仕切っていくよ",
-  "en": "",
+  "en": "You helped me avenge my brother... I'll be the one running the gang from here on.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "11a970",
   "jp": "はい！",
-  "en": "",
+  "en": "Right!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "029148",
   "jp": "なぁノア。このまま私と組まないか？",
-  "en": "",
+  "en": "Hey, Noir. Why not stay teamed up with me?",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "029114",
   "jp": "あんたとならうまくやって行けそうな[n]気がするんだ",
-  "en": "",
+  "en": "I've got a feeling you and I would work well together.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "0290d8",
   "jp": "…ごめんなさい。私にはやらなくちゃ[n]いけない事があるから…",
-  "en": "",
+  "en": "...I'm sorry. There's something I have to do...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -183,7 +183,7 @@
  {
   "id": "029094",
   "jp": "そうか…わかった。[n]じゃあこれは私からの気持ちだ。[n]受け取ってくれ",
-  "en": "",
+  "en": "I see... All right.[n]Then this is to show my thanks. Take it.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -193,7 +193,7 @@
  {
   "id": "029078",
   "jp": "ダイヤモンドを手に入れた",
-  "en": "",
+  "en": "Diamond acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f9230"
@@ -202,7 +202,7 @@
  {
   "id": "029060",
   "jp": "サファイアを手に入れた",
-  "en": "",
+  "en": "Sapphire acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f9238"
@@ -211,7 +211,7 @@
  {
   "id": "029048",
   "jp": "本当にありがとう…ノア",
-  "en": "",
+  "en": "Thank you, Noir... I mean it.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -221,7 +221,7 @@
  {
   "id": "029030",
   "jp": "くそっ！数が多すぎる",
-  "en": "",
+  "en": "Damn it! There's too many of them!",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -231,7 +231,7 @@
  {
   "id": "029018",
   "jp": "ここは引くしかない…",
-  "en": "",
+  "en": "We've got no choice but to fall back...",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -241,7 +241,7 @@
  {
   "id": "11a96c",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:0f9258",
@@ -252,7 +252,7 @@
  {
   "id": "028ff8",
   "jp": "やはり、まだ数が違いすぎる…",
-  "en": "",
+  "en": "They've still got way too many men on us...",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "028fe4",
   "jp": "アトレッタさん…",
-  "en": "",
+  "en": "Atretta-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "028fac",
   "jp": "…ノア。もうこれ以上あんたを巻き込むわけにはいかない…",
-  "en": "",
+  "en": "...Noir. I can't drag you into this any further...",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -282,7 +282,7 @@
  {
   "id": "028f70",
   "jp": "もう少し時間を掛けて仲間を集めて、[n]じっくりやっていくよ…",
-  "en": "",
+  "en": "I'll take more time, gather some allies, and do this the slow way...",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -292,7 +292,7 @@
  {
   "id": "028f5c",
   "jp": "ありがとう…ノア",
-  "en": "",
+  "en": "Thank you... Noir.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -302,7 +302,7 @@
  {
   "id": "028f28",
   "jp": "今はこんな物しかないが私の気持ちだ。受け取ってくれ",
-  "en": "",
+  "en": "This is all I've got right now, but it's to show my thanks. Take it.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -312,7 +312,7 @@
  {
   "id": "028f0c",
   "jp": "銀貨１５００枚を手に入れた",
-  "en": "",
+  "en": "1500 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f92a0"
@@ -321,7 +321,7 @@
  {
   "id": "028ef8",
   "jp": "それじゃ、元気でな",
-  "en": "",
+  "en": "Well, take care of yourself.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -331,7 +331,7 @@
  {
   "id": "028ed4",
   "jp": "すいません。もう少し待ってください",
-  "en": "",
+  "en": "I'm sorry. Could you wait just a little longer?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -341,7 +341,7 @@
  {
   "id": "028ec4",
   "jp": "まだ、準備が…",
-  "en": "",
+  "en": "I'm not ready yet...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -351,7 +351,7 @@
  {
   "id": "028eb0",
   "jp": "急いでくれ、ノア",
-  "en": "",
+  "en": "Make it quick, Noir.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -361,7 +361,7 @@
  {
   "id": "0292e4",
   "jp": "待ってください…",
-  "en": "",
+  "en": "Please wait...",
   "box": "dialogue",
   "slots": [
    "w:0f92d0"

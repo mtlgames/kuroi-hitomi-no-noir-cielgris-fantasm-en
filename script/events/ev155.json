@@ -2,7 +2,7 @@
  {
   "id": "038f2c",
   "jp": "さて、着いたぞ。星が出るのは夜だし、しばらく時間があるけど、どうする？",
-  "en": "",
+  "en": "Well, here we are. The stars won't be out till night, so we've got some time to kill. What'll you do?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "038f18",
   "jp": "……宿にいます…",
-  "en": "",
+  "en": "...I'll be at the inn...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "038ef4",
   "jp": "そうか。じゃ、後で呼びに行くからな",
-  "en": "",
+  "en": "Got it. I'll come get you later, then.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "038ee8",
   "jp": "……はい",
-  "en": "",
+  "en": "...Okay.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "038ed0",
   "jp": "ふぅ……。ねえ、トト…",
-  "en": "",
+  "en": "*Sigh*... Hey, Toto...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "11abb0",
   "jp": "みぅ？",
-  "en": "",
+  "en": "Mew?",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "038e94",
   "jp": "私…、本当にディスティーンを助ける[n]ことが出来るのかな…",
-  "en": "",
+  "en": "Can I... really save Destin, I wonder...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "11aba8",
   "jp": "みぅ…",
-  "en": "",
+  "en": "Mew...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -83,7 +83,7 @@
  {
   "id": "038e88",
   "jp": "…………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "038e64",
   "jp": "来たな、ちびちゃん。じゃ、行こうか",
-  "en": "",
+  "en": "There you are, squirt. Shall we?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "11aba0",
   "jp": "はい",
-  "en": "",
+  "en": "Yes.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "038e58",
   "jp": "…！！！",
-  "en": "",
+  "en": "...!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "038e40",
   "jp": "どうだい？…綺麗だろ？",
-  "en": "",
+  "en": "What do you think? ...Beautiful, huh?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "038e1c",
   "jp": "す…すごい…。こんなに沢山の星…",
-  "en": "",
+  "en": "Wow... It's amazing... There are so many stars...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "038dc4",
   "jp": "空には本当は、こんなに沢山の星が[n]有るんだ。普段見えているのは、ほんの一握りの星だけだ",
-  "en": "",
+  "en": "This is how many stars the sky really has. What we usually see is only a tiny handful of them.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "11ab98",
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -164,7 +164,7 @@
  {
   "id": "038d6c",
   "jp": "本当はこんなに綺麗な星空なのに…[n]この本当の星空を知ってる人って意外と少ないんだよな",
-  "en": "",
+  "en": "The real night sky is this beautiful... and yet surprisingly few people ever find out what it looks like.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -174,7 +174,7 @@
  {
   "id": "038d20",
   "jp": "頑張れば叶う事だって、ダメだと[n]思っていたら…叶わなくなってしまうものさ",
-  "en": "",
+  "en": "It's the same with things you could do if you tried. Tell yourself it's hopeless... and it will be.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -184,7 +184,7 @@
  {
   "id": "038cd8",
   "jp": "いつも下ばっかり見て歩いていたらさ、こんな綺麗な星空は見れないだろ？",
-  "en": "",
+  "en": "If you always walk with your eyes on the ground, you'd never see a sky like this, right?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -194,7 +194,7 @@
  {
   "id": "11ab90",
   "jp": "はい…",
-  "en": "",
+  "en": "No...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -204,7 +204,7 @@
  {
   "id": "038ccc",
   "jp": "あ、あの…",
-  "en": "",
+  "en": "U-Um...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -214,7 +214,7 @@
  {
   "id": "038cc0",
   "jp": "何だい？",
-  "en": "",
+  "en": "What is it?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -224,7 +224,7 @@
  {
   "id": "038c6c",
   "jp": "…ベルナールさんは、どうしてこんなに私に…その…色々と、良くしてくれるんですか？",
-  "en": "",
+  "en": "...Bernard-san, why are you always so... well... so good to me?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -234,7 +234,7 @@
  {
   "id": "038c24",
   "jp": "ははは、それは…ちびちゃんを見てると行動が危くて放っておけないからかな",
-  "en": "",
+  "en": "Ha ha ha, well... I guess it's 'cause you're such an accident waiting to happen, squirt. I can't just leave you be.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -244,7 +244,7 @@
  {
   "id": "038c18",
   "jp": "やっぱり…",
-  "en": "",
+  "en": "I knew it...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -254,7 +254,7 @@
  {
   "id": "038bd4",
   "jp": "それからな、ちびちゃんがとっても強い意志を持って行動しているからだ",
-  "en": "",
+  "en": "And there's another reason, squirt. Once you set your mind to something, nothing stops you.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -264,7 +264,7 @@
  {
   "id": "11ab88",
   "jp": "え？",
-  "en": "",
+  "en": "Huh?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -274,7 +274,7 @@
  {
   "id": "038b90",
   "jp": "崖から転がり落ちても、何度でも這い[n]上がってくるのを見ていると…",
-  "en": "",
+  "en": "You can go tumbling down a cliff, and you'll crawl back up again, every single time. When I see that...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -284,7 +284,7 @@
  {
   "id": "038b54",
   "jp": "なんだか親身になって…力になって[n]やりたいと思うものさ…",
-  "en": "",
+  "en": "I don't know, I start to feel for you... It makes me want to lend you a hand...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -294,7 +294,7 @@
  {
   "id": "038b1c",
   "jp": "ちびちゃん。今まで、ここまで諦めずに頑張ってきたんだろ",
-  "en": "",
+  "en": "Squirt. You've made it all this way without giving up, haven't you?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -304,7 +304,7 @@
  {
   "id": "038afc",
   "jp": "これからも、自分を信じて頑張れ",
-  "en": "",
+  "en": "So keep on believing in yourself, and keep at it.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -314,7 +314,7 @@
  {
   "id": "038aac",
   "jp": "しっかり空を見て歩けば、必ず光は[n]見つかるさ。その手助けならいくらでもするから",
-  "en": "",
+  "en": "Walk with your eyes on the sky, and you'll find a light, no question. And I'll help you look, as much as you need.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -324,7 +324,7 @@
  {
   "id": "038a90",
   "jp": "……ありがとうございます…",
-  "en": "",
+  "en": "...Thank you so much...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -334,7 +334,7 @@
  {
   "id": "038a4c",
   "jp": "ま、何にせよ、ちびちゃんにここの星空を見せる事ができて良かったよ",
-  "en": "",
+  "en": "Well, whatever else happens, I'm glad I got to show you the stars here, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -344,7 +344,7 @@
  {
   "id": "038a14",
   "jp": "ちびちゃんには、いつか見せたいって、思っていたからね",
-  "en": "",
+  "en": "I've always wanted to show them to you someday, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -354,7 +354,7 @@
  {
   "id": "038a00",
   "jp": "ベルナールさん……",
-  "en": "",
+  "en": "Bernard-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -364,7 +364,7 @@
  {
   "id": "0389e8",
   "jp": "夕べはよく眠れたかい？",
-  "en": "",
+  "en": "Sleep well last night?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -374,7 +374,7 @@
  {
   "id": "0389dc",
   "jp": "あ、はい…",
-  "en": "",
+  "en": "Oh, yes...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -384,7 +384,7 @@
  {
   "id": "038988",
   "jp": "それは良かった。じゃあ俺はこれから[n]遺跡に向かうから、ここでお別れだな。また会おう",
-  "en": "",
+  "en": "Glad to hear it. Well, I'm off to some ruins now, so this is where we split up. See you around.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -394,7 +394,7 @@
  {
   "id": "038970",
   "jp": "あ！ベルナールさん…",
-  "en": "",
+  "en": "Oh! Bernard-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -404,7 +404,7 @@
  {
   "id": "038960",
   "jp": "ん？なんだい？",
-  "en": "",
+  "en": "Hm? What is it?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -414,7 +414,7 @@
  {
   "id": "03893c",
   "jp": "あの、…ありがとうございました！",
-  "en": "",
+  "en": "Um... thank you for everything!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -424,7 +424,7 @@
  {
   "id": "03892c",
   "jp": "…元気でやれよ",
-  "en": "",
+  "en": "...Take care of yourself.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -434,7 +434,7 @@
  {
   "id": "038908",
   "jp": "（ベルナールさん…。ありがとう）",
-  "en": "",
+  "en": "(Bernard-san... Thank you.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -444,7 +444,7 @@
  {
   "id": "11ab80",
   "jp": "トト…",
-  "en": "",
+  "en": "Toto...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -454,7 +454,7 @@
  {
   "id": "0388e4",
   "jp": "これからも一緒に頑張っていこうね！",
-  "en": "",
+  "en": "Let's keep doing our best together, okay?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -464,7 +464,7 @@
  {
   "id": "11ab78",
   "jp": "みぅ！",
-  "en": "",
+  "en": "Mew!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -474,7 +474,7 @@
  {
   "id": "0388bc",
   "jp": "（そうだよね…もう私は一人じゃない！）",
-  "en": "",
+  "en": "(That's right... I'm not alone anymore!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

@@ -1084,7 +1084,7 @@
  {
   "id": "000fbc",
   "jp": "亜空間への扉を開き敵一体を瀕死にする　",
-  "en": "Opens a door to subspace; one foe is near death.",
+  "en": "Opens a subspace door, leaving one foe near death.",
   "box": "data",
   "slots": [
    "w:0b7db4"
@@ -1129,7 +1129,7 @@
  {
   "id": "00106c",
   "jp": "電撃の束を敵に向かって放ち攻撃する　　",
-  "en": "Hurls a bundle of lightning at the foe.",
+  "en": "Hurls a volley of lightning bolts at the foe.",
   "box": "data",
   "slots": [
    "w:0b7d84"
@@ -1319,7 +1319,7 @@
  {
   "id": "0012f0",
   "jp": "敵一体の心に直接問いかけ混乱させる　　",
-  "en": "A question to the very heart confuses one foe.",
+  "en": "Confuses one foe with a telepathic question.",
   "box": "data",
   "slots": [
    "w:0b7cc4"
@@ -1584,7 +1584,7 @@
  {
   "id": "0016a8",
   "jp": "アンデットの持つ毒の爪で攻撃する　　　",
-  "en": "Attacks with an undead's poisonous claws.",
+  "en": "Attacks with the poisonous claws of the undead.",
   "box": "data",
   "slots": [
    "w:0b7bbc"
@@ -1665,7 +1665,7 @@
  {
   "id": "0017cc",
   "jp": "蜂の巣をつついて蜂を怒らせ敵を襲わせる",
-  "en": "Pokes a hive so angry bees attack the foe.",
+  "en": "Stirs up a hive of bees to attack all foes.",
   "box": "data",
   "slots": [
    "w:0b7b74"
@@ -1738,7 +1738,7 @@
  {
   "id": "0018e0",
   "jp": "敵一体の生命活動を止め瀕死にする　　　",
-  "en": "Halts one foe's vital functions.",
+  "en": "Halts one foe's life functions, leaving it near death.",
   "box": "data",
   "slots": [
    "w:0b7b2c",
@@ -1838,7 +1838,7 @@
  {
   "id": "001a50",
   "jp": "空気中の毒素を敵の体内に集める　　　　",
-  "en": "Gathers toxins from the air in the foe.",
+  "en": "Draws airborne toxins into the foe's body.",
   "box": "data",
   "slots": [
    "w:0b7acc"
@@ -1865,7 +1865,7 @@
  {
   "id": "001aac",
   "jp": "一時的に敵の視力を奪い命中率を下げる　",
-  "en": "Steals the foe's sight to lower accuracy.",
+  "en": "Briefly blinds the foe, lowering accuracy.",
   "box": "data",
   "slots": [
    "w:0b7ab4"
@@ -2585,7 +2585,7 @@
  {
   "id": "0024d8",
   "jp": "水晶の結界で味方一体の全耐性を上げる　",
-  "en": "A crystal barrier raises all resistances.",
+  "en": "A crystal barrier raises all of one ally's resistances.",
   "box": "data",
   "slots": [
    "w:0b782c"
@@ -3262,7 +3262,7 @@
  {
   "id": "002dd4",
   "jp": "もうどく",
-  "en": "Poisoned",
+  "en": "Badly Poisoned",
   "box": "data",
   "slots": [
    "w:0b807c"
@@ -3749,7 +3749,7 @@
  {
   "id": "003598",
   "jp": "【魔力回復薬　：ＭＰ完全回復】[n]魔法使いの友。さすがに高いけど、魔力を消耗する遺跡探検には持っていきたいね。",
-  "en": "<Magic Medicine: Fully restores MP>[n]A wizard's best friend. It's pricey, sure, but you'll want one when exploring ruins wears you out.",
+  "en": "<Magic Medicine: Fully restores MP>[n]A wizard's best friend. It's pricey, sure, but exploring ruins drains your magic, so you'll want one along.",
   "box": "data",
   "slots": [
    "w:0b8c90"
@@ -4202,7 +4202,7 @@
  {
   "id": "003fec",
   "jp": "【宝石（Ｆ）】[n]白色の真球。みんな小さくて、大きいものはとっても値段が高いという話。",
-  "en": "<Gem (F)>[n]A perfect white sphere. They're all small, and I hear the big ones cost an awful lot.",
+  "en": "<Gem (F)>[n]A perfect white sphere. Most are small, and I hear the big ones cost an awful lot.",
   "box": "data",
   "slots": [
    "w:0b8eb8"
@@ -4337,7 +4337,7 @@
  {
   "id": "0042d0",
   "jp": "【能力上昇食品：最大ＨＰアップ】[n]食べると見るみるうちに体力がアップ！[n]魔法のような種だね！",
-  "en": "<Stat-Boosting Food: Max HP up>[n]Eat it and your health shoots up before your very eyes! It's like a magic seed!",
+  "en": "<Stat-Boosting Food: Maximum HP up>[n]Eat it and your health shoots up before your very eyes! It's like a magic seed!",
   "box": "data",
   "slots": [
    "w:0b8f78"
@@ -4346,7 +4346,7 @@
  {
   "id": "004330",
   "jp": "ＭＡＸＨＰ＋３",
-  "en": "Max HP +3",
+  "en": "Maximum HP +3",
   "box": "data",
   "slots": [
    "w:0b8f80"
@@ -4364,7 +4364,7 @@
  {
   "id": "00434c",
   "jp": "【能力上昇食品：最大ＭＰアップ】[n]食べると魔力がアップする実。[n]私みたいな冒険者には涙モノのアイテム。",
-  "en": "<Stat-Boosting Food: Max MP up>[n]Eating this nut boosts your magic power. For an adventurer like me, it's enough to make you cry.",
+  "en": "<Stat-Boosting Food: Maximum MP up>[n]Eating this nut boosts your magic power. For an adventurer like me, it's enough to bring tears of joy!",
   "box": "data",
   "slots": [
    "w:0b8f90"
@@ -4373,7 +4373,7 @@
  {
   "id": "0043b4",
   "jp": "ＭＡＸＭＰ＋３",
-  "en": "Max MP +3",
+  "en": "Maximum MP +3",
   "box": "data",
   "slots": [
    "w:0b8f98"
@@ -4877,7 +4877,7 @@
  {
   "id": "004ec4",
   "jp": "【重要アイテム：思い出の品】[n]ベルナールさんとセリエナさんからもらったお守りの宝石。意味は『永久の想い』",
-  "en": "<Key Item: Keepsake>[n]A lucky gem Bernard-san and Celiena-san gave me. It means \"everlasting love.\"",
+  "en": "<Key Item: Keepsake>[n]A lucky gem Bernard-san and Celiena-san gave me. It means \"everlasting devotion.\"",
   "box": "data",
   "slots": [
    "w:0b9230"

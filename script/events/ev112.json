@@ -2,7 +2,7 @@
  {
   "id": "02ede8",
   "jp": "カレン様！",
-  "en": "",
+  "en": "Caren-sama!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02edd4",
   "jp": "あらっ、ノアさん",
-  "en": "",
+  "en": "Oh, Noir-san.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02eda8",
   "jp": "カレン様…もうお体の方は大丈夫なんですか？",
-  "en": "",
+  "en": "Caren-sama... Are you feeling all right now?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02ed88",
   "jp": "えっ！？ええ…もうだいぶ前に…",
-  "en": "",
+  "en": "Pardon!? Why, yes... I've been well for quite some time now...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02ed70",
   "jp": "そうですか…よかった",
-  "en": "",
+  "en": "I see... Thank goodness.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "01cb1c",
   "jp": "（そういえば依頼で燃える土っていうのを欲しがってたっけ…）",
-  "en": "",
+  "en": "(Come to think of it, they wanted something called burning soil for that job...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01caf8",
   "jp": "（多分この辺だと思うんだけど…）",
-  "en": "",
+  "en": "(It should be somewhere around here...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "11a7b8",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:0f36c4",
@@ -34,7 +34,7 @@
  {
   "id": "11a7b0",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:0f36cc",
@@ -54,7 +54,7 @@
  {
   "id": "01cac8",
   "jp": "（無いなぁ…赤い土…[n]この辺じゃないのかな…）",
-  "en": "",
+  "en": "(I don't see any... Red soil, red soil...[n]Maybe this isn't the place...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -64,7 +64,7 @@
  {
   "id": "01caa4",
   "jp": "（もう少し奥へ行ってみようかな…）",
-  "en": "",
+  "en": "(Maybe I'll try a little farther in...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -74,7 +74,7 @@
  {
   "id": "01ca88",
   "jp": "（うっ！！ク…クサイ…）",
-  "en": "",
+  "en": "(Ugh!! It... It stinks...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -84,7 +84,7 @@
  {
   "id": "01ca7c",
   "jp": "みぅ……",
-  "en": "",
+  "en": "Mewww...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -94,7 +94,7 @@
  {
   "id": "01ca38",
   "jp": "トト、大丈夫？この辺の土が燃える土[n]なのかな…。赤い色してるし…",
-  "en": "",
+  "en": "Toto, are you all right? I wonder if this is the burning soil... It is red, after all...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -104,7 +104,7 @@
  {
   "id": "01ca2c",
   "jp": "ごそごそ…",
-  "en": "",
+  "en": "Rustle, rustle...",
   "box": "dialogue",
   "slots": [
    "w:0f36fc",
@@ -114,7 +114,7 @@
  {
   "id": "11a7a8",
   "jp": "！！",
-  "en": "",
+  "en": "!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "01ca20",
   "jp": "ふーっ！！",
-  "en": "",
+  "en": "Fshhh!!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -134,7 +134,7 @@
  {
   "id": "01c9fc",
   "jp": "な、何？土の中から何か出てくる…",
-  "en": "",
+  "en": "Wh-What? Something's coming up out of the ground...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -144,7 +144,7 @@
  {
   "id": "01c9ec",
   "jp": "こ、これは…",
-  "en": "",
+  "en": "Wh-What is that...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -154,7 +154,7 @@
  {
   "id": "01c9c0",
   "jp": "ふぅ…何とか勝ったけど…[n]体中泥だらけ…",
-  "en": "",
+  "en": "Phew... I won, somehow...[n]but I'm covered in mud from head to toe...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -164,7 +164,7 @@
  {
   "id": "11a7a0",
   "jp": "みぅ…",
-  "en": "",
+  "en": "Mew...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -174,7 +174,7 @@
  {
   "id": "01c984",
   "jp": "（それにしてもクサイなぁ…[n]とにかく、早くセルへ戻ろう…）",
-  "en": "",
+  "en": "(And wow, does it stink...[n]Let's just hurry back to Cel...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -184,7 +184,7 @@
  {
   "id": "01c96c",
   "jp": "燃える土を手に入れた",
-  "en": "",
+  "en": "Burning Soil acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f373c"
@@ -193,7 +193,7 @@
  {
   "id": "01c94c",
   "jp": "（ダメだ…、今日は諦めよう…）",
-  "en": "",
+  "en": "(It's no use... I'll have to give up for today...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -203,7 +203,7 @@
  {
   "id": "01c908",
   "jp": "（今度こそ、燃える土を取ってこないと…　魔獣がでませんように…）",
-  "en": "",
+  "en": "(This time I have to bring back that burning soil... Please, no monsters...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -213,7 +213,7 @@
  {
   "id": "01c8f0",
   "jp": "（出ませんように…）",
-  "en": "",
+  "en": "(Please, please, no monsters...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -223,7 +223,7 @@
  {
   "id": "01c8e0",
   "jp": "（で…出た…）",
-  "en": "",
+  "en": "(Th-There's a monster...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

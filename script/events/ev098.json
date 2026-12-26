@@ -2,7 +2,7 @@
  {
   "id": "02a2a8",
   "jp": "ドンッ！",
-  "en": "",
+  "en": "THUMP!",
   "box": "dialogue",
   "slots": [
    "w:0f99d8"
@@ -11,7 +11,7 @@
  {
   "id": "02a29c",
   "jp": "きゃあ！",
-  "en": "",
+  "en": "Eek!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -21,7 +21,7 @@
  {
   "id": "02a290",
   "jp": "バシャ！",
-  "en": "",
+  "en": "SPLASH!",
   "box": "dialogue",
   "slots": [
    "w:0f99e8"
@@ -30,7 +30,7 @@
  {
   "id": "02a274",
   "jp": "（あいたたた…。あっ！）",
-  "en": "",
+  "en": "(Ow, ow, ow... Oh no!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -40,7 +40,7 @@
  {
   "id": "02a23c",
   "jp": "（う～、お気に入りの服が…泥だらけに[n]なっちゃった…）",
-  "en": "",
+  "en": "(Ohhh, my favorite clothes...[n]They're covered in mud...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -50,7 +50,7 @@
  {
   "id": "02a1f8",
   "jp": "ほら！アイル！よそ見をしながら歩いているからそんな事になるんだよ！",
-  "en": "",
+  "en": "There, you see, Aile!? That's what happens when you don't look where you're going!",
   "box": "dialogue",
   "speaker": "おばさん",
   "slots": [
@@ -60,7 +60,7 @@
  {
   "id": "02a1d8",
   "jp": "お姉ちゃんにきちんと謝りなさい",
-  "en": "",
+  "en": "Now tell the young lady you're sorry, and do it properly.",
   "box": "dialogue",
   "speaker": "おばさん",
   "slots": [
@@ -70,7 +70,7 @@
  {
   "id": "02a1b8",
   "jp": "…お姉ちゃん…ごめんなさい…",
-  "en": "",
+  "en": "...I'm sorry... Big Sis...",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -80,7 +80,7 @@
  {
   "id": "02a178",
   "jp": "ううん、いいのよ。私もよそ見をしていたんだから、気にしないで",
-  "en": "",
+  "en": "Oh, no, it's okay. I wasn't looking where I was going, either, so don't worry about it.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -90,7 +90,7 @@
  {
   "id": "02a118",
   "jp": "そうはいかないよ。ちょっとウチによってきなよ。とりあえず、その服を何とかしなくちゃいけないしね",
-  "en": "",
+  "en": "Oh no, dear, I won't hear of it. Come along to my place. We've got to do something about those clothes, for a start.",
   "box": "dialogue",
   "speaker": "おばさん",
   "slots": [
@@ -100,7 +100,7 @@
  {
   "id": "02a10c",
   "jp": "ここは…",
-  "en": "",
+  "en": "Where are we...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -110,7 +110,7 @@
  {
   "id": "02a0fc",
   "jp": "私の家兼お店さ",
-  "en": "",
+  "en": "This is my home, and my shop, too.",
   "box": "dialogue",
   "speaker": "おばさん",
   "slots": [
@@ -120,7 +120,7 @@
  {
   "id": "02a0c4",
   "jp": "昔から裁縫とかが得意でね。[n]洋服の仕立屋をやってるのさ",
-  "en": "",
+  "en": "I've always been good with a needle, you see.[n]So I make clothes for a living.",
   "box": "dialogue",
   "speaker": "おばさん",
   "slots": [
@@ -130,7 +130,7 @@
  {
   "id": "02a098",
   "jp": "ほら、この服だってお母さんが作ってるんだよ",
-  "en": "",
+  "en": "Look, look! My mom made these clothes, too!",
   "box": "dialogue",
   "speaker": "アイル",
   "slots": [
@@ -140,7 +140,7 @@
  {
   "id": "02a07c",
   "jp": "すご～い、よくできてる！",
-  "en": "",
+  "en": "Wooow, they're so well made!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -150,7 +150,7 @@
  {
   "id": "02a028",
   "jp": "そうだねぇ…着る人の事を想って作れば良いものは自然にできるものなんじゃないかねぇ？",
-  "en": "",
+  "en": "Well, now... I'd say if you sew with the person who'll wear it in mind, something good just comes of it, don't you think?",
   "box": "dialogue",
   "speaker": "おばさん",
   "slots": [
@@ -160,7 +160,7 @@
  {
   "id": "02a018",
   "jp": "な、なるほど…",
-  "en": "",
+  "en": "O-Oh, I see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -170,7 +170,7 @@
  {
   "id": "029fdc",
   "jp": "まあ、今のは知り合いの受け売りなんだけどねえ。[n]はははは！",
-  "en": "",
+  "en": "Mind you, I got that line from a friend of mine.[n]Hahaha!",
   "box": "dialogue",
   "speaker": "おばさん",
   "slots": [
@@ -180,7 +180,7 @@
  {
   "id": "029f98",
   "jp": "あっ！そうだ…仕立屋さんって事は…もしかしてフィレイさんですか？",
-  "en": "",
+  "en": "Oh! Wait... If you're a dressmaker... could you be Filey-san?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -190,7 +190,7 @@
  {
   "id": "029f74",
   "jp": "ああ、そうだよ。私がフィレイだよ",
-  "en": "",
+  "en": "Why, yes, dear. I'm Filey.",
   "box": "dialogue",
   "speaker": "おばさん",
   "slots": [
@@ -200,7 +200,7 @@
  {
   "id": "029f44",
   "jp": "私、ミレーヌさんのお洋服を受け取りに来たんです",
-  "en": "",
+  "en": "I'm here to pick up Mylene-san's dress.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -210,7 +210,7 @@
  {
   "id": "029f08",
   "jp": "そうかい。とんだ偶然もあったもんだねじゃあちょっと待ってね",
-  "en": "",
+  "en": "Are you, now? Well, isn't that a coincidence! Just wait there a moment, dear.",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -220,7 +220,7 @@
  {
   "id": "029eec",
   "jp": "はい、ミレーヌさんの服だよ",
-  "en": "",
+  "en": "Here you are. Mylene-san's dress.",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -230,7 +230,7 @@
  {
   "id": "029ed0",
   "jp": "ミレーヌの服を手に入れた",
-  "en": "",
+  "en": "Mylene's Dress acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f9a90"
@@ -239,7 +239,7 @@
  {
   "id": "029e90",
   "jp": "さぁ次はおまえさんの番だよ。その服を洗ってくるから、脱ぎなさい",
-  "en": "",
+  "en": "Now then, it's your turn, dear. I'll give those clothes a wash, so off with them.",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -249,7 +249,7 @@
  {
   "id": "029e7c",
   "jp": "えっ、あっ…はい",
-  "en": "",
+  "en": "Huh? Oh... okay.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -259,7 +259,7 @@
  {
   "id": "029e58",
   "jp": "あ～あ～。だいぶくたびれてるねぇ…",
-  "en": "",
+  "en": "Oh dear, oh dear. These have seen better days...",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -269,7 +269,7 @@
  {
   "id": "029e1c",
   "jp": "そうだ！私がおまえさんのために新しい服を仕立ててあげるよ",
-  "en": "",
+  "en": "I know! I'll make you some new clothes, dear!",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -279,7 +279,7 @@
  {
   "id": "029df8",
   "jp": "えっ！？そ、そんな、いいですよ！",
-  "en": "",
+  "en": "What!? Oh, n-no, you don't have to do that!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -289,7 +289,7 @@
  {
   "id": "029ddc",
   "jp": "大丈夫！私に任せときな！",
-  "en": "",
+  "en": "Don't you worry! Leave it to me!",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -299,7 +299,7 @@
  {
   "id": "029dc4",
   "jp": "どうだい、着心地は？",
-  "en": "",
+  "en": "Well, dear? How do they feel?",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -309,7 +309,7 @@
  {
   "id": "029da4",
   "jp": "なんだか…前の服より軽くて…",
-  "en": "",
+  "en": "They feel... lighter than my old ones...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -319,7 +319,7 @@
  {
   "id": "029d90",
   "jp": "それに動きやすい！",
-  "en": "",
+  "en": "And they're so easy to move in!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -329,7 +329,7 @@
  {
   "id": "029d38",
   "jp": "デザインは同じだけど、あっちこっち[n]直したからね。布も軽くて丈夫な奴に[n]しといたからね",
-  "en": "",
+  "en": "The design's the same, but I made fixes here, there and everywhere. The cloth's nice and light, and sturdy, too.",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -339,7 +339,7 @@
  {
   "id": "029d14",
   "jp": "本当にすいません。何から何まで…",
-  "en": "",
+  "en": "I'm so sorry to put you to all this trouble...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -349,7 +349,7 @@
  {
   "id": "029ce4",
   "jp": "いいんだよ。もとはウチのアイルが[n]悪いんだから",
-  "en": "",
+  "en": "Not at all, dear. It was my Aile's fault to begin with.",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -359,7 +359,7 @@
  {
   "id": "029cb0",
   "jp": "それじゃ、近くに来たらまたウチにでも寄っとくれよ！",
-  "en": "",
+  "en": "Well, if you're ever in the neighborhood, you be sure to drop in on us again!",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -369,7 +369,7 @@
  {
   "id": "029c94",
   "jp": "お姉ちゃん！気を付けてね！",
-  "en": "",
+  "en": "Bye, Big Sis! Be careful!",
   "box": "dialogue",
   "speaker": "アイル",
   "slots": [
@@ -379,7 +379,7 @@
  {
   "id": "029c78",
   "jp": "うん。それじゃ失礼します",
-  "en": "",
+  "en": "I will. Well, I'd better be going.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -389,7 +389,7 @@
  {
   "id": "029c34",
   "jp": "（よし！ミレーヌさんの服も貰ったし、[n]早く依頼を終わらせよう！）",
-  "en": "",
+  "en": "(All right! I've got Mylene-san's dress, too.[n]Time to hurry up and finish this job!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

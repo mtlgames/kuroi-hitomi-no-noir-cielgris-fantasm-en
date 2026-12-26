@@ -2,7 +2,7 @@
  {
   "id": "02ed5c",
   "jp": "こんにちはカレン様",
-  "en": "",
+  "en": "Good afternoon, Caren-sama.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02ed44",
   "jp": "いらっしゃいノアさん",
-  "en": "",
+  "en": "Welcome, Noir-san.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02ece0",
   "jp": "ちょうど良かったわ。今からお茶にしようと思っていたところなんです。ノアさんも御一緒にどうかしら？",
-  "en": "",
+  "en": "What perfect timing. I was just about to have tea. Would you care to join me, Noir-san?",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02ecd0",
   "jp": "はい、喜んで！",
-  "en": "",
+  "en": "Yes, I'd love to!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02ecc4",
   "jp": "このお茶…",
-  "en": "",
+  "en": "This tea...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02ecb0",
   "jp": "う～ん、いい香り～",
-  "en": "",
+  "en": "Mmm, it smells wonderful!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02ec64",
   "jp": "そうですか？よかった。実はこのお茶に使ってるハーブは私が育てたものなんです",
-  "en": "",
+  "en": "Does it? I'm so glad. To tell you the truth, I grew the herbs in this tea myself.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02ec48",
   "jp": "それにこのケーキも私が…",
-  "en": "",
+  "en": "And this cake, too, I...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02ec0c",
   "jp": "すごいじゃないですか、カレン様。[n]とってもおいしいですよ",
-  "en": "",
+  "en": "That's amazing, Caren-sama![n]It's really delicious!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "02ebc4",
   "jp": "ふふふ、ノアさんに喜んでいただけるなんて…お出しした甲斐がありましたわ",
-  "en": "",
+  "en": "Hee hee. Seeing how much you enjoyed it, Noir-san... I'm so glad I served it.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [

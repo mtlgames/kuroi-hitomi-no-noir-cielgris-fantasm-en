@@ -2,7 +2,7 @@
  {
   "id": "035560",
   "jp": "ん～、いい風…。エーファンって、[n]いつ来ても清々しい…",
-  "en": "",
+  "en": "Mmm, what a nice breeze... Ephan always feels so fresh, no matter when I come...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "11ab14",
   "jp": "みぅ…",
-  "en": "",
+  "en": "Myu...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -23,7 +23,7 @@
  {
   "id": "11ab0c",
   "jp": "トト…",
-  "en": "",
+  "en": "Toto...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -34,7 +34,7 @@
  {
   "id": "0354fc",
   "jp": "風につられて出て来たのね。[n]ほら、見てごらん、…すごいよね。[n]なんだか自分たちがちっぽけに見える",
-  "en": "",
+  "en": "The wind got you to come out, huh?[n]Here, take a look... Isn't it something?[n]It makes the two of us seem so tiny.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -44,7 +44,7 @@
  {
   "id": "11ab04",
   "jp": "みぅ",
-  "en": "",
+  "en": "Myu.",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -54,7 +54,7 @@
  {
   "id": "0354cc",
   "jp": "ふふふ、たまには気分転換に散歩でも[n]しようか",
-  "en": "",
+  "en": "Hee hee. How about a walk, for a change of pace?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -64,7 +64,7 @@
  {
   "id": "0354bc",
   "jp": "みぅみぅみぅ！",
-  "en": "",
+  "en": "Myu, myu, myu!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -74,7 +74,7 @@
  {
   "id": "0354a4",
   "jp": "見て、トト！あの丘！",
-  "en": "",
+  "en": "Look, Toto! That hill!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -84,7 +84,7 @@
  {
   "id": "035484",
   "jp": "上まで登れば、下が見えるかも！",
-  "en": "",
+  "en": "If we climb to the top, maybe we can see what's down below!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -94,7 +94,7 @@
  {
   "id": "11aafc",
   "jp": "みぅ！",
-  "en": "",
+  "en": "Myu!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -106,7 +106,7 @@
  {
   "id": "035470",
   "jp": "…あれ？誰かいる…",
-  "en": "",
+  "en": "...Huh? Somebody's there...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -116,7 +116,7 @@
  {
   "id": "035438",
   "jp": "セリエナさんだ！なんでこんなところに…セリエナさ～ん！",
-  "en": "",
+  "en": "It's Celiena-san! What's she doing in a place like this...? Celiena-saaan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -126,7 +126,7 @@
  {
   "id": "035414",
   "jp": "あ…何だ、ノアだったの。何か用？",
-  "en": "",
+  "en": "Oh... It's only you, Noir. Did you want something?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -136,7 +136,7 @@
  {
   "id": "0353ec",
   "jp": "（あれ、すごく落ち込んでるみたい…）",
-  "en": "",
+  "en": "(Huh? She seems really down...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -146,7 +146,7 @@
  {
   "id": "0353c0",
   "jp": "あの、こんなところで何をしてるんですか？",
-  "en": "",
+  "en": "Um, what are you doing in a place like this?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -156,7 +156,7 @@
  {
   "id": "0353a8",
   "jp": "…あなたには関係ないわ",
-  "en": "",
+  "en": "...That's no concern of yours.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -166,7 +166,7 @@
  {
   "id": "03539c",
   "jp": "は、はぁ…",
-  "en": "",
+  "en": "O-Oh...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -176,7 +176,7 @@
  {
   "id": "035384",
   "jp": "（き、気まずいなぁ…）",
-  "en": "",
+  "en": "(Th-This is awkward...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -186,7 +186,7 @@
  {
   "id": "035340",
   "jp": "ベルナールと言い合いになっちゃって。それも、すごいつまらない事で",
-  "en": "",
+  "en": "Bernard and I had an argument. And over something terribly silly, at that.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -196,7 +196,7 @@
  {
   "id": "035328",
   "jp": "そう…だったんですか…",
-  "en": "",
+  "en": "Oh... I see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -206,7 +206,7 @@
  {
   "id": "03530c",
   "jp": "ま、いつもの事よ。でも…",
-  "en": "",
+  "en": "Well, it happens all the time. But...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -216,7 +216,7 @@
  {
   "id": "0352d0",
   "jp": "私って…どうしていつもこんなに、[n]意地っ張りなのかしらね",
-  "en": "",
+  "en": "Why am I always so stubborn, I wonder...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -226,7 +226,7 @@
  {
   "id": "03529c",
   "jp": "思っていることと口に出る言葉が、[n]いつも違うし…",
-  "en": "",
+  "en": "What I'm thinking and what comes out of my mouth are never the same...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -236,7 +236,7 @@
  {
   "id": "035280",
   "jp": "あ、あの…、セリエナ…さ…",
-  "en": "",
+  "en": "U-Um... Celiena-sa--",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -246,7 +246,7 @@
  {
   "id": "035248",
   "jp": "でも、あなたもそういうことの一度や二度はあるわよね！？",
-  "en": "",
+  "en": "But surely you've had that happen to you once or twice, too!?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -256,7 +256,7 @@
  {
   "id": "035234",
   "jp": "え！？あ、はい…",
-  "en": "",
+  "en": "Huh!? Oh, yes...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -266,7 +266,7 @@
  {
   "id": "0351d4",
   "jp": "でもね、ここに来ると、元気になれる。子供の頃から、泣きたいときはいつも[n]ここへ来ていたから…",
-  "en": "",
+  "en": "But you know, when I come here, I feel better. Ever since I was a child, I've always come here when I wanted to cry...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -276,7 +276,7 @@
  {
   "id": "035178",
   "jp": "そ、そうだったんですか。私も自分の[n]村に、そういう場所があるんです！行くと元気になれる所！",
-  "en": "",
+  "en": "O-Oh, really? There's a place like that in my village, too! A place that cheers me up whenever I go there!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -286,7 +286,7 @@
  {
   "id": "035164",
   "jp": "ふ～ん、そうなの…",
-  "en": "",
+  "en": "Hmm, is that so...?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -296,7 +296,7 @@
  {
   "id": "035120",
   "jp": "その場所も、やっぱりここみたいに、[n]とっても見晴らしがいい所で…",
-  "en": "",
+  "en": "You can see for miles from there, too, just like you can here...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -306,7 +306,7 @@
  {
   "id": "0350dc",
   "jp": "い、いいですよね！そういう居場所が[n]あるって。私もそう思います！",
-  "en": "",
+  "en": "I-It's nice, isn't it? Having a place where you belong. I think so, too!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -316,7 +316,7 @@
  {
   "id": "035080",
   "jp": "そう思う！？ほら、ここにいると何だか自分が空を飛べそうな気がしてこない？気持ちも心も軽く…",
-  "en": "",
+  "en": "You do!? Look, when you stand here, don't you start to feel as if you could fly? Your spirits, your heart, all so light...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -326,7 +326,7 @@
  {
   "id": "035044",
   "jp": "…って、何で私があなたにこんな事[n]話さないといけないのよ！",
-  "en": "",
+  "en": "...Wait, why do I have to tell you something like this!?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -336,7 +336,7 @@
  {
   "id": "03502c",
   "jp": "えっ！？だ、だって…",
-  "en": "",
+  "en": "Huh!? B-But...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -346,7 +346,7 @@
  {
   "id": "035008",
   "jp": "セ…セリエナさんが一人で勝手に…",
-  "en": "",
+  "en": "C-Celiena-san, you're the one who just started...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -356,7 +356,7 @@
  {
   "id": "034fcc",
   "jp": "もう！だってもへったくれもないわ！[n]私はこれで帰るから！",
-  "en": "",
+  "en": "Oh, honestly! Don't you \"but\" me![n]I'm going home!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -366,7 +366,7 @@
  {
   "id": "034fb4",
   "jp": "あっ…行っちゃった…",
-  "en": "",
+  "en": "Oh... She's gone...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "024c3c",
   "jp": "（……）",
-  "en": "",
+  "en": "(...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "024c30",
   "jp": "（………）",
-  "en": "",
+  "en": "(...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "024c18",
   "jp": "（…ディスティーン…）",
-  "en": "",
+  "en": "(...Destin...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "024c00",
   "jp": "（絶対…助けるから…）",
-  "en": "",
+  "en": "(I will save you... no matter what...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

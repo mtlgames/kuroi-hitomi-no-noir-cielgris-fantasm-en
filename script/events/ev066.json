@@ -2,7 +2,7 @@
  {
   "id": "02278c",
   "jp": "ほほう。お嬢さんに頼んだのは正解[n]だったみたいだね",
-  "en": "",
+  "en": "Well, well! It seems I made the right choice in hiring you, miss.",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "022758",
   "jp": "正直、驚いているよ。[n]これは私からの感謝の気持ちだ",
-  "en": "",
+  "en": "To be honest, I'm amazed.[n]Here, a little something to show my gratitude.",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02273c",
   "jp": "銀貨１００枚を手に入れた",
-  "en": "",
+  "en": "100 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f6184"
@@ -31,7 +31,7 @@
  {
   "id": "022720",
   "jp": "また今度も頼むよ、お嬢さん",
-  "en": "",
+  "en": "I'll be counting on you again next time, miss.",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [

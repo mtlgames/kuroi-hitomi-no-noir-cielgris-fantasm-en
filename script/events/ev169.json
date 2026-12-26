@@ -2,7 +2,7 @@
  {
   "id": "03bf64",
   "jp": "ノアさん！！",
-  "en": "",
+  "en": "Noir-san!!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03bf4c",
   "jp": "あ、デュランさん！私…",
-  "en": "",
+  "en": "Oh, Durand-san! I...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "03bf0c",
   "jp": "はい、ニル様から全ては聞きました。[n]やりましたね！おめでとう！",
-  "en": "",
+  "en": "Yes, I have heard everything from Nil-sama.[n]You did it! Congratulations!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03bef4",
   "jp": "ありがとうございます…",
-  "en": "",
+  "en": "Thank you so much...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "03be88",
   "jp": "私はこれで、魔神討伐のための勅命は終了となりました。これからは世界を巡り貧しい人達を救けていこうと思います",
-  "en": "",
+  "en": "I have now fulfilled my charge to defeat the Demon God. From now on, I intend to travel the world and help the poor.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "03be44",
   "jp": "ノアさんは今後はどうされるのですか？家でお父様と暮らすのですか？",
-  "en": "",
+  "en": "What will you do now, Noir-san? Will you live at home with your father?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "03bdd8",
   "jp": "…いえ、私、これからも、前と同じように旅を続けて行くことにしました。もっと世界を回って色々学びたいんです！",
-  "en": "",
+  "en": "...No, I've decided to keep on traveling, the same as before. I want to see more of the world and learn all kinds of things!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "03bd90",
   "jp": "そうですか…[n]ノアさん、頑張ってください。きっと良い旅になりますよ！",
-  "en": "",
+  "en": "I see...[n]I wish you all the best, Noir-san. I am certain it will be a wonderful journey!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "03bd4c",
   "jp": "はい…。[n]あの、デュランさん、今まで本当にありがとうございました",
-  "en": "",
+  "en": "Thank you...[n]Um, Durand-san, thank you so much for everything you've done.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "03bd2c",
   "jp": "いや、私は何もしていません…",
-  "en": "",
+  "en": "Not at all, I did nothing...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "11ac10",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -114,7 +114,7 @@
  {
   "id": "03bcc0",
   "jp": "ノアさんとの仕事も、これで終わりに[n]なってしまいますが…これからも、見かけたら気軽に声をかけてくださいね",
-  "en": "",
+  "en": "And so our work together comes to an end, Noir-san... But if ever you see me, please don't hesitate to say hello.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "11ac08",
   "jp": "はい！",
-  "en": "",
+  "en": "I will!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -134,7 +134,7 @@
  {
   "id": "03bcac",
   "jp": "では、私はこれで…",
-  "en": "",
+  "en": "Well then, I must be on my way...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -144,7 +144,7 @@
  {
   "id": "03bc74",
   "jp": "（…デュランさん、本当に…ありがとうございました…）",
-  "en": "",
+  "en": "(...Durand-san, really... thank you for everything...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -154,7 +154,7 @@
  {
   "id": "03bc58",
   "jp": "（よぉし！頑張るぞ～！）",
-  "en": "",
+  "en": "(All riiight! Let's do this!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

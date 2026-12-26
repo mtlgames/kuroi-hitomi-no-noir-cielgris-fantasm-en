@@ -2,7 +2,7 @@
  {
   "id": "02b028",
   "jp": "（…もうそろそろお昼にしよう。どこかに美味しそうなお店ないかな？）",
-  "en": "",
+  "en": "(...It's about time for lunch. I wonder if there's anywhere good to eat around here.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02b018",
   "jp": "（え～っと…）",
-  "en": "",
+  "en": "(Let's see...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02afe4",
   "jp": "（ん？あの子よそ見しながらあんな[n]　に走ったら…）",
-  "en": "",
+  "en": "(Hm? That boy's not looking where he's going. If he runs like that...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "11a9b8",
   "jp": "あっ！",
-  "en": "",
+  "en": "Oh!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02afbc",
   "jp": "（やっぱり転んだ。しょうがないなぁ）",
-  "en": "",
+  "en": "(I knew it. He fell. Oh, dear.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02afa8",
   "jp": "…う、うわぁ～ん",
-  "en": "",
+  "en": "...W-Waaaaah!",
   "box": "dialogue",
   "speaker": "男の子",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02af90",
   "jp": "どこか痛いところは？",
-  "en": "",
+  "en": "Where does it hurt?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02af84",
   "jp": "うわぁ～ん",
-  "en": "",
+  "en": "Waaaaah!",
   "box": "dialogue",
   "speaker": "男の子",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02af64",
   "jp": "痛くない、痛くない、大丈夫よ",
-  "en": "",
+  "en": "There, there, it doesn't hurt, it doesn't hurt. You're okay.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "02af54",
   "jp": "うわぁ～～ん",
-  "en": "",
+  "en": "Waaaaaaaah!",
   "box": "dialogue",
   "speaker": "男の子",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "02af30",
   "jp": "（だめ全然泣きやんでくれない…）",
-  "en": "",
+  "en": "(It's no use. He just won't stop crying...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "02af0c",
   "jp": "あら、どうしたのこんなところで？",
-  "en": "",
+  "en": "Oh? What are you doing in a place like this?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "02aef4",
   "jp": "あっ、セリエナさん！",
-  "en": "",
+  "en": "Oh, Celiena-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "02aed0",
   "jp": "なに？あなた子供一人あやせないの？",
-  "en": "",
+  "en": "What's this? You can't even calm down one child?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "02aeac",
   "jp": "しょうがないわね。私に任せなさい",
-  "en": "",
+  "en": "Honestly. Leave this to me.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "02ae94",
   "jp": "お姉さんの目を見るのよ",
-  "en": "",
+  "en": "Now, look into your big sister's eyes.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "02ae5c",
   "jp": "そういい子ね。大丈夫よ、安心して。[n]どう？まだ痛い？",
-  "en": "",
+  "en": "There, that's a good boy. It's all right, you're safe now.[n]Well? Does it still hurt?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "02ae48",
   "jp": "…えっぐ…えっぐ…",
-  "en": "",
+  "en": "...*Hic*... *Hic*...",
   "box": "dialogue",
   "speaker": "男の子",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "02ae2c",
   "jp": "…だ……だい…じょうぶ…",
-  "en": "",
+  "en": "...I'm... I'm... o-okay...",
   "box": "dialogue",
   "speaker": "男の子",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "02ae1c",
   "jp": "もう大丈夫よね",
-  "en": "",
+  "en": "You're all better now, aren't you?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "02ae08",
   "jp": "…と、こんな感じ",
-  "en": "",
+  "en": "...And that's how it's done.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "02ade4",
   "jp": "あなた意外とダメなのね、こういうの",
-  "en": "",
+  "en": "You're surprisingly hopeless at this sort of thing, aren't you?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "02ad94",
   "jp": "（がーん！そ、そんなぁ～[n]子供あやすの、結構得意だと思っていたんだけどなぁ…）",
-  "en": "",
+  "en": "(Ouch! O-Oh, come on...[n]And here I thought I was pretty good at calming kids down...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "02ad88",
   "jp": "大丈夫？",
-  "en": "",
+  "en": "Are you okay?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

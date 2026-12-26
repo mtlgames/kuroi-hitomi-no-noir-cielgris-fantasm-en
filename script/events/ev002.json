@@ -2,7 +2,7 @@
  {
   "id": "010d84",
   "jp": "…ノア…ノア…聞こえますか？",
-  "en": "",
+  "en": "...Noir... Noir... Can you hear me?",
   "box": "dialogue",
   "speaker": "女の声",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "010d74",
   "jp": "ニ、ニル様！？",
-  "en": "",
+  "en": "N-Nil-sama!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "010d14",
   "jp": "ノア…まずはデュランという神官を探しなさい。その神官があなたの行くべき道を示してくれるはずです",
-  "en": "",
+  "en": "Noir... First, find a priest named Durand. He should be able to show you the path you must take.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "010cfc",
   "jp": "は、はい。わかりました",
-  "en": "",
+  "en": "Y-Yes. I understand.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "010cd8",
   "jp": "それからあなたに授けた魔法の力…",
-  "en": "",
+  "en": "And about the magic I gave you...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "010ca8",
   "jp": "魔法を使うだけでなく魔獣を従える事もできます",
-  "en": "",
+  "en": "You can use it to cast spells and even make monsters obey you.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "010c84",
   "jp": "これからの戦いに役立てて下さい…",
-  "en": "",
+  "en": "Let it serve you in the battles to come...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "010c74",
   "jp": "お帰り、ノア",
-  "en": "",
+  "en": "Welcome home, Noir.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "010c30",
   "jp": "あれ？今日はディスティーンと遊びに[n]行ったんじゃなかったのかい？",
-  "en": "",
+  "en": "Hm? Didn't you go off to play with Destin today?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "010c0c",
   "jp": "その割には帰りが早いじゃないか…",
-  "en": "",
+  "en": "You're back awfully early for that...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "010bd4",
   "jp": "はは～ん、途中でケンカでもして帰って来ちゃったんだろ？",
-  "en": "",
+  "en": "Ahh, I get it. You two had a fight along the way and you came on home, right?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "010bc8",
   "jp": "……ぐすっ",
-  "en": "",
+  "en": "...*Sniff*",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "010bb8",
   "jp": "ノ、ノア！？",
-  "en": "",
+  "en": "N-Noir!?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "010ba8",
   "jp": "…お父さん！",
-  "en": "",
+  "en": "...Dad!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "010b88",
   "jp": "お、おいおい。どうしたんだ？",
-  "en": "",
+  "en": "Whoa, hey now. What's the matter?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "010b74",
   "jp": "訳を聞かせてごらん",
-  "en": "",
+  "en": "Come on, tell me what happened.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "010b54",
   "jp": "…うぅ…デ、ディスティーンが…",
-  "en": "",
+  "en": "...*Sob*... D-Destin, he...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "010b10",
   "jp": "ディスティーンが石に…。それは、その魔神という者がやったのか！？",
-  "en": "",
+  "en": "Destin, turned to stone... And this Demon God is the one who did it!?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "11a610",
   "jp": "…うん",
-  "en": "",
+  "en": "...Uh-huh.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -195,7 +195,7 @@
  {
   "id": "010acc",
   "jp": "…魔神……太古の存在なのだろうか…？…ノア、その話…本当なんだね？",
-  "en": "",
+  "en": "...A Demon God... Some being from ancient times, maybe...? Noir, this story of yours... it's true, isn't it?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -205,7 +205,7 @@
  {
   "id": "010a98",
   "jp": "本当よ！嘘なんて言わない！！[n]…信じて…お父さん…",
-  "en": "",
+  "en": "It's true! I wouldn't lie about this!![n]...Please believe me... Dad...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -215,7 +215,7 @@
  {
   "id": "010a80",
   "jp": "…わかった。信じよう",
-  "en": "",
+  "en": "...All right. I believe you.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -225,7 +225,7 @@
  {
   "id": "010a70",
   "jp": "…お父さん……",
-  "en": "",
+  "en": "...Dad...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -235,7 +235,7 @@
  {
   "id": "010a1c",
   "jp": "ノア、この事は村の人達には言っては[n]ならないよ。村中が大騒ぎになって[n]しまうからね",
-  "en": "",
+  "en": "Noir, you mustn't tell the other villagers about this. It would throw the whole village into an uproar.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -245,7 +245,7 @@
  {
   "id": "0109b8",
   "jp": "父さん、これからその魔神について色々調べようと思う。たまには本業の考古[n]学者らしい事をしないとね",
-  "en": "",
+  "en": "I'm going to look into this Demon God, see what I can find. Your old dad ought to act like an archaeologist once in a while, seeing as it's his job.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -255,7 +255,7 @@
  {
   "id": "01099c",
   "jp": "ノアも、手伝ってくれるね？",
-  "en": "",
+  "en": "You'll help me, won't you, Noir?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -265,7 +265,7 @@
  {
   "id": "010958",
   "jp": "…お父さん、私…旅に出たいの…。[n]ディスティーンを…助ける…旅に…",
-  "en": "",
+  "en": "...Dad, I... I want to go on a journey...[n]A journey... to save... Destin...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -275,7 +275,7 @@
  {
   "id": "010940",
   "jp": "ノア…冷静になりなさい",
-  "en": "",
+  "en": "Noir... calm down and think.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -285,7 +285,7 @@
  {
   "id": "010900",
   "jp": "おまえがどうこうできる問題じゃないんだぞ。わかっているのか？",
-  "en": "",
+  "en": "This isn't something you can do anything about. Do you understand that?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -295,7 +295,7 @@
  {
   "id": "0108d8",
   "jp": "わかってる！[n]そんな事…わかってるもん",
-  "en": "",
+  "en": "I know![n]I know that already...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -305,7 +305,7 @@
  {
   "id": "0108a4",
   "jp": "…でも私…決めたの…ディスティーンを助けるって…",
-  "en": "",
+  "en": "...But I... I've made up my mind... I'm going to save Destin...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -315,7 +315,7 @@
  {
   "id": "11a608",
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -326,7 +326,7 @@
  {
   "id": "010880",
   "jp": "ノアの気持ちはわからなくもない…",
-  "en": "",
+  "en": "It's not that I don't understand how you feel, Noir...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -336,7 +336,7 @@
  {
   "id": "01084c",
   "jp": "だけど…ダメだ。おまえを旅に出すわけにはいかない…",
-  "en": "",
+  "en": "But... no. I can't let you go off on a journey...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -346,7 +346,7 @@
  {
   "id": "01082c",
   "jp": "なぜっ！なぜなの、お父さん！",
-  "en": "",
+  "en": "Why!? Why not, Dad!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -356,7 +356,7 @@
  {
   "id": "0107e4",
   "jp": "そんな危険な事をさせたら、父さん…[n]死んだ母さんに申し訳が立たない…",
-  "en": "",
+  "en": "If I let you do something that dangerous... I could never face your mother, rest her soul...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -366,7 +366,7 @@
  {
   "id": "11a600",
   "jp": "！！！",
-  "en": "",
+  "en": "!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -379,7 +379,7 @@
  {
   "id": "0107cc",
   "jp": "お父さんのわからず屋！",
-  "en": "",
+  "en": "You just won't listen, Dad!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -389,7 +389,7 @@
  {
   "id": "0107ac",
   "jp": "（お父さんの…わからず屋…）",
-  "en": "",
+  "en": "(Dad... You just won't listen...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -399,7 +399,7 @@
  {
   "id": "010798",
   "jp": "……ヴィオレッタ…",
-  "en": "",
+  "en": "...Violetta...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -409,7 +409,7 @@
  {
   "id": "01077c",
   "jp": "…私達の娘が傷ついている…",
-  "en": "",
+  "en": "...Our daughter is hurting...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -419,7 +419,7 @@
  {
   "id": "010764",
   "jp": "…なぁヴィオレッタ…",
-  "en": "",
+  "en": "...Tell me, Violetta...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -429,7 +429,7 @@
  {
   "id": "010744",
   "jp": "私は…私はどうすればいいんだ…",
-  "en": "",
+  "en": "What should I... What am I supposed to do...?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -439,7 +439,7 @@
  {
   "id": "010714",
   "jp": "…そうか…おまえがそう言うなら…[n]そうしよう…",
-  "en": "",
+  "en": "...I see... If that's what you say...[n]then that's what we'll do...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -449,7 +449,7 @@
  {
   "id": "0106e0",
   "jp": "…その代わりあの子を守ってやってくれヴィオレッタ…",
-  "en": "",
+  "en": "...But in return, watch over her for me, Violetta...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -459,7 +459,7 @@
  {
   "id": "0106d4",
   "jp": "…なぜ？",
-  "en": "",
+  "en": "...Why?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -469,7 +469,7 @@
  {
   "id": "01068c",
   "jp": "私は平凡に暮らしていただけなのに…。　ただ平凡に暮らしたいだけなのに…",
-  "en": "",
+  "en": "I was only living an ordinary life...[n]An ordinary life is all I want...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -479,7 +479,7 @@
  {
   "id": "01066c",
   "jp": "何も変化なんか要らなかった…",
-  "en": "",
+  "en": "I never needed anything to change...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -489,7 +489,7 @@
  {
   "id": "01062c",
   "jp": "毎日毎日水くみをして…食事を作って…　お洗濯やお掃除をする…",
-  "en": "",
+  "en": "Day after day, I drew the water... cooked the meals...[n]did the laundry and the cleaning...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -499,7 +499,7 @@
  {
   "id": "010608",
   "jp": "たまにはディスティーンと出かける…",
-  "en": "",
+  "en": "Once in a while, I'd go out somewhere with Destin...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -509,7 +509,7 @@
  {
   "id": "0105d8",
   "jp": "それだけで幸せだったのに…。　　　　　なぜ？",
-  "en": "",
+  "en": "That was all I needed to be happy...[n]So why?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -519,7 +519,7 @@
  {
   "id": "0105bc",
   "jp": "なぜ私がこんな目に遭うの？",
-  "en": "",
+  "en": "Why is this happening to me?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -529,7 +529,7 @@
  {
   "id": "010598",
   "jp": "なぜディスティーンが私の犠牲に…",
-  "en": "",
+  "en": "Why did Destin have to suffer in my place...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -539,7 +539,7 @@
  {
   "id": "010584",
   "jp": "ディスティーン…",
-  "en": "",
+  "en": "Destin...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -549,7 +549,7 @@
  {
   "id": "010564",
   "jp": "…泣いてなんて…いられない…",
-  "en": "",
+  "en": "...I can't just... sit here crying...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -559,7 +559,7 @@
  {
   "id": "01052c",
   "jp": "私が…絶対…ディスティーンを助ける。　…また…一緒に…",
-  "en": "",
+  "en": "I'm going... to save Destin. No matter what.[n]...And then... together again, we'll...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -569,7 +569,7 @@
  {
   "id": "0104ec",
   "jp": "その為には…旅に…旅に出なきゃ。　　　何としても…出なきゃ！",
-  "en": "",
+  "en": "And to do that... I have to go. I have to go on a journey.[n]Whatever it takes... I have to!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -591,7 +591,7 @@
  {
   "id": "0104cc",
   "jp": "やっぱりここだったのかノア…",
-  "en": "",
+  "en": "I thought I'd find you here, Noir...",
   "box": "dialogue",
   "speaker": "男の声",
   "slots": [
@@ -601,7 +601,7 @@
  {
   "id": "0104bc",
   "jp": "お、お父さん！",
-  "en": "",
+  "en": "D-Dad!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -611,7 +611,7 @@
  {
   "id": "01047c",
   "jp": "私、帰らないから！お父さんが許して[n]くれるまで帰らないからっ！",
-  "en": "",
+  "en": "I'm not going home! I'm not going home until you say I can go!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -621,7 +621,7 @@
  {
   "id": "010444",
   "jp": "ノアは悲しい事があると、必ずここに[n]来るんだよなぁ…",
-  "en": "",
+  "en": "Whenever something makes you sad, Noir, this is where you always come...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -631,7 +631,7 @@
  {
   "id": "010420",
   "jp": "小さな頃から何にも変わっていない…",
-  "en": "",
+  "en": "You haven't changed one bit since you were little...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -641,7 +641,7 @@
  {
   "id": "0103e4",
   "jp": "何にも変わっていない…小さな頃のままだと思っていたのに…",
-  "en": "",
+  "en": "Not one bit... I thought you were still that same little girl, but...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -651,7 +651,7 @@
  {
   "id": "0103ac",
   "jp": "…いつの間にか、こんなに大きくなっていたんだな…ノア…",
-  "en": "",
+  "en": "...When did you get to be so grown up, Noir...?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -661,7 +661,7 @@
  {
   "id": "0103a0",
   "jp": "お父さん…",
-  "en": "",
+  "en": "Dad...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -671,7 +671,7 @@
  {
   "id": "010394",
   "jp": "ふ～……",
-  "en": "",
+  "en": "*Sigh*...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -681,7 +681,7 @@
  {
   "id": "010364",
   "jp": "…おまえは死んだ母さんに似て頑固だからなぁ…",
-  "en": "",
+  "en": "...You're as stubborn as your mother was...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -691,7 +691,7 @@
  {
   "id": "010354",
   "jp": "やってみなさい",
-  "en": "",
+  "en": "Go and do it.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -701,7 +701,7 @@
  {
   "id": "11a5f0",
   "jp": "えっ！",
-  "en": "",
+  "en": "Huh!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -712,7 +712,7 @@
  {
   "id": "01031c",
   "jp": "おまえが自分で決めたのなら、最後までやってみればいい",
-  "en": "",
+  "en": "If it's something you decided for yourself, then go and see it through to the end.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -722,7 +722,7 @@
  {
   "id": "01030c",
   "jp": "じ、じゃあ…",
-  "en": "",
+  "en": "Th-Then...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -732,7 +732,7 @@
  {
   "id": "0102d8",
   "jp": "それに父さんが止めても、おまえは出ていくだろう？",
-  "en": "",
+  "en": "Besides, even if I tried to stop you, you'd go anyway, wouldn't you?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -742,7 +742,7 @@
  {
   "id": "010290",
   "jp": "どうせ出ていくのなら、父さんノアには嫌われたくないからなぁ。[n]はははっ",
-  "en": "",
+  "en": "And if you're going either way, your old dad would rather you didn't hate him for it, Noir.[n]Ha ha ha!",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -752,7 +752,7 @@
  {
   "id": "010284",
   "jp": "お父さん！",
-  "en": "",
+  "en": "Dad!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -762,7 +762,7 @@
  {
   "id": "010274",
   "jp": "さぁ、帰ろう",
-  "en": "",
+  "en": "Come on, let's go home.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -772,7 +772,7 @@
  {
   "id": "010258",
   "jp": "さてノア…わかっているね？",
-  "en": "",
+  "en": "Now then, Noir... You know what comes next, don't you?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -782,7 +782,7 @@
  {
   "id": "01024c",
   "jp": "………うん",
-  "en": "",
+  "en": "...Uh-huh.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -792,7 +792,7 @@
  {
   "id": "010208",
   "jp": "ディスティーンの事、彼のお母さん…[n]エルアーノさんに報告しなくちゃ",
-  "en": "",
+  "en": "We have to go tell Destin's mother...[n]We have to tell Eluano-san what happened to him.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -802,7 +802,7 @@
  {
   "id": "0101fc",
   "jp": "……うん",
-  "en": "",
+  "en": "...Uh-huh.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -812,7 +812,7 @@
  {
   "id": "0101cc",
   "jp": "大丈夫だノア…。父さんも一緒に行ってあげるから",
-  "en": "",
+  "en": "It'll be all right, Noir... Your dad will be right there with you.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -822,7 +822,7 @@
  {
   "id": "010194",
   "jp": "おや、ノアちゃん。あらあら、それに[n]バロンさんまで…",
-  "en": "",
+  "en": "Why, Noir-chan! Oh my, and Baron-san too...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -832,7 +832,7 @@
  {
   "id": "010134",
   "jp": "そういえばノアちゃん、今日はうちの[n]ディスティーンとコリンの滝に行ったんじゃなかったのかい？",
-  "en": "",
+  "en": "Come to think of it, Noir-chan, weren't you off to Colline Falls with my Destin today?",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -842,7 +842,7 @@
  {
   "id": "010120",
   "jp": "……エルアーノさん",
-  "en": "",
+  "en": "...Eluano-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -852,7 +852,7 @@
  {
   "id": "11a5e8",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -862,7 +862,7 @@
  {
   "id": "010104",
   "jp": "ノア…父さんから話そう…",
-  "en": "",
+  "en": "Noir... Let me be the one to tell her...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -872,7 +872,7 @@
  {
   "id": "0100d0",
   "jp": "エルアーノさん、落ち着いて聞いて[n]下さい…実は…",
-  "en": "",
+  "en": "Eluano-san, please try to stay calm and hear me out... The truth is...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -882,7 +882,7 @@
  {
   "id": "0100b4",
   "jp": "…………あの子が…石に…",
-  "en": "",
+  "en": "...My boy... turned to stone...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -892,7 +892,7 @@
  {
   "id": "0100a0",
   "jp": "…エルアーノさん…",
-  "en": "",
+  "en": "...Eluano-san...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -902,7 +902,7 @@
  {
   "id": "010080",
   "jp": "……石に…そんな…嘘でしょ？",
-  "en": "",
+  "en": "...To stone... No... That's not true, is it?",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -912,7 +912,7 @@
  {
   "id": "01006c",
   "jp": "……ごめんなさい…",
-  "en": "",
+  "en": "...I'm sorry...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -922,7 +922,7 @@
  {
   "id": "01005c",
   "jp": "ノア…ちゃん…",
-  "en": "",
+  "en": "Noir... -chan...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -932,7 +932,7 @@
  {
   "id": "010044",
   "jp": "……ごめんなさい……",
-  "en": "",
+  "en": "...I'm so sorry...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -942,7 +942,7 @@
  {
   "id": "01002c",
   "jp": "わ、私…見てきます！！",
-  "en": "",
+  "en": "I-I'm... I'm going to see for myself!!",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -952,7 +952,7 @@
  {
   "id": "010014",
   "jp": "あ！エルアーノさん！！",
-  "en": "",
+  "en": "Ah! Eluano-san!!",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -962,7 +962,7 @@
  {
   "id": "010000",
   "jp": "エルアーノさん！",
-  "en": "",
+  "en": "Eluano-san!",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -973,7 +973,7 @@
  {
   "id": "00ffcc",
   "jp": "だめです！行ったらおばさんまで石に[n]されちゃう！",
-  "en": "",
+  "en": "You can't! If you go in there, you'll be turned to stone too, Auntie!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -983,7 +983,7 @@
  {
   "id": "00ff78",
   "jp": "嘘よ、嘘！本当は大けがでもさせて[n]しまったから、私に見せまいとしてるんでしょ！？",
-  "en": "",
+  "en": "That's a lie, a lie! You let him get badly hurt, and now you're trying to keep me from seeing it, aren't you!?",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -993,7 +993,7 @@
  {
   "id": "00ff38",
   "jp": "嘘じゃありません！本当なんです！[n]お願いです、信じてください！",
-  "en": "",
+  "en": "It's not a lie! It's really true![n]Please, I'm begging you, believe me!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1003,7 +1003,7 @@
  {
   "id": "00fef8",
   "jp": "エルアーノさん…。ノアがこれだけ取り乱してしまっているんです",
-  "en": "",
+  "en": "Eluano-san... Look at Noir. Look how distraught she is.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1013,7 +1013,7 @@
  {
   "id": "00fea8",
   "jp": "…人間…嘘でここまでは出来ません。[n]この子を…信じてやってもらえません[n]か？",
-  "en": "",
+  "en": "No one could fake being this upset.[n]Won't you please... believe her?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1023,7 +1023,7 @@
  {
   "id": "00fe94",
   "jp": "でも…あの子が……",
-  "en": "",
+  "en": "But... my boy...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -1033,7 +1033,7 @@
  {
   "id": "00fe7c",
   "jp": "…ディスティーン…が…",
-  "en": "",
+  "en": "...My Destin...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -1043,7 +1043,7 @@
  {
   "id": "00fe4c",
   "jp": "おばさん…私、必ずディスティーンを[n]助けます！",
-  "en": "",
+  "en": "Auntie... I'm going to save Destin. I promise!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1053,7 +1053,7 @@
  {
   "id": "00fe2c",
   "jp": "だから…待っていてください…",
-  "en": "",
+  "en": "So please... wait for us...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1063,7 +1063,7 @@
  {
   "id": "00fdf8",
   "jp": "何にしてもこの辺りは危険だ。[n]村まで帰りましょう",
-  "en": "",
+  "en": "Whatever we do, it's dangerous around here.[n]Let's go back to the village.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1073,7 +1073,7 @@
  {
   "id": "00fde0",
   "jp": "…ディスティーン……",
-  "en": "",
+  "en": "...Destin...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -1083,7 +1083,7 @@
  {
   "id": "00fda8",
   "jp": "ごめんなさい…。今日のところは[n]お引き取りください…",
-  "en": "",
+  "en": "I'm sorry... Would you please go home for today...?",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -1093,7 +1093,7 @@
  {
   "id": "00fd44",
   "jp": "そうですか…。では、失礼します。[n]それと、この事は内密にお願いします。村人が不安になりますので…",
-  "en": "",
+  "en": "I understand... We'll leave you be, then.[n]And please, keep this to yourself. It would only frighten the villagers...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1103,7 +1103,7 @@
  {
   "id": "00fd34",
   "jp": "…ノアちゃん…",
-  "en": "",
+  "en": "...Noir-chan...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -1113,7 +1113,7 @@
  {
   "id": "00fd00",
   "jp": "あなたが悪くない事はわかってる…。[n]でも…私……",
-  "en": "",
+  "en": "I know you're not to blame for this...[n]But... I just...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -1123,7 +1123,7 @@
  {
   "id": "00fcf0",
   "jp": "うっ…うっ……",
-  "en": "",
+  "en": "*Sob*... *Sob*...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -1133,7 +1133,7 @@
  {
   "id": "00fcdc",
   "jp": "さぁノア…帰ろう…",
-  "en": "",
+  "en": "Come, Noir... Let's go home...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1143,7 +1143,7 @@
  {
   "id": "00fcc8",
   "jp": "……お父さん…私…",
-  "en": "",
+  "en": "...Dad... I...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1153,7 +1153,7 @@
  {
   "id": "00fc94",
   "jp": "ノア…。大丈夫、エルアーノさんはわかってくれるさ",
-  "en": "",
+  "en": "Noir... It's all right. Eluano-san will come to understand.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1163,7 +1163,7 @@
  {
   "id": "00fc64",
   "jp": "今日はいろいろあって疲れたろ…。もう休みなさい",
-  "en": "",
+  "en": "You must be worn out after a day like this... Go and get some rest.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1173,7 +1173,7 @@
  {
   "id": "00fc44",
   "jp": "おはようノア。よく眠れたかい？",
-  "en": "",
+  "en": "Good morning, Noir. Did you sleep well?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1183,7 +1183,7 @@
  {
   "id": "00fc0c",
   "jp": "その様子だと眠れなかったみたいだね。まぁ、無理もないか",
-  "en": "",
+  "en": "From the look of you, I'd say you didn't. Well, I can't say I'm surprised.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1193,7 +1193,7 @@
  {
   "id": "00fbfc",
   "jp": "お父さん、私…",
-  "en": "",
+  "en": "Dad, I...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1203,7 +1203,7 @@
  {
   "id": "00fbcc",
   "jp": "わかってる。[n]一時も早く旅に出たいんだろう？",
-  "en": "",
+  "en": "I know.[n]You want to set out as soon as you possibly can, right?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1213,7 +1213,7 @@
  {
   "id": "00fbc0",
   "jp": "う、うん",
-  "en": "",
+  "en": "Y-Yeah.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1223,7 +1223,7 @@
  {
   "id": "00fb94",
   "jp": "そうか。じゃあ、まず酒場に行ってみなさい",
-  "en": "",
+  "en": "I thought so. Well then, try going to the tavern first.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1233,7 +1233,7 @@
  {
   "id": "00fb70",
   "jp": "酒場には色々な情報が集まるからね",
-  "en": "",
+  "en": "All sorts of news finds its way to a tavern, you see.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1243,7 +1243,7 @@
  {
   "id": "00fb28",
   "jp": "ニル様が言っていたそのデュランという神官の事もわかるかもしれないし…",
-  "en": "",
+  "en": "You might even learn something about Durand, that priest Nil-sama told you of...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1253,7 +1253,7 @@
  {
   "id": "00fae4",
   "jp": "それに旅に詳しい冒険者がいるから、[n]冒険者の旅の仕方を聞けばいい",
-  "en": "",
+  "en": "And there'll be adventurers there who know all about traveling. You can ask them how they go about it.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1263,7 +1263,7 @@
  {
   "id": "00fab0",
   "jp": "…うん。ありがとう、お父さん。[n]じゃあもう行くね…",
-  "en": "",
+  "en": "...Okay. Thanks, Dad.[n]I guess I'll get going, then...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1273,7 +1273,7 @@
  {
   "id": "00fa4c",
   "jp": "そんな顔しない。二度と帰って来ちゃ[n]いけないって訳じゃないんだから。[n]いつでも帰ってきなさいノア",
-  "en": "",
+  "en": "Don't make that face. It's not as if you can never come back.[n]Come home anytime you like, Noir.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1283,7 +1283,7 @@
  {
   "id": "11a5e0",
   "jp": "うん",
-  "en": "",
+  "en": "I will.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1293,7 +1293,7 @@
  {
   "id": "00fa34",
   "jp": "気を付けるんだよ…ノア",
-  "en": "",
+  "en": "You take care of yourself... Noir.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -1303,7 +1303,7 @@
  {
   "id": "00fa0c",
   "jp": "（どこかに冒険者さん…いないかな？）",
-  "en": "",
+  "en": "(Is there an adventurer... anywhere in here?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1313,7 +1313,7 @@
  {
   "id": "00f9f8",
   "jp": "よお、ねぇちゃん！",
-  "en": "",
+  "en": "Heeey there, girlie!",
   "box": "dialogue",
   "speaker": "酔っ払い",
   "slots": [
@@ -1323,7 +1323,7 @@
  {
   "id": "00f9dc",
   "jp": "一緒に飲もうぜ～。ヒック",
-  "en": "",
+  "en": "C'mon, have a drink with me! *Hic!*",
   "box": "dialogue",
   "speaker": "酔っ払い",
   "slots": [
@@ -1333,7 +1333,7 @@
  {
   "id": "00f9cc",
   "jp": "ち、ちょっと…",
-  "en": "",
+  "en": "Um, excuse me...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1343,7 +1343,7 @@
  {
   "id": "00f9b0",
   "jp": "な？いいだろ、まぁ座れよぉ",
-  "en": "",
+  "en": "Aw, what's the harm? Come on, have a seeeat!",
   "box": "dialogue",
   "speaker": "酔っ払い",
   "slots": [
@@ -1353,7 +1353,7 @@
  {
   "id": "00f998",
   "jp": "や、やめてください！",
-  "en": "",
+  "en": "P-Please stop that!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1363,7 +1363,7 @@
  {
   "id": "00f97c",
   "jp": "おい、いい加減にしとけよ",
-  "en": "",
+  "en": "Hey, that's about enough of that.",
   "box": "dialogue",
   "speaker": "男の声",
   "slots": [
@@ -1373,7 +1373,7 @@
  {
   "id": "00f96c",
   "jp": "な、なんだ～",
-  "en": "",
+  "en": "Wh-Whaaat?",
   "box": "dialogue",
   "speaker": "酔っ払い",
   "slots": [
@@ -1383,7 +1383,7 @@
  {
   "id": "00f95c",
   "jp": "嫌がってるだろ",
-  "en": "",
+  "en": "Can't you see she doesn't like it?",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -1393,7 +1393,7 @@
  {
   "id": "00f930",
   "jp": "な、なに～。おまえには関係ないだろ～ヒック",
-  "en": "",
+  "en": "Wh-Whaaat? It's none of your business! *Hic!*",
   "box": "dialogue",
   "speaker": "酔っ払い",
   "slots": [
@@ -1403,7 +1403,7 @@
  {
   "id": "00f8f4",
   "jp": "関係はないが…あんたみたいの見てると酒がまずくなるからな…",
-  "en": "",
+  "en": "True, it's none of my business... but just looking at a guy like you spoils my drink.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -1413,7 +1413,7 @@
  {
   "id": "00f8e0",
   "jp": "なっ！なんだとぉ",
-  "en": "",
+  "en": "Wha--! What'd you saaay!?",
   "box": "dialogue",
   "speaker": "酔っ払い",
   "slots": [
@@ -1423,7 +1423,7 @@
  {
   "id": "00f8bc",
   "jp": "貴様、俺にケンカ売ってるのか～？",
-  "en": "",
+  "en": "You tryin' to pick a fight with me, huuuh?",
   "box": "dialogue",
   "speaker": "酔っ払い",
   "slots": [
@@ -1433,7 +1433,7 @@
  {
   "id": "00f8b0",
   "jp": "さぁな…",
-  "en": "",
+  "en": "Who knows...",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -1443,7 +1443,7 @@
  {
   "id": "00f894",
   "jp": "いい度胸だ、表に出ろぉ！",
-  "en": "",
+  "en": "You got some nerve! Step outsiiide!",
   "box": "dialogue",
   "speaker": "酔っ払い",
   "slots": [
@@ -1453,7 +1453,7 @@
  {
   "id": "00f874",
   "jp": "ふぅ…お手柔らかに頼みますよ",
-  "en": "",
+  "en": "*Sigh*... Go easy on me, will you?",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -1463,7 +1463,7 @@
  {
   "id": "00f850",
   "jp": "ちっくしょう～、おぼえてやがれ～",
-  "en": "",
+  "en": "Damn iiit! I won't forget thiiis!",
   "box": "dialogue",
   "speaker": "酔っ払い",
   "slots": [
@@ -1473,7 +1473,7 @@
  {
   "id": "00f838",
   "jp": "大丈夫か、ちびちゃん？",
-  "en": "",
+  "en": "You all right, squirt?",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -1483,7 +1483,7 @@
  {
   "id": "00f814",
   "jp": "あ、あの。ありがとうございました！",
-  "en": "",
+  "en": "Um, yes! Thank you so much!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1493,7 +1493,7 @@
  {
   "id": "00f7b0",
   "jp": "いいってことよ。それよりちびちゃん[n]みたいな女の子がこんな所に出入りするのは、どうかと思うんだが…",
-  "en": "",
+  "en": "Don't mention it. Still, a girl like you, hanging around a place like this... Not sure that's such a great idea, squirt.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -1503,7 +1503,7 @@
  {
   "id": "00f780",
   "jp": "は、はい。でも…酒場なら冒険者さんがいるって…",
-  "en": "",
+  "en": "Y-You're right. But... I heard there'd be adventurers at a tavern...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1513,7 +1513,7 @@
  {
   "id": "00f760",
   "jp": "ちびちゃん冒険者探してるのか？",
-  "en": "",
+  "en": "You're looking for an adventurer, squirt?",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -1523,7 +1523,7 @@
  {
   "id": "00f72c",
   "jp": "だったら俺でもいいのかな？[n]俺は冒険者のベルナール",
-  "en": "",
+  "en": "Then maybe I'll do?[n]Name's Bernard. I'm an adventurer.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -1533,7 +1533,7 @@
  {
   "id": "00f718",
   "jp": "ベルナール…さん",
-  "en": "",
+  "en": "Bernard... -san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1543,7 +1543,7 @@
  {
   "id": "00f6d4",
   "jp": "そ。…で、ちびちゃん冒険者探してるんだろ？何か仕事が頼みたいのか？",
-  "en": "",
+  "en": "Yep. ...So, squirt, you're looking for an adventurer, right? Got a job you need done?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1553,7 +1553,7 @@
  {
   "id": "00f6b0",
   "jp": "いえ、そうじゃないんです。…あの…",
-  "en": "",
+  "en": "No, it's not that... Um...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1563,7 +1563,7 @@
  {
   "id": "11a5d8",
   "jp": "ん？",
-  "en": "",
+  "en": "Hm?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1573,7 +1573,7 @@
  {
   "id": "00f674",
   "jp": "どうやったら強くなれるんですか？[n]魔獣とか倒せるくらいに…",
-  "en": "",
+  "en": "How do I get stronger?[n]I mean, strong enough to beat monsters and things...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1583,7 +1583,7 @@
  {
   "id": "00f660",
   "jp": "強くなる…誰が？",
-  "en": "",
+  "en": "Get stronger... Who?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1593,7 +1593,7 @@
  {
   "id": "00f650",
   "jp": "わ、私です…",
-  "en": "",
+  "en": "M-Me...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1603,7 +1603,7 @@
  {
   "id": "00f634",
   "jp": "ちびちゃんが？魔獣を倒す？",
-  "en": "",
+  "en": "You, squirt? Beat monsters?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1613,7 +1613,7 @@
  {
   "id": "00f5f8",
   "jp": "はっはっはっ！こいつはおもしれぇ。[n]ちびちゃんが…魔獣を…",
-  "en": "",
+  "en": "Hahaha! Oh, that's a good one![n]The squirt here... beating monsters...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1623,7 +1623,7 @@
  {
   "id": "00f5e8",
   "jp": "はっはっはっ！",
-  "en": "",
+  "en": "Hahaha!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1633,7 +1633,7 @@
  {
   "id": "00f5bc",
   "jp": "わ、笑わないで下さいっ！私…本気なんです！",
-  "en": "",
+  "en": "D-Don't laugh! I'm... I'm serious!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1643,7 +1643,7 @@
  {
   "id": "00f5a0",
   "jp": "わたし…本気…なんです…",
-  "en": "",
+  "en": "I'm... serious... I really am...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1653,7 +1653,7 @@
  {
   "id": "00f560",
   "jp": "お、おい。泣くなよ、ちびちゃん。[n]わ、悪かったよ笑ったりして…",
-  "en": "",
+  "en": "H-Hey, come on. Don't cry, squirt.[n]M-My fault, I shouldn't have laughed...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1663,7 +1663,7 @@
  {
   "id": "00f530",
   "jp": "で、でも、どうしてそんなに強くなりたいんだ？",
-  "en": "",
+  "en": "B-But, uh, how come you want to get that strong?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1673,7 +1673,7 @@
  {
   "id": "00f524",
   "jp": "……実は…",
-  "en": "",
+  "en": "...The truth is...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1683,7 +1683,7 @@
  {
   "id": "00f504",
   "jp": "そうか…そんな事があったのか…",
-  "en": "",
+  "en": "I see... So that's what happened...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1693,7 +1693,7 @@
  {
   "id": "00f4e4",
   "jp": "だから私、強くなりたいんです",
-  "en": "",
+  "en": "That's why I want to get stronger.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1703,7 +1703,7 @@
  {
   "id": "00f4a8",
   "jp": "う～ん。よし！じゃあ俺が冒険者のなんたるかを教えてやるよ",
-  "en": "",
+  "en": "Hmmm. All right! Then I'll teach you what being an adventurer's all about.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1713,7 +1713,7 @@
  {
   "id": "00f488",
   "jp": "ほ、本当ですか？お願いします",
-  "en": "",
+  "en": "R-Really? Oh, yes, please!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1723,7 +1723,7 @@
  {
   "id": "00f440",
   "jp": "そうだな、まずは仕事探しだ。[n]冒険者は自由な職業だが決まった収入がない",
-  "en": "",
+  "en": "Let's see... First, you find a job.[n]An adventurer's free as a bird, but there's no steady income in it.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1733,7 +1733,7 @@
  {
   "id": "00f414",
   "jp": "そこでこうした酒場なんかで仕事を探すわけだ",
-  "en": "",
+  "en": "So you go looking for jobs in taverns like this one.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1743,7 +1743,7 @@
  {
   "id": "00f3cc",
   "jp": "まぁ、仕事の内容なんて他の街に荷物を運んだり商人や旅人の護衛だったり…",
-  "en": "",
+  "en": "What kind of jobs? Well, you might haul goods to another town or guard a merchant or a traveler...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1753,7 +1753,7 @@
  {
   "id": "00f384",
   "jp": "それから魔獣が近くに出没する街では[n]魔獣を退治してくれ…なんてのもある",
-  "en": "",
+  "en": "And in towns with monsters prowling nearby, you'll get folks asking you to clear them out, too.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1763,7 +1763,7 @@
  {
   "id": "00f318",
   "jp": "特に退治は報酬が高いが危険が伴う。[n]魔獣が強いか数が多いか…どちらにしろやばそうなら受けない方が無難だな",
-  "en": "",
+  "en": "Monster hunts pay well, but they're risky. Could be the monsters are strong, could be there's a lot of them. If it smells like trouble, safer to pass.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1773,7 +1773,7 @@
  {
   "id": "00f2e0",
   "jp": "出来ない依頼はキャンセル料を支払わなきゃいけないからな",
-  "en": "",
+  "en": "'Cause if you can't finish a job, you've got to pay a cancellation fee.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1783,7 +1783,7 @@
  {
   "id": "00f298",
   "jp": "初めは酒場の手伝いとか配達とか…。[n]そういう簡単なものを選んだ方がいい",
-  "en": "",
+  "en": "Starting out, try helping at a tavern or making deliveries...[n]You're better off picking simple stuff like that.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1793,7 +1793,7 @@
  {
   "id": "00f250",
   "jp": "簡単といっても期限に間に合わなければ報酬も引かれるし、気は抜けないな",
-  "en": "",
+  "en": "Simple or not, though, miss the deadline and they'll dock your pay, so don't get careless.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1803,7 +1803,7 @@
  {
   "id": "00f224",
   "jp": "まぁ、とにかく一度依頼を受けてみる[n]事だな",
-  "en": "",
+  "en": "Well, anyway, best thing is to just go and take a job, see how it goes.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -1813,7 +1813,7 @@
  {
   "id": "00f208",
   "jp": "ディスティーン！今助けに！",
-  "en": "",
+  "en": "Destin! I'm coming to save you!",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [

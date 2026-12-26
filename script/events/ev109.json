@@ -2,7 +2,7 @@
  {
   "id": "02e4b0",
   "jp": "まぁノアさん、ちょうど良かったわ。今からお茶にするところなの。ノアさんもご一緒にどうかしら",
-  "en": "",
+  "en": "Why, Noir-san, what perfect timing. I'm just about to have tea. Would you care to join me?",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02e4a0",
   "jp": "はい、喜んで",
-  "en": "",
+  "en": "Yes, I'd love to.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02e47c",
   "jp": "…どうかしら今日の桃のタルトは？",
-  "en": "",
+  "en": "...What do you think of today's peach tart?",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02e464",
   "jp": "すっごく美味しいです！",
-  "en": "",
+  "en": "It's so good!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02e440",
   "jp": "そう、よかった！それじゃこの次は…",
-  "en": "",
+  "en": "Oh, I'm so glad! Then next time, let's...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02e434",
   "jp": "……うぅ",
-  "en": "",
+  "en": "...Ugh...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02e424",
   "jp": "カレン様！？",
-  "en": "",
+  "en": "Caren-sama!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02e3e0",
   "jp": "…はぁはぁ[n]大丈夫…よ。何でもないわ…。ちょっと疲れただけだから…",
-  "en": "",
+  "en": "...Hahh, hahh...[n]I'm... all right. It's nothing... I'm only a little tired...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02e3cc",
   "jp": "ほ、本当ですか？",
-  "en": "",
+  "en": "A-Are you sure?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "02e3a0",
   "jp": "…もう大丈夫よ。心配かけてごめんなさい…",
-  "en": "",
+  "en": "...I'm all right now. I'm sorry to have worried you...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "02e374",
   "jp": "それよりノアさん今日は泊まっていって下さい",
-  "en": "",
+  "en": "Never mind that, Noir-san. Please, stay the night.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "02e33c",
   "jp": "ノアさんの冒険のお話が聞きたいわ。[n]ねぇダメかしら…",
-  "en": "",
+  "en": "I'd love to hear about your adventures, Noir-san.[n]Won't you, please...?",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "02e324",
   "jp": "えっと…あの…喜んで…",
-  "en": "",
+  "en": "Um... well... I'd be glad to...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "02e300",
   "jp": "そう！じゃあたくさんお話聞かせてね",
-  "en": "",
+  "en": "Wonderful! Then you must tell me lots and lots of stories.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "02e2e4",
   "jp": "あははっ。い、いいですよ",
-  "en": "",
+  "en": "Ahaha. S-Sure, okay.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "02e2bc",
   "jp": "（カレン様…。本当に大丈夫かなぁ…）",
-  "en": "",
+  "en": "(Caren-sama... Is she really all right...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "02e284",
   "jp": "（…ふぅ、さすがに３時間も話し続けると　疲れるなぁ）",
-  "en": "",
+  "en": "(...Whew. Talking for three hours straight really does wear you out.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "02e270",
   "jp": "（あっ！流れ星）",
-  "en": "",
+  "en": "(Oh! A shooting star!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "02e250",
   "jp": "（なんだろう…胸騒ぎがする…）",
-  "en": "",
+  "en": "(What is this...? I have a bad feeling...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "02e208",
   "jp": "おはようございます、ブランドル様。[n]どうしたんですか、そんなにあわてて",
-  "en": "",
+  "en": "Good morning, Brandol-sama.[n]Is something wrong? You're in such a rush.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "02e1a4",
   "jp": "おお、ノアさん。おはようございます。実はカレン王女が倒れられたものでな…かなり危険な状態なのです",
-  "en": "",
+  "en": "Ah, Noir-san. Good morning. I am afraid Princess Caren has collapsed... Her condition is quite grave.",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "02e198",
   "jp": "ええっ！！",
-  "en": "",
+  "en": "What!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "02e160",
   "jp": "ノアさん、このことは秘密にしておいて下さい。それでは…",
-  "en": "",
+  "en": "Noir-san, please keep this matter a secret. Now, if you will excuse me...",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "02e150",
   "jp": "（カレン様…）",
-  "en": "",
+  "en": "(Caren-sama...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "02e130",
   "jp": "（…カレン様、大丈夫かな？）",
-  "en": "",
+  "en": "(...I hope Caren-sama's all right.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "02e110",
   "jp": "ずいぶんと困っているようじゃな",
-  "en": "",
+  "en": "You look to be in quite some trouble.",
   "box": "dialogue",
   "speaker": "おばあさん",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "02e0ec",
   "jp": "（な、なに！？このおばあちゃん…）",
-  "en": "",
+  "en": "(Wh-What!? Who's this old lady...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "02e080",
   "jp": "フォフォフォ、心配せんでいい。わしはただの占い師じゃ。それより嬢ちゃん、カレン王女を助けたくはないかい？",
-  "en": "",
+  "en": "Ho ho ho, no need to fret. I'm only a fortune-teller. More to the point, child, wouldn't you like to save Princess Caren?",
   "box": "dialogue",
   "speaker": "おばあさん",
   "slots": [
@@ -282,7 +282,7 @@
  {
   "id": "02e04c",
   "jp": "な、なんでそれを！王宮の人しか知らないはずなのに…",
-  "en": "",
+  "en": "H-How do you know about that!? Only the people at the palace are supposed to know...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -292,7 +292,7 @@
  {
   "id": "02e030",
   "jp": "星が教えてくれるのじゃ…",
-  "en": "",
+  "en": "The stars tell me...",
   "box": "dialogue",
   "speaker": "おばあさん",
   "slots": [
@@ -302,7 +302,7 @@
  {
   "id": "02dfec",
   "jp": "そんな事より王女はまだ死すべき定めではない。だがこのままじゃと…",
-  "en": "",
+  "en": "Never mind that. The princess is not yet fated to die. But if things go on as they are...",
   "box": "dialogue",
   "speaker": "おばあさん",
   "slots": [
@@ -312,7 +312,7 @@
  {
   "id": "02dfdc",
   "jp": "そ、そんな！",
-  "en": "",
+  "en": "Oh no!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -322,7 +322,7 @@
  {
   "id": "02df94",
   "jp": "おばあさん、カレン様を助けるにはどうしたら…どうしたらいいんですか？",
-  "en": "",
+  "en": "Ma'am, how can I save Caren-sama? What... What should I do?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -332,7 +332,7 @@
  {
   "id": "02df58",
   "jp": "ああ。嬢ちゃん昨日の晩に流れ星が落ちたのを知っておるか？",
-  "en": "",
+  "en": "Well, now. Do you know that a shooting star fell last night, child?",
   "box": "dialogue",
   "speaker": "おばあさん",
   "slots": [
@@ -342,7 +342,7 @@
  {
   "id": "02df4c",
   "jp": "え、ええ",
-  "en": "",
+  "en": "Y-Yes, I saw it.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -352,7 +352,7 @@
  {
   "id": "02def0",
   "jp": "その流れ星がカレン王女の命星じゃ。[n]本来命星が落ちるということは、[n]その人の死を意味する",
-  "en": "",
+  "en": "That shooting star is Princess Caren's life star.[n]When a life star falls, by rights it means that person's death.",
   "box": "dialogue",
   "speaker": "おばあさん",
   "slots": [
@@ -362,7 +362,7 @@
  {
   "id": "02de9c",
   "jp": "じゃがわしの見立てではまだ王女の命星が落ちるには早すぎる。そこで嬢ちゃんの出番じゃ",
-  "en": "",
+  "en": "But as I read it, it's far too soon for the princess's life star to fall. And that, child, is where you come in.",
   "box": "dialogue",
   "speaker": "おばあさん",
   "slots": [
@@ -372,7 +372,7 @@
  {
   "id": "02de44",
   "jp": "街の外れの塔に落ちた命星を再び夜空に帰すのじゃ。さすればカレン王女の命は助かるじゃろう",
-  "en": "",
+  "en": "The life star fell on the tower at the edge of town. Return it to the night sky, and Princess Caren's life should be saved.",
   "box": "dialogue",
   "speaker": "おばあさん",
   "slots": [
@@ -382,7 +382,7 @@
  {
   "id": "02de24",
   "jp": "夜空って…どうやるんですか？",
-  "en": "",
+  "en": "To the night sky...? How do I do that?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -392,7 +392,7 @@
  {
   "id": "02ddf8",
   "jp": "フォフォフォ、それは嬢ちゃんが考えるんだよ",
-  "en": "",
+  "en": "Ho ho ho, that's for you to work out, child.",
   "box": "dialogue",
   "speaker": "おばあさん",
   "slots": [
@@ -402,7 +402,7 @@
  {
   "id": "02ddd8",
   "jp": "（考えるって…どうすれば…）",
-  "en": "",
+  "en": "(Work it out, she says... But how...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -412,7 +412,7 @@
  {
   "id": "02dda4",
   "jp": "（ううん、今はとにかくその塔に行かな[n]　くちゃ！）",
-  "en": "",
+  "en": "(No, right now I just have to get to that tower!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -422,7 +422,7 @@
  {
   "id": "02dd94",
   "jp": "（ここだ…）",
-  "en": "",
+  "en": "(This is it...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -432,7 +432,7 @@
  {
   "id": "11aa1c",
   "jp": "魔獣！",
-  "en": "",
+  "en": "Monsters!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -442,7 +442,7 @@
  {
   "id": "02dd80",
   "jp": "邪魔しないでっ！",
-  "en": "",
+  "en": "Get out of my way!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -452,7 +452,7 @@
  {
   "id": "02dd74",
   "jp": "まだまだ！",
-  "en": "",
+  "en": "I'm not done yet!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -462,7 +462,7 @@
  {
   "id": "02dd60",
   "jp": "私…急いでるのっ！",
-  "en": "",
+  "en": "I'm... in a hurry here!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -472,7 +472,7 @@
  {
   "id": "02dd40",
   "jp": "はぁはぁ…。もう日が暮れるわ…",
-  "en": "",
+  "en": "Hahh, hahh... The sun's going down already...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -482,7 +482,7 @@
  {
   "id": "02dd28",
   "jp": "魔獣は…もういないわね",
-  "en": "",
+  "en": "No more monsters... I think.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -492,7 +492,7 @@
  {
   "id": "02dcf8",
   "jp": "（ここが…最上階みたい。[n]えっと流れ星は…）",
-  "en": "",
+  "en": "(This looks like... the top floor.[n]Now, where's that shooting star...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -502,7 +502,7 @@
  {
   "id": "02dce0",
   "jp": "あ、あった、流れ星！",
-  "en": "",
+  "en": "Th-There it is! The shooting star!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -512,7 +512,7 @@
  {
   "id": "02dcbc",
   "jp": "（…う～ん、でも、どうやって…）",
-  "en": "",
+  "en": "(...Hmm. But how am I supposed to...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -522,7 +522,7 @@
  {
   "id": "02dc98",
   "jp": "（あそこに帰したらいいんだろう…）",
-  "en": "",
+  "en": "(...get it back up there?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -532,7 +532,7 @@
  {
   "id": "02dc80",
   "jp": "（どうしようかな？）",
-  "en": "",
+  "en": "(What should I do?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -542,7 +542,7 @@
  {
   "id": "02dc5c",
   "jp": "（魔法の力を使えば…出来るかも！）",
-  "en": "",
+  "en": "(If I use the power of magic... it just might work!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -552,7 +552,7 @@
  {
   "id": "02dc10",
   "jp": "（そういえば転送の魔法っていうのが[n]　あったような…。私にもできるかも！）",
-  "en": "",
+  "en": "(Come to think of it, I've heard there's such a thing as a transfer spell... Maybe even I could do it!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -562,7 +562,7 @@
  {
   "id": "02dba8",
   "jp": "（…転送の魔法は莫大な量の魔法力が[n]　必要だって聞いたけど…。今の私の[n]　魔法力で足りるかどうか…）",
-  "en": "",
+  "en": "(...They say a transfer spell takes an enormous amount of magic power, though... I don't know if I have enough...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -572,7 +572,7 @@
  {
   "id": "02db80",
   "jp": "（ううん……私ならできる……きっと！）",
-  "en": "",
+  "en": "(No... I can do this... I know I can!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -582,7 +582,7 @@
  {
   "id": "02db58",
   "jp": "『…光と闇の境界に住みし時の精霊よ…』",
-  "en": "",
+  "en": "\"...O spirit of time, who dwells on the border of light and darkness...\"",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -592,7 +592,7 @@
  {
   "id": "02db30",
   "jp": "『流るる時を止め我が願いを聞き入れよ』",
-  "en": "",
+  "en": "\"Halt the flow of time and grant my wish.\"",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -602,7 +602,7 @@
  {
   "id": "02db10",
   "jp": "『ディメンジョン・ゲート！』",
-  "en": "",
+  "en": "\"Dimension Gate!\"",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -612,7 +612,7 @@
  {
   "id": "02daec",
   "jp": "はぁはぁはぁ…。ど、どうなったの？",
-  "en": "",
+  "en": "Hahh, hahh, hahh... Wh-What happened?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -622,7 +622,7 @@
  {
   "id": "11aa14",
   "jp": "！！",
-  "en": "",
+  "en": "!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -632,7 +632,7 @@
  {
   "id": "02dacc",
   "jp": "や、やった！上手くいったんだ！",
-  "en": "",
+  "en": "I-I did it! It worked!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -642,7 +642,7 @@
  {
   "id": "02dab8",
   "jp": "急いで戻らなきゃ！",
-  "en": "",
+  "en": "I have to hurry back!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -652,7 +652,7 @@
  {
   "id": "02da88",
   "jp": "フォフォフォ。どうやら上手くいったみたいじゃな",
-  "en": "",
+  "en": "Ho ho ho. It seems you managed it nicely.",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -662,7 +662,7 @@
  {
   "id": "02da64",
   "jp": "あっ、おばあさん！どうしてここに？",
-  "en": "",
+  "en": "Oh, it's you, ma'am! What are you doing here?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -672,7 +672,7 @@
  {
   "id": "02da44",
   "jp": "お前さんの事が気になってな…",
-  "en": "",
+  "en": "I was wondering how you were getting on...",
   "box": "dialogue",
   "speaker": "おばあさん",
   "slots": [
@@ -682,7 +682,7 @@
  {
   "id": "02d9fc",
   "jp": "まぁお前さんなら上手くやるじゃろうと思っておったが…なかなか早かったな",
-  "en": "",
+  "en": "Well, I did think you of all people would manage it... but my, that was quick.",
   "box": "dialogue",
   "speaker": "おばあさん",
   "slots": [
@@ -692,7 +692,7 @@
  {
   "id": "02d9e0",
   "jp": "早く王女の所に行くがいい",
-  "en": "",
+  "en": "Hurry along to the princess, now.",
   "box": "dialogue",
   "speaker": "おばあさん",
   "slots": [
@@ -702,7 +702,7 @@
  {
   "id": "02d9d4",
   "jp": "は、はい！",
-  "en": "",
+  "en": "R-Right!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -712,7 +712,7 @@
  {
   "id": "02d9b4",
   "jp": "ブランドル様！カ、カレン様は？",
-  "en": "",
+  "en": "Brandol-sama! H-How is Caren-sama?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -723,7 +723,7 @@
  {
   "id": "02d9a4",
   "jp": "おお、ノアさん",
-  "en": "",
+  "en": "Ah, Noir-san.",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -734,7 +734,7 @@
  {
   "id": "02d95c",
   "jp": "カレン様なら大丈夫です。もうしばらくは安静にしてなければなりませんが",
-  "en": "",
+  "en": "Caren-sama is quite all right. She will need to rest quietly for a while longer, however.",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -744,7 +744,7 @@
  {
   "id": "02d94c",
   "jp": "よ、よかった",
-  "en": "",
+  "en": "Oh, thank goodness...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -755,7 +755,7 @@
  {
   "id": "02d910",
   "jp": "そうそう、カレン様がノアさんが来たらお通しするようにと…",
-  "en": "",
+  "en": "Ah, yes. Caren-sama asked that you be shown in as soon as you arrived, Noir-san...",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -765,7 +765,7 @@
  {
   "id": "02d904",
   "jp": "カレン様？",
-  "en": "",
+  "en": "Caren-sama?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -775,7 +775,7 @@
  {
   "id": "02d8e0",
   "jp": "まぁノアさん！来て下さったの！？",
-  "en": "",
+  "en": "Oh, Noir-san! You came to see me!?",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -785,7 +785,7 @@
  {
   "id": "02d8c8",
   "jp": "具合は…どうですか？",
-  "en": "",
+  "en": "How are you... feeling?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -795,7 +795,7 @@
  {
   "id": "02d8a8",
   "jp": "ええ、もう大丈夫よ。それより…",
-  "en": "",
+  "en": "Yes, I'm all right now. But never mind that...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -805,7 +805,7 @@
  {
   "id": "02d868",
   "jp": "ノアさんのお話を聞いた夜、また胸が[n]痛くなって、気を失ったの",
-  "en": "",
+  "en": "The night I listened to your stories, Noir-san, my chest began to hurt again, and I fainted.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -815,7 +815,7 @@
  {
   "id": "02d804",
   "jp": "気づいたら、真っ暗な闇の中にいたわ。とても心細くて…。このまま消えてしまうんじゃないかって思った…",
-  "en": "",
+  "en": "When I came to, I was in pitch-black darkness. I felt so alone... I thought I might simply fade away...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -825,7 +825,7 @@
  {
   "id": "02d7d4",
   "jp": "そうしたら闇の奥からノアさんの声が[n]聞こえたの",
-  "en": "",
+  "en": "And then, from deep in the darkness, I heard your voice, Noir-san.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -835,7 +835,7 @@
  {
   "id": "02d78c",
   "jp": "「『カレン様、死なないで』って…。[n]それを聞いて私はとても安心したの」",
-  "en": "",
+  "en": "\"Caren-sama, don't die,\" you said...[n]When I heard that, I felt so very safe.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -845,7 +845,7 @@
  {
   "id": "02d768",
   "jp": "次に気づいたらベットの上だったわ",
-  "en": "",
+  "en": "The next thing I knew, I was in my bed.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -855,7 +855,7 @@
  {
   "id": "02d738",
   "jp": "だから私が助かったのはノアさんの[n]おかげなの",
-  "en": "",
+  "en": "So it's thanks to you that I was saved, Noir-san.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -865,7 +865,7 @@
  {
   "id": "02d72c",
   "jp": "カレン様…",
-  "en": "",
+  "en": "Caren-sama...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -875,7 +875,7 @@
  {
   "id": "02d714",
   "jp": "ありがとう、ノアさん…",
-  "en": "",
+  "en": "Thank you, Noir-san...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -885,7 +885,7 @@
  {
   "id": "02d6c8",
   "jp": "（確かフォルケンさん…星まで飛ばせる[n]大砲を造っているって言ってたっけ…）",
-  "en": "",
+  "en": "(I'm pretty sure Folken-san said he was building a cannon that could shoot to the stars...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -895,7 +895,7 @@
  {
   "id": "02d6b8",
   "jp": "（それなら…）",
-  "en": "",
+  "en": "(In that case...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -905,7 +905,7 @@
  {
   "id": "02d69c",
   "jp": "（セルに行ってみよう！）",
-  "en": "",
+  "en": "(I'll go to Cel!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -915,7 +915,7 @@
  {
   "id": "02d67c",
   "jp": "（私にはやっぱり無理だわ…）",
-  "en": "",
+  "en": "(It's no use, I can't do it...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -925,7 +925,7 @@
  {
   "id": "02d658",
   "jp": "（とにかく王宮に行ってみよう…）",
-  "en": "",
+  "en": "(Anyway, I'd better go to the palace...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -935,7 +935,7 @@
  {
   "id": "02d628",
   "jp": "もうしばらくは安静にしてなければなりませんが…",
-  "en": "",
+  "en": "She will need to rest quietly for a while longer, however...",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -945,7 +945,7 @@
  {
   "id": "02d5e4",
   "jp": "カレン様なら大丈夫です。王宮お抱えの医者が言うには薬が効いたので",
-  "en": "",
+  "en": "Caren-sama is quite all right. The palace physician tells us that the medicine took effect.",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -955,7 +955,7 @@
  {
   "id": "02d5ac",
   "jp": "というわけでカレン様とは面会できま[n]せんよ、ノアさん",
-  "en": "",
+  "en": "And so, I am afraid you may not see Caren-sama, Noir-san.",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -965,7 +965,7 @@
  {
   "id": "02d574",
   "jp": "すいませんカレン様…。今日はちょっと都合が悪いので…",
-  "en": "",
+  "en": "I'm sorry, Caren-sama... Today isn't really a good day for me...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -975,7 +975,7 @@
  {
   "id": "02d530",
   "jp": "あっ、気にしないで下さいねノアさん。別に今日でなくてもいいから…",
-  "en": "",
+  "en": "Oh, please don't let it trouble you, Noir-san. It needn't be today...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -985,7 +985,7 @@
  {
   "id": "02d524",
   "jp": "は、はい…",
-  "en": "",
+  "en": "O-Okay...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -995,7 +995,7 @@
  {
   "id": "02e51c",
   "jp": "フォルケンさんの大砲だ！",
-  "en": "",
+  "en": "Folken-san's cannon!",
   "box": "dialogue",
   "speaker": "男の声",
   "slots": [

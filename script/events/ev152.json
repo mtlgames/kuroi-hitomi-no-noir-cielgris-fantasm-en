@@ -2,7 +2,7 @@
  {
   "id": "0380a0",
   "jp": "（セリエナさんがいる場所といえば…）",
-  "en": "",
+  "en": "(If I know Celiena-san, she'll be at...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "038084",
   "jp": "（セリエナさんは…と…）",
-  "en": "",
+  "en": "(Let's see, Celiena-san... Celiena-san...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "038074",
   "jp": "（あ、いた！）",
-  "en": "",
+  "en": "(Oh, there she is!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "038060",
   "jp": "セリエナさ～ん！",
-  "en": "",
+  "en": "Celiena-saaan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "038028",
   "jp": "あら、ノア…。どうして私がここにいることがわかったの？",
-  "en": "",
+  "en": "Why, Noir... How did you know I'd be here?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "037fe0",
   "jp": "前にセリエナさんが、悲しいことが有ると必ずここへ来るって言ってましたよ",
-  "en": "",
+  "en": "You told me once, Celiena-san. You said you always come here when something sad happens.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "037fa4",
   "jp": "じゃあ、その『悲しいこと』とやらは、どこで聞いたのかしら？",
-  "en": "",
+  "en": "And where, may I ask, did you hear about this \"something sad\"?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "037f88",
   "jp": "え！？え、えと…それは…",
-  "en": "",
+  "en": "Huh!? Oh, um... well...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "037f68",
   "jp": "ベルナールが喋ったんでしょ？",
-  "en": "",
+  "en": "Bernard told you, didn't he?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "037f28",
   "jp": "いえ、実は…セリエナさん達が言い争っているところを見たんです",
-  "en": "",
+  "en": "No, actually... I saw the two of you arguing, Celiena-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "037ef8",
   "jp": "そう…。随分とみっともない所を見られたものね",
-  "en": "",
+  "en": "I see... What a disgraceful scene for you to walk in on.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "037ec0",
   "jp": "あ、でも…。でも、私、セリエナさんの気持ち、わかります",
-  "en": "",
+  "en": "Oh, but... But, Celiena-san, I understand how you feel.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "037eb0",
   "jp": "そ…。ありがと",
-  "en": "",
+  "en": "Do you... Thanks.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "037e78",
   "jp": "だって……だって…、好きな人が死んでいくのって…ぐすっ",
-  "en": "",
+  "en": "Because... because... when someone you love is dying... *sniffle*",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "037e68",
   "jp": "ノ…ノア！？",
-  "en": "",
+  "en": "N... Noir!?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "037e3c",
   "jp": "私も…耐えられないもの…[n]うっ、うっ……",
-  "en": "",
+  "en": "I couldn't... bear it, either...[n]*Sob*... *sob*...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "037e2c",
   "jp": "…………ノア…",
-  "en": "",
+  "en": "...Noir...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "037ddc",
   "jp": "…そうね。私も耐えられそうにない。[n]だから、毎日心配しっ放しなんだけど、ね…",
-  "en": "",
+  "en": "...You're right. I don't think I could bear it, either.[n]That's why I do nothing but worry, day after day...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "037d88",
   "jp": "でもね、聞いて。そういう時、周りの人は何もできないかっていうと、そんな[n]事はないわ",
-  "en": "",
+  "en": "But listen to me. That doesn't mean there's nothing the people around them can do at a time like that.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "037d48",
   "jp": "そのことは、ノアが一番わかっている[n]はずだと思っていたんだけど",
-  "en": "",
+  "en": "And I rather thought that you, Noir, would know that better than anyone.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "037ce8",
   "jp": "以前私が、冒険者になった理由を聞かれたとき…憧れ半分、不安半分…って[n]言ったのを、覚えてる？",
-  "en": "",
+  "en": "You asked me once why I became an adventurer... and I said it was half admiration, half worry. Do you remember?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "11ab54",
   "jp": "…はい",
-  "en": "",
+  "en": "...Yes.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "037cc8",
   "jp": "今ならその理由、わかるわよね",
-  "en": "",
+  "en": "You understand the reason now, don't you?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "037ca4",
   "jp": "ベルナールさんの…側にいたいから？",
-  "en": "",
+  "en": "Because you want to be... by Bernard-san's side?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "037c60",
   "jp": "それもあるわ。でも、もっと能動的に、ベルナールの力になれたらって…",
-  "en": "",
+  "en": "That's part of it. But it was more than just being there. I wanted to do something, to be a help to Bernard...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "037c44",
   "jp": "そういう想いがあったから",
-  "en": "",
+  "en": "That was what I felt.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "037c38",
   "jp": "…力に…？",
-  "en": "",
+  "en": "...To be a help...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "037bd4",
   "jp": "ベルナールに憧れて…、そして…[n]ベルナールが危険に晒される事を不安に思って、私は冒険者になったの",
-  "en": "",
+  "en": "I admired Bernard... and...[n]I was worried about the dangers he'd face. That's why I became an adventurer.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -282,7 +282,7 @@
  {
   "id": "037b6c",
   "jp": "でもベルナールは、『危ないからついてくるな！』の一点張り。これじゃ何の[n]ために冒険者になったんだか…",
-  "en": "",
+  "en": "But all Bernard ever says is, \"It's dangerous, so don't follow me!\" Why did I even bother becoming an adventurer...?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -292,7 +292,7 @@
  {
   "id": "037b5c",
   "jp": "セリエナさん…",
-  "en": "",
+  "en": "Celiena-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -303,7 +303,7 @@
  {
   "id": "037b08",
   "jp": "でもね、それもよくわかるの。結局私のわがままが、いつもけんかの元になっているのよね",
-  "en": "",
+  "en": "But you know, I understand that perfectly well, too. In the end, it's always my selfishness that starts our fights.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -313,7 +313,7 @@
  {
   "id": "037ab8",
   "jp": "因果なものよね～。お互いを一番大事に思うばかりに、お互いを傷つけてしまうなんて",
-  "en": "",
+  "en": "What a cruel twist of fate. We each care about the other more than anything, and so we end up hurting each other.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -323,7 +323,7 @@
  {
   "id": "037a64",
   "jp": "でも、そろそろもっと自然に生きようかと思ってる…。お互いに迷惑をかけないように、ね",
-  "en": "",
+  "en": "But I've been thinking it's about time I let things come a little more naturally... So we don't make trouble for each other, you know.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -333,7 +333,7 @@
  {
   "id": "037a58",
   "jp": "セリエナ！",
-  "en": "",
+  "en": "Celiena!",
   "box": "dialogue",
   "speaker": "男の声",
   "slots": [
@@ -343,7 +343,7 @@
  {
   "id": "037a40",
   "jp": "あれ？ちびちゃん！？",
-  "en": "",
+  "en": "Huh? Squirt!?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -353,7 +353,7 @@
  {
   "id": "037a2c",
   "jp": "どうしてここに？",
-  "en": "",
+  "en": "What are you doing here?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -363,7 +363,7 @@
  {
   "id": "037a14",
   "jp": "い、いえ、ちょっと…",
-  "en": "",
+  "en": "O-Oh, nothing, I just...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -373,7 +373,7 @@
  {
   "id": "0379d0",
   "jp": "ちびちゃん、この前はありがとう。[n]おかげで色々考えることが出来た…",
-  "en": "",
+  "en": "Squirt, thanks for the other day.[n]You got me thinking about a lot of things...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -383,7 +383,7 @@
  {
   "id": "037994",
   "jp": "い、いえ、私は何も…。そ、それじゃ、私はこれで失礼します！",
-  "en": "",
+  "en": "N-No, I didn't do anything... W-Well, I'll be going now!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -393,7 +393,7 @@
  {
   "id": "037958",
   "jp": "（ふぅ……。でも、あの２人なら上手く[n]やって行けるよね）",
-  "en": "",
+  "en": "(Phew... But I know those two will be just fine together.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -403,7 +403,7 @@
  {
   "id": "03793c",
   "jp": "（……ディスティーン…）",
-  "en": "",
+  "en": "(...Destin...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -413,7 +413,7 @@
  {
   "id": "037920",
   "jp": "（すぐに助けに行くから！）",
-  "en": "",
+  "en": "(I'll be there to save you soon!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

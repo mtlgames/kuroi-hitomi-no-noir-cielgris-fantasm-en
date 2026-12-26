@@ -2,7 +2,7 @@
  {
   "id": "02ee24",
   "jp": "いやぁノア殿、今年も良い一年であって欲しいものですなぁ。はっはっはっ[n]ヒック",
-  "en": "",
+  "en": "Ahh, Noir-dono, let us hope this will be another fine year! Ha ha ha![n]*Hic!*",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02edf4",
   "jp": "（あ～あ、ブランドル様、酔っぱらってるよ～）",
-  "en": "",
+  "en": "(Oh, boy. Brandol-sama is drunk...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

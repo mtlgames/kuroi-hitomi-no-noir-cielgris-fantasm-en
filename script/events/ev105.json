@@ -2,7 +2,7 @@
  {
   "id": "02b928",
   "jp": "ねぇ聞いて聞いて！",
-  "en": "",
+  "en": "Ooh, listen, listen!",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02b904",
   "jp": "何ですか？何かおもしろい話でも？",
-  "en": "",
+  "en": "What is it? Have you got a good story?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02b8bc",
   "jp": "そうなのよっ！あのね…さっきニーケ村から来た人が話していったんだけど…",
-  "en": "",
+  "en": "Do I ever! Get this... Somebody from Nieke was in here just now, and they told me...",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02b88c",
   "jp": "ニーケ村の外れに場違いな廃屋があるんだって！",
-  "en": "",
+  "en": "There's this abandoned house on the edge of Nieke that looks totally out of place!",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02b86c",
   "jp": "それがおもしろい話なんですか？",
-  "en": "",
+  "en": "And that's the good story?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02b82c",
   "jp": "最後まで聞いてぇ～。あのねその廃屋…実は幽霊屋敷なんだって！",
-  "en": "",
+  "en": "Honeyyy, let me finish! See, that abandoned house... Turns out it's haunted!",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02b818",
   "jp": "ゆ、幽霊屋敷！？",
-  "en": "",
+  "en": "H-Haunted!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02b7d0",
   "jp": "そうなの。屋敷の地下から毎晩毎晩女の人の悲しそ～な声が聞こえるんだって",
-  "en": "",
+  "en": "That's right! Every night, night after night, they hear a woman's voice from under the house, and it's sooo sad...",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02b7b4",
   "jp": "ねっ！おもしろい話でしょ～",
-  "en": "",
+  "en": "See? Isn't that a good story?",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [

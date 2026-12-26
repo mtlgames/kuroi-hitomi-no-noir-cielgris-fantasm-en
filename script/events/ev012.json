@@ -2,7 +2,7 @@
  {
   "id": "0136ec",
   "jp": "あら、ノアじゃないの",
-  "en": "",
+  "en": "Oh, if it isn't Noir.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -13,7 +13,7 @@
  {
   "id": "0136b4",
   "jp": "あっ！セリエナさん。こんにちは。[n]最近よく逢いますね",
-  "en": "",
+  "en": "Oh! Celiena-san. Hello. We've been running into each other a lot lately.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -23,7 +23,7 @@
  {
   "id": "01367c",
   "jp": "そうね～、私が色々歩き回っているからかもしれないわね",
-  "en": "",
+  "en": "So we have. I suppose it's because I've been going here, there, and everywhere.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -33,7 +33,7 @@
  {
   "id": "01365c",
   "jp": "あっ！セリエナさん。こんにちは",
-  "en": "",
+  "en": "Oh! Celiena-san. Hello.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -43,7 +43,7 @@
  {
   "id": "013624",
   "jp": "最近はどうなの？この前から何か進展はあったのかしら？",
-  "en": "",
+  "en": "How have things been? Have you made any progress since last time?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -53,7 +53,7 @@
  {
   "id": "0135f8",
   "jp": "はい！先日遺跡の方で、１つ謎が解けました！",
-  "en": "",
+  "en": "Yes! The other day, I solved one of the mysteries at some ruins!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -63,7 +63,7 @@
  {
   "id": "0135dc",
   "jp": "そう。良かったじゃない！",
-  "en": "",
+  "en": "I see. Well, good for you!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -73,7 +73,7 @@
  {
   "id": "0135bc",
   "jp": "いえ、最近は何もないんです…",
-  "en": "",
+  "en": "No, there's been nothing lately...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -83,7 +83,7 @@
  {
   "id": "11a684",
   "jp": "そう…",
-  "en": "",
+  "en": "I see...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "013598",
   "jp": "あら？誰かと思えばノアじゃないの！",
-  "en": "",
+  "en": "Oh? And who should it be but Noir!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "013574",
   "jp": "あっ！セリエナさん。お久しぶりです",
-  "en": "",
+  "en": "Oh! Celiena-san. It's been a long time.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "013538",
   "jp": "しばらく逢っていなかったから、どうしたのかと思っていたわよ",
-  "en": "",
+  "en": "I hadn't seen you in so long, I was wondering what had become of you.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "11a67c",
   "jp": "……？",
-  "en": "",
+  "en": "...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "013504",
   "jp": "それにしても、相変わらずお金持ってなさそうな感じね",
-  "en": "",
+  "en": "I must say, you still look as though you haven't a coin to your name.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "0134c0",
   "jp": "そんな、ストレートに言わなくても…。お金持ってないのは本当ですけど",
-  "en": "",
+  "en": "You don't have to put it so bluntly... I mean, it's true that I don't have any money, but...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "013478",
   "jp": "そうだ！いい仕事があるわよ。あなたならそこそこ稼げるんじゃないかしら",
-  "en": "",
+  "en": "I know! I have a good job for you. I should think you could make a tidy sum at it.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "013440",
   "jp": "そ、そう見えますか？[n]結構持ってる方だと思いますけど…",
-  "en": "",
+  "en": "D-Do I look that way? I think I've actually got quite a bit...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "0133e0",
   "jp": "じゃあ、根っからの貧乏顔なのね。[n]ところで、いい仕事があるんだけど、[n]ちょっとやってみない？",
-  "en": "",
+  "en": "Then you were simply born with a pauper's face. Anyway, I know of a good job. Would you care to give it a try?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -183,7 +183,7 @@
  {
   "id": "0133d4",
   "jp": "…………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -193,7 +193,7 @@
  {
   "id": "013394",
   "jp": "そんなに疑り深い目で見ないでよ。大丈夫、怪しい仕事じゃないわよ",
-  "en": "",
+  "en": "Don't look at me so suspiciously. It's all right, there's nothing shady about it.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -203,7 +203,7 @@
  {
   "id": "013378",
   "jp": "どんなお仕事なんですか？",
-  "en": "",
+  "en": "What kind of job is it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -213,7 +213,7 @@
  {
   "id": "013324",
   "jp": "実は冒険者の仕事の中にはお金持ちの貴族と契約を結んでお金を貰うっていうのがあるの",
-  "en": "",
+  "en": "You see, one kind of work adventurers do is to sign a contract with a rich noble and get paid for it.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -223,7 +223,7 @@
  {
   "id": "01330c",
   "jp": "貴族と契約…ですか？",
-  "en": "",
+  "en": "A contract... with a noble?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -233,7 +233,7 @@
  {
   "id": "0132d0",
   "jp": "そ。例えば珍しいアイテムを高値で買い取ってもらったりとかね",
-  "en": "",
+  "en": "Yes. They might buy rare items from you at a high price, for example.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -243,7 +243,7 @@
  {
   "id": "0132c4",
   "jp": "ふうん…",
-  "en": "",
+  "en": "Huh...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -253,7 +253,7 @@
  {
   "id": "013260",
   "jp": "とりあえずヒルヒラのジャン邸っていう所に行ってみなさい。私からの紹介だって言えばよくしてくれるわ",
-  "en": "",
+  "en": "For a start, go to Jean's mansion in Hilhira. Say that I sent you, and they'll treat you well.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -263,7 +263,7 @@
  {
   "id": "01321c",
   "jp": "わかりました。あ…でも、私がいきなり訪ねていって大丈夫なんですか？",
-  "en": "",
+  "en": "Okay. Oh... but is it really all right for me to just show up out of the blue?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -273,7 +273,7 @@
  {
   "id": "0131e4",
   "jp": "それに関しては気にする事は無いわ。だって私の家だもの",
-  "en": "",
+  "en": "You needn't worry about that. It's my house, after all.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -283,7 +283,7 @@
  {
   "id": "0131c8",
   "jp": "セリエナさんの家ですか！？",
-  "en": "",
+  "en": "It's your house, Celiena-san!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -293,7 +293,7 @@
  {
   "id": "013194",
   "jp": "そうよ。それじゃ私から連絡しておくから。いいわね？",
-  "en": "",
+  "en": "That's right. I'll let them know you're coming. All right?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -303,7 +303,7 @@
  {
   "id": "013180",
   "jp": "えっ！あっ、はい",
-  "en": "",
+  "en": "Huh!? Oh, okay.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

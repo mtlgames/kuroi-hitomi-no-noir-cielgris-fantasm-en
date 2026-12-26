@@ -2,7 +2,7 @@
  {
   "id": "0253b0",
   "jp": "なぁに？うわさ話？",
-  "en": "",
+  "en": "What's thaaat? You want gossip?",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02537c",
   "jp": "そうねぇ…うわさじゃなくてホントの[n]話なんだけど…",
-  "en": "",
+  "en": "Let's seeee... Well, this one's not gossip, honey, it's the honest truth...",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "025340",
   "jp": "最近この街の沖におっきなイカの魔獣が住みついちゃってね…",
-  "en": "",
+  "en": "Get this: a great big squid monster's moved into the waters off town lately...",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "025314",
   "jp": "通る船を沈めちゃうからみんな困ってるのよ",
-  "en": "",
+  "en": "It sinks every ship that goes by, so everybody's in a real fix.",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0252cc",
   "jp": "街の偉い人や船の持ち主たちがお金を出して冒険者に退治を依頼したんだけど",
-  "en": "",
+  "en": "The town bigwigs and the shipowners all chipped in and hired adventurers to get rid of it, but...",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0252b4",
   "jp": "相手は海の上だから…",
-  "en": "",
+  "en": "Well, it's out there on the water, so...",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0252a4",
   "jp": "そうですか…",
-  "en": "",
+  "en": "I see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "025264",
   "jp": "そ～だ。あなた退治してみない？今なら成功報酬銀貨２０００枚よ",
-  "en": "",
+  "en": "Ooh, I knooow! Why don't you give it a try? Right now it pays 2000 silver if you pull it off!",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02524c",
   "jp": "（どうしようかな？）",
-  "en": "",
+  "en": "(What should I do?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "025204",
   "jp": "わかりました。みなさんも困っているようなので、できる限りやってみます",
-  "en": "",
+  "en": "All right. Everyone seems to be in trouble, so I'll do whatever I can.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "0251ec",
   "jp": "ホント？よかったわ！",
-  "en": "",
+  "en": "Really? Oh, that's wonderful!",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "0251c0",
   "jp": "それじゃあ、腕のいい船乗り紹介して[n]あげる",
-  "en": "",
+  "en": "Then I'll introduce you to a sailor who really knows his stuff.",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "02519c",
   "jp": "連絡しておくから街の外に行ってみて",
-  "en": "",
+  "en": "I'll let him know you're coming, so go on and head outside town.",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "11a8ac",
   "jp": "はい",
-  "en": "",
+  "en": "Okay!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "025184",
   "jp": "ごめんなさい。私には…",
-  "en": "",
+  "en": "I'm sorry. I don't think I could...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "02514c",
   "jp": "あら、残念。まぁ、そのうち何とか成るわよ。気にしないで",
-  "en": "",
+  "en": "Aw, that's too bad. Well, it'll work itself out sooner or later. Don't you worry about it, honey.",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "11a8a4",
   "jp": "はぁ…",
-  "en": "",
+  "en": "If you say so...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "0253c4",
   "jp": "やめておきます",
-  "en": "",
+  "en": "I'd better not",
   "box": "dialogue",
   "slots": [
    "w:0f755c"

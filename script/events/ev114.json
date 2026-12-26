@@ -2,7 +2,7 @@
  {
   "id": "02eb98",
   "jp": "あら、ノアさん。[n]ちょうど良いところに…",
-  "en": "",
+  "en": "Oh, Noir-san.[n]You've come at just the right moment...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02eb84",
   "jp": "はい、何でしょう？",
-  "en": "",
+  "en": "Yes? What is it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02eb1c",
   "jp": "実は今、髪を編んでいるところなのですが…１人ではちょっと…。すみませんが少々手伝ってくださいませんか？",
-  "en": "",
+  "en": "You see, I'm braiding my hair just now, but it's a little hard on my own... I'm sorry to ask, but would you lend me a hand?",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02eb08",
   "jp": "はい、よろこんで！",
-  "en": "",
+  "en": "Of course, I'd be happy to!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02eae4",
   "jp": "ねぇノアさん、似合ってるかしら？",
-  "en": "",
+  "en": "Tell me, Noir-san, does it suit me?",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02eac4",
   "jp": "はい。とってもお似合いですよ",
-  "en": "",
+  "en": "Yes. It looks lovely on you.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02ea7c",
   "jp": "そ、そうですか？ノアさんにそう言っていただけると嬉しいですわ。うふふ",
-  "en": "",
+  "en": "O-Oh, does it? I'm so glad to hear you say so, Noir-san. Hee hee.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [

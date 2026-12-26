@@ -2,7 +2,7 @@
  {
   "id": "036fb0",
   "jp": "（…さて、町に来たは良いけど…）",
-  "en": "",
+  "en": "(...Well, I made it to town, but now what...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "036f5c",
   "jp": "（よく考えてみれば、酒場の依頼ばっかり受けていても、何の解決にもならないのよね…）",
-  "en": "",
+  "en": "(When I really think about it, taking tavern jobs all the time isn't solving anything...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "036ef8",
   "jp": "（もっと真面目にやってれば、もうディスティーンを助けてあげられていたかも[n]しれないのに…私……）",
-  "en": "",
+  "en": "(If I'd taken this more seriously, maybe I could have saved Destin by now... and yet, I...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "036eb0",
   "jp": "あら、ノアじゃない？どうしたの…？[n]いつもに増してさえない顔しちゃって",
-  "en": "",
+  "en": "Why, if it isn't Noir. What's the matter...?[n]You look even drearier than usual.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "036e88",
   "jp": "あ、……セリエナさん。[n]お久しぶりです",
-  "en": "",
+  "en": "Oh... Celiena-san.[n]It's been a long time.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "036e54",
   "jp": "え？…何言ってるの？この間逢った[n]ばかりじゃない",
-  "en": "",
+  "en": "Excuse me? ...What are you talking about? We saw each other just the other day.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "036e04",
   "jp": "あ、そうでしたね…。[n]最近、いろんな事が起きすぎて少し混乱しているみたいで…",
-  "en": "",
+  "en": "Oh, that's right, we did...[n]So much has been happening lately, I think I'm a little mixed up...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "036dc8",
   "jp": "あ、そうでしたね…。[n]最近ちょっと気分が落ちちゃってて…",
-  "en": "",
+  "en": "Oh, that's right, we did...[n]I've just been feeling a little down lately...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "036d9c",
   "jp": "そう…[n]丁度いいわ、その辺でお茶でもどう？",
-  "en": "",
+  "en": "I see...[n]Well, good timing. Care to join me for tea somewhere nearby?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "036d90",
   "jp": "あ、はい",
-  "en": "",
+  "en": "Oh, yes, please.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "036d6c",
   "jp": "セリエナさんは、最近はどうですか？",
-  "en": "",
+  "en": "How have you been lately, Celiena-san?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "036d3c",
   "jp": "ふぅ、ここの所、どうも景気が悪くていけないわね",
-  "en": "",
+  "en": "*Sigh* Business has been dreadful of late. It simply won't do.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "036ce4",
   "jp": "今に始まった事じゃないけど、魔獣が沢山出没する頃から、徐々に不景気に[n]なってきてるのよ",
-  "en": "",
+  "en": "Not that it's anything new. The economy has been sinking little by little ever since all those monsters started turning up.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "11ab3c",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -160,7 +160,7 @@
  {
   "id": "036cb4",
   "jp": "不景気だと、うちパパの家業にも響くから大変よ",
-  "en": "",
+  "en": "A slump hurts my papa's business too, you know. It's a real headache.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -170,7 +170,7 @@
  {
   "id": "036ca4",
   "jp": "そうですね…",
-  "en": "",
+  "en": "I can imagine...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -180,7 +180,7 @@
  {
   "id": "036c80",
   "jp": "…ところで、あなたの方はどうなの？",
-  "en": "",
+  "en": "...So, how are things on your end?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -190,7 +190,7 @@
  {
   "id": "036c6c",
   "jp": "え？私…ですか？",
-  "en": "",
+  "en": "Huh? You mean... me?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -200,7 +200,7 @@
  {
   "id": "036c3c",
   "jp": "魔神よ、魔神！[n]少しは手がかりは集まったの？",
-  "en": "",
+  "en": "The Demon God, of course! The Demon God![n]Have you found any clues at all?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -210,7 +210,7 @@
  {
   "id": "036c30",
   "jp": "それが…",
-  "en": "",
+  "en": "Well, about that...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -220,7 +220,7 @@
  {
   "id": "036c1c",
   "jp": "ふぅ、まだなのね…",
-  "en": "",
+  "en": "*Sigh* Not yet, I see...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -230,7 +230,7 @@
  {
   "id": "036bcc",
   "jp": "…でも私、前から思っていたんだけど、魔神って人間なんかがかなう相手なのかしら",
-  "en": "",
+  "en": "...You know, I've been wondering for a while now. Is the Demon God really something a mere human can stand up to?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -240,7 +240,7 @@
  {
   "id": "036bb8",
   "jp": "そ、それは…多分",
-  "en": "",
+  "en": "W-Well... probably...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -250,7 +250,7 @@
  {
   "id": "036b70",
   "jp": "…ま、せいぜい頑張るのね。それじゃ、私は今日はこれで失礼するわ。またね",
-  "en": "",
+  "en": "...Well, do try your best, for what it's worth. Now, I'm afraid that's all for me today. See you.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -260,7 +260,7 @@
  {
   "id": "036b4c",
   "jp": "（人間なんかに倒せるのか、か…）",
-  "en": "",
+  "en": "(Can a mere human defeat him, huh...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -270,7 +270,7 @@
  {
   "id": "036b34",
   "jp": "（倒せるのかなあ…）",
-  "en": "",
+  "en": "(Can I really defeat him...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -280,7 +280,7 @@
  {
   "id": "036b28",
   "jp": "（……）",
-  "en": "",
+  "en": "(...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

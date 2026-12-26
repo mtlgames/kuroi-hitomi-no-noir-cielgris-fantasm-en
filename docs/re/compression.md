@@ -18,5 +18,8 @@ any byte that is not one of the codes is a literal.
 | c6 | lo hi n | copy n+5 bytes from (lo + hi*256)+5 back |
 
 `mit.compress()` writes blocks the game reads (the small font in `SYSTEM.DAT` is one; roundtrip in
-`tests/test_engine.py`). Block sizes matter, since blocks
-in a container start on fixed boundaries (**guess**: sector or 0x400 steps; measure before growing one).
+`tests/test_engine.py`). **verified** (0x8004dab0, 0x8004d634): the routine decodes every byte the header counts, never
+looking at the decompressed size, and returns the address behind the block, rounded up to 4; the next block of a
+container is read from there. So a changed block keeps its exact size. Padding it with zeros inside the header's size
+writes past the end of the output buffer and crashes the game some seconds later; a smaller size loses the next image.
+`mit.compress(raw, size)` fills a block to its size with escaped literals.

@@ -2,7 +2,7 @@
  {
   "id": "11a988",
   "jp": "ドン！",
-  "en": "",
+  "en": "Thump!",
   "box": "dialogue",
   "slots": [
    "w:0f9548"
@@ -11,7 +11,7 @@
  {
   "id": "0297d4",
   "jp": "あっ！ご、ごめんなさい",
-  "en": "",
+  "en": "Oh! I-I'm sorry!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -21,7 +21,7 @@
  {
   "id": "0297b0",
   "jp": "大丈夫ですか、かわいいお嬢さん？",
-  "en": "",
+  "en": "Are you all right, my lovely young lady?",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -31,7 +31,7 @@
  {
   "id": "0297a4",
   "jp": "えっ！？",
-  "en": "",
+  "en": "Huh!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "029798",
   "jp": "………はい",
-  "en": "",
+  "en": "...Yes...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "029760",
   "jp": "おや？失礼ですがお嬢さん…ノアさん[n]ではないですか？",
-  "en": "",
+  "en": "Oh? Pardon me, miss, but... might you be Noir-san?",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02972c",
   "jp": "えっ！？…ええ、そうですけど…。[n]なぜ私のことを…",
-  "en": "",
+  "en": "Huh!? ...Um, yes, I am, but...[n]How do you know me?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "0296e8",
   "jp": "ご自分では実感がないようですね。[n]ノアさんって結構有名なんですよ",
-  "en": "",
+  "en": "You don't seem to realize it yourself.[n]You are really quite famous, Noir-san.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0296c8",
   "jp": "えっ！？そ、そうなんですか？",
-  "en": "",
+  "en": "What!? I-I am?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "029680",
   "jp": "アルディナ沖のキングクラーケンを倒した話とか国王の暗殺を阻止したとか…",
-  "en": "",
+  "en": "They say you defeated the King Kraken off Aldina, and foiled a plot to assassinate the king...",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "029650",
   "jp": "私は前からノアさんの事が気になっていたんです",
-  "en": "",
+  "en": "I have had my eye on you for some time, Noir-san.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "0295f0",
   "jp": "（気になるって…ど、どういう意味だろ？も、もしかして『君のことが好きだ』…なんて展開には…）",
-  "en": "",
+  "en": "(His eye on me...? Wh-What does that mean? D-Don't tell me he's about to say \"I'm in love with you\"...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "0295ac",
   "jp": "職業柄ですかね。ノアさんみたいな有名な方が気になるのは。はははっ",
-  "en": "",
+  "en": "A hazard of my profession, I suppose, taking an interest in someone as famous as you, Noir-san. Hahaha.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "02959c",
   "jp": "……職業柄？",
-  "en": "",
+  "en": "...Your profession?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "029554",
   "jp": "ああ、そういえば自己紹介がまだでしたね。私は吟遊詩人のジェノと申します",
-  "en": "",
+  "en": "Ah, but I haven't introduced myself. My name is Geno, and I am a bard.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "029544",
   "jp": "吟遊詩人…？",
-  "en": "",
+  "en": "A bard...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "0294fc",
   "jp": "ええ、そうです。酒場から酒場へ英雄譚などを歌って渡り歩いているんです",
-  "en": "",
+  "en": "Yes, that's right. I wander from tavern to tavern, singing tales of heroes and the like.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "0294e4",
   "jp": "へぇ～、すごいですね！",
-  "en": "",
+  "en": "Wow, that's amazing!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "0294b8",
   "jp": "（な～んだ…[n]気になるってそういう事か…）",
-  "en": "",
+  "en": "(Oh...[n]So that's what he meant by having his eye on me...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "029468",
   "jp": "『おーい、ジェノ！そんなところで女の子　口説いてないで、なんか一曲頼むわー』",
-  "en": "",
+  "en": "\"Heeey, Geno! Quit sweet-talking the girls over there and give us a song!\"",
   "box": "dialogue",
   "speaker": "男の声",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "02945c",
   "jp": "はいはい…",
-  "en": "",
+  "en": "Yes, yes...",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "029400",
   "jp": "ノアさん、すいません。仕事が入って[n]しまいました。お話はまた今度という[n]ことで…それでは",
-  "en": "",
+  "en": "My apologies, Noir-san. Duty calls. We shall have to talk another time... Until then.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "0293e0",
   "jp": "（吟遊詩人のジェノさんか…）",
-  "en": "",
+  "en": "(Geno-san the bard, huh...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "0179d4",
   "jp": "よう、ちびちゃん",
-  "en": "",
+  "en": "Hey, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0179a8",
   "jp": "あっ、ベルナールさん！[n]丁度いいところに！",
-  "en": "",
+  "en": "Oh, Bernard-san! You're just the person I wanted to see!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "017994",
   "jp": "な、なんだなんだ？",
-  "en": "",
+  "en": "Wh-Whoa, what's this about?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "017964",
   "jp": "ベルナールさん、遺跡とか色々知っていますか？",
-  "en": "",
+  "en": "Bernard-san, do you know much about ruins and things?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "017940",
   "jp": "…遺跡？ああ、いくつか知ってるぜ",
-  "en": "",
+  "en": "...Ruins? Yeah, I know a few.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01791c",
   "jp": "紅き太陽の遺跡って知りませんか？",
-  "en": "",
+  "en": "Have you heard of the Ruins of the Crimson Sun?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "017908",
   "jp": "紅き太陽の遺跡？",
-  "en": "",
+  "en": "The Ruins of the Crimson Sun?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "0178b8",
   "jp": "…ああ、知ってる。実際に行ったことはないけど話には聞いたことがある。[n]確か…",
-  "en": "",
+  "en": "...Yeah, I know 'em. Never actually been there, but I've heard the stories. If I remember right...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "017880",
   "jp": "…そうだ、ソレイラントだ。この街の[n]近くにあるって話だ",
-  "en": "",
+  "en": "...That's it, Soleilant. They say it's near this town.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "017844",
   "jp": "それより、ちびちゃん、どうしたんだ？突然そんなこと聞いて…",
-  "en": "",
+  "en": "Never mind that, what's up, squirt? Why the sudden question...?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "11a6f4",
   "jp": "実は…",
-  "en": "",
+  "en": "Well, you see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "017800",
   "jp": "なるほどな。黒髪の聖女の封印魔法か…確かに魔神と戦うには有効かもな",
-  "en": "",
+  "en": "Got it. The Black-Haired Saint's sealed spells, huh... Yeah, those might work against the Demon God.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "0177a0",
   "jp": "え！？いえ、少しは冒険者生活にも[n]慣れてきたから、遺跡にでも行って[n]みようかなって…思って…",
-  "en": "",
+  "en": "Huh!? Oh, no, I've just gotten a little more used to the adventuring life, so I thought... maybe I'd go see some ruins...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "01777c",
   "jp": "そういうことなら、ちょっと待ってな",
-  "en": "",
+  "en": "In that case, hang on a sec.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "11a6f0",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:0f120c",
@@ -152,7 +152,7 @@
  {
   "id": "017740",
   "jp": "お待たせ、ちびちゃん。酒場の親父に[n]遺跡の場所を聞いてきた",
-  "en": "",
+  "en": "Thanks for waiting, squirt. I asked the barkeeper where the ruins are.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "017720",
   "jp": "この街の北の森の中にあるらしい",
-  "en": "",
+  "en": "Sounds like they're in the forest north of town.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "017708",
   "jp": "気をつけて行ってこいよ",
-  "en": "",
+  "en": "Watch yourself out there.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "0176e4",
   "jp": "紅き太陽の遺跡に行けるようになった",
-  "en": "",
+  "en": "You can now travel to the Ruins of the Crimson Sun.",
   "box": "dialogue",
   "slots": [
    "w:0f123c"

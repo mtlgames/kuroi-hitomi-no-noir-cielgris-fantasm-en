@@ -2,7 +2,7 @@
  {
   "id": "0163a0",
   "jp": "（ここがデュランさんのおウチか～）",
-  "en": "",
+  "en": "(So this is Durand-san's house, huh?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "016394",
   "jp": "ドンッ！",
-  "en": "",
+  "en": "Wham!",
   "box": "dialogue",
   "slots": [
    "w:0f0b48"
@@ -21,7 +21,7 @@
  {
   "id": "016384",
   "jp": "あいたたたっ",
-  "en": "",
+  "en": "Ow, ow, ow...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -31,7 +31,7 @@
  {
   "id": "01633c",
   "jp": "（あっ、この女の子…デュランさんの円盤の…えと、ミッシェルちゃんだ！）",
-  "en": "",
+  "en": "(Oh, this girl... I saw her on Durand-san's disc... Um, it's Michelle-chan!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -41,7 +41,7 @@
  {
   "id": "01631c",
   "jp": "…ミッシェルちゃん、大丈夫？",
-  "en": "",
+  "en": "...Michelle-chan, are you okay?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -51,7 +51,7 @@
  {
   "id": "016308",
   "jp": "ご、ごめんなさい",
-  "en": "",
+  "en": "I-I'm sorry!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -61,7 +61,7 @@
  {
   "id": "0162cc",
   "jp": "あれ、お姉ちゃん誰？[n]なんでミッシェルの名前知ってるの？",
-  "en": "",
+  "en": "Huh? Who are you, Big Sis?[n]How come you know Michelle's name?",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -71,7 +71,7 @@
  {
   "id": "01628c",
   "jp": "お姉ちゃんの名前はノアよ。[n]ミッシェルちゃんのパパとお友達なの",
-  "en": "",
+  "en": "My name's Noir.[n]I'm a friend of your papa's, Michelle-chan.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -81,7 +81,7 @@
  {
   "id": "01625c",
   "jp": "あ～！ノアお姉ちゃんだ！パパから聞いてるよ～",
-  "en": "",
+  "en": "Ooh! You're Big Sis Noir! Papa told me all about you!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -91,7 +91,7 @@
  {
   "id": "016238",
   "jp": "ママ～！ノアお姉ちゃんが来たよ～",
-  "en": "",
+  "en": "Mamaaa! Big Sis Noir is here!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -101,7 +101,7 @@
  {
   "id": "0161dc",
   "jp": "まぁまぁ、あなたがノアさんね。[n]私はローゼッタといいます。[n]主人がお世話になったそうで…",
-  "en": "",
+  "en": "Oh my, so you're Noir-san![n]I'm Rosetta. I hear you've been such a help to my husband...",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -111,7 +111,7 @@
  {
   "id": "016194",
   "jp": "大変な旅なんですってね。何にもお構いできませんが、また立ち寄って下さい",
-  "en": "",
+  "en": "He tells me it's a hard journey you're on. We don't have much to offer, but please do stop by again.",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -121,7 +121,7 @@
  {
   "id": "016188",
   "jp": "ください！",
-  "en": "",
+  "en": "Please do!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -131,7 +131,7 @@
  {
   "id": "11a6d8",
   "jp": "はい！",
-  "en": "",
+  "en": "I will!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

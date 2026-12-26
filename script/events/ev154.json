@@ -2,7 +2,7 @@
  {
   "id": "0388a8",
   "jp": "よう！ちびちゃん！",
-  "en": "",
+  "en": "Hey there, squirt!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "038890",
   "jp": "あ…ベルナール…さん…",
-  "en": "",
+  "en": "Oh... Bernard... -san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "03886c",
   "jp": "どうしたんだ？なんか元気ないな…",
-  "en": "",
+  "en": "What's wrong? You look kinda down...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "038858",
   "jp": "いえ、…いいんです",
-  "en": "",
+  "en": "It's nothing... Never mind.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "038818",
   "jp": "お、おい！いいんです、じゃないだろ。今にも倒れそうな顔してるぞ",
-  "en": "",
+  "en": "H-Hey! Don't you \"never mind\" me. You look like you're about to keel over.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0387dc",
   "jp": "何か悩みがあるなら言ってみな。[n]力になれるかもしれないから",
-  "en": "",
+  "en": "If something's eating you, let's hear it. Maybe I can help.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "11ab74",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -74,7 +74,7 @@
  {
   "id": "0387bc",
   "jp": "私…どうしたらいいんですか？",
-  "en": "",
+  "en": "What... What am I supposed to do?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -84,7 +84,7 @@
  {
   "id": "038778",
   "jp": "いつになったら、ディスティーンを助けられるようになるんですか…？",
-  "en": "",
+  "en": "How long is it going to take before I can save Destin...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -94,7 +94,7 @@
  {
   "id": "038764",
   "jp": "ち、ちびちゃん…",
-  "en": "",
+  "en": "S-Squirt...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -104,7 +104,7 @@
  {
   "id": "038748",
   "jp": "私、何か甘かったみたい…",
-  "en": "",
+  "en": "I think I've been kidding myself...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -114,7 +114,7 @@
  {
   "id": "0386dc",
   "jp": "ここ数日考えていたんですけど、私の[n]やろうとしている事って、普通に頑張って為し得れる事じゃないんですよね",
-  "en": "",
+  "en": "I've been thinking about it these past few days. Working as hard as I normally would isn't going to be enough to save Destin, is it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "0386a8",
   "jp": "そうだとも。だからこうやって頑張っているんだろ？",
-  "en": "",
+  "en": "You bet it isn't. That's why you've been working at it like this, right?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -134,7 +134,7 @@
  {
   "id": "03863c",
   "jp": "私、もう自信ない…。この間だって、[n]ルーシアちゃ…いえ、悲しんでいる一人の小さな女の子すら励ませなかった…",
-  "en": "",
+  "en": "I don't believe in myself anymore... Just the other day, I couldn't even cheer up Lucia-ch-- I mean, one sad little girl...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -144,7 +144,7 @@
  {
   "id": "038624",
   "jp": "…ちびちゃん、それは…",
-  "en": "",
+  "en": "...Squirt, that's...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -154,7 +154,7 @@
  {
   "id": "0385f8",
   "jp": "もういいんです。ベルナールさん。[n]一人に…",
-  "en": "",
+  "en": "It's all right, Bernard-san. Just...[n]leave me...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -164,7 +164,7 @@
  {
   "id": "0385e0",
   "jp": "一人にしてください…",
-  "en": "",
+  "en": "Please, just leave me alone...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -174,7 +174,7 @@
  {
   "id": "0385d0",
   "jp": "ちびちゃん！！",
-  "en": "",
+  "en": "Squirt!!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -184,7 +184,7 @@
  {
   "id": "038564",
   "jp": "ちびちゃん、何があったのか俺には全然わからないけど、ちびちゃんは、その[n]ちびちゃんの恋人を助けたいんだろ？",
-  "en": "",
+  "en": "Squirt, I've got no idea what happened to you. But you want to save him, right? That sweetheart of yours?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -194,7 +194,7 @@
  {
   "id": "038530",
   "jp": "だったらさ、どんなに大変でも、先が[n]見えなくても…",
-  "en": "",
+  "en": "Then no matter how tough it gets, even when you can't see what's ahead...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -204,7 +204,7 @@
  {
   "id": "0384f4",
   "jp": "諦めないで続けるって事が、一番大事[n]なんじゃないのかな？",
-  "en": "",
+  "en": "Isn't the most important thing to keep going and not give up?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -214,7 +214,7 @@
  {
   "id": "0384b0",
   "jp": "なあ、ちびちゃん。こういうときは、[n]休んで冷静に事を把握するんだ",
-  "en": "",
+  "en": "Listen, squirt. At times like this, you take a breather, clear your head and see where things stand.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -224,7 +224,7 @@
  {
   "id": "03847c",
   "jp": "そうしないと、見えるものまで見えなくなるからな…",
-  "en": "",
+  "en": "If you don't, you'll stop seeing even the things you could see...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -234,7 +234,7 @@
  {
   "id": "038468",
   "jp": "見えるもの…まで…",
-  "en": "",
+  "en": "Even the things... I could see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -244,7 +244,7 @@
  {
   "id": "038420",
   "jp": "そうだ！、これからバスター村へ行くんだろ？だったら、俺も一緒に行くよ",
-  "en": "",
+  "en": "I know! You're headed for Bastor Village next, right? Then I'll come along.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -254,7 +254,7 @@
  {
   "id": "11ab6c",
   "jp": "え！？",
-  "en": "",
+  "en": "Huh!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -264,7 +264,7 @@
  {
   "id": "0383c8",
   "jp": "あの村は、星空がとっても綺麗なんだ。ちびちゃんも、あれを見たら、きっと[n]元気が出るぞ！",
-  "en": "",
+  "en": "The night sky in that village is really something. One look at those stars and you'll perk right up, squirt!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -274,7 +274,7 @@
  {
   "id": "0383b8",
   "jp": "さ、行こう！",
-  "en": "",
+  "en": "Come on, let's go!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -284,7 +284,7 @@
  {
   "id": "0383a0",
   "jp": "あ！…ベルナールさん…",
-  "en": "",
+  "en": "Ah! ...Bernard-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

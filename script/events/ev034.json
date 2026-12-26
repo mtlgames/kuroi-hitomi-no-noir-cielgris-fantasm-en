@@ -2,7 +2,7 @@
  {
   "id": "01a57c",
   "jp": "（あれ？ルーシアちゃんだ。この前と同じ　露天を見てる。そっと近づいてみよう）",
-  "en": "",
+  "en": "(Huh? It's Lucia-chan. She's looking at the same street stall as last time. I'll sneak up closer.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01a560",
   "jp": "……お母さん…お父さん…",
-  "en": "",
+  "en": "...Mom... Dad...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01a544",
   "jp": "（…お母さん、お父さん？）",
-  "en": "",
+  "en": "(...Mom? Dad?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01a52c",
   "jp": "へ～色々売ってるのねぇ",
-  "en": "",
+  "en": "Ooh, they sell all sorts of things here, don't they?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01a4fc",
   "jp": "お、お姉ちゃん！[n]……わ、私、もう行かないと…",
-  "en": "",
+  "en": "B-Big Sis![n]...I-I have to go now...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01a4c4",
   "jp": "待ってルーシアちゃん。[n]!何かお姉ちゃんに隠してない？",
-  "en": "",
+  "en": "Wait, Lucia-chan.[n]Is there something you're hiding from your big sis?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01a498",
   "jp": "それってお姉ちゃんにも言えないことなの？",
-  "en": "",
+  "en": "Is it something you can't tell even me?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "11a740",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -84,7 +84,7 @@
  {
   "id": "01a450",
   "jp": "ねぇルーシアちゃん。困ったことがあったら、お姉ちゃんにちゃんと話して",
-  "en": "",
+  "en": "Listen, Lucia-chan. If something's troubling you, I want you to come and talk to me about it.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -94,7 +94,7 @@
  {
   "id": "01a41c",
   "jp": "……私のお母さんとお父さん、夜盗に襲われて死んだの",
-  "en": "",
+  "en": "...Robbers came one night. They killed my mom and dad.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -104,7 +104,7 @@
  {
   "id": "01a3e0",
   "jp": "……真夜中にドタドタって……ナイフを持っていたの…男たち…",
-  "en": "",
+  "en": "...In the middle of the night, there were loud footsteps... They had knives... Those men...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -114,7 +114,7 @@
  {
   "id": "01a3ac",
   "jp": "……私、ベッドの下で、ずっと…ずっと隠れていたの…",
-  "en": "",
+  "en": "...I was under the bed. I hid there... I just kept hiding...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "01a378",
   "jp": "そしたら…お父さん…血が…たくさん…たくさん……",
-  "en": "",
+  "en": "And then... Dad... There was blood... so much... so much...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -134,7 +134,7 @@
  {
   "id": "01a30c",
   "jp": "ルーシア…ちゃん。もういいわ…もう…ごめんね…つらいこと思い出させて…。お姉ちゃん…知らなくて…ごめんね",
-  "en": "",
+  "en": "Lucia...-chan. That's enough... You can stop... I'm sorry... I made you remember something so painful... I... didn't know... I'm sorry.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -144,7 +144,7 @@
  {
   "id": "01a2dc",
   "jp": "……ううん、いいの。お姉ちゃんは悪くないわ…",
-  "en": "",
+  "en": "...No, it's all right. You didn't do anything wrong, Big Sis...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -154,7 +154,7 @@
  {
   "id": "01a29c",
   "jp": "あの２つの指輪…お母さんとお父さんの指輪にちょっと似てたの…",
-  "en": "",
+  "en": "Those two rings... They look a little like the ones my mom and dad had...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -164,7 +164,7 @@
  {
   "id": "01a278",
   "jp": "…そうなの。それで熱心に見てたのね",
-  "en": "",
+  "en": "...I see. So that's why you were looking so hard.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -174,7 +174,7 @@
  {
   "id": "01a258",
   "jp": "（２つで銀貨２０００枚か…）",
-  "en": "",
+  "en": "(2000 silver for the pair, huh...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -184,7 +184,7 @@
  {
   "id": "01a23c",
   "jp": "すいません、これ下さい！",
-  "en": "",
+  "en": "Excuse me, I'll take these!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -194,7 +194,7 @@
  {
   "id": "01a230",
   "jp": "まいど！",
-  "en": "",
+  "en": "Thank you kindly!",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -204,7 +204,7 @@
  {
   "id": "01a1ec",
   "jp": "はい、こっちのはルーシアちゃんの。[n]で、もうひとつはお姉ちゃんが…",
-  "en": "",
+  "en": "Here, this one's for you, Lucia-chan.[n]And I'll take the other one...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -214,7 +214,7 @@
  {
   "id": "01a1d8",
   "jp": "お、お姉ちゃん！",
-  "en": "",
+  "en": "B-Big Sis!",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -224,7 +224,7 @@
  {
   "id": "01a190",
   "jp": "これはお姉ちゃんとルーシアちゃんの[n]友達のしるし。いつまでも二人は友達",
-  "en": "",
+  "en": "This means you and I are friends, Lucia-chan. Friends forever.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -234,7 +234,7 @@
  {
   "id": "01a17c",
   "jp": "……お姉ちゃん！",
-  "en": "",
+  "en": "...Big Sis!",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -245,7 +245,7 @@
  {
   "id": "01a13c",
   "jp": "う、うん！[n]ルーシアとお姉ちゃんは友達！[n]いつまでも…ずっと…",
-  "en": "",
+  "en": "Y-Yes![n]Lucia and Big Sis are friends![n]Forever... and always...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -255,7 +255,7 @@
  {
   "id": "01a128",
   "jp": "ルーシアちゃん…",
-  "en": "",
+  "en": "Lucia-chan...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -265,7 +265,7 @@
  {
   "id": "01a108",
   "jp": "（と、いってもお金がないか…）",
-  "en": "",
+  "en": "(I say that, but I don't have the money...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -275,7 +275,7 @@
  {
   "id": "01a0f8",
   "jp": "…お姉ちゃん？",
-  "en": "",
+  "en": "...Big Sis?",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -285,7 +285,7 @@
  {
   "id": "01a0b8",
   "jp": "えっ！？ああ、あのねルーシアちゃん、…話してくれてありがとう",
-  "en": "",
+  "en": "Huh!? Oh, um, Lucia-chan... Thank you for telling me.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -295,7 +295,7 @@
  {
   "id": "01a07c",
   "jp": "……ううん。いいの、お姉ちゃん…[n]私の…と、友達だから…",
-  "en": "",
+  "en": "...No. It's all right, Big Sis...[n]You're my... my friend...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -305,7 +305,7 @@
  {
   "id": "01a044",
   "jp": "ルーシアちゃんもお姉ちゃんの大切な…大切なお友達よ！",
-  "en": "",
+  "en": "And you're a very precious... a very precious friend to me, too, Lucia-chan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -315,7 +315,7 @@
  {
   "id": "01a01c",
   "jp": "う、うん！[n]じゃあ…バイバイお姉ちゃん",
-  "en": "",
+  "en": "Y-Yes![n]Then... bye-bye, Big Sis.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -325,7 +325,7 @@
  {
   "id": "01a008",
   "jp": "うん、バイバイ！",
-  "en": "",
+  "en": "Okay, bye-bye!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -335,7 +335,7 @@
  {
   "id": "019fec",
   "jp": "ありがとう、話してくれて…",
-  "en": "",
+  "en": "Thank you for telling me...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -345,7 +345,7 @@
  {
   "id": "01a5cc",
   "jp": "指輪を買わない",
-  "en": "",
+  "en": "Don't buy the rings",
   "box": "dialogue",
   "slots": [
    "w:0f26ec"

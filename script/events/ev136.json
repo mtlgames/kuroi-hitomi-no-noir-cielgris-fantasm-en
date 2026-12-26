@@ -2,7 +2,7 @@
  {
   "id": "033684",
   "jp": "あれ？デュランさんだ。こんな所にいるなんて…なにか買い物かな？",
-  "en": "",
+  "en": "Huh? It's Durand-san. What's he doing in a place like this...? Shopping, maybe?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "033658",
   "jp": "…ん？なんだか店員さんともめてるような…",
-  "en": "",
+  "en": "...Hm? It looks like he's arguing with the shopkeeper...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "033634",
   "jp": "デュランさん、どうしたんですか？",
-  "en": "",
+  "en": "Durand-san, what's wrong?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0335c8",
   "jp": "あ、ノアさん。ちょっと聞いてください実は近くで色々な物が安く買えるという場所を聞いてここに来たのですが…",
-  "en": "",
+  "en": "Ah, Noir-san. Please, listen to this. I heard there was a place nearby where all sorts of things are sold cheaply, so I came, but...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "033564",
   "jp": "ポーションを買ったつもりが全く違う物を買わされてしまい、文句を言ったのですが取り合ってもらえず…",
-  "en": "",
+  "en": "I thought I was buying a Potion, and they sold me something else entirely! I complained, but they will not even listen...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0334fc",
   "jp": "ノアさん。確かに掘り出し物もありますが、損をしたくなければこんな所で買い物などしない方が良いですよ！",
-  "en": "",
+  "en": "Noir-san. There are bargains here, it is true, but if you do not want to lose money, you had better not shop in such a place!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0334b0",
   "jp": "（…デュランさん、相当怒ってたけど…[n]よほど変な物を買わされたんだろうな）",
-  "en": "",
+  "en": "(...Durand-san was really mad... They must have sold him something pretty weird.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

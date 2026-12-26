@@ -2,7 +2,7 @@
  {
   "id": "0338f8",
   "jp": "こんにちはフォルケンさん！[n]あれ？",
-  "en": "",
+  "en": "Hello, Folken-san![n]Huh?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0338d8",
   "jp": "なんでデュランさんがここに…",
-  "en": "",
+  "en": "Durand-san? What are you doing here...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "033890",
   "jp": "おう、嬢ちゃん。いいところに来たな！今、お前さんの事を話してたところだ",
-  "en": "",
+  "en": "Hey there, missy. Good timing! We were just talkin' about you.",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "033840",
   "jp": "まさかノアさんがフォルケンさんとお知り合いだったとは…。世間は狭いものですね",
-  "en": "",
+  "en": "I never imagined that you and Folken-san were acquainted, Noir-san... It is a small world, isn't it?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0337f8",
   "jp": "え？デュランさんとフォルケンさんは、ずっと前から知り合いなんですか？",
-  "en": "",
+  "en": "Huh? Have you and Folken-san known each other for a long time, Durand-san?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "033798",
   "jp": "ええ、私のような神官の使っている武器や防具はすべて、この工業都市の職人の方が作っているのです",
-  "en": "",
+  "en": "Yes. You see, all the weapons and armor used by priests like myself are made by the craftsmen of this industrial city.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "033744",
   "jp": "特にフォルケンさんは丁寧な仕事をする方なので…顔は怖いですけど、頼りになる方ですよ",
-  "en": "",
+  "en": "Folken-san takes particular care with his work... He may look frightening, but he is a man you can rely on.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "033708",
   "jp": "ははは！お前さんに言われるとはな！[n]怖いカオはお互い様だ！",
-  "en": "",
+  "en": "Hahaha! Look who's talkin'![n]You've got a scary mug yourself!",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0336c4",
   "jp": "（…でもこの二人が知り合い同士だった[n]なんて…世間はせまいなぁ）",
-  "en": "",
+  "en": "(...Still, who'd have thought these two knew each other? It really is a small world...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

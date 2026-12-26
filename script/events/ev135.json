@@ -2,7 +2,7 @@
  {
   "id": "0334a4",
   "jp": "ノアさん！",
-  "en": "",
+  "en": "Noir-san!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "033454",
   "jp": "あ、デュランさん。また会いましたね。今日も情報収集をしていてくれたんですか？",
-  "en": "",
+  "en": "Oh, Durand-san. We meet again. Were you out gathering information again today?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "033400",
   "jp": "ええ、魔神大戦に関する伝承が今回の事件を解くカギとなると思いまして…ノアさんは？",
-  "en": "",
+  "en": "Yes, I believe the legends of the Demon God War will be the key to solving all this... And you, Noir-san?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "033398",
   "jp": "私は相変わらず依頼なんか受けながら地道に情報を集めています。各地を回っているといろんな人に会えるので…",
-  "en": "",
+  "en": "Same as ever, taking jobs and gathering information bit by bit. I meet all kinds of people going from place to place...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "033344",
   "jp": "あーっ！神官様だ。神官様！神官様ぁ！ボクにも『シュクフク』ってヤツちょうだいよ～",
-  "en": "",
+  "en": "Aaah! It's a priest! Mister Priest! Mister Priest! Gimme one of those \"blessing\" things too, pleeease!",
   "box": "dialogue",
   "speaker": "男の子",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "033310",
   "jp": "（う～ん相変わらずデュランさんは[n]　人気者だなあ…",
-  "en": "",
+  "en": "(Hmm, Durand-san's as popular as ever...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

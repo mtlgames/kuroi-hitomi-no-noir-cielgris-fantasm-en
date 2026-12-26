@@ -2,7 +2,7 @@
  {
   "id": "020d20",
   "jp": "あの～すいません",
-  "en": "",
+  "en": "Um, excuse me?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "020cdc",
   "jp": "ん！？君、部外者が勝手に入ってきては困るよ。即刻出て行きなさい！",
-  "en": "",
+  "en": "Hm!? See here, we cannot have outsiders wandering in as they please. Leave at once!",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "020c8c",
   "jp": "私…セリエナさんの紹介でここに来たんですけど…[n]なにか聞いておられませんか？",
-  "en": "",
+  "en": "Um... Celiena-san sent me here...[n]Hasn't anyone told you about it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "020c50",
   "jp": "セリエナさんの知り合い？[n]…ああ、それならば話は聞いている",
-  "en": "",
+  "en": "An acquaintance of Celiena-san's?[n]...Ah, in that case, yes, I have been informed.",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "020c08",
   "jp": "規則では部外者立入禁止なのだが、セリエナさんの紹介ならば仕方あるまい…",
-  "en": "",
+  "en": "The rules forbid entry to outsiders, but if Celiena-san has introduced you, I suppose I must allow it...",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "020b98",
   "jp": "（セリエナさんの紹介ってだけでこんな施設を使わせてもらえるなんて…もしかしてセリエナさんって凄い人なのかな？）",
-  "en": "",
+  "en": "(They're letting me use a place like this just because Celiena-san introduced me... Is she actually someone amazing?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "020b68",
   "jp": "……ということはアカデミーは初めてなのだな？",
-  "en": "",
+  "en": "...I take it, then, that this is your first visit to the Academy?",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "020b58",
   "jp": "え？は、はい！",
-  "en": "",
+  "en": "Huh? Y-Yes!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "020af8",
   "jp": "ならば説明しておこう。ここでは『魔獣合成』『魔獣調教』『魔獣養成』『名前変更』の４つが出来る",
-  "en": "",
+  "en": "Then allow me to explain. We offer four services: Monster Fusion, Monster Taming, Monster Training, and name changes.",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "020ab4",
   "jp": "魔獣合成は特定のアイテムと魔獣を合成して新たな魔獣を作り出す技だ",
-  "en": "",
+  "en": "Monster Fusion is the art of combining a monster with a particular item to create a new monster.",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "020a74",
   "jp": "魔獣調教では君の持っている魔法を魔獣にも覚えさせる事が出来る",
-  "en": "",
+  "en": "Through Monster Taming, a monster may be taught the spells that you yourself possess.",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "020a28",
   "jp": "魔獣養成は魔獣を一定期間ここに預け、トレーニングさせ能力を上げる事が出来る",
-  "en": "",
+  "en": "In Monster Training, you leave a monster with us for a set period, and we train it to raise its abilities.",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "020a04",
   "jp": "名前変更では魔獣の名前を変更できる",
-  "en": "",
+  "en": "With a name change, you may change a monster's name.",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "0209b4",
   "jp": "…といったところだ。名前変更以外は[n]それなりの費用が必要になる。気を付けたまえ",
-  "en": "",
+  "en": "...And there you have it. All but the name changes require a considerable fee. Do bear that in mind.",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [

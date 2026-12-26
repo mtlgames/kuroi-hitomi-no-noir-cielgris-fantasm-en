@@ -2,7 +2,7 @@
  {
   "id": "02b784",
   "jp": "（あれ？デュランさん…。[n]何でこんな所に…）",
-  "en": "",
+  "en": "(Huh? Durand-san...?[n]What's he doing in a place like this...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02b774",
   "jp": "こんにちわ～…",
-  "en": "",
+  "en": "Hello...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02b764",
   "jp": "あ、ノアさん…",
-  "en": "",
+  "en": "Ah, Noir-san...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02b740",
   "jp": "こんな所で、何やってるんですか？",
-  "en": "",
+  "en": "What are you doing out here?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02b704",
   "jp": "ちょっと海を見ていたんですよ[n]水の神殿の調査の帰りなんです",
-  "en": "",
+  "en": "I was just looking at the sea for a while. I am on my way back from surveying the Water Temple.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02b6ac",
   "jp": "そうだったんですか。[n]私、海ってこっちへ来て初めて見たけどとっても好きになりました！",
-  "en": "",
+  "en": "Oh, I see.[n]I'd never seen the sea until I came out here, but now I love it!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02b698",
   "jp": "……そうですか…",
-  "en": "",
+  "en": "...I see...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02b664",
   "jp": "…ノアさん、お父様と泳ぎに行ったことありますか？",
-  "en": "",
+  "en": "...Noir-san, have you ever gone swimming with your father?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02b640",
   "jp": "そう…例えば水遊びみたいな感じで…",
-  "en": "",
+  "en": "Or, say... just playing in the water, that sort of thing...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "02b600",
   "jp": "ええ。よく近くの川に連れてってもらいましたけど…それが何か？",
-  "en": "",
+  "en": "Sure. He used to take me to the river near our house a lot... Why do you ask?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "02b5e8",
   "jp": "やっぱり…そうですよね",
-  "en": "",
+  "en": "I thought so... Of course he did.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "02b5a4",
   "jp": "娘が…ミッシェルが、泳ぎに連れて[n]行ってくれと言うんですよ。でも…",
-  "en": "",
+  "en": "My daughter... Michelle, she keeps asking me to take her swimming. But...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "11a9c8",
   "jp": "でも？",
-  "en": "",
+  "en": "But?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "02b568",
   "jp": "実は私…泳げないんですよ。[n]いや、正確には水が恐いんですよ",
-  "en": "",
+  "en": "The truth is... I cannot swim.[n]Or rather, to be precise, I am afraid of water.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "02b558",
   "jp": "水が…恐い？",
-  "en": "",
+  "en": "Afraid... of water?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "02b518",
   "jp": "ええ。私には生まれた時から水に沈む[n]呪いがかけられているんです",
-  "en": "",
+  "en": "Yes. Ever since I was born, I have been under a curse that makes me sink in water.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "02b4e8",
   "jp": "そのせいで溺れたことがあるんです。[n]それ以来…",
-  "en": "",
+  "en": "Because of it, I once nearly drowned. And ever since then...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "02b4c8",
   "jp": "の、呪い！？どうしてそんな…",
-  "en": "",
+  "en": "A c-curse!? But why would anyone do that...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "02b488",
   "jp": "…私が生まれる前に…私の父が人魚の[n]怒りを買ったからなんですよ",
-  "en": "",
+  "en": "...Before I was born... my father earned the wrath of a mermaid.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "02b470",
   "jp": "人魚の怒り…ですか？",
-  "en": "",
+  "en": "The wrath... of a mermaid?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "02b418",
   "jp": "はい。でも、どうしてそんな事に[n]なったのか…。父は最後まで話しては[n]くれませんでした",
-  "en": "",
+  "en": "Yes. But as to how it came to that... my father never would tell me, not even at the very end.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "02b3bc",
   "jp": "その呪いも何度となく解呪を試みたのですが…その呪いをかけた人魚にしか解けない呪いなのです…",
-  "en": "",
+  "en": "I have tried to have the curse lifted any number of times... but only the mermaid who cast it can undo it...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "02b39c",
   "jp": "じゃあその人魚を説得できれば…",
-  "en": "",
+  "en": "So if somebody could talk that mermaid into it...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "02b358",
   "jp": "そうですね…呪いは消えると思います。でもその人魚がどこにいるかは…",
-  "en": "",
+  "en": "Yes... I believe the curse would vanish. But as to where that mermaid might be...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "02b33c",
   "jp": "手がかりはないんですか？",
-  "en": "",
+  "en": "Aren't there any clues?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "02b328",
   "jp": "手がかりですか？",
-  "en": "",
+  "en": "Clues, you say?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "02b2c8",
   "jp": "う～ん、父はニーケ村で漁師でした。[n]名前は…ラルジュ。手がかりといってもこのぐらいですけど…",
-  "en": "",
+  "en": "Hmm... My father was a fisherman in the village of Nieke. His name was... Largue. I'm afraid that is all I have by way of clues...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "02b298",
   "jp": "…まぁ、こんな辛気くさい話はやめに[n]しましょう",
-  "en": "",
+  "en": "...Well! Enough of this gloomy talk.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [

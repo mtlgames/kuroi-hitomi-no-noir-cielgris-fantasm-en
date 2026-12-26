@@ -2,7 +2,7 @@
  {
   "id": "02ad78",
   "jp": "こんにちは！",
-  "en": "",
+  "en": "Hello!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02ad34",
   "jp": "あら、ノアちゃん。こんにちは！[n]どうしたの？やけに嬉しそうだけど",
-  "en": "",
+  "en": "Oh, Noir-chan. Hello![n]What's going on? You look awfully pleased about something.",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02acd8",
   "jp": "あははっ、そ、そうですか？[n]ところで、あれからウエディングドレスのあては見つかりましたか？",
-  "en": "",
+  "en": "Ahaha, d-do I?[n]By the way, have you had any luck finding a wedding dress since then?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02ac90",
   "jp": "…いいえ？[n]でも、もういいのよ。別に無ければ無いで困るものでもないし…",
-  "en": "",
+  "en": "...No, I haven't.[n]But it's all right, really. It's not as if I can't get by without one...",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02ac50",
   "jp": "はい、これ！私からのプレゼントです。きっと似合うと思いますよ！",
-  "en": "",
+  "en": "Here, this is for you! It's a present from me. I'm sure it'll look great on you!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02abfc",
   "jp": "…これ…って…[n]ウェディングドレスじゃない！？[n]こんな高価なもの…ホントにいいの？",
-  "en": "",
+  "en": "...Is this...[n]This is a wedding dress!?[n]Something this expensive... Are you really sure?",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02abb8",
   "jp": "はい！メイラさんのために知り合いの仕立屋さんに作って貰ったんです",
-  "en": "",
+  "en": "Yes! I had a dressmaker I know make it, just for you, Mayla-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02ab78",
   "jp": "そうなの…でも大変だったでしょう。[n]そうだ！ちょっと待ってて…",
-  "en": "",
+  "en": "Oh, my... But that must have been so much trouble.[n]I know! Wait right here...",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02ab6c",
   "jp": "…………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "02ab50",
   "jp": "はい、少ないけど受け取って",
-  "en": "",
+  "en": "Here. It isn't much, but please take it.",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "02ab34",
   "jp": "銀貨５００枚を手に入れた",
-  "en": "",
+  "en": "500 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f9f2c",
@@ -113,7 +113,7 @@
  {
   "id": "02ab20",
   "jp": "えっ！？こんなに…",
-  "en": "",
+  "en": "What!? This much...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "02aafc",
   "jp": "いいの。私の気持ちだから受け取って",
-  "en": "",
+  "en": "It's all right. It's my way of saying thank you, so please take it.",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "02aab0",
   "jp": "（よかった。気に入ってくれたみたい。[n]きっと素敵な結婚式になるんだろうな）",
-  "en": "",
+  "en": "(I'm so glad. It looks like she loves it.[n]I bet it'll be a beautiful wedding.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "02aa88",
   "jp": "（うわぁ～！メイラさん、すごく綺麗！）",
-  "en": "",
+  "en": "(Wooow! Mayla-san, you look so beautiful!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "02aa60",
   "jp": "（憧れるなぁ～、ウェディングドレス…）",
-  "en": "",
+  "en": "(A wedding dress... I'd love to wear one someday...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "02aa44",
   "jp": "（……ディスティーン…）",
-  "en": "",
+  "en": "(...Destin...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "02aa28",
   "jp": "ウェディングドレスを渡した",
-  "en": "",
+  "en": "You handed over the Wedding Dress.",
   "box": "dialogue",
   "slots": [
    "w:0f9f64"

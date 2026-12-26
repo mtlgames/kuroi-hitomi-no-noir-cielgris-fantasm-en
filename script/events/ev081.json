@@ -2,7 +2,7 @@
  {
   "id": "11a900",
   "jp": "ん？",
-  "en": "",
+  "en": "Hm?",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02697c",
   "jp": "どこから入ってきた人間よ…",
-  "en": "",
+  "en": "Which way did you come in, human?",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "026950",
   "jp": "この地が聖地であることを知っての[n]ことか？",
-  "en": "",
+  "en": "Did you enter knowing this was sacred ground?",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02691c",
   "jp": "私は魔神を封印する力を手に入れるためここに来ました",
-  "en": "",
+  "en": "I came here to get the power to seal the Demon God.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "026900",
   "jp": "魔神を封印する力…だと？",
-  "en": "",
+  "en": "The power to seal the Demon God... you say?",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "11a8f8",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -71,7 +71,7 @@
  {
   "id": "0268a8",
   "jp": "千年ののち１人の人間がやってくる…。その者は魔神を封印する力が欲しいと[n]言うだろう…",
-  "en": "",
+  "en": "\"After a thousand years, a lone human will come... They will say they want the power to seal the Demon God...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -81,7 +81,7 @@
  {
   "id": "026858",
   "jp": "…その日まで私の魔法を守り通せ…か。なるほど。確かに黒髪のあの女の言った通りだ",
-  "en": "",
+  "en": "...Until that day, guard my magic well\"... Was that it? I see. It is just as that black-haired woman said.",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -91,7 +91,7 @@
  {
   "id": "02683c",
   "jp": "それに地竜バザルトの力…",
-  "en": "",
+  "en": "And you bear the power of the earth dragon Basalte...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -101,7 +101,7 @@
  {
   "id": "0267f4",
   "jp": "信じよう人間。我が名はダルティフィス我が守りし炎の力…受け取るがいい！",
-  "en": "",
+  "en": "I shall believe you, human. I am Dartifice. The power of flame that I have guarded... Take it!",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -111,7 +111,7 @@
  {
   "id": "0267cc",
   "jp": "封印魔法クリムゾンフレアを手に入れた",
-  "en": "",
+  "en": "Sealed spell Crimson Flare acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f7fb4",
@@ -121,7 +121,7 @@
  {
   "id": "0267b4",
   "jp": "最大ＭＰが１２あがった",
-  "en": "",
+  "en": "Maximum MP rose by 12.",
   "box": "dialogue",
   "slots": [
    "w:0f7fbc",
@@ -131,7 +131,7 @@
  {
   "id": "0267a0",
   "jp": "ＩＮＴが７あがった",
-  "en": "",
+  "en": "INT rose by 7.",
   "box": "dialogue",
   "slots": [
    "w:0f7fc4",
@@ -141,7 +141,7 @@
  {
   "id": "026780",
   "jp": "魔神は強い…。心して戦うがよい",
-  "en": "",
+  "en": "The Demon God is strong... Steel your heart, and fight.",
   "box": "dialogue",
   "speaker": "火竜ダルティフィス",
   "slots": [
@@ -151,7 +151,7 @@
  {
   "id": "026774",
   "jp": "は、はい！",
-  "en": "",
+  "en": "Y-Yes!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -168,7 +168,7 @@
  {
   "id": "11a8f0",
   "jp": "…はい",
-  "en": "",
+  "en": "...Yes.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -178,7 +178,7 @@
  {
   "id": "026740",
   "jp": "…ほほう…よく見れば、魔神を倒した[n]者ではないか…",
-  "en": "",
+  "en": "...Oho... Now that I look closely, are you not the one who defeated the Demon God...?",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -188,7 +188,7 @@
  {
   "id": "0266f4",
   "jp": "…よかろう。その功績、まことに偉大で　ある故、我からお前に祝福を与えよう",
-  "en": "",
+  "en": "...Very well. Yours is a truly great deed. For that, I shall give you my blessing.",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -198,7 +198,7 @@
  {
   "id": "0266c4",
   "jp": "強力な封印魔法であるが、[n]お前を信用して授ける",
-  "en": "",
+  "en": "This is a mighty sealed spell, but I trust you, and so I grant it to you.",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -208,7 +208,7 @@
  {
   "id": "026680",
   "jp": "だが下手な使い方をすれば、お前自身が消し炭になることを忘れるな…",
-  "en": "",
+  "en": "But do not forget: use it badly, and it is you who will be burned to cinders...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [

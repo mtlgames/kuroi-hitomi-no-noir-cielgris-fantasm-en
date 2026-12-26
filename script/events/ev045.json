@@ -2,7 +2,7 @@
  {
   "id": "01b584",
   "jp": "お嬢さん、この街の名物、自由市場へはもう行ったかな？",
-  "en": "",
+  "en": "Say, miss, have you been to the Free Market yet? It's what this city is famous for.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01b56c",
   "jp": "いいえ、まだですけど…",
-  "en": "",
+  "en": "No, not yet...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01b52c",
   "jp": "そうか…。なら一度行ってみるといい。色々な物を売ってるからな",
-  "en": "",
+  "en": "I see... You ought to go at least once, then. They sell all kinds of things.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01b4cc",
   "jp": "そうそう、大きな声では言えないけど、市場には盗品や偽物も出回っているから気をつけた方がいいよ",
-  "en": "",
+  "en": "Oh, and I can't say this too loudly, but there are stolen goods and fakes going around that market, so you'd best be careful, miss.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [

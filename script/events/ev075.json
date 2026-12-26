@@ -2,7 +2,7 @@
  {
   "id": "025aa4",
   "jp": "あらっ、いらっしゃい",
-  "en": "",
+  "en": "Oh, hi there! Come on in!",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "025a70",
   "jp": "そうそう、聞いて。イカの化け物…[n]退治されたのよ",
-  "en": "",
+  "en": "Ooh, that's right, listen. That squid monster...? Somebody got rid of it!",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "025a50",
   "jp": "やっぱり、何とかなるものねぇ～",
-  "en": "",
+  "en": "See? Things do have a way of working ooout.",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0259f8",
   "jp": "あなたに断られた後にね、あなたくらいの女の子が来て…名前は確かコペって[n]言ってたかな",
-  "en": "",
+  "en": "After you turned me down, a girl about your age came along... I think she said her name was Coppe.",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0259d4",
   "jp": "「『ボクが倒してあげる』って…」",
-  "en": "",
+  "en": "And she goes, \"I'll beat it for you!\"",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0259a0",
   "jp": "そうしたら本当に倒しちゃうんだもん。私もびっくりよ",
-  "en": "",
+  "en": "And then she really went and beat it! I was as surprised as anybody.",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "025980",
   "jp": "それがね、面白いのはそのあとよ",
-  "en": "",
+  "en": "But get this, the funny part comes after that.",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "025940",
   "jp": "その子、倒したイカの化け物を焼いて[n]食べようとしたんだって！",
-  "en": "",
+  "en": "They say she tried to grill the squid monster she'd beaten, and eat it!",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "025900",
   "jp": "結局一緒に行っていたバイテスっていう漁師がやめさせたんだけどね",
-  "en": "",
+  "en": "She was out there with a fisherman named Baites, and he talked her out of it in the end, but still!",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "0258f0",
   "jp": "はははっ……",
-  "en": "",
+  "en": "Ha ha ha...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "0258d4",
   "jp": "（…り、理解できない…）",
-  "en": "",
+  "en": "(...I-I just don't understand her...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

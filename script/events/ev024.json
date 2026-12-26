@@ -2,7 +2,7 @@
  {
   "id": "0173d8",
   "jp": "ノアさん、先日はどうも。[n]度々呼び止めてしまってすいません",
-  "en": "",
+  "en": "Noir-san, thank you for the other day.[n]I am sorry to keep stopping you like this.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "017380",
   "jp": "しかし…どうしても早くノアさんに伝えたいことがありまして…。[n]少しお時間とれますか？",
-  "en": "",
+  "en": "But... there is something I simply had to tell you as soon as possible, Noir-san...[n]Could you spare me a moment?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "017360",
   "jp": "ああ、ノアさん。探しましたよ！",
-  "en": "",
+  "en": "Ah, Noir-san. I have been looking for you!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "017318",
   "jp": "実はノアさんに伝えておきたい事がありまして…。少しお時間とれますか？",
-  "en": "",
+  "en": "There is something I would like to tell you, Noir-san... Could you spare me a moment?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0172e8",
   "jp": "あ、はい。別にいいですけど…どうしたんですか？",
-  "en": "",
+  "en": "Oh, sure. I don't mind... What is it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "017290",
   "jp": "前回お会いしたあと少し調査をしていたのですが、その時火の神殿の場所が分かったのです！",
-  "en": "",
+  "en": "After we last met, I did a little investigating, and I have found out where the Fire Temple is!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01724c",
   "jp": "いいですよ。[n]あ……そういえば、私も話したいことが有ったんです！",
-  "en": "",
+  "en": "Of course.[n]Oh... that reminds me, there's something I wanted to tell you, too!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "0171e8",
   "jp": "それは丁度良かったですね！[n]…では、まず私から…。あの後の調査で２つ目の魔法の在処がわかりました",
-  "en": "",
+  "en": "Well, what perfect timing![n]...Then allow me to go first... My investigation has turned up the location of the second spell.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0171a8",
   "jp": "火の神殿は、バスター村の西のコルセス火山の火口の中にあります",
-  "en": "",
+  "en": "The Fire Temple is inside the crater of Mount Corses, west of Bastor village.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "01719c",
   "jp": "火山の中？",
-  "en": "",
+  "en": "Inside a volcano?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "017148",
   "jp": "ええ。確かにコルセス火山の山頂には[n]遺跡らしき物があるとは聞いていたん[n]ですが…",
-  "en": "",
+  "en": "Yes. I had indeed heard that there was something like a ruin at the summit of Mount Corses, but...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "017118",
   "jp": "まさかそんなところに魔法が封印されていたとは…",
-  "en": "",
+  "en": "I never imagined that a spell would be sealed in such a place...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "017108",
   "jp": "そうですか…",
-  "en": "",
+  "en": "I see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "0170e4",
   "jp": "ああ、ノアさんの用事は何ですか？",
-  "en": "",
+  "en": "Oh, and what was it you wanted to tell me, Noir-san?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "0170b8",
   "jp": "えっ！？ああ、大地の神殿に行って来ました",
-  "en": "",
+  "en": "Huh!? Oh, right. I went to the Earth Temple.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "0170a8",
   "jp": "どうでした？",
-  "en": "",
+  "en": "How did it go?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "017084",
   "jp": "ええ、ちゃんと魔法を手に入れました",
-  "en": "",
+  "en": "Well, I got the spell, just like I was supposed to.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "017060",
   "jp": "それはすごい！大きな進歩ですね！",
-  "en": "",
+  "en": "That's wonderful! What great progress!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "017024",
   "jp": "実は封印されていた魔法を手に入れる時一匹の竜に会ったんです",
-  "en": "",
+  "en": "Actually, when I was getting the sealed spell, I met a dragon.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "016ff0",
   "jp": "あ、そうだ！この前、大地の神殿で竜に会ったんです",
-  "en": "",
+  "en": "Oh, that's right! The other day, I met a dragon at the Earth Temple.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "016fe0",
   "jp": "竜…ですか？",
-  "en": "",
+  "en": "A dragon... you say?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "016fb4",
   "jp": "はい。[n]確か…バザルトと名乗っていました",
-  "en": "",
+  "en": "Yes.[n]I think... he said his name was Basalte.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "11a6e8",
   "jp": "！！！",
-  "en": "",
+  "en": "!!!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -233,7 +233,7 @@
  {
   "id": "016f90",
   "jp": "どうしたんですか？そんなに驚いて",
-  "en": "",
+  "en": "What's wrong? You look so surprised.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -243,7 +243,7 @@
  {
   "id": "016f50",
   "jp": "バザルト…地竜バザルトですよ。大地の女神ニル様の元の肉体ですよ",
-  "en": "",
+  "en": "Basalte... Basalte, the Earth Dragon! He is the former body of Nil-sama, goddess of the earth!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -253,7 +253,7 @@
  {
   "id": "016f40",
   "jp": "元の…肉体？",
-  "en": "",
+  "en": "Her former... body?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -263,7 +263,7 @@
  {
   "id": "016ef0",
   "jp": "ええ。元々女神はこの世界を創った神竜シエルグリスの娘で竜の形態だったん[n]です",
-  "en": "",
+  "en": "Yes. Originally, the goddesses were daughters of the Divine Dragon Cielgris, who created this world, and they had the form of dragons.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -273,7 +273,7 @@
  {
   "id": "016e88",
   "jp": "しかし、魔神大戦において魔神に倒された女神達はその肉体を捨て精神体となり天上界に帰っていったそうです",
-  "en": "",
+  "en": "But it is said that the goddesses who fell to the Demon God in the Demon God War cast off their bodies, became beings of spirit, and returned to the heavens.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -283,7 +283,7 @@
  {
   "id": "016e4c",
   "jp": "ニル様も大地を甦らせるために力を使い切り精神体となりました",
-  "en": "",
+  "en": "Nil-sama, too, became a being of spirit when she used up her power to restore the land.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -293,7 +293,7 @@
  {
   "id": "016e04",
   "jp": "ただしニル様はこの地に留まり魔神を[n]監視する役目に就いたわけですけど…",
-  "en": "",
+  "en": "Nil-sama, however, remained in this land to keep watch on the Demon God...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -303,7 +303,7 @@
  {
   "id": "016dc4",
   "jp": "その女神の肉体が個々に意志を持ち竜になったと伝えられていました",
-  "en": "",
+  "en": "It has been handed down that the goddesses' bodies each gained a will of their own and became dragons.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -313,7 +313,7 @@
  {
   "id": "016dac",
   "jp": "それが実在したとは…",
-  "en": "",
+  "en": "To think that they really exist...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -323,7 +323,7 @@
  {
   "id": "016d8c",
   "jp": "火の神殿に行けるようになった",
-  "en": "",
+  "en": "You can now travel to the Fire Temple.",
   "box": "dialogue",
   "slots": [
    "w:0f0fa0"

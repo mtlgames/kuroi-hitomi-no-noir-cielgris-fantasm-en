@@ -550,7 +550,7 @@
  {
   "id": "119e70",
   "jp": "偽宝石",
-  "en": "Fake gem",
+  "en": "Fake Gem",
   "box": "short",
   "slots": [
    "w:0b8f68"
@@ -1812,7 +1812,7 @@
  {
   "id": "11a584",
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "short",
   "slots": [
    "w:0ed8a8"
@@ -1821,7 +1821,7 @@
  {
   "id": "11a58c",
   "jp": "許せる",
-  "en": "",
+  "en": "I can forgive him",
   "box": "short",
   "slots": [
    "w:0ed8b4"
@@ -1830,7 +1830,7 @@
  {
   "id": "11a790",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "short",
   "slots": [
    "w:0f34c8"
@@ -1839,7 +1839,7 @@
  {
   "id": "11a7dc",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "short",
   "slots": [
    "w:0f3c14"
@@ -1848,7 +1848,7 @@
  {
   "id": "11a7ec",
   "jp": "譲る",
-  "en": "",
+  "en": "Hand it over",
   "box": "short",
   "slots": [
    "w:0f3d70"
@@ -1857,7 +1857,7 @@
  {
   "id": "11a804",
   "jp": "実は…",
-  "en": "",
+  "en": "Actually...",
   "box": "short",
   "slots": [
    "w:0f4418"
@@ -1866,7 +1866,7 @@
  {
   "id": "11a8d0",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes!",
   "box": "short",
   "slots": [
    "w:0f7714"
@@ -1875,7 +1875,7 @@
  {
   "id": "11a964",
   "jp": "手伝う",
-  "en": "",
+  "en": "Help her",
   "box": "short",
   "slots": [
    "w:0f910c"
@@ -1884,7 +1884,7 @@
  {
   "id": "11aa48",
   "jp": "行く",
-  "en": "",
+  "en": "Go",
   "box": "short",
   "slots": [
    "w:0fc130"
@@ -1893,7 +1893,7 @@
  {
   "id": "11aabc",
   "jp": "会う",
-  "en": "",
+  "en": "See him",
   "box": "short",
   "slots": [
    "w:0fd30c"
@@ -1902,7 +1902,7 @@
  {
   "id": "11ac30",
   "jp": "やめた",
-  "en": "",
+  "en": "Never mind",
   "box": "short",
   "slots": [
    "w:100bf0"
@@ -1911,7 +1911,7 @@
  {
   "id": "11ac38",
   "jp": "３…",
-  "en": "",
+  "en": "3...",
   "box": "short",
   "slots": [
    "li:08b984/08b98c"
@@ -1920,7 +1920,7 @@
  {
   "id": "11ac40",
   "jp": "２…",
-  "en": "",
+  "en": "2...",
   "box": "short",
   "slots": [
    "li:08b9b8/08b9c0"
@@ -1929,7 +1929,7 @@
  {
   "id": "11ac48",
   "jp": "１…",
-  "en": "",
+  "en": "1...",
   "box": "short",
   "slots": [
    "li:08b9ec/08b9f4"
@@ -2132,7 +2132,7 @@
  {
   "id": "11acc0",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "short",
   "slots": [
    "li:098268/09826c"
@@ -2141,7 +2141,7 @@
  {
   "id": "11acc8",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "short",
   "slots": [
    "li:098274/098278"

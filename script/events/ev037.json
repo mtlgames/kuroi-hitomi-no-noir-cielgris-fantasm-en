@@ -2,7 +2,7 @@
  {
   "id": "11a750",
   "jp": "あの～",
-  "en": "",
+  "en": "Um, hello?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01ac6c",
   "jp": "あら、いらっしゃい",
-  "en": "",
+  "en": "Oh, hi there! Come on in.",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01ac54",
   "jp": "えっと、マスターは…？",
-  "en": "",
+  "en": "Um, is the owner around...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01ac08",
   "jp": "マスター？ああ、マスターね。[n]マスターならいないわよ。お店には出てこないの",
-  "en": "",
+  "en": "The owner? Ohhh, the owner.[n]You won't find him here, hon. He never shows his face in the place.",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01abfc",
   "jp": "えっ！？",
-  "en": "",
+  "en": "What!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01aba0",
   "jp": "でも大丈夫。私が全部やってるから、[n]安心して。私の名前はジーナ、この店の踊り子兼店長代理よ",
-  "en": "",
+  "en": "But don't you worry, I take care of everything. The name's Gina. I'm the dancer here, and the acting manager, too.",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [

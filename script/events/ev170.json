@@ -2,7 +2,7 @@
  {
   "id": "03c230",
   "jp": "ノアちゃん…",
-  "en": "",
+  "en": "Noir-chan...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -13,7 +13,7 @@
  {
   "id": "03c1f8",
   "jp": "おばさん…[n]長い間、本当に…[n]ご迷惑をおかけしました…",
-  "en": "",
+  "en": "Auntie...[n]I'm truly... truly sorry[n]for everything I've put you through all this time...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -23,7 +23,7 @@
  {
   "id": "03c1b4",
   "jp": "ううん…そんなことないわ…。おばさんこそ、今までノアちゃんのこと…",
-  "en": "",
+  "en": "No... don't say that... If anything, it's me. All this time, Noir-chan, I've been...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -33,7 +33,7 @@
  {
   "id": "03c15c",
   "jp": "いえ、いいんです。[n]私だって、きっと同じ立場だったら、[n]同じこと思ったと思いますし…",
-  "en": "",
+  "en": "No, it's all right.[n]If I'd been in your place,[n]I'm sure I would've felt the same way...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -43,7 +43,7 @@
  {
   "id": "03c14c",
   "jp": "…ありがとう…",
-  "en": "",
+  "en": "...Thank you...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -53,7 +53,7 @@
  {
   "id": "03c104",
   "jp": "それにしてもあの子ったら、帰ってくるなりすぐに『旅に出る！』だなんて…",
-  "en": "",
+  "en": "But that boy, honestly... No sooner is he home than it's \"I'm going on a journey!\"...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -63,7 +63,7 @@
  {
   "id": "03c0bc",
   "jp": "本当にもう…どうしていつまで経っても心配かけることばかりするのかしら…",
-  "en": "",
+  "en": "Really, now... Will he ever stop finding ways to make me worry, I wonder...?",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -73,7 +73,7 @@
  {
   "id": "03c084",
   "jp": "あはは…[n]それ言われると、私もちょっと耳が痛い…かな…",
-  "en": "",
+  "en": "Ahaha...[n]That hits a little close to home for me, too...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -83,7 +83,7 @@
  {
   "id": "03c038",
   "jp": "ふふふ…[n]でもね、親にとって子供って、いつまでも…そういうものだと思うの…",
-  "en": "",
+  "en": "Hee hee...[n]But you know, to a parent, I think a child is always... just like that...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "03c020",
   "jp": "…そう…なんですか？",
-  "en": "",
+  "en": "...Is that... how it is?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "03bfd4",
   "jp": "ええ、そうよ。[n]それに、親が勝手に心配しているだけ[n]…っていうのもあるしね",
-  "en": "",
+  "en": "Yes, it is.[n]Besides, some of it is just us parents[n]...worrying all on our own.",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "03bf80",
   "jp": "ノアちゃん…本当にありがとう。[n]これからもあの子のこと、よろしくお願いするわね…",
-  "en": "",
+  "en": "Noir-chan... thank you so much.[n]Please, keep looking after that boy for me...",
   "box": "dialogue",
   "speaker": "エルアーノ",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "03bf74",
   "jp": "…はい！",
-  "en": "",
+  "en": "...I will!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

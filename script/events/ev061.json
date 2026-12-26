@@ -2,7 +2,7 @@
  {
   "id": "020804",
   "jp": "お父さん、ただいまっ！",
-  "en": "",
+  "en": "Dad, I'm home!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0207c0",
   "jp": "お帰りノア。[n]…ああ、そうだ。ちょっとお父さんと[n]デートしないか？",
-  "en": "",
+  "en": "Welcome back, Noir.[n]...Oh, that's right. How about a little date with your old dad?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0207ac",
   "jp": "えっ、な、なに！？",
-  "en": "",
+  "en": "Huh? Wh-What!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02076c",
   "jp": "はははっ、冗談だよ。一度…ノアを[n]連れて行きたい所があるんだ",
-  "en": "",
+  "en": "Ha ha ha, I'm only joking. There's a place... I've been meaning to take you, Noir.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "020754",
   "jp": "どうだ、いい眺めだろう",
-  "en": "",
+  "en": "Well? Quite a view, isn't it?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "11a81c",
   "jp": "うん",
-  "en": "",
+  "en": "Uh-huh.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "020730",
   "jp": "ここは父さんの思い出の場所なんだ…",
-  "en": "",
+  "en": "This place holds a lot of memories for me...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02071c",
   "jp": "思い出の…場所？",
-  "en": "",
+  "en": "Memories...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0206ec",
   "jp": "父さんはここで母さんに結婚を申し込んだんだ…",
-  "en": "",
+  "en": "This is where I asked your mother to marry me...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "0206dc",
   "jp": "お母さんに…？",
-  "en": "",
+  "en": "You asked Mom... here?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "11a814",
   "jp": "ああ",
-  "en": "",
+  "en": "That's right.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "02067c",
   "jp": "母さんと結婚して二人で話したんだ…。いつか子供ができたら家族で…みんなでもう一度来ようって…",
-  "en": "",
+  "en": "After we were married, the two of us talked about it... How if we had a child someday, we'd all come back here... as a family...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "020660",
   "jp": "来ようって言っていたのに…",
-  "en": "",
+  "en": "We said we'd all come back, and yet...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "020654",
   "jp": "…お父さん",
-  "en": "",
+  "en": "...Dad.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "020628",
   "jp": "そうだ、いい機会だからノアに話して[n]おこう",
-  "en": "",
+  "en": "You know, this is a good chance. There's something I should tell you, Noir.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "020618",
   "jp": "実はお前はな…",
-  "en": "",
+  "en": "The truth is, you're...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "02060c",
   "jp": "…………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -176,7 +176,7 @@
  {
   "id": "0205dc",
   "jp": "……いや、やっぱりなんでもない。[n]さぁ帰ろう！",
-  "en": "",
+  "en": "...No, never mind. It's nothing.[n]Come on, let's go home!",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -186,7 +186,7 @@
  {
   "id": "0205b4",
   "jp": "（な、何なの！？気になるじゃない！）",
-  "en": "",
+  "en": "(Wh-What was that!? Now I'm dying to know!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

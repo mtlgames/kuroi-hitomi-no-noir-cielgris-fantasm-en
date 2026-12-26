@@ -2,7 +2,7 @@
  {
   "id": "01c58c",
   "jp": "すいませ～ん。どなたかいませんか～",
-  "en": "",
+  "en": "Excuse meee! Is anybody home?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "11a780",
   "jp": "誰だ！",
-  "en": "",
+  "en": "Who's there!",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01c54c",
   "jp": "えと、私、ノアといいます。[n]セリエナさんの紹介で来たんですけど",
-  "en": "",
+  "en": "Um, my name is Noir.[n]Celiena-san told me to come see you...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01c504",
   "jp": "君がノアさんか。[n]娘から話は聞いてるよ。私と契約を結びたいんだって？",
-  "en": "",
+  "en": "Ah, so you're Noir-san.[n]My daughter has told me about you. I hear you'd like to sign a contract with me?",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01c4e4",
   "jp": "は、はい…そうなんですけど…",
-  "en": "",
+  "en": "Y-Yes... I would, but...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01c4cc",
   "jp": "けど？…けどなんだね？",
-  "en": "",
+  "en": "But? ...But what?",
   "box": "dialogue",
   "speaker": "ジャン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01c480",
   "jp": "えっと、契約といっても…[n]まだ何をしたらいいのかがよくわかってないんです…",
-  "en": "",
+  "en": "Well, about this contract...[n]I'm still not really sure what it is I'd be doing...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01c440",
   "jp": "よくわからずに契約したいのか？[n]……まぁいい、説明してあげよう",
-  "en": "",
+  "en": "You want a contract, and you don't know what for?[n]...Ah, well. Allow me to explain.",
   "box": "dialogue",
   "speaker": "ジャン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "01c3e4",
   "jp": "私は珍しい物を集めるのが趣味でね。[n]珍しい物を持ってくれば、それなりの[n]値段で買い取るよ",
-  "en": "",
+  "en": "Collecting rare things is a hobby of mine, you see.[n]Bring me something rare, and I'll buy it from you at a fair price.",
   "box": "dialogue",
   "speaker": "ジャン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "01c3c8",
   "jp": "どうだい、君にできるかい？",
-  "en": "",
+  "en": "Well? Do you think you're up to it?",
   "box": "dialogue",
   "speaker": "ジャン",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "01c3a8",
   "jp": "…どうだい、気が変わったかい？",
-  "en": "",
+  "en": "...Well? Have you changed your mind?",
   "box": "dialogue",
   "speaker": "ジャン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "01c390",
   "jp": "（どうしようかな？）",
-  "en": "",
+  "en": "(What should I do?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "11a778",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "01c35c",
   "jp": "そうか、じゃあ契約成立だ。[n]これからよろしく頼むよ",
-  "en": "",
+  "en": "Good, then we have a contract.[n]I look forward to doing business with you.",
   "box": "dialogue",
   "speaker": "ジャン",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "01c31c",
   "jp": "妻のミレーヌにも逢ってくれ。[n]お使いを頼める人を探していたから",
-  "en": "",
+  "en": "Do go and see my wife, Mylene, as well.[n]She's been looking for someone to run errands for her.",
   "box": "dialogue",
   "speaker": "ジャン",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "01c2f8",
   "jp": "そうか、また気が変わったらきてくれ",
-  "en": "",
+  "en": "I see. Well, come back if you change your mind.",
   "box": "dialogue",
   "speaker": "ジャン",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "11a788",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "dialogue",
   "slots": [
    "w:0f34cc"

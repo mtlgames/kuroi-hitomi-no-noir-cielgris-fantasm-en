@@ -2,7 +2,7 @@
  {
   "id": "01f904",
   "jp": "（う、うわぁ～かっこいい人）",
-  "en": "",
+  "en": "(W-Wow... He's so handsome...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01f8c0",
   "jp": "（それに、なんだかとっても品がある…。どこかの貴族の方かなぁ…）",
-  "en": "",
+  "en": "(And there's something so refined about him... I wonder if he's a nobleman from somewhere...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01f8a0",
   "jp": "どうしたんですか、お嬢さん？",
-  "en": "",
+  "en": "Is something the matter, miss?",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01f874",
   "jp": "い、いえ。なんでもないです。[n]あはははっ",
-  "en": "",
+  "en": "N-No, it's nothing! Ahahaha!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -43,7 +43,7 @@
  {
   "id": "01f854",
   "jp": "お嬢さん、手加減はなしですよ",
-  "en": "",
+  "en": "No holding back now, miss.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -53,7 +53,7 @@
  {
   "id": "01f83c",
   "jp": "負けてしまいましたね",
-  "en": "",
+  "en": "It seems I've lost.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -64,7 +64,7 @@
  {
   "id": "01f828",
   "jp": "ご、ごめんなさい",
-  "en": "",
+  "en": "I-I'm sorry!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -77,7 +77,7 @@
  {
   "id": "01f7ec",
   "jp": "謝ることはないですよ、お嬢さん。[n]私の名前はカディード…",
-  "en": "",
+  "en": "There's no need to apologize, miss.[n]My name is Cadide...",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -87,7 +87,7 @@
  {
   "id": "01f7b4",
   "jp": "もし、よろしければお名前を教えて[n]いただけませんか？",
-  "en": "",
+  "en": "If you don't mind, might I ask your name?",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -98,7 +98,7 @@
  {
   "id": "01f7a0",
   "jp": "えっと、ノアです",
-  "en": "",
+  "en": "Um, it's Noir.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -109,7 +109,7 @@
  {
   "id": "01f768",
   "jp": "ノアさん、今度…もう一度私と試合していただけませんか？",
-  "en": "",
+  "en": "Noir-san, would you do me the honor of another match... sometime soon?",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -120,7 +120,7 @@
  {
   "id": "01f72c",
   "jp": "実は父との約束で今日が武闘大会に[n]出られる最後の日なんです",
-  "en": "",
+  "en": "You see, I made my father a promise. Today is the last day I'm allowed to enter the tournament.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -131,7 +131,7 @@
  {
   "id": "01f6e8",
   "jp": "最後にあなたのような人と試合ができてとてもよかったと思っています",
-  "en": "",
+  "en": "I'm truly glad that I got to face someone like you at the very end.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "01f6c8",
   "jp": "ですが負けたままというのも…",
-  "en": "",
+  "en": "Still, I'd hate to end on a loss...",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "01f6a4",
   "jp": "だからもう一度私と試合して下さい",
-  "en": "",
+  "en": "So please, fight me one more time.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -164,7 +164,7 @@
  {
   "id": "01f644",
   "jp": "そうだ、これを差し上げましょう。[n]ソレイラントの王宮で門番にこれを見せれば通してくれるはずです",
-  "en": "",
+  "en": "Ah, yes. Let me give you this. Show it to the guard at the palace in Soleilant, and he should let you through.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -175,7 +175,7 @@
  {
   "id": "01f638",
   "jp": "王宮って…",
-  "en": "",
+  "en": "The palace...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -186,7 +186,7 @@
  {
   "id": "01f614",
   "jp": "…ええ。実は私この国の王子なのです",
-  "en": "",
+  "en": "...Yes. As a matter of fact, I am the prince of this country.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -197,7 +197,7 @@
  {
   "id": "01f5fc",
   "jp": "ええっ！？お、王子様？",
-  "en": "",
+  "en": "WHAT!? Y-You're a prince?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -208,7 +208,7 @@
  {
   "id": "01f5c0",
   "jp": "こ、声が大きいですよ、ノアさん。[n]それで、どうでしょう？",
-  "en": "",
+  "en": "N-Not so loud, Noir-san![n]Well, then? What do you say?",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -219,7 +219,7 @@
  {
   "id": "01f584",
   "jp": "（どうしよう…。でも王子様のお願いを[n]聞かないわけには…）",
-  "en": "",
+  "en": "(What do I do...? But when a prince asks you for a favor, you can't exactly say no...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -230,7 +230,7 @@
  {
   "id": "01f568",
   "jp": "は、はい。わかりました…",
-  "en": "",
+  "en": "O-Okay. I'll do it...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -241,7 +241,7 @@
  {
   "id": "01f534",
   "jp": "良かった。それじゃ、必ず来て下さいよ待っていますね",
-  "en": "",
+  "en": "Wonderful. You must come, then. I'll be waiting for you.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "01f51c",
   "jp": "カ、カディード王子！？",
-  "en": "",
+  "en": "P-Prince Cadide!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "01f500",
   "jp": "やぁノアさん。奇遇ですね",
-  "en": "",
+  "en": "Why, Noir-san. What a coincidence.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "01f4c0",
   "jp": "き、奇遇って…。どうしてカディード[n]王子が武闘大会なんかに！？",
-  "en": "",
+  "en": "C-Coincidence...? What are you doing in an arena tournament, Prince Cadide!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -282,7 +282,7 @@
  {
   "id": "01f49c",
   "jp": "ええ、まぁ趣味みたいなものですよ",
-  "en": "",
+  "en": "Oh, well, you might call it a hobby of mine.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -292,7 +292,7 @@
  {
   "id": "01f490",
   "jp": "趣味って…",
-  "en": "",
+  "en": "A hobby...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -302,7 +302,7 @@
  {
   "id": "01f46c",
   "jp": "さぁノアさん、手加減はなしですよ",
-  "en": "",
+  "en": "Now, Noir-san, no holding back.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -312,7 +312,7 @@
  {
   "id": "01f44c",
   "jp": "ち、ちょっとカディード王子っ！",
-  "en": "",
+  "en": "W-Wait a minute, Prince Cadide!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -322,7 +322,7 @@
  {
   "id": "01f418",
   "jp": "やはりノアさん、強いですね。負けて[n]しまいましたよ",
-  "en": "",
+  "en": "You really are strong, Noir-san. You've beaten me.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -332,7 +332,7 @@
  {
   "id": "01f3e0",
   "jp": "王子って事だけで手を抜かれるよりはよっぽどいいですよ",
-  "en": "",
+  "en": "I much prefer that to having people go easy on me just because I'm a prince.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -343,7 +343,7 @@
  {
   "id": "01f3b0",
   "jp": "そうだ、今度から私の練習につきあって下さいよ",
-  "en": "",
+  "en": "I know! From now on, you must help me with my training.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -353,7 +353,7 @@
  {
   "id": "01f390",
   "jp": "それではノアさん、また今度！",
-  "en": "",
+  "en": "Well then, Noir-san, until next time!",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -364,7 +364,7 @@
  {
   "id": "01f374",
   "jp": "ええっ！？ち、ちょっと…",
-  "en": "",
+  "en": "What!? W-Wait a second...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -374,7 +374,7 @@
  {
   "id": "01f350",
   "jp": "今回は私の勝ちでしたね、ノアさん",
-  "en": "",
+  "en": "This time the win is mine, Noir-san.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -384,7 +384,7 @@
  {
   "id": "01f324",
   "jp": "カディード王子って、とってもお強いんですね",
-  "en": "",
+  "en": "You're really strong, Prince Cadide!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -394,7 +394,7 @@
  {
   "id": "01f30c",
   "jp": "いや、まだまだですよ…",
-  "en": "",
+  "en": "Oh no, I still have a long way to go...",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -404,7 +404,7 @@
  {
   "id": "01f2f0",
   "jp": "お嬢さん…思ったより強いね",
-  "en": "",
+  "en": "You're stronger than I expected, miss...",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -414,7 +414,7 @@
  {
   "id": "01f2d0",
   "jp": "で、でも私あなたに負けましたよ",
-  "en": "",
+  "en": "B-But I lost to you.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -424,7 +424,7 @@
  {
   "id": "01f268",
   "jp": "確かにそうですが、あなたには何か…[n]こう…特別な力を感じるんです。[n]多分あなたはもっともっと強くなる…",
-  "en": "",
+  "en": "That's true, but I sense something in you... How shall I put it... a special power. I think you'll grow much, much stronger...",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -434,7 +434,7 @@
  {
   "id": "01f248",
   "jp": "ノアさん、また試合しましょうね",
-  "en": "",
+  "en": "Let's have another match sometime, Noir-san.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [

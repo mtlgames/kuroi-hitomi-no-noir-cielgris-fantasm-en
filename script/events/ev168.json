@@ -2,7 +2,7 @@
  {
   "id": "03bc2c",
   "jp": "ノアさん…。[n]またお逢いできて光栄です…",
-  "en": "",
+  "en": "Noir-san...[n]I am honored to meet you once again...",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03bc18",
   "jp": "あ、ジェノさん！",
-  "en": "",
+  "en": "Oh, Geno-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "03bbd8",
   "jp": "ここしばらく、ノアさんにお逢いすることを目的に旅をしていました",
-  "en": "",
+  "en": "These past days, I have been traveling for the sole purpose of meeting you, Noir-san.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03bbb8",
   "jp": "え！？わ、私に逢うために…？",
-  "en": "",
+  "en": "What!? T-To meet me...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "03bb78",
   "jp": "そうです…。以前言っていた納得のいく詩がようやく完成したのです",
-  "en": "",
+  "en": "Yes... The song I once spoke of, one that truly satisfies me, is finished at last.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "03bb48",
   "jp": "それを真っ先にノアさんにお知らせしたかった…",
-  "en": "",
+  "en": "I wanted you to be the very first to know, Noir-san...",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "03bb2c",
   "jp": "そ、そんな、私なんかに…",
-  "en": "",
+  "en": "B-But... why someone like me...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "03bae4",
   "jp": "いえ、ノアさんに聴いていただきたいのです…。[n]聴いていただけますか？",
-  "en": "",
+  "en": "No, Noir-san, you're the very person I want to hear it...[n]Will you listen?",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "03bac4",
   "jp": "は、はい！私でよろしければ…",
-  "en": "",
+  "en": "Y-Yes! If you're sure you want me to...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "03baac",
   "jp": "光栄です。[n]それでは…",
-  "en": "",
+  "en": "I am honored.[n]Then, if I may...",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "03ba68",
   "jp": "『大地の安らぎよ　空の輝きよ[n]　　　水の優しさよ　炎の力強さよ…』",
-  "en": "",
+  "en": "\"O peace of the earth, O radiance of the sky,[n]O kindness of the water, O strength of the flame...\"",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "03ba24",
   "jp": "『優しき心を持ち　強き意志を持つ者へ[n]　　　黒い髪の聖女の元へ…』",
-  "en": "",
+  "en": "\"Go to the one of gentle heart and steadfast will,[n]go to the side of the Black-Haired Saint...\"",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "03b9e0",
   "jp": "『心許し、契り賜ひし絆を裂き[n]　　その運命の輪を大いに狂わせし闇』",
-  "en": "",
+  "en": "\"Darkness tore apart what trust and vows had bound,[n]and sent their wheel of fate spinning wild.\"",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "03b99c",
   "jp": "『彼の闇に敢然と立ち向かひし[n]　　一人の少女はまた大地をも潤す』",
-  "en": "",
+  "en": "\"One girl who dared to face that darkness[n]now brings the earth to life anew.\"",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "03b954",
   "jp": "『森の安らぎよ　宝珠の輝きよ[n]　　　女神の優しさよ　竜の力強さよ…』",
-  "en": "",
+  "en": "\"O peace of the forest, O radiance of the orbs,[n]O kindness of the goddess, O strength of the dragon...\"",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "03b910",
   "jp": "『優しき心を持ち　強き意志を持つ者へ[n]　　　黒い瞳の聖女の元へ…』",
-  "en": "",
+  "en": "\"Go to the one of gentle heart and steadfast will,[n]go to the side of the Black-Eyed Saint...\"",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "03b8d0",
   "jp": "『黒い瞳の聖女は　我らを導かん[n]　　　その先の希望の地へ……』",
-  "en": "",
+  "en": "\"The Black-Eyed Saint shall lead us on,[n]to the land of hope that lies beyond...\"",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "03b8c0",
   "jp": "そ…それって…",
-  "en": "",
+  "en": "Is... Is that...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "03b884",
   "jp": "…ノアさん…[n]改めてお礼を言わせてください。[n]ありがとう…",
-  "en": "",
+  "en": "...Noir-san...[n]Allow me to thank you once again.[n]Thank you...",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "03b86c",
   "jp": "そ、そんな、私は何も…",
-  "en": "",
+  "en": "B-But I didn't do anything...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "03b800",
   "jp": "…いえ、あなたはこの世界の太陽なのです…。私があなたと巡り会えた、それだけで私の心は感謝の思いで一杯です…",
-  "en": "",
+  "en": "...No, you are the sun of this world... That I was able to meet you, that alone fills my heart with gratitude...",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "03b7d4",
   "jp": "だから私は、あなたにお礼を言いたいのです…",
-  "en": "",
+  "en": "And that is why I wish to thank you...",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "03b7c4",
   "jp": "あっ…あの…",
-  "en": "",
+  "en": "Oh... um...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "03b780",
   "jp": "…どうか人々を、その先の希望へと導いてあげてください…[n]それでは…",
-  "en": "",
+  "en": "...Please, lead the people on, to the hope that lies beyond...[n]Farewell...",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "03b768",
   "jp": "あっ！…ジェノさん…",
-  "en": "",
+  "en": "Ah! ...Geno-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "03b700",
   "jp": "（その先の…希望……か。ジェノさん、[n]私本当にあなたの考えているような人かどうかは、分からないけど…）",
-  "en": "",
+  "en": "(The hope that lies beyond... Geno-san, I don't know if I'm really the person you think I am...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "03b6bc",
   "jp": "（…それに見合う人になるように頑張ってみます！…見ていてください）",
-  "en": "",
+  "en": "(...But I'll do my best to become someone worthy of it! ...Please, watch over me.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

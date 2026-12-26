@@ -2,7 +2,7 @@
  {
   "id": "01c2e4",
   "jp": "よう！ちびちゃん",
-  "en": "",
+  "en": "Hey, squirt!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01c2c0",
   "jp": "あっ、ベルナールさん。こんにちは",
-  "en": "",
+  "en": "Oh, Bernard-san. Hello.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -23,7 +23,7 @@
  {
   "id": "01c2a0",
   "jp": "いや～、無事だったか。安心した",
-  "en": "",
+  "en": "Whew, you made it in one piece. That's a relief.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -33,7 +33,7 @@
  {
   "id": "01c280",
   "jp": "え！？ど、どういうことですか？",
-  "en": "",
+  "en": "Huh!? Wh-What do you mean?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -43,7 +43,7 @@
  {
   "id": "01c21c",
   "jp": "いや、この前野営で飯をご馳走した後、フラフラしてただろ。あれから無事に町へ着いたか心配だったからさ",
-  "en": "",
+  "en": "Well, you were wobbling after I fed you at my camp the other day. I was worried whether you'd made it to town okay.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -53,7 +53,7 @@
  {
   "id": "01c1f8",
   "jp": "よう！ちびちゃん、久しぶりだな！",
-  "en": "",
+  "en": "Hey, squirt! Been a while!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -63,7 +63,7 @@
  {
   "id": "01c1d0",
   "jp": "いや～、無事だったか。本気で心配したぜ",
-  "en": "",
+  "en": "Whew, you made it in one piece. I was seriously worried about you.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -73,7 +73,7 @@
  {
   "id": "01c164",
   "jp": "そうなんですか？…そういえばしばらく逢っていませんでしたね。でも、私ってそんなに行動が危なっかしいですか？",
-  "en": "",
+  "en": "You were? ...Now that you mention it, it has been a while. But do I really seem that accident-prone?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -83,7 +83,7 @@
  {
   "id": "01c114",
   "jp": "いや、そうじゃなくて…[n]ずっと前に　野営で飯をご馳走した後[n]フラフラしてただろ",
-  "en": "",
+  "en": "No, it's not that... Way back when, after I fed you at my camp, you were wobbling all over the place, remember?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "01c0e0",
   "jp": "あれから無事に町に着いたか[n]ずっと心配してたからさ",
-  "en": "",
+  "en": "I've been worried this whole time whether you made it to town okay.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "01c09c",
   "jp": "あ…あぁ！あ、あははは…[n]そ、そういえば、そんなこともありましたね",
-  "en": "",
+  "en": "Oh... Ohhh! A-Ahahaha...[n]R-Right, I guess that did happen, didn't it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "01c04c",
   "jp": "遠慮しないでもっと食っていけば良かったのに。腹ぺこで死にそうだったんだろう？",
-  "en": "",
+  "en": "You should've eaten more instead of being so polite. You were about to drop dead of hunger, weren't you?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "01c004",
   "jp": "え…あ…いえ、そういうわけでは…[n]ちょっとお腹痛めちゃって…あはは…",
-  "en": "",
+  "en": "Huh? Oh... No, it wasn't that...[n]I just had a bit of a stomachache... Ahaha...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "01bfac",
   "jp": "なんだ、そうだったのか。[n]言ってくれれば、その場で薬を[n]あげたのに。一応渡しておくか？",
-  "en": "",
+  "en": "Oh, is that all it was? You should've said so. I'd have given you some medicine right there. Want some now, just in case?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "01bf90",
   "jp": "いえ、も、もう大丈夫です！",
-  "en": "",
+  "en": "No, I-I'm all better now!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "01bf6c",
   "jp": "（ま、まずい！話題を変えなきゃ…）",
-  "en": "",
+  "en": "(Uh-oh! I've got to change the subject...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "01bf28",
   "jp": "そういえば、ベルナールさんって、どうして冒険者になったんですか？",
-  "en": "",
+  "en": "By the way, Bernard-san, what made you become an adventurer?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "01bf10",
   "jp": "俺が冒険者になった訳？",
-  "en": "",
+  "en": "Why I became an adventurer?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -183,7 +183,7 @@
  {
   "id": "01bef4",
   "jp": "…う～ん。憧れ……かな？",
-  "en": "",
+  "en": "...Hmm. Admiration... I guess?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -193,7 +193,7 @@
  {
   "id": "01bee4",
   "jp": "憧れ…ですか？",
-  "en": "",
+  "en": "Admiration?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -203,7 +203,7 @@
  {
   "id": "11a770",
   "jp": "ああ",
-  "en": "",
+  "en": "Yeah.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -213,7 +213,7 @@
  {
   "id": "01be8c",
   "jp": "俺がちびちゃん位の年の頃、ちょっと[n]冒険のつもりで街の近くの森に遊びに[n]行ったんだ…",
-  "en": "",
+  "en": "When I was about your age, squirt, I went to play in the woods near town. Thought of it as a little adventure...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -223,7 +223,7 @@
  {
   "id": "01be5c",
   "jp": "そこでな魔獣…グリフォンにみつかっちまってな…",
-  "en": "",
+  "en": "And there, a monster spotted me... A griffon...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -233,7 +233,7 @@
  {
   "id": "01be38",
   "jp": "あの時は『もうダメだ！』と思ったよ",
-  "en": "",
+  "en": "I thought, \"This is it, I'm done for!\"",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -243,7 +243,7 @@
  {
   "id": "01be00",
   "jp": "でもたまたま通りかかった冒険者の男に助けてもらったんだ",
-  "en": "",
+  "en": "But an adventurer just happened to be passing by, and he saved me.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -253,7 +253,7 @@
  {
   "id": "01bddc",
   "jp": "…それがすごくかっこよかったんだ",
-  "en": "",
+  "en": "...Man, he was so cool.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -263,7 +263,7 @@
  {
   "id": "01bda8",
   "jp": "その時かな『俺も冒険者になるんだ！』とか思ったのが",
-  "en": "",
+  "en": "I guess that's when I decided, \"I'm gonna be an adventurer too!\"",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -273,7 +273,7 @@
  {
   "id": "01bd8c",
   "jp": "今にしてみれば単純だったな",
-  "en": "",
+  "en": "Looking back, I was a pretty simple kid.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -283,7 +283,7 @@
  {
   "id": "01bd68",
   "jp": "へぇ～そんなことがあったんですか",
-  "en": "",
+  "en": "Wow... I had no idea something like that happened to you.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -293,7 +293,7 @@
  {
   "id": "01bd58",
   "jp": "まぁ昔の話だ",
-  "en": "",
+  "en": "Well, it's ancient history.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [

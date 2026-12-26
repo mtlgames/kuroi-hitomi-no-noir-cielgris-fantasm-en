@@ -2,7 +2,7 @@
  {
   "id": "01f1f4",
   "jp": "よう、ちびちゃん。仕事探しか？[n]何かいい仕事でもあったのか？",
-  "en": "",
+  "en": "Hey there, squirt. Hunting for work? Find anything good?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01f1e4",
   "jp": "えっ！？ええ…",
-  "en": "",
+  "en": "Huh!? Oh, um, yes...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01f1c0",
   "jp": "ん？それ…手に持ってるのなんだい？",
-  "en": "",
+  "en": "Hm? What's that... you've got in your hand?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01f1b4",
   "jp": "えっと…",
-  "en": "",
+  "en": "Um, well...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01f198",
   "jp": "王様の暗殺計画書なんです",
-  "en": "",
+  "en": "It's a plan to assassinate the king.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01f168",
   "jp": "ああ、暗殺計画書ね…。[n]って、なんだそりゃ！？",
-  "en": "",
+  "en": "Ah, an assassination plan, huh...[n]Wait, a WHAT!?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01f15c",
   "jp": "じ、実は…",
-  "en": "",
+  "en": "W-Well, you see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01f108",
   "jp": "へぇ～、ちびちゃんも立派に依頼を[n]こなしてるんだ。これはちびちゃんへのご褒美かな",
-  "en": "",
+  "en": "Well, how about that. You're out there pulling off real jobs, squirt. I'd call this your reward for it.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "01f0c8",
   "jp": "一介の冒険者が王宮に入れるなんて、[n]こんな機会、滅多にないぞ",
-  "en": "",
+  "en": "An ordinary adventurer getting into the palace? You don't see a chance like this very often.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "01f0b8",
   "jp": "そ、そうですね",
-  "en": "",
+  "en": "Y-Yeah, I guess not.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "01f098",
   "jp": "べ、別に大した物じゃありません",
-  "en": "",
+  "en": "I-It's really nothing special.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "01f06c",
   "jp": "そっか…。[n]さてと、もう行くわ。じゃあな",
-  "en": "",
+  "en": "That so...[n]Well, time I got going. See you around.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "01f048",
   "jp": "（王宮まで来たけど…どうしよう？）",
-  "en": "",
+  "en": "(I came all the way to the palace, but... now what?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "01f020",
   "jp": "（どうすれば中に入れてもらえるのかな）",
-  "en": "",
+  "en": "(How do I get them to let me in?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "01efe4",
   "jp": "（それとも門番さんにコレを渡すだけ[n]　でもいいのかな？）",
-  "en": "",
+  "en": "(Or could I just hand this to the guard at the gate and be done with it?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "01efa0",
   "jp": "（や、やっぱり酒場のおじさんに頼んだ[n]　ほうがよかったかなぁ…）",
-  "en": "",
+  "en": "(M-Maybe I should have left it to the man at the tavern after all...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "01ef80",
   "jp": "おい、おまえ！ここで何をしてる",
-  "en": "",
+  "en": "Hey, you! What are you doing there?",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "01ef5c",
   "jp": "え！？あぁ…その…あの…えっ～と…",
-  "en": "",
+  "en": "Huh!? Oh... um... I mean... w-well...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "01ef3c",
   "jp": "怪しいヤツだ。ちょっと来い！",
-  "en": "",
+  "en": "You look suspicious. Come with me!",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "01ef18",
   "jp": "ええっ～～！？いや、あの、その…",
-  "en": "",
+  "en": "Whaaat!? No, wait, um, I was just...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "01ef04",
   "jp": "何だ、どうした？",
-  "en": "",
+  "en": "What is it? What is going on here?",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "01eebc",
   "jp": "はっ、王宮の前をうろうろしていた怪しい少女を捕らえたところこんな物が…",
-  "en": "",
+  "en": "Sir! I caught a suspicious girl loitering in front of the palace, and she was carrying this...",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "01ee80",
   "jp": "…暗殺計画書とな。ふむ、なるほど…。で、その少女とやらは？",
-  "en": "",
+  "en": "...An assassination plan, you say. Hmm, I see... And where is this girl now?",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "01ee70",
   "jp": "はっ、地下牢に",
-  "en": "",
+  "en": "In the dungeon, sir!",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "01ee4c",
   "jp": "…では早急に事の真偽を確かめるのだ",
-  "en": "",
+  "en": "...Then find out at once whether there is any truth to this.",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "11a7fc",
   "jp": "はっ！",
-  "en": "",
+  "en": "Yes, sir!",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -263,7 +263,7 @@
  {
   "id": "01ee2c",
   "jp": "（…私、どうなるんだろう…）",
-  "en": "",
+  "en": "(...What's going to happen to me...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -273,7 +273,7 @@
  {
   "id": "01ee18",
   "jp": "おい、ここから出ろ",
-  "en": "",
+  "en": "You there. Out of the cell.",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -283,7 +283,7 @@
  {
   "id": "01ee0c",
   "jp": "えっ！？",
-  "en": "",
+  "en": "Huh!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -295,7 +295,7 @@
  {
   "id": "01ede8",
   "jp": "…あ、あの～、どこに行くんですか？",
-  "en": "",
+  "en": "...U-Um, where are we going?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -305,7 +305,7 @@
  {
   "id": "01edc4",
   "jp": "謁見の間でコルディア国王がお待ちだ",
-  "en": "",
+  "en": "To the audience chamber. King Cordia is waiting for you.",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -315,7 +315,7 @@
  {
   "id": "01edb4",
   "jp": "お、王様！？",
-  "en": "",
+  "en": "Th-The king!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -325,7 +325,7 @@
  {
   "id": "01ed78",
   "jp": "ふんふん。おぬしか…わしの暗殺計画書を持って来た娘とは…",
-  "en": "",
+  "en": "Well, well. So you're the one... The girl who brought in the plan to assassinate me...",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -335,7 +335,7 @@
  {
   "id": "01ed64",
   "jp": "名は何という、娘",
-  "en": "",
+  "en": "What is your name, my girl?",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -346,7 +346,7 @@
  {
   "id": "01ed34",
   "jp": "は、はい。ノアです。あ、いや…ノアと申します",
-  "en": "",
+  "en": "Y-Yes, sir! I'm Noir. Uh, no... I mean, my name is Noir, Your Majesty.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -357,7 +357,7 @@
  {
   "id": "01ecfc",
   "jp": "ほぉノアと申すのか…。おぬしにはすまないことをしたな",
-  "en": "",
+  "en": "Noir, is it? Ah... I'm afraid we've done you a wrong, my girl.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -368,7 +368,7 @@
  {
   "id": "01ecac",
   "jp": "先ほど冒険者が真犯人を連れて来てな。おぬしが無実だということがわかったんじゃ",
-  "en": "",
+  "en": "An adventurer came by just now with the real culprit in tow, you see. So now we know that you are innocent.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -378,7 +378,7 @@
  {
   "id": "01ec9c",
   "jp": "そ、そうですか",
-  "en": "",
+  "en": "O-Oh, I see.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -388,7 +388,7 @@
  {
   "id": "01ec90",
   "jp": "……おい",
-  "en": "",
+  "en": "...Hey.",
   "box": "dialogue",
   "speaker": "男の声",
   "slots": [
@@ -398,7 +398,7 @@
  {
   "id": "11a7f4",
   "jp": "…誰？",
-  "en": "",
+  "en": "...Who's there?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -408,7 +408,7 @@
  {
   "id": "01ec7c",
   "jp": "よう、ちびちゃん",
-  "en": "",
+  "en": "Hey there, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -418,7 +418,7 @@
  {
   "id": "01ec64",
   "jp": "ベ、ベルナールさん！？",
-  "en": "",
+  "en": "B-Bernard-san!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -428,7 +428,7 @@
  {
   "id": "01ec54",
   "jp": "しー…静かに…",
-  "en": "",
+  "en": "Shhh... Keep it down...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -438,7 +438,7 @@
  {
   "id": "01ec38",
   "jp": "な、何してるんですか！？",
-  "en": "",
+  "en": "Wh-What are you doing here!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -448,7 +448,7 @@
  {
   "id": "01ec0c",
   "jp": "何してるって…ちびちゃんを助けに来たのさ",
-  "en": "",
+  "en": "What am I doing? I came to rescue you, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -458,7 +458,7 @@
  {
   "id": "01ebc4",
   "jp": "助けにって…ここ王宮の地下牢ですよ。どうやってここまで来たんですか？",
-  "en": "",
+  "en": "Rescue me? But... this is the palace dungeon! How did you even get in here?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -468,7 +468,7 @@
  {
   "id": "01eb88",
   "jp": "ん？まぁ冒険者を長年やってると色々とできるようになるのさ",
-  "en": "",
+  "en": "Hm? Oh, you pick up all sorts of tricks when you've been an adventurer as long as I have.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -478,7 +478,7 @@
  {
   "id": "01eb68",
   "jp": "それより真犯人を捕まえなきゃ",
-  "en": "",
+  "en": "Never mind that. We've got to catch the real culprit.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -488,7 +488,7 @@
  {
   "id": "01eb54",
   "jp": "でも、どうやって？",
-  "en": "",
+  "en": "But how?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -498,7 +498,7 @@
  {
   "id": "01eb3c",
   "jp": "とりあえずこれを飲みな",
-  "en": "",
+  "en": "For starters, drink this.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -508,7 +508,7 @@
  {
   "id": "01eb20",
   "jp": "な、なんですか…この薬？",
-  "en": "",
+  "en": "Wh-What is it...? Some kind of potion?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -518,7 +518,7 @@
  {
   "id": "01eae8",
   "jp": "なぁに体が透明になるだけだよ。時間が経ったら元に戻る",
-  "en": "",
+  "en": "Relax, it just turns your body invisible. Give it time and you'll be back to normal.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -528,7 +528,7 @@
  {
   "id": "01ea90",
   "jp": "それから幻惑魔法でちびちゃんの偽物を作っとけばとりあえず明日の朝までにはバレないだろう",
-  "en": "",
+  "en": "Then I'll use illusion magic to whip up a fake squirt. That ought to keep them fooled till tomorrow morning, at least.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -538,7 +538,7 @@
  {
   "id": "01ea7c",
   "jp": "さっ、急いだ急いだ",
-  "en": "",
+  "en": "Come on, move it, move it!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -548,7 +548,7 @@
  {
   "id": "01ea58",
   "jp": "ここが暗殺計画書があった廃屋か…",
-  "en": "",
+  "en": "So this is the abandoned house where you found the plan...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -558,7 +558,7 @@
  {
   "id": "01ea28",
   "jp": "…さぁて乗り込むぞ。夜明けまで時間がないからな",
-  "en": "",
+  "en": "...All right, we're going in. There's not much time till dawn.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -568,7 +568,7 @@
  {
   "id": "01ea04",
   "jp": "何とか夜明けまでには間に合ったな",
-  "en": "",
+  "en": "Made it before dawn. Just barely.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -578,7 +578,7 @@
  {
   "id": "01e9b4",
   "jp": "よ～し！こいつを王宮に突き出せば、[n]ちびちゃんの無実も証明されるって[n]わけだ",
-  "en": "",
+  "en": "All riiight! Now we drop this guy off at the palace, and that proves you're innocent, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -588,7 +588,7 @@
  {
   "id": "01e984",
   "jp": "で、でも…勝手に牢屋を抜け出したのがばれたら…",
-  "en": "",
+  "en": "B-But... what if they find out I snuck out of my cell...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -598,7 +598,7 @@
  {
   "id": "01e948",
   "jp": "大丈夫。俺のいう通りにやれば、上手くいくから。俺を信じな",
-  "en": "",
+  "en": "It'll be fine. Just do what I tell you and it'll all work out. Trust me.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -608,7 +608,7 @@
  {
   "id": "01e938",
   "jp": "は、はいっ！",
-  "en": "",
+  "en": "O-Okay!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -621,7 +621,7 @@
  {
   "id": "01e924",
   "jp": "まぁ、ど～んと行け",
-  "en": "",
+  "en": "Just march right in there, chin up!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -631,7 +631,7 @@
  {
   "id": "01e90c",
   "jp": "（本当に大丈夫かなぁ）",
-  "en": "",
+  "en": "(Is this really going to be okay...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -641,7 +641,7 @@
  {
   "id": "01e900",
   "jp": "なるほど",
-  "en": "",
+  "en": "I see.",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -651,7 +651,7 @@
  {
   "id": "01e8c4",
   "jp": "はい。酒場のおじさんに聞いていただければ、はっきりします！",
-  "en": "",
+  "en": "Yes. Please, just ask the man who runs the tavern. He'll clear everything up!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -661,7 +661,7 @@
  {
   "id": "01e894",
   "jp": "まいったな。体勢を立て直している時間はないな…",
-  "en": "",
+  "en": "Well, this is bad. There's no time to regroup...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -671,7 +671,7 @@
  {
   "id": "01e84c",
   "jp": "しょうがない、ちびちゃんは牢に戻ってくれ。こっちは俺が何とかしておく",
-  "en": "",
+  "en": "No way around it. Squirt, you head back to your cell. I'll take care of things on this end somehow.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -681,7 +681,7 @@
  {
   "id": "01e820",
   "jp": "す、すいません。ベルナールさん。[n]…でも",
-  "en": "",
+  "en": "I-I'm sorry, Bernard-san.[n]...But...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -691,7 +691,7 @@
  {
   "id": "01e808",
   "jp": "大丈夫、俺を信じな！",
-  "en": "",
+  "en": "It'll be fine. Trust me!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -701,7 +701,7 @@
  {
   "id": "01e7d4",
   "jp": "（ふぅ～。何とか夜明けまでに帰って[n]これたけど…）",
-  "en": "",
+  "en": "(Phew... I managed to get back before dawn, but...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -711,7 +711,7 @@
  {
   "id": "01e7b0",
   "jp": "（ベルナールさん…大丈夫かな？）",
-  "en": "",
+  "en": "(I hope Bernard-san's all right...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -721,7 +721,7 @@
  {
   "id": "01e778",
   "jp": "ほぉ、おぬしか…暗殺者の企てを阻止したという娘とは…",
-  "en": "",
+  "en": "Well, well, so you're the one... The girl who foiled the assassin's scheme...",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -731,7 +731,7 @@
  {
   "id": "01e75c",
   "jp": "話はブランドルから聞いた",
-  "en": "",
+  "en": "Brandol has told me all about it.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -741,7 +741,7 @@
  {
   "id": "01e71c",
   "jp": "どうだろうかノアよ…。わしらの無礼を許してはくれぬだろうか？",
-  "en": "",
+  "en": "What do you say, Noir...? Could you find it in your heart to forgive our rudeness?",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -751,7 +751,7 @@
  {
   "id": "01e6d4",
   "jp": "そ、そんな滅相もありません。許すも何も。それより王様が無事で何よりです",
-  "en": "",
+  "en": "Oh, no, please! There's nothing to forgive. I'm just so glad that you're safe, Your Majesty.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -761,7 +761,7 @@
  {
   "id": "01e698",
   "jp": "そうか許してくれるか。その上わしの[n]身を案じてくれるとは…",
-  "en": "",
+  "en": "So you forgive us? And you even worry for my safety, on top of it all...",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -771,7 +771,7 @@
  {
   "id": "01e680",
   "jp": "ブランドル！例の物を",
-  "en": "",
+  "en": "Brandol! Bring the you-know-what.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -781,7 +781,7 @@
  {
   "id": "01e640",
   "jp": "はっ！[n]ノア殿、この度の働きの褒美として受け取っていただきたい",
-  "en": "",
+  "en": "At once, sire![n]Noir-dono, please accept this as a reward for your service.",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -792,7 +792,7 @@
  {
   "id": "01e624",
   "jp": "銀貨５０００枚を手に入れた",
-  "en": "",
+  "en": "5000 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f41cc"
@@ -801,7 +801,7 @@
  {
   "id": "01e5ec",
   "jp": "それからこれは褒美とは別に国王からの感謝の気持ちである",
-  "en": "",
+  "en": "And this, apart from the reward, is a token of His Majesty's personal gratitude.",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -811,7 +811,7 @@
  {
   "id": "01e5d4",
   "jp": "通行許可証を手に入れた",
-  "en": "",
+  "en": "Palace Pass acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f41dc",
@@ -822,7 +822,7 @@
  {
   "id": "01e5c8",
   "jp": "これは…？",
-  "en": "",
+  "en": "What's this...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -832,7 +832,7 @@
  {
   "id": "01e590",
   "jp": "その通行許可証があればいつでも王宮に出入りできますぞ",
-  "en": "",
+  "en": "With that Palace Pass you may enter the palace whenever you wish, Noir-dono.",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -842,7 +842,7 @@
  {
   "id": "01e564",
   "jp": "そうじゃ、いつでも王宮に遊びに来られるぞ",
-  "en": "",
+  "en": "That's right, my girl! Come and visit the palace any time you like!",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -852,7 +852,7 @@
  {
   "id": "01e558",
   "jp": "で、でも…",
-  "en": "",
+  "en": "B-But...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -864,7 +864,7 @@
  {
   "id": "01e534",
   "jp": "さぁノアよ今宵は宴ぞ。はっはっはっ",
-  "en": "",
+  "en": "Tonight, Noir, we feast! Ha ha ha!",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -875,7 +875,7 @@
  {
   "id": "01e4f8",
   "jp": "（ええっ！な、何か大げさなことに[n]　なってきたような…）",
-  "en": "",
+  "en": "(What!? Th-This is all turning into kind of a big deal...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -885,7 +885,7 @@
  {
   "id": "01e494",
   "jp": "うぉっほん。では改めて言おうノアよ。わしの命を守ってくれて、ありがとう。心から礼を言わせてもらうぞ",
-  "en": "",
+  "en": "Ahem! Then let me say it properly, Noir. You saved my life, and I thank you. I thank you from the bottom of my heart.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -896,7 +896,7 @@
  {
   "id": "01e454",
   "jp": "あ、あの、本当にいいんです。当たり前のことをしたまでですから",
-  "en": "",
+  "en": "U-Um, please, it's really all right. I only did what anyone would have done.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -906,7 +906,7 @@
  {
   "id": "01e424",
   "jp": "まぁ、そう言うな。そうじゃ、みんなを紹介しよう",
-  "en": "",
+  "en": "Now, now, don't say that. Ah, I know! Let me introduce you to everyone.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -917,7 +917,7 @@
  {
   "id": "01e3ec",
   "jp": "先日はどうも、王子のカディードです。よろしく、ノアさん",
-  "en": "",
+  "en": "Thank you for the other day. I am Cadide, the prince. A pleasure, Noir-san.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -927,7 +927,7 @@
  {
   "id": "01e39c",
   "jp": "はははっ、わからないのも無理はない[n]かもしれませんね。[n]ほらっ、闘技大会で…",
-  "en": "",
+  "en": "Ha ha ha! Well, I can hardly blame you for not recognizing me.[n]Remember? At the arena tournament...",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -937,7 +937,7 @@
  {
   "id": "01e390",
   "jp": "あの時の！",
-  "en": "",
+  "en": "Oh! That was you!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -947,7 +947,7 @@
  {
   "id": "01e358",
   "jp": "初めまして、王子のカディードです。[n]よろしく、ノアさん",
-  "en": "",
+  "en": "How do you do? I am Cadide, the prince. A pleasure, Noir-san.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -957,7 +957,7 @@
  {
   "id": "01e304",
   "jp": "私は王女でカレンといいます。…何だかノアさんとは、良いお友達になれそうな気がします",
-  "en": "",
+  "en": "I am Caren, the princess. ...I don't know why, but I have a feeling you and I could be good friends, Noir-san.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -968,7 +968,7 @@
  {
   "id": "01e298",
   "jp": "八賢人の一人でブランドルと申します。王宮内の事や国政を司っています。[n]ノア殿、先ほどの無礼を許して下され",
-  "en": "",
+  "en": "I am Brandol, one of the Eight Sages. I oversee the palace and affairs of state. Noir-dono, do forgive my earlier discourtesy.",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -978,7 +978,7 @@
  {
   "id": "01e248",
   "jp": "…王宮護衛隊長のセイルーンだ。王国内の治安維持と国王の身辺警護が私の任務である",
-  "en": "",
+  "en": "...Seyrune, captain of the royal guard. Keeping the peace in the kingdom and protecting the king's person are my duties.",
   "box": "dialogue",
   "speaker": "セイルーン",
   "slots": [
@@ -988,7 +988,7 @@
  {
   "id": "01e1f0",
   "jp": "そして、わしがセルエステス王国第２９代国王コルディアだ。さぁ、ノアよ次はおぬしの番じゃ",
-  "en": "",
+  "en": "And I am King Cordia, 29th ruler of the Kingdom of Celestes! Now then, Noir, it's your turn.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -998,7 +998,7 @@
  {
   "id": "01e194",
   "jp": "は、はい。わ、私はシャムール村のノアと申します。い、今は冒険者として旅をして暮らしています",
-  "en": "",
+  "en": "Y-Yes, Your Majesty. I-I'm Noir, from the village of Chamour. Right now I'm traveling around as an adventurer.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1008,7 +1008,7 @@
  {
   "id": "01e140",
   "jp": "ほぉその若さでひとり旅とは。なかなか骨のある娘じゃな。勇者か聖女の器かもしれんな",
-  "en": "",
+  "en": "Oho, traveling alone at your age? You've got backbone, my girl. You may have the makings of a hero, or a saint!",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -1018,7 +1018,7 @@
  {
   "id": "01e120",
   "jp": "そ、そんな。とんでもありません",
-  "en": "",
+  "en": "Oh, n-no! I'm nothing of the kind.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1028,7 +1028,7 @@
  {
   "id": "01e108",
   "jp": "はっはっはっ。それで…",
-  "en": "",
+  "en": "Ha ha ha! And then...",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -1038,7 +1038,7 @@
  {
   "id": "01e0a0",
   "jp": "父上、お話はそれくらいにして、食事にしましょう。せっかくの料理が冷めてしまっては美味しくありませんから",
-  "en": "",
+  "en": "Father, why don't we leave the talk at that and eat? It would be a shame to let this fine food get cold.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -1048,7 +1048,7 @@
  {
   "id": "01e058",
   "jp": "おお、それもそうだな。[n]さぁ、ノアよ。遠慮せずにどんどん[n]食べてくれ",
-  "en": "",
+  "en": "Oh, quite right, quite right. Come, Noir! Don't be shy, eat up, eat up!",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -1058,7 +1058,7 @@
  {
   "id": "01e044",
   "jp": "あ、あの、何か？",
-  "en": "",
+  "en": "U-Um, is something the matter?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1068,7 +1068,7 @@
  {
   "id": "01e008",
   "jp": "ごめん！[n]俺の早とちりで君に迷惑かけちゃった[n]みたいで…",
-  "en": "",
+  "en": "I'm sorry![n]I jumped to conclusions and got you into a whole lot of trouble...",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -1078,7 +1078,7 @@
  {
   "id": "01dfe8",
   "jp": "そ、そんな。謝ることないですよ",
-  "en": "",
+  "en": "Oh, no, please. You don't have to apologize.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1088,7 +1088,7 @@
  {
   "id": "01dfd0",
   "jp": "許してくれるのかい？",
-  "en": "",
+  "en": "You mean you forgive me?",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -1098,7 +1098,7 @@
  {
   "id": "01dfc4",
   "jp": "もちろん！",
-  "en": "",
+  "en": "Of course!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1108,7 +1108,7 @@
  {
   "id": "01dfb0",
   "jp": "はぁ～、よかった",
-  "en": "",
+  "en": "Whew, what a relief!",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -1118,7 +1118,7 @@
  {
   "id": "01df6c",
   "jp": "えっと、俺は門番のドンベルドンって[n]いうんだ。君はノアちゃんだろ？",
-  "en": "",
+  "en": "So, uh, I'm Don Perdon, the gate guard. And you're Noir-chan, right?",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -1128,7 +1128,7 @@
  {
   "id": "01df48",
   "jp": "よかったらこれからも遊びにおいでよ",
-  "en": "",
+  "en": "Come by and visit again sometime, if you feel like it!",
   "box": "dialogue",
   "speaker": "ドンペルドン",
   "slots": [
@@ -1138,7 +1138,7 @@
  {
   "id": "01df3c",
   "jp": "こんにちは",
-  "en": "",
+  "en": "Hello!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1148,7 +1148,7 @@
  {
   "id": "01dee8",
   "jp": "やぁノアちゃん。今日はどんな用だい？ま、まさか！おいらに会いに来てくれたのかい？",
-  "en": "",
+  "en": "Hey, Noir-chan! What brings you here today? D-Don't tell me! You came to see little old me?",
   "box": "dialogue",
   "speaker": "ドンペルドン",
   "slots": [
@@ -1158,7 +1158,7 @@
  {
   "id": "01de98",
   "jp": "あははっ！ベルドンさんって面白い人！…って言ってる場合じゃないの。[n]大変なの",
-  "en": "",
+  "en": "Ahaha! Perdon-san, you're so funny! ...Wait, this is no time for that. Something terrible's happened!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1168,7 +1168,7 @@
  {
   "id": "01de80",
   "jp": "ど、どうしたんだい？",
-  "en": "",
+  "en": "Wh-What's the matter?",
   "box": "dialogue",
   "speaker": "ドンペルドン",
   "slots": [
@@ -1178,7 +1178,7 @@
  {
   "id": "01de64",
   "jp": "実はこんな物を見つけたの…",
-  "en": "",
+  "en": "The thing is, I found this...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1188,7 +1188,7 @@
  {
   "id": "01de28",
   "jp": "え～っと…なになに？国王暗殺計…！？国王暗殺計画書！！！",
-  "en": "",
+  "en": "Uhhh... let's see here. Plan to Assassinate the K--!? The Plan to Assassinate the King!!!",
   "box": "dialogue",
   "speaker": "ドンペルドン",
   "slots": [
@@ -1198,7 +1198,7 @@
  {
   "id": "01ddf0",
   "jp": "こいつは大変だ！早くブランドル様に[n]報告しなくちゃ！",
-  "en": "",
+  "en": "This is bad! I've gotta report it to Brandol-sama, quick!",
   "box": "dialogue",
   "speaker": "ドンペルドン",
   "slots": [
@@ -1208,7 +1208,7 @@
  {
   "id": "01ddc4",
   "jp": "おおノアよ。話はブランドルから聞いておる",
-  "en": "",
+  "en": "Ah, Noir! Brandol has told me all about it.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -1218,7 +1218,7 @@
  {
   "id": "01dd7c",
   "jp": "わしの命を狙っておった者の企てを阻止したそうじゃな。よく知らせてくれた",
-  "en": "",
+  "en": "I hear you foiled the scheme of a man who was after my life. You did well to let us know.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -1228,7 +1228,7 @@
  {
   "id": "01dd40",
   "jp": "い、いえ。当たり前の事をしたまで[n]です。それより暗殺者は…",
-  "en": "",
+  "en": "N-Not at all. I only did what anyone would have done. But what about the assassin...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1238,7 +1238,7 @@
  {
   "id": "01dce4",
   "jp": "おう、廃屋にいたという魔術師じゃな？それなら先ほどセイルーンと騎士団が、捕らえたそうじゃ",
-  "en": "",
+  "en": "Ah, that sorcerer in the abandoned house, eh? I'm told Seyrune and the knights caught him just a while ago.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -1248,7 +1248,7 @@
  {
   "id": "01dcc0",
   "jp": "そうですか。王様が無事で何よりです",
-  "en": "",
+  "en": "Oh, good. I'm so glad you're safe, Your Majesty.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1258,7 +1258,7 @@
  {
   "id": "01dc8c",
   "jp": "うむ、ありがとう。そうじゃブランドルノアに例の物を",
-  "en": "",
+  "en": "Yes, you have my thanks. Ah, Brandol! Bring Noir the you-know-what.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -1268,7 +1268,7 @@
  {
   "id": "01dc6c",
   "jp": "銀貨１００００枚を手に入れた",
-  "en": "",
+  "en": "10000 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f4364"
@@ -1277,7 +1277,7 @@
  {
   "id": "01dc50",
   "jp": "ノアさん、お手柄ですね！",
-  "en": "",
+  "en": "Splendid work, Noir-san!",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -1288,7 +1288,7 @@
  {
   "id": "01dc34",
   "jp": "あ、ありがとうございます",
-  "en": "",
+  "en": "Oh, th-thank you very much.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1299,7 +1299,7 @@
  {
   "id": "01dc00",
   "jp": "ちょっと待って下さい。[n]君は…ノアさんじゃない？",
-  "en": "",
+  "en": "Just a moment, please.[n]You... Aren't you Noir-san?",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -1309,7 +1309,7 @@
  {
   "id": "01dbc8",
   "jp": "えっ！？ああ、あなたは…闘技場の…[n]カディード…王子？",
-  "en": "",
+  "en": "Huh!? Oh! You're... from the arena... Cadide... Prince Cadide?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1319,7 +1319,7 @@
  {
   "id": "01db8c",
   "jp": "ほぅ、おぬしがノアか…。息子のカディードから話は聞いておる",
-  "en": "",
+  "en": "Oho, so you're Noir... My son Cadide has told me about you.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -1329,7 +1329,7 @@
  {
   "id": "01db4c",
   "jp": "えらく腕の立つ娘だと聞いておったが…確かになかなかやりおるな",
-  "en": "",
+  "en": "A girl of remarkable skill, he said... And I see he was right. You're quite something!",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -1339,7 +1339,7 @@
  {
   "id": "01db08",
   "jp": "うむ。おぬしのこの度の働き、十分に[n]褒美を出そう。おい、ブランドル",
-  "en": "",
+  "en": "Yes, for what you have done, you shall be handsomely rewarded. Brandol, if you please!",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -1349,7 +1349,7 @@
  {
   "id": "01dae0",
   "jp": "はっ！[n]ノア殿、受け取っていただきたい",
-  "en": "",
+  "en": "At once, sire![n]Noir-dono, please accept this.",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -1359,7 +1359,7 @@
  {
   "id": "01dac4",
   "jp": "銀貨８０００枚を手に入れた",
-  "en": "",
+  "en": "8000 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f43b4"
@@ -1368,7 +1368,7 @@
  {
   "id": "01da94",
   "jp": "は、はい。これもカディード王子の[n]おかげです",
-  "en": "",
+  "en": "Y-Yes, sir. I owe it all to Prince Cadide, really.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1378,7 +1378,7 @@
  {
   "id": "01da5c",
   "jp": "（ええっ！な、何か大げさなことになってきたような…）",
-  "en": "",
+  "en": "(What!? Th-This is all turning into kind of a big deal...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1388,7 +1388,7 @@
  {
   "id": "01da20",
   "jp": "あ、あの、本当にいいんです。当たり前の事をしたまでですから",
-  "en": "",
+  "en": "U-Um, please, it's really all right. I only did what anyone would have done.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1398,7 +1398,7 @@
  {
   "id": "01da04",
   "jp": "私の事はもう知っていますね",
-  "en": "",
+  "en": "You already know me, of course.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -1408,7 +1408,7 @@
  {
   "id": "01d9c0",
   "jp": "八賢人の一人でブランドルと申します。王宮内の事や国政を司っています",
-  "en": "",
+  "en": "I am Brandol, one of the Eight Sages. I oversee the palace and affairs of state.",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -1418,7 +1418,7 @@
  {
   "id": "01d958",
   "jp": "で、あののびてる男が国王の暗殺を計画していた真犯人で自分はただ廃屋の調査に行っただけだ、と申すのか？",
-  "en": "",
+  "en": "So you claim that the man out cold over there is the one who plotted to kill the king, and you merely went to inspect the house?",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -1428,7 +1428,7 @@
  {
   "id": "01d918",
   "jp": "…おい！すぐに酒場の主人を呼び出し、事の真実をはっきりさせろ",
-  "en": "",
+  "en": "...You there! Summon the barkeeper at once, and get to the truth of this matter.",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -1438,7 +1438,7 @@
  {
   "id": "01f234",
   "jp": "何でもありません",
-  "en": "",
+  "en": "It's nothing",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [

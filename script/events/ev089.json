@@ -2,7 +2,7 @@
  {
   "id": "02853c",
   "jp": "ふぅ、うわさ話ねぇ",
-  "en": "",
+  "en": "Hmm, rumors, is it?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0284f8",
   "jp": "そうだ、この街にメイラちゃんって洗濯屋をやってる娘がいるんだけど",
-  "en": "",
+  "en": "Ah, I know. There's a girl in this town named Mayla-chan who runs a laundry.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0284c4",
   "jp": "そりゃまぁ～可愛くて気だてがよくて…街の人気者だよ",
-  "en": "",
+  "en": "She's as cute as can be, and so good-natured... The whole town adores her.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "028498",
   "jp": "この近所にあるから一度行ってみると[n]いいよ",
-  "en": "",
+  "en": "Her place is right near here, miss. You should pay her a visit sometime.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [

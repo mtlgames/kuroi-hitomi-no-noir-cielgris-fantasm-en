@@ -2,7 +2,7 @@
  {
   "id": "027a7c",
   "jp": "あなたは…",
-  "en": "",
+  "en": "You must be...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "027a50",
   "jp": "初めてですね？この店にいらっしゃる[n]の？",
-  "en": "",
+  "en": "...new here, yes? Is this your first visit to my tavern?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "027a2c",
   "jp": "え、ええ。そうですけど…なぜそれを",
-  "en": "",
+  "en": "Y-Yes, it is... But how did you know?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0279f0",
   "jp": "ふふ、あなたのような素敵な方を一度[n]見たら忘れませんから…",
-  "en": "",
+  "en": "Heh, I'd never forget someone as lovely as you...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0279dc",
   "jp": "私の名前はグラン",
-  "en": "",
+  "en": "My name is Grand.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0279a0",
   "jp": "ちょっと前にこの店を継いだばかりなんです。どうぞよろしく",
-  "en": "",
+  "en": "I took over this tavern only a little while ago. It's a pleasure to meet you.",
   "box": "dialogue",
   "speaker": "グラン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "027964",
   "jp": "あなた…シャムール村かバスター村の[n]出身ではないですか？",
-  "en": "",
+  "en": "Might you be... from the village of Chamour, or perhaps Bastor?",
   "box": "dialogue",
   "speaker": "グラン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "027940",
   "jp": "えっ！？ええ、シャムール村です…",
-  "en": "",
+  "en": "What!? Yes, I'm from Chamour...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02791c",
   "jp": "でも何でそこまでわかるんですか？",
-  "en": "",
+  "en": "But how can you tell all that?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "0278f8",
   "jp": "はははっ。何となく…何となくですよ",
-  "en": "",
+  "en": "Hahaha! Just a feeling... Only a feeling.",
   "box": "dialogue",
   "speaker": "グラン",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "0278dc",
   "jp": "（田舎の娘みたいって事？）",
-  "en": "",
+  "en": "(Is that a nice way of saying I look like a country girl?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "0278d0",
   "jp": "（………）",
-  "en": "",
+  "en": "(...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "0278ac",
   "jp": "（ま、まぁ、確かにそうだけど……）",
-  "en": "",
+  "en": "(W-Well, I guess I am one, but...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "027878",
   "jp": "そうですか。じゃあ、大貫洞を通って[n]来たんですね",
-  "en": "",
+  "en": "I see. Then you must have come through the Great Tunnel.",
   "box": "dialogue",
   "speaker": "グラン",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "027840",
   "jp": "そういえば大貫洞の中程に風の神殿への通路があるんですよ",
-  "en": "",
+  "en": "Speaking of which, about halfway along the Great Tunnel, there is a passage to the Temple of the Wind.",
   "box": "dialogue",
   "speaker": "グラン",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "027824",
   "jp": "くれぐれも近寄らないように",
-  "en": "",
+  "en": "Please, whatever you do, stay away from it.",
   "box": "dialogue",
   "speaker": "グラン",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "0277dc",
   "jp": "あなたのような人をあんな危険な所へは行かせるわけにはいきませんからね",
-  "en": "",
+  "en": "I could never let someone like you go to such a dangerous place, after all.",
   "box": "dialogue",
   "speaker": "グラン",
   "slots": [

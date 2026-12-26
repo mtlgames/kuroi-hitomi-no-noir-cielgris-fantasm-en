@@ -29,6 +29,7 @@ S.home = { keys = "w300 down circle w400", read = VILLAGE }
 S.destine = { keys = "w300 down*2 circle w400", read = VILLAGE }
 -- leaving the village plays Bernard's scene first; one circle too many on the map walks back into the village
 S.worldmap = { keys = "w300 down*3 circle circle*14 w900", gap = 300, exec = 0x8006f9cc }
+S.worldmap_en = { keys = "w300 down*3 circle circle*13 w900", gap = 300, exec = 0x8006f9cc }  -- fewer pages in English
 
 -- towns (location 2 is the home village above): the arrival card; the tavern, past the arrival scene where there is
 -- one; the town menu and its shops

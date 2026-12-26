@@ -2,7 +2,7 @@
  {
   "id": "0330dc",
   "jp": "あ！…ノアさん",
-  "en": "",
+  "en": "Ah! ...Noir-san.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0330c0",
   "jp": "デュランさん、こんにちは",
-  "en": "",
+  "en": "Hello, Durand-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0330ac",
   "jp": "…あの、ノアさん…",
-  "en": "",
+  "en": "...Um, Noir-san...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "033080",
   "jp": "どうしたんですか…元気が無いみたいですけど",
-  "en": "",
+  "en": "What's the matter? You seem kind of down...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "03302c",
   "jp": "実は…お話ししなくてはならない事がありまして…その後調べた事でわかったのですが…",
-  "en": "",
+  "en": "The truth is... there is something I must tell you... It is something I learned when I looked into things further...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "03300c",
   "jp": "え！？なにがわかったんですか？",
-  "en": "",
+  "en": "Huh!? What did you find out?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "032fa8",
   "jp": "石にされてしまったディスティーンという少年。彼をあのままにしておくと魔神の魔力が身体全体にまわり…",
-  "en": "",
+  "en": "It is about Destin, the boy who was turned to stone. If he is left as he is, the Demon God's magic will spread through his body...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "032f44",
   "jp": "大体、３年くらいで完全な石になってしまうという事がわかったのです。[n]つまりタイムリミットがあると…",
-  "en": "",
+  "en": "And in roughly three years, he will turn completely to stone. That is what I learned. In other words, there is a time limit...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "032ee0",
   "jp": "今の場所に彼を置いておく事が一番安全だというのは変わらないのですが…[n]ノアさん、急がないと彼が…",
-  "en": "",
+  "en": "The place where he is now is still the safest one for him, but...[n]Noir-san, if you do not hurry, he will...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "032e90",
   "jp": "…わ、わかりました…３年ですね。それまでにディスティーンを助けられなければ…",
-  "en": "",
+  "en": "...I-I understand... Three years. If I can't save Destin by then...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "032e4c",
   "jp": "彼は完全な石になってしまい、もう助ける手段は無くなってしまいます",
-  "en": "",
+  "en": "He will turn completely to stone, and there will no longer be any way to save him.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "032e1c",
   "jp": "（３年でディスティーンが完全な石に[n]なんて…）",
-  "en": "",
+  "en": "(In three years, Destin will be stone for good...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

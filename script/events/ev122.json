@@ -2,7 +2,7 @@
  {
   "id": "03023c",
   "jp": "（あれ？…あそこを一緒に歩いているのはベルナールさんと…）",
-  "en": "",
+  "en": "(Huh? ...Those two walking together over there... That's Bernard-san and...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0301e4",
   "jp": "（この前待ち合わせしてた…えと、[n]名前、何だったかな…セリ…[n]…思い出せないなぁ…）",
-  "en": "",
+  "en": "(The one he was meeting the other day... Um, what was her name again... Celi...[n]...I can't remember...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0301b4",
   "jp": "ねえ、ベルナール。見てよこれ！[n]素敵なルビー…",
-  "en": "",
+  "en": "Hey, Bernard. Look at this! What a gorgeous Ruby...",
   "box": "dialogue",
   "speaker": "お姉さん",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03016c",
   "jp": "そんなの店先に並んでたらただの石ころだろ。何でそんなの欲しがるんだか…",
-  "en": "",
+  "en": "If they've got it sitting out front like that, it's just a rock. What do you want a thing like that for...?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "030104",
   "jp": "もう！……あ！あの服屋さんに飾ってあるウェディングドレス！素敵よね～[n]…ねえ…ベルナール。私もいつか…",
-  "en": "",
+  "en": "Honestly! ...Oh! Look at the Wedding Dress in that shop! Isn't it lovely...?[n]...Say... Bernard. Someday, I'd like to...",
   "box": "dialogue",
   "speaker": "お姉さん",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0300d8",
   "jp": "…って、ちょっと！一人で先に行かないでよ！",
-  "en": "",
+  "en": "...H-Hey, wait! Don't you go walking off without me!",
   "box": "dialogue",
   "speaker": "お姉さん",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0300a4",
   "jp": "ほんっとにもう！デリカシーのかけらも無いんだから！",
-  "en": "",
+  "en": "Honestly, that man! He hasn't got one shred of tact!",
   "box": "dialogue",
   "speaker": "お姉さん",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "03008c",
   "jp": "（………行っちゃった）",
-  "en": "",
+  "en": "(...And there they go.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "030058",
   "jp": "（あの２人って…本当にどういう関係[n]なんだろう…）",
-  "en": "",
+  "en": "(Just what kind of relationship do those two have, anyway...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

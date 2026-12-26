@@ -113,6 +113,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 千年樹 | Thousand-Year Tree | | | |
 | 大貫洞 | Great Tunnel | | | |
 | 大岩壁 | Great Cliff | | | |
+| コリンの滝 | Colline Falls | | near Chamour | |
+| コルセス火山 | Mount Corses | | volcano west of Bastor | |
 | メルバール | Melbar | | Melbar Sea | |
 | フォルドー | Fordeau | | Fordeau River | |
 | ノルディア | Nordia | | Nordia Forest | |
@@ -125,6 +127,20 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 冒険者 | adventurer | | | |
+| 冒険者さん | adventurer | | no -san: "adventurer-san" is not a name | |
+| 武闘大会 | arena tournament / tournament | | | |
+| 闘技大会 | arena tournament / tournament | | | |
+| 親善試合 | friendship tournament | | | |
+| 護衛隊 | royal guard | | | |
+| 剣聖 | Sword Saint | | | |
+| 封印の結界 | sealing barrier | | | |
+| 命星 | life star | | | |
+| 生命力 | life force | | | |
+| 謁見の間 | audience chamber | | | |
+| 吟遊詩人 | bard | | | |
+| ラヴィッサ | Lavissa | | the king's horse | |
+| マーム蟹 | Marm crab | | | |
+| ヒカリウオ | glowfish | | | |
 | 魔獣 | monster | | some can be caught and trained | beast |
 | 銀貨 | silver | | the money | |
 | 闘技場 | arena | | | |

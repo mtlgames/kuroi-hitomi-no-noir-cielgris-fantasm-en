@@ -2,7 +2,7 @@
  {
   "id": "01d4d8",
   "jp": "仕事を探してるのかい？[n]ああ、そうだ。お嬢ちゃん簡単な仕事があるんだが…",
-  "en": "",
+  "en": "Looking for work, are you? Oh, that's right. I do have one easy little job, young lady...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01d470",
   "jp": "実は今、街外れの住人達から仕事の依頼があってな…何でも街外れの廃屋に[n]怪しい男が出入りしてるらしいんだ",
-  "en": "",
+  "en": "The folks on the edge of town sent it in. Seems some shady fellow keeps going in and out of an abandoned house out there.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01d408",
   "jp": "男は風貌からすると魔術師らしんだが、その男が廃屋で何をしているのか調べて来てくれっていう依頼なんだが…",
-  "en": "",
+  "en": "By the look of him he's a sorcerer, they say. They want someone to find out what he's up to in that house...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01d3c8",
   "jp": "報酬は銀貨５００枚、期限は１０日。[n]どうだいやってみるかい？",
-  "en": "",
+  "en": "The pay's 500 silver, and you've got 10 days. How about it? Want to give it a try?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01d3b0",
   "jp": "（どうしようかな？）",
-  "en": "",
+  "en": "(Hmm, what should I do?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01d37c",
   "jp": "そうか引き受けてくれるか。それじゃ[n]よろしく頼むよ",
-  "en": "",
+  "en": "So you'll take it? Good, good. I'm counting on you, then.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01d370",
   "jp": "そうか…",
-  "en": "",
+  "en": "I see...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -73,7 +73,7 @@
  {
   "id": "11a7d4",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "dialogue",
   "slots": [
    "w:0f3c18"

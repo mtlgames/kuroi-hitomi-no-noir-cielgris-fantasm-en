@@ -17,4 +17,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `text.md` | encoding, line breaks, pointers, text ranges, speakers, extraction, free space | encoding, pointers, ranges, extraction verified; free space partly guessed |
 | `font.md` | the two fonts, their drawing code, and the English text engine that replaces it | verified |
 | `compression.md` | `\x01MIT` blocks (`tools/mit.py`) | both directions verified |
-| `graphics.md` | every Japanese graphics element (`tools/tim.py`) | TIMs surveyed; `BG5.DAT`, `DUNDAT.DAT` not |
+| `graphics.md` | every Japanese graphics element (`tools/tim.py`, `tools/mdec.py`), its English and the tables that place it | TIMs, `BG5.DAT` and the movie surveyed; `DUNDAT.DAT` not |

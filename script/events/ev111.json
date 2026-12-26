@@ -2,7 +2,7 @@
  {
   "id": "02ea6c",
   "jp": "カレン様！？",
-  "en": "",
+  "en": "Caren-sama!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02ea48",
   "jp": "…ノアさん。来て下さったのですか？",
-  "en": "",
+  "en": "...Noir-san. You came to see me?",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02ea30",
   "jp": "具合は…どうですか？",
-  "en": "",
+  "en": "How are you... feeling?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02ea0c",
   "jp": "ええ、もう大丈夫です。それより…",
-  "en": "",
+  "en": "Yes, I'm quite all right now. But never mind that...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02e9bc",
   "jp": "ノアさんのお話を聞いた夜、また胸が苦しくなって…そのまま気を失ってしまったの…",
-  "en": "",
+  "en": "The night I listened to your stories, Noir-san, my chest grew tight again... and I fainted, just like that...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -52,9 +52,9 @@
  {
   "id": "02e95c",
   "jp": "気がついたら、真っ暗な闇の中にいて…とても心細くて…。このまま消えてしまうんじゃないかって…",
-  "en": "",
+  "en": "When I came to, I was in pitch-black darkness... I felt so alone... I thought I might simply fade away...",
   "box": "dialogue",
-  "speaker": "ノア",
+  "speaker": "カレン",
   "slots": [
    "w:0fb8d8"
   ]
@@ -62,7 +62,7 @@
  {
   "id": "02e928",
   "jp": "そうしたら闇の奥からノアさんの声が聞こえてきたの",
-  "en": "",
+  "en": "And then, from deep in the darkness, I heard your voice, Noir-san.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02e8d4",
   "jp": "「『カレン様、しっかり！』って…。[n]それを聞いて私はなんだかとても心強くなって…」",
-  "en": "",
+  "en": "\"Caren-sama, hold on!\" you said...[n]When I heard that, somehow I felt so much stronger...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02e8b0",
   "jp": "次に気づいたらベットの上だったわ",
-  "en": "",
+  "en": "The next thing I knew, I was in my bed.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "02e878",
   "jp": "夢の中の話ですけど…ノアさんは私の命を救って頂きました",
-  "en": "",
+  "en": "I know it was only a dream... but you saved my life, Noir-san.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "02e86c",
   "jp": "カレン様…",
-  "en": "",
+  "en": "Caren-sama...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "02e854",
   "jp": "ありがとう、ノアさん…",
-  "en": "",
+  "en": "Thank you, Noir-san...",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "013168",
   "jp": "あらっ、ノアじゃない…",
-  "en": "",
+  "en": "Why, if it isn't Noir...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "013154",
   "jp": "あ…こんにちは…",
-  "en": "",
+  "en": "Oh... Hello...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0130f8",
   "jp": "（セリエナさんだ…。この前あれだけ[n]言っておいて、まだ何か言いたいこと[n]有るのかなぁ！）",
-  "en": "",
+  "en": "(It's Celiena-san... After everything she said last time, she's still got more to say to me!?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0130e4",
   "jp": "（…よ、よぉし…）",
-  "en": "",
+  "en": "(...O-Okay, then...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0130a8",
   "jp": "セリエナさん、今日はベルナールさんと一緒じゃないんですね",
-  "en": "",
+  "en": "So you're not with Bernard-san today, Celiena-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "013068",
   "jp": "えっ！？…よ、よけいなお世話よ！[n]あなたには関係ないでしょう！",
-  "en": "",
+  "en": "What!? ...M-Mind your own business! That has nothing to do with you!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "013048",
   "jp": "そうですか、すいませんでした！",
-  "en": "",
+  "en": "Oh, is that so? Well, excuse me!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01301c",
   "jp": "…ところで…[n]この前聞き忘れたんだけど…",
-  "en": "",
+  "en": "...By the way... There's something I forgot to ask you last time...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "013010",
   "jp": "何ですか！",
-  "en": "",
+  "en": "What is it!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "11a674",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -107,7 +107,7 @@
  {
   "id": "012ff8",
   "jp": "あなた、何怒ってるの？",
-  "en": "",
+  "en": "What are you so angry about?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -117,7 +117,7 @@
  {
   "id": "012f9c",
   "jp": "この前のベルナールさんのことです！[n]一方的に言うだけ言って去ってくなんて酷いじゃないですか",
-  "en": "",
+  "en": "About Bernard-san, the other day! You said whatever you pleased and just walked off. That was really mean!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -127,7 +127,7 @@
  {
   "id": "012f58",
   "jp": "え！？あ、ああ、あのことね。[n]そ、そう？そんなに酷かったかしら？",
-  "en": "",
+  "en": "What!? O-Oh, that.[n]R-Really? Was it as bad as all that?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -137,7 +137,7 @@
  {
   "id": "012f1c",
   "jp": "ま、まあ…でも、そうね、…酷かったというなら謝っておくわ",
-  "en": "",
+  "en": "W-Well... I suppose, yes... if I was mean, then I apologize.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -147,7 +147,7 @@
  {
   "id": "11a66c",
   "jp": "…はあ",
-  "en": "",
+  "en": "...Okay...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -157,7 +157,7 @@
  {
   "id": "012ee0",
   "jp": "で、話を元に戻すけど、あなた、[n]いつ頃の卒業生なのかしら？",
-  "en": "",
+  "en": "Now, back to what I was saying. When did you graduate, I wonder?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -167,7 +167,7 @@
  {
   "id": "012ea0",
   "jp": "そつぎょう…せい？…何の話ですか？[n]よくわからないんですけど",
-  "en": "",
+  "en": "Gradu...ate? ...What are you talking about? I don't really follow...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -177,7 +177,7 @@
  {
   "id": "012e34",
   "jp": "…あなた…アカデミーで魔法を学んだんじゃないの！？…それとも…どこかの[n]魔導士から直々に教わったのかしら？",
-  "en": "",
+  "en": "...You mean... you didn't study magic at the Academy!? ...Then did some sorcerer teach you in person?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -187,7 +187,7 @@
  {
   "id": "012dec",
   "jp": "あの、私、アカデミーなんて知らないし魔法は…その…一応、自分で覚えて…",
-  "en": "",
+  "en": "Um, I've never heard of any Academy, and as for magic... well... I sort of learned it on my own...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -197,7 +197,7 @@
  {
   "id": "012dc8",
   "jp": "だから魔導士なんて人も知りません！",
-  "en": "",
+  "en": "So I don't know any sorcerers, either!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -207,7 +207,7 @@
  {
   "id": "012db8",
   "jp": "…自分で……",
-  "en": "",
+  "en": "...On your own...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -217,7 +217,7 @@
  {
   "id": "012d60",
   "jp": "…どうりで…。[n]この前魔法屋で話した時に何も知らな[n]かったから、おかしいと思ったのよ…",
-  "en": "",
+  "en": "...That explains it... You didn't know a thing when we talked at the magic shop. I thought that was odd...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -227,7 +227,7 @@
  {
   "id": "012d48",
   "jp": "は、はぁ…そうですか",
-  "en": "",
+  "en": "Um... I see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -237,7 +237,7 @@
  {
   "id": "11a668",
   "jp": "！",
-  "en": "",
+  "en": "!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -247,7 +247,7 @@
  {
   "id": "11a660",
   "jp": "…！？",
-  "en": "",
+  "en": "...!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -257,7 +257,7 @@
  {
   "id": "012cf8",
   "jp": "……そうだ、ちょうどいいわ。あなた、ヒマ？…ヒマよね。ちょっとつき合いなさいよ",
-  "en": "",
+  "en": "...Yes, this is perfect. Are you free? ...Of course you are. Come with me for a bit.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -267,7 +267,7 @@
  {
   "id": "012cbc",
   "jp": "えっ！？ちょ、ちょっと！そんなに引っ張らないでくださいっ",
-  "en": "",
+  "en": "What!? H-Hey! Please don't pull so hard!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -277,7 +277,7 @@
  {
   "id": "012c98",
   "jp": "いいから！黙ってついてらっしゃい！",
-  "en": "",
+  "en": "Never mind that! Just be quiet and follow me!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -287,7 +287,7 @@
  {
   "id": "012c88",
   "jp": "さぁ、着いたわ",
-  "en": "",
+  "en": "There, we've arrived.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -297,7 +297,7 @@
  {
   "id": "012c68",
   "jp": "あ、あの～ここ…どこですか？",
-  "en": "",
+  "en": "U-Um... Where are we?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -307,7 +307,7 @@
  {
   "id": "012c3c",
   "jp": "ウィザーズアカデミーよ。私ここの卒業生なの",
-  "en": "",
+  "en": "The Wizards' Academy. I graduated from here.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -317,7 +317,7 @@
  {
   "id": "012c20",
   "jp": "…ウィザーズアカデミー？",
-  "en": "",
+  "en": "...The Wizards' Academy?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -327,7 +327,7 @@
  {
   "id": "012bf8",
   "jp": "あなた魔法を使えるのに何も知らないのね",
-  "en": "",
+  "en": "You can use magic, and yet you don't know a thing, do you?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -337,7 +337,7 @@
  {
   "id": "012ba8",
   "jp": "いいわ、私が教えてあげる。[n]このアカデミー、本当は関係者以外は[n]入れないのよ",
-  "en": "",
+  "en": "Very well, I shall enlighten you. Strictly speaking, only those connected with the Academy may enter.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -347,7 +347,7 @@
  {
   "id": "012b7c",
   "jp": "でもあなたは私の知り合いだから[n]大丈夫よ",
-  "en": "",
+  "en": "But you're an acquaintance of mine, so it's fine.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -357,7 +357,7 @@
  {
   "id": "012b4c",
   "jp": "で、ここでは魔法…特に召喚魔法の研究をしてるわ",
-  "en": "",
+  "en": "Now, what they do here is research magic... summoning magic in particular.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -367,7 +367,7 @@
  {
   "id": "012b3c",
   "jp": "研究ですか？",
-  "en": "",
+  "en": "Research?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -377,7 +377,7 @@
  {
   "id": "012ae0",
   "jp": "そうよ。お金さえ払えばあなたの持ってるアイテムと魔獣を合成してより強い[n]魔獣にしてくれるわ",
-  "en": "",
+  "en": "That's right. For a fee, they'll fuse your items with your monsters to make the monsters stronger.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -387,7 +387,7 @@
  {
   "id": "012aa8",
   "jp": "それに魔獣に新たに魔法を覚えさせる[n]調教もやってるのよ",
-  "en": "",
+  "en": "They also offer Monster Taming, which teaches monsters new spells.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -397,7 +397,7 @@
  {
   "id": "012a90",
   "jp": "へぇ、便利そうですね～",
-  "en": "",
+  "en": "Wow, that sounds handy.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -407,7 +407,7 @@
  {
   "id": "012a48",
   "jp": "そうでしょ。あなたよかったわねぇ～[n]私みたいなやさし～い知り合いがいて",
-  "en": "",
+  "en": "Doesn't it? Aren't you lucky to have such a kiiind acquaintance as me?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -417,7 +417,7 @@
  {
   "id": "012a34",
   "jp": "え！？は、はい…",
-  "en": "",
+  "en": "Huh!? Y-Yes...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -427,7 +427,7 @@
  {
   "id": "012a14",
   "jp": "じゃ、私は調べ物していくから…",
-  "en": "",
+  "en": "Well, I have some things to look up, so...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -437,7 +437,7 @@
  {
   "id": "0129f0",
   "jp": "は、はい。ありがとうございました…",
-  "en": "",
+  "en": "O-Okay. Thank you very much...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -447,7 +447,7 @@
  {
   "id": "0129bc",
   "jp": "（な、何で急に私になんか紹介してくれたのかなぁ…）",
-  "en": "",
+  "en": "(Wh-Why would she suddenly show someone like me this place...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

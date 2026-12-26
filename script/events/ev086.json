@@ -2,7 +2,7 @@
  {
   "id": "11a92c",
   "jp": "！！！",
-  "en": "",
+  "en": "!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -14,7 +14,7 @@
  {
   "id": "027cd4",
   "jp": "……お前がノアか？",
-  "en": "",
+  "en": "...So you're Noir?",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -24,7 +24,7 @@
  {
   "id": "027cc4",
   "jp": "あ、あなたは…",
-  "en": "",
+  "en": "Um, are you...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -36,7 +36,7 @@
  {
   "id": "027ca4",
   "jp": "私はニルの姉で風の女神エルザ…",
-  "en": "",
+  "en": "I'm Nil's older sister. Elza, goddess of the wind...",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -46,7 +46,7 @@
  {
   "id": "027c98",
   "jp": "エルザ様…",
-  "en": "",
+  "en": "Elza-sama...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -58,7 +58,7 @@
  {
   "id": "027c5c",
   "jp": "本当は気が進まないがニルとあの女の[n]頼みだから断れなかった",
-  "en": "",
+  "en": "To be honest, I'm not keen on this. But Nil and that woman asked me, so I couldn't refuse.",
   "box": "dialogue",
   "speaker": "風の女神エルザ",
   "slots": [
@@ -68,7 +68,7 @@
  {
   "id": "11a924",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -78,7 +78,7 @@
  {
   "id": "027c3c",
   "jp": "黒髪の女から頼まれていた物だ",
-  "en": "",
+  "en": "This is what the black-haired woman left with me.",
   "box": "dialogue",
   "speaker": "風の女神エルザ",
   "slots": [
@@ -88,7 +88,7 @@
  {
   "id": "027c20",
   "jp": "封印魔法メテオを手に入れた",
-  "en": "",
+  "en": "Sealed spell Meteor acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f8784",
@@ -98,7 +98,7 @@
  {
   "id": "027c08",
   "jp": "最大ＭＰが２０あがった",
-  "en": "",
+  "en": "Maximum MP rose by 20.",
   "box": "dialogue",
   "slots": [
    "w:0f878c",
@@ -108,7 +108,7 @@
  {
   "id": "027bec",
   "jp": "これも頼まれていたんだ…",
-  "en": "",
+  "en": "She left me this, too...",
   "box": "dialogue",
   "speaker": "風の女神エルザ",
   "slots": [
@@ -118,7 +118,7 @@
  {
   "id": "027bd4",
   "jp": "星の宝玉を手に入れた",
-  "en": "",
+  "en": "Star Orb acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f87a4"
@@ -127,7 +127,7 @@
  {
   "id": "027bb4",
   "jp": "後は自分で何とかするんだな…",
-  "en": "",
+  "en": "The rest you'll have to manage on your own...",
   "box": "dialogue",
   "speaker": "風の女神エルザ",
   "slots": [
@@ -137,7 +137,7 @@
  {
   "id": "027b84",
   "jp": "突き放すようで悪いが…こっちも時間がないんでな",
-  "en": "",
+  "en": "Sorry to leave you like this, but I'm short on time myself.",
   "box": "dialogue",
   "speaker": "風の女神エルザ",
   "slots": [
@@ -147,7 +147,7 @@
  {
   "id": "027b70",
   "jp": "がんばれよ…ノア",
-  "en": "",
+  "en": "Good luck... Noir.",
   "box": "dialogue",
   "speaker": "風の女神エルザ",
   "slots": [
@@ -157,7 +157,7 @@
  {
   "id": "027b28",
   "jp": "本当に魔神を倒してしまうとはな…。[n]正直、全く信用していなかったが…",
-  "en": "",
+  "en": "So you really did defeat the Demon God... Frankly, I never believed in you for a second, but...",
   "box": "dialogue",
   "speaker": "風の女神エルザ",
   "slots": [
@@ -167,7 +167,7 @@
  {
   "id": "027ae0",
   "jp": "黒髪の女から頼まれていた物だ。もう必要ないかもしれないが、渡しておく…",
-  "en": "",
+  "en": "This is what the black-haired woman left with me. You may not need it anymore, but it's yours...",
   "box": "dialogue",
   "speaker": "風の女神エルザ",
   "slots": [
@@ -177,7 +177,7 @@
  {
   "id": "027ac8",
   "jp": "今後も精進を忘れるな…",
-  "en": "",
+  "en": "Don't slack off in your training...",
   "box": "dialogue",
   "speaker": "風の女神エルザ",
   "slots": [
@@ -187,7 +187,7 @@
  {
   "id": "027aac",
   "jp": "（何かの気配を感じる…）",
-  "en": "",
+  "en": "(I sense something here...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -198,7 +198,7 @@
  {
   "id": "027a88",
   "jp": "（鋭い目で見られているような…）",
-  "en": "",
+  "en": "(It feels like someone's watching me with piercing eyes...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

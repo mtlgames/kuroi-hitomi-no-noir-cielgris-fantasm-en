@@ -2,7 +2,7 @@
  {
   "id": "11a640",
   "jp": "魔獣！",
-  "en": "",
+  "en": "A monster!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "011774",
   "jp": "…それに飛びリスの子！？",
-  "en": "",
+  "en": "...And a baby flying squirrel!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01174c",
   "jp": "（ほっとけない！あの子を助けなきゃ！）",
-  "en": "",
+  "en": "(I can't just leave him! I've got to save that little guy!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "011728",
   "jp": "大丈夫…安心して、魔獣は倒したから",
-  "en": "",
+  "en": "It's okay... You're safe now. I beat the monster.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01171c",
   "jp": "ふぅー！",
-  "en": "",
+  "en": "Fshh!",
   "box": "dialogue",
   "speaker": "飛びリスの子供",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "011704",
   "jp": "怖がらないでいいのよ…",
-  "en": "",
+  "en": "You don't have to be scared...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0116c4",
   "jp": "あっ！あなた…怪我してるじゃない！[n]今の魔獣にやられたのね…",
-  "en": "",
+  "en": "Oh! You're... you're hurt![n]That monster did this to you, didn't it...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "011690",
   "jp": "お願い、じっとしていて…傷口を調べるだけだから…",
-  "en": "",
+  "en": "Please, hold still for me... I only want to take a look at the wound...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "01167c",
   "jp": "そう、いい子ね…",
-  "en": "",
+  "en": "There, that's a good boy...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "11a638",
   "jp": "くっ…",
-  "en": "",
+  "en": "Ngh...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "01165c",
   "jp": "ごめん…助けてあげられなくて…",
-  "en": "",
+  "en": "I'm sorry... I couldn't save you...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "01164c",
   "jp": "…あ、あれ？",
-  "en": "",
+  "en": "...H-Huh?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "01161c",
   "jp": "私の方が負けたはずなのに…魔獣が逃げていく！？",
-  "en": "",
+  "en": "I'm the one who lost, but... the monster's running away!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "01160c",
   "jp": "ふぅー！！！",
-  "en": "",
+  "en": "Fshhhh!!!",
   "box": "dialogue",
   "speaker": "飛びリスの子供",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "0115fc",
   "jp": "あ、あなた…",
-  "en": "",
+  "en": "Y-You...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "0115c0",
   "jp": "ふふふ。さっきまで魔獣に襲われていたのに…私を守ろうと…",
-  "en": "",
+  "en": "Heehee. That monster was attacking you just a moment ago... and here you are, trying to protect me...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "0115a0",
   "jp": "…ありがとう…ありがとうね…",
-  "en": "",
+  "en": "...Thank you... Thank you so much...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "01158c",
   "jp": "みゅう！みゅう！",
-  "en": "",
+  "en": "Myu! Myu!",
   "box": "dialogue",
   "speaker": "飛びリスの子供",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "011574",
   "jp": "私は…私は大丈夫よ…",
-  "en": "",
+  "en": "I'm... I'm okay...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "011530",
   "jp": "それよりあなたの方こそ怪我してるじゃない。今の魔獣にやられたのね…",
-  "en": "",
+  "en": "You're the one who's hurt, not me. That monster did this to you, didn't it...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "011518",
   "jp": "…思ったより傷が深いわ",
-  "en": "",
+  "en": "...It's a deeper cut than I thought.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "0114dc",
   "jp": "そうだ！傷が治るまで私についてくる？一人旅もさみしいし…",
-  "en": "",
+  "en": "I know! Want to come with me until you're all healed up? It gets lonely, traveling by myself...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "0114cc",
   "jp": "ねぇ、どう？",
-  "en": "",
+  "en": "Well, what do you say?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "0114c0",
   "jp": "みゅ～！",
-  "en": "",
+  "en": "Myuuu!",
   "box": "dialogue",
   "speaker": "飛びリスの子供",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "0114ac",
   "jp": "ホント？いいのね？",
-  "en": "",
+  "en": "Really? You're sure?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "01149c",
   "jp": "みぃ、みぃ！",
-  "en": "",
+  "en": "Mii, mii!",
   "box": "dialogue",
   "speaker": "飛びリスの子供",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "011478",
   "jp": "それじゃあなたに名前を付けなくちゃ",
-  "en": "",
+  "en": "Then I've got to give you a name.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "011460",
   "jp": "どんなのがいいかしら…",
-  "en": "",
+  "en": "What would be a good one...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -282,7 +282,7 @@
  {
   "id": "11a630",
   "jp": "う～ん",
-  "en": "",
+  "en": "Hmmm...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -292,7 +292,7 @@
  {
   "id": "11a628",
   "jp": "……ボ",
-  "en": "",
+  "en": "...Bo...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -302,7 +302,7 @@
  {
   "id": "011454",
   "jp": "ボネボネ！",
-  "en": "",
+  "en": "Bonebone!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -312,7 +312,7 @@
  {
   "id": "011430",
   "jp": "ねぇ、ボネボネっていうのはどう？",
-  "en": "",
+  "en": "So, how do you like Bonebone?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -322,7 +322,7 @@
  {
   "id": "011424",
   "jp": "みぅ～～…",
-  "en": "",
+  "en": "Meeeew...",
   "box": "dialogue",
   "speaker": "ボネボネ",
   "slots": [
@@ -332,7 +332,7 @@
  {
   "id": "011410",
   "jp": "えっ！？嫌なの？",
-  "en": "",
+  "en": "Huh!? You don't like it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -342,7 +342,7 @@
  {
   "id": "0113e0",
   "jp": "…いい名前だと思ったんだけどな…。[n]じゃあ……",
-  "en": "",
+  "en": "...And I thought it was such a good name...[n]Then how about...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -352,7 +352,7 @@
  {
   "id": "11a620",
   "jp": "トト！",
-  "en": "",
+  "en": "Toto!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -362,7 +362,7 @@
  {
   "id": "0113d0",
   "jp": "トトならどう？",
-  "en": "",
+  "en": "What do you think of Toto?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -372,7 +372,7 @@
  {
   "id": "0113c4",
   "jp": "みぅ～！",
-  "en": "",
+  "en": "Meeew!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -382,7 +382,7 @@
  {
   "id": "011390",
   "jp": "気に入ってくれたのね？じゃああなたの名前はトト！",
-  "en": "",
+  "en": "You like that one, don't you? Then from now on, your name is Toto!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -392,7 +392,7 @@
  {
   "id": "01137c",
   "jp": "よろしくねトト！",
-  "en": "",
+  "en": "Nice to meet you, Toto!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -402,7 +402,7 @@
  {
   "id": "01136c",
   "jp": "みゅみゅみゅ！",
-  "en": "",
+  "en": "Myu-myu-myu!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [

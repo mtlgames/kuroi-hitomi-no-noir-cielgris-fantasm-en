@@ -2,7 +2,7 @@
  {
   "id": "02f3a4",
   "jp": "あ～、ノアお姉ちゃん！",
-  "en": "",
+  "en": "Oh! Big Sis Noir!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02f368",
   "jp": "ママはお買い物に行ってるよ。[n]ミッシェルね～、お留守番なの",
-  "en": "",
+  "en": "Mama went out shopping.[n]And Michelle's watching the house all by herself!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02f344",
   "jp": "えらいね～。一人で寂しくなかった？",
-  "en": "",
+  "en": "What a big girl! Weren't you lonely all alone?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02f308",
   "jp": "ううん。寂しくなかったよ。だってママすぐに帰ってくるもん",
-  "en": "",
+  "en": "Nuh-uh, I wasn't lonely. 'Cause Mama's coming right back!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02f2e4",
   "jp": "…でもパパはあんまり帰ってこない",
-  "en": "",
+  "en": "...But Papa doesn't come home much.",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02f2cc",
   "jp": "（ミッシェルちゃん…）",
-  "en": "",
+  "en": "(Michelle-chan...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02f2bc",
   "jp": "（…そうだ！）",
-  "en": "",
+  "en": "(...I know!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02f264",
   "jp": "それじゃお姉ちゃんが今度パパにあったら、ちゃんと帰って来るように言っておいてあげるね",
-  "en": "",
+  "en": "Then the next time I see your papa, your big sis here will tell him to be sure and come home, okay?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02f24c",
   "jp": "ホント！？わぁ～い！",
-  "en": "",
+  "en": "Really!? Yaaay!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "02f238",
   "jp": "ねっ！元気出して！",
-  "en": "",
+  "en": "See? Now cheer up!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

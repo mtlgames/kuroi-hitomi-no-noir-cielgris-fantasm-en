@@ -2,7 +2,7 @@
  {
   "id": "02f6bc",
   "jp": "あっ、デュランさん！",
-  "en": "",
+  "en": "Oh, Durand-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02f694",
   "jp": "おや、これはノアさん。[n]先日はどうも…",
-  "en": "",
+  "en": "Why, if it isn't Noir-san.[n]Thank you again for the other day...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02f668",
   "jp": "おや、これはノアさん。[n]ご無沙汰してます",
-  "en": "",
+  "en": "Why, if it isn't Noir-san.[n]It has been quite some time.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02f604",
   "jp": "あ、そうだ！この間ちょっと試したん[n]ですが、ノアさんの言ったとおり、水に浮くことが出来ましたよ！",
-  "en": "",
+  "en": "Ah, that's right! I gave it a little try the other day, and it's just as you said, Noir-san! I could float in the water!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02f5e4",
   "jp": "あ、本当ですか！？良かった～",
-  "en": "",
+  "en": "Oh, really!? I'm so glad!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02f5ac",
   "jp": "いや～、ノアさん、ありがとう！[n]本当に、ありがとう！！",
-  "en": "",
+  "en": "Oh, Noir-san, thank you![n]Thank you so very, very much!!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02f574",
   "jp": "え…いえ、そ、そんな、偶然知っただけですし…あはは…",
-  "en": "",
+  "en": "Huh...? Oh, n-no, I just happened to find out, that's all... Ahaha...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02f530",
   "jp": "でもこれで、ミッシェルちゃんを泳ぎにつれていってあげられますね！",
-  "en": "",
+  "en": "But now you can take Michelle-chan swimming!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02f51c",
   "jp": "ええ、全くです！",
-  "en": "",
+  "en": "Yes, I certainly can!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "02f4f0",
   "jp": "で…実は、そのことでお願いが有るんです…",
-  "en": "",
+  "en": "And... actually, there's something I want to ask you about that...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "02f48c",
   "jp": "前にも言いましたが…たまには家の方に帰ってあげて下さい。ミッシェルちゃんがさみしがっていましたよ…",
-  "en": "",
+  "en": "I've said this before, but... please go home once in a while. Michelle-chan was feeling lonely, you know...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "02f464",
   "jp": "え、ええ…。[n]わかってはいるのですが…",
-  "en": "",
+  "en": "Y-Yes...[n]I do know that I should, but...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "02f44c",
   "jp": "デュランさんっ！！！",
-  "en": "",
+  "en": "DURAND-SAN!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "02f3f4",
   "jp": "は、はい。すいませんでした！これからは忙しくてもミッシェルのために家に帰るようにします",
-  "en": "",
+  "en": "Y-Yes! I'm terribly sorry! From now on, however busy I am, I will be sure to go home for Michelle's sake!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "02f3bc",
   "jp": "そうしてあげてください。[n]ミッシェルちゃんも喜びますよ",
-  "en": "",
+  "en": "Please do that for her.[n]It'll make Michelle-chan happy, too.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

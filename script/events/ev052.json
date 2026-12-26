@@ -2,7 +2,7 @@
  {
   "id": "01d1d4",
   "jp": "おっ？ネーチャン、頼んでおいたものは持ってきたかい？",
-  "en": "",
+  "en": "Oh? Hey, miss, did ya bring me what I asked for?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01d1b4",
   "jp": "は、はい。燃える土ですよね？",
-  "en": "",
+  "en": "Y-Yes. The burning soil, right?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01d19c",
   "jp": "おう。ありがとよっ！",
-  "en": "",
+  "en": "That's it! Thanks a bunch!",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01d190",
   "jp": "…あの…",
-  "en": "",
+  "en": "...Um...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01d174",
   "jp": "ん？どうした？言ってみな？",
-  "en": "",
+  "en": "Hm? What's the matter? Go on, spit it out.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01d12c",
   "jp": "酷いじゃないですか。ちょっとクサイ[n]どころの話じゃ無かったんですよ！",
-  "en": "",
+  "en": "That was awful of you! It was a whole lot worse than \"a little smelly\"!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01d0fc",
   "jp": "しばらくクサイ臭いが消えなかったん[n]ですから！",
-  "en": "",
+  "en": "I couldn't get the stink off me for ages!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01d0c8",
   "jp": "じゃあ頼んだぜ！報酬は直接依頼主からもらってくれ",
-  "en": "",
+  "en": "Well, the rest is up to you! Go get your pay straight from the client.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "01d0b4",
   "jp": "（この辺かなぁ…）",
-  "en": "",
+  "en": "(It should be around here...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "11a7c4",
   "jp": "あ…",
-  "en": "",
+  "en": "Oh...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "01d09c",
   "jp": "（あった、ここだ…）",
-  "en": "",
+  "en": "(There it is. This is the place...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "01d090",
   "jp": "あ、あの～",
-  "en": "",
+  "en": "U-Um, hello?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "01d074",
   "jp": "おう！嬢ちゃん、何か用か？",
-  "en": "",
+  "en": "Yo! Need something, missy?",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "01d050",
   "jp": "えっと…フォルケンさんですよね？",
-  "en": "",
+  "en": "Um... you're Folken-san, aren't you?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "01d010",
   "jp": "おう！この職人通りでフォルケンといえば、この俺の事よ。ガハハッ",
-  "en": "",
+  "en": "You bet! Say \"Folken\" on Craftsmen's Street, and you're talking about yours truly! Gahaha!",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "01cfd8",
   "jp": "えっと、頼まれていた燃える土を持ってきたんですけど…",
-  "en": "",
+  "en": "Well, I've brought the burning soil you asked for...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "01cfa8",
   "jp": "おお！そいつはありがてぇ。じゃあ早速もらおうか",
-  "en": "",
+  "en": "Ohh! Now that's what I like to hear! Let's have it, then!",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "01cf94",
   "jp": "燃える土を渡した",
-  "en": "",
+  "en": "You handed over the Burning Soil.",
   "box": "dialogue",
   "slots": [
    "w:0f393c"
@@ -182,7 +182,7 @@
  {
   "id": "01cf64",
   "jp": "これこれ。これを釜に入れると火力が[n]上がるんだ",
-  "en": "",
+  "en": "This is it, this is the stuff! Toss this in the furnace, and she burns a whole lot hotter.",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "01cf2c",
   "jp": "ちょうど今、大砲を造っていてな、火力が欲しかったんだ",
-  "en": "",
+  "en": "I'm building a cannon right now, see, and I needed the extra heat.",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "11a7bc",
   "jp": "大砲？",
-  "en": "",
+  "en": "A cannon?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "01ceec",
   "jp": "おう。この大砲が完成すれば、星まで[n]弾を飛ばせるぜ。ガハハッ",
-  "en": "",
+  "en": "You bet! Once this cannon's finished, it'll shoot all the way to the stars! Gahaha!",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "01ced4",
   "jp": "へぇ～、すごいですね",
-  "en": "",
+  "en": "Wow, that's amazing!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "01cec8",
   "jp": "そうだろ？",
-  "en": "",
+  "en": "Ain't it, though?",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "01cea8",
   "jp": "…嬢ちゃん。まだなんか用か？",
-  "en": "",
+  "en": "...Something else you need, missy?",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "01ce88",
   "jp": "あ、あはははっ…。お、お金を…",
-  "en": "",
+  "en": "A-Ahaha... W-Well, about the money...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "01ce64",
   "jp": "おう、悪りぃ。銀貨８００枚だったな",
-  "en": "",
+  "en": "Oh, right, my mistake! 800 silver, wasn't it?",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "01ce48",
   "jp": "銀貨８００枚を手に入れた",
-  "en": "",
+  "en": "800 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f399c"
@@ -281,7 +281,7 @@
  {
   "id": "01ce24",
   "jp": "じゃ、また頼むわ嬢ちゃん。ガハハッ",
-  "en": "",
+  "en": "Well, I'll be counting on you again, missy! Gahaha!",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -291,7 +291,7 @@
  {
   "id": "01cdec",
   "jp": "あっはっはっは！わりぃわりぃ！[n]そんなに臭かったかぁ～",
-  "en": "",
+  "en": "Ahahaha! Sorry, sorry![n]It stank that bad, huh?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -301,7 +301,7 @@
  {
   "id": "01cdd4",
   "jp": "笑い事じゃないです！",
-  "en": "",
+  "en": "It's not funny!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -311,7 +311,7 @@
  {
   "id": "01cd90",
   "jp": "まあそう怒るなって。[n]お詫びに今晩だったらタダで[n]泊めてやるぜ！",
-  "en": "",
+  "en": "Aw, don't be sore.[n]Tell ya what, to make it up to you, you can stay here tonight for free!",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -321,7 +321,7 @@
  {
   "id": "01cd74",
   "jp": "どうする？泊まっていくか？",
-  "en": "",
+  "en": "What do ya say? Gonna stay the night?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -331,7 +331,7 @@
  {
   "id": "01cd44",
   "jp": "そうか～。[n]じゃ、風呂でも入ってゆっくりしなっ",
-  "en": "",
+  "en": "Great![n]Go have a nice bath and take it easy.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -341,7 +341,7 @@
  {
   "id": "01cd20",
   "jp": "おっ、おはよう！ゆっくり休めたか？",
-  "en": "",
+  "en": "Hey, mornin'! Sleep well?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -351,7 +351,7 @@
  {
   "id": "01cccc",
   "jp": "はい、おかげさまで。[n]あ、あの、それより、燃える土は[n]どうしたらいいんでしょうか…",
-  "en": "",
+  "en": "Yes, thank you.[n]U-Um, but more importantly, what should I do with the burning soil...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -361,7 +361,7 @@
  {
   "id": "01cc70",
   "jp": "あーっ！すっかり忘れてたわ！[n]そのことなんだけどよ、直接フォルケンさんに渡してほしいんだ",
-  "en": "",
+  "en": "Aah! Clean forgot about that![n]About the soil, I need ya to take it to Folken-san yourself.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -371,7 +371,7 @@
  {
   "id": "01cc4c",
   "jp": "え…でも私、場所を知りませんけど…",
-  "en": "",
+  "en": "Huh...? But I don't know where to find him...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -381,7 +381,7 @@
  {
   "id": "01cbe4",
   "jp": "じゃ、地図を描いてやるからさ。実は俺今日はちょっと手が放せねぇんだ。[n]わりぃけど頼まれてくれねぇか？",
-  "en": "",
+  "en": "I'll draw ya a map. Truth is, I've got my hands full today.[n]Sorry, but could ya do this for me?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -391,7 +391,7 @@
  {
   "id": "01cbd0",
   "jp": "はい、わかりました",
-  "en": "",
+  "en": "Okay, I'll do it.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -401,7 +401,7 @@
  {
   "id": "01cba4",
   "jp": "い、いえ…[n]そこまでしてもらわなくても…",
-  "en": "",
+  "en": "N-No, really...[n]You don't have to go that far...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -411,7 +411,7 @@
  {
   "id": "01cb98",
   "jp": "そうか～",
-  "en": "",
+  "en": "Yeah? If you say so.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -421,7 +421,7 @@
  {
   "id": "01cb58",
   "jp": "あ、あの、それより、燃える土は[n]どうしたらいいんでしょうか…",
-  "en": "",
+  "en": "U-Um, but more importantly, what should I do with the burning soil...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -431,7 +431,7 @@
  {
   "id": "01d20c",
   "jp": "いえ、そこまでは…",
-  "en": "",
+  "en": "No, that's too much trouble...",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [

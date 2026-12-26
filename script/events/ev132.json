@@ -2,7 +2,7 @@
  {
   "id": "032dd0",
   "jp": "ノアさん！ちょうどよかった…実は少々頼みたいことがありまして…",
-  "en": "",
+  "en": "Noir-san! What good timing... There is a small favor I would like to ask of you...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "032db8",
   "jp": "…はい、何でしょう？",
-  "en": "",
+  "en": "...Sure, what is it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "032d4c",
   "jp": "ノアさんには大変頼みにくいのですが…ノアさんが魔神の封印を解いてしまったという洞窟に案内してくれませんか？",
-  "en": "",
+  "en": "This is very hard to ask of you, Noir-san, but... would you take me to the cave where you broke the Demon God's seal?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "032d40",
   "jp": "えっ！？",
-  "en": "",
+  "en": "What!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "032cfc",
   "jp": "…そこに行くのはノアさんにとって、[n]とても辛いことだと思いますが…",
-  "en": "",
+  "en": "...I am sure that going there will be very painful for you, Noir-san, but...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "032ca8",
   "jp": "このままその洞窟を放っておけば、また同じような悲劇が起こるやもしれませんそれに…",
-  "en": "",
+  "en": "If we leave that cave as it is, the same kind of tragedy may well happen again. Besides...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "032c4c",
   "jp": "他の者が入り込んでディスティーンさんにもしものことがあれば、ディスティーンさんは二度と…",
-  "en": "",
+  "en": "If someone else were to get in, and something were to happen to Destin-san, he would never again...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "032c14",
   "jp": "ノアさん…魔神がいた洞窟に案内して[n]いただけますね？",
-  "en": "",
+  "en": "Noir-san... Will you take me to the cave where the Demon God was?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "032bf8",
   "jp": "デュランさん、着きました…",
-  "en": "",
+  "en": "Durand-san, we're here...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "032bd8",
   "jp": "あそこが魔神のいた洞窟です…",
-  "en": "",
+  "en": "That's the cave where the Demon God was...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "032bc0",
   "jp": "なるほど…わかりました",
-  "en": "",
+  "en": "I see... Very well.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "032b9c",
   "jp": "今から洞窟に封印の結界を張ります",
-  "en": "",
+  "en": "I will now place a sealing barrier on the cave.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "032b5c",
   "jp": "…彼とは当分会えなくなると思いますが…最後に会っておきますか？",
-  "en": "",
+  "en": "...I am afraid you will not be able to see him for quite some time... Would you like to see him one last time?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "032b3c",
   "jp": "…必ず元に戻してあげるから…",
-  "en": "",
+  "en": "...I'll turn you back, no matter what...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "11aab4",
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "032b30",
   "jp": "ノアさん…",
-  "en": "",
+  "en": "Noir-san...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "032b0c",
   "jp": "それじゃあ行くね…ディスティーン",
-  "en": "",
+  "en": "I'm going now... Destin.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "032aec",
   "jp": "それではノアさん…封印しますよ",
-  "en": "",
+  "en": "Now then, Noir-san... I will seal it.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "11aaac",
   "jp": "…はい",
-  "en": "",
+  "en": "...Okay.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "11aaa4",
   "jp": "では…",
-  "en": "",
+  "en": "Then...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "032a8c",
   "jp": "これで普通の人間は入ることができないでしょう…。入れるのはある程度魔法力を持っている者のみ…",
-  "en": "",
+  "en": "Now no ordinary person should be able to enter... Only those with a certain amount of magic power can.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "032a70",
   "jp": "私が一刻も早く強くなれば…",
-  "en": "",
+  "en": "So if I get stronger as soon as I can...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "032a50",
   "jp": "そういうことです。ノアさん…",
-  "en": "",
+  "en": "Exactly so, Noir-san...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "032a30",
   "jp": "魔神の洞窟に行けるようになった",
-  "en": "",
+  "en": "You can now travel to the Demon God's cave.",
   "box": "dialogue",
   "slots": [
    "w:0fd308"
@@ -241,7 +241,7 @@
  {
   "id": "032e10",
   "jp": "会わない",
-  "en": "",
+  "en": "Don't see him",
   "box": "dialogue",
   "slots": [
    "w:0fd310"

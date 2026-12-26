@@ -2,7 +2,7 @@
  {
   "id": "015ae0",
   "jp": "（虹色の円盤…ないかな？）",
-  "en": "",
+  "en": "(I wonder if the Rainbow Disc is here...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "015ad0",
   "jp": "（自由市場…）",
-  "en": "",
+  "en": "(The Free Market...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "015a88",
   "jp": "（あっ！そういえば、デュランさんが虹色の円盤無くして困ってたっけ…）",
-  "en": "",
+  "en": "(Oh! That reminds me, Durand-san lost his Rainbow Disc and he was so upset...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "015a68",
   "jp": "（有るかどうか、見てみよう…）",
-  "en": "",
+  "en": "(Let's see if it's here...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "11a6c8",
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "015a58",
   "jp": "ん！？あれは…",
-  "en": "",
+  "en": "Hm!? Isn't that...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "015a48",
   "jp": "虹色の円盤！",
-  "en": "",
+  "en": "The Rainbow Disc!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "015a30",
   "jp": "おじさん！これは！？",
-  "en": "",
+  "en": "Hey, mister! What's this!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0159e0",
   "jp": "（お、おじさん……。ま、まぁいいか）[n]「いらっしゃいお嬢ちゃん！これかい？」",
-  "en": "",
+  "en": "(M-Mister...? Well... whatever.)[n]\"Step right up, young lady! This, you mean?\"",
   "box": "dialogue",
   "speaker": "トム",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "015980",
   "jp": "…これは見た風景を映し出させる魔法のアイテムだ。お嬢ちゃんこれに目を付けるとはなかなかやるね",
-  "en": "",
+  "en": "...This here's a magic item that can show you whatever it's seen before. You've got a sharp eye, young lady, spotting this one.",
   "box": "dialogue",
   "speaker": "トム",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "015960",
   "jp": "おじさん、これいくらですか？",
-  "en": "",
+  "en": "Mister, how much is it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "015914",
   "jp": "（お、おじさん……。ま、またしても）[n]「これかい？これは銀貨５０００枚だ」",
-  "en": "",
+  "en": "(M-Mister...? Th-There it is again...)[n]\"This? This one's 5000 silver.\"",
   "box": "dialogue",
   "speaker": "トム",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "015900",
   "jp": "銀貨…５０００枚…",
-  "en": "",
+  "en": "Five... 5000 silver...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "0158f0",
   "jp": "それ買います！",
-  "en": "",
+  "en": "I'll take it!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "0158e4",
   "jp": "毎度あり～",
-  "en": "",
+  "en": "Pleasure doing business!",
   "box": "dialogue",
   "speaker": "トム",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "0158b0",
   "jp": "それ買います！[n]って、お嬢ちゃん…お金足りてないよ",
-  "en": "",
+  "en": "\"I'll take it,\" she says![n]Uh, young lady... you don't have enough money.",
   "box": "dialogue",
   "speaker": "トム",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "015880",
   "jp": "（しょうがない…デュランさんに知らせに行こう）",
-  "en": "",
+  "en": "(Oh, well... I'll go and tell Durand-san.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "015858",
   "jp": "（早くデュランさんに知らせに行こう）",
-  "en": "",
+  "en": "(I've got to hurry and tell Durand-san!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "015afc",
   "jp": "デュランさんに知らせよう",
-  "en": "",
+  "en": "Let Durand-san know",
   "box": "dialogue",
   "speaker": "セイルーン",
   "slots": [

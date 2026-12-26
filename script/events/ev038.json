@@ -2,7 +2,7 @@
  {
   "id": "01adbc",
   "jp": "ジーナさん、ちょっと聞きたいことが[n]あるんですけど…",
-  "en": "",
+  "en": "Gina-san, there's something I'd like to ask you...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01adb0",
   "jp": "なぁ～に？",
-  "en": "",
+  "en": "Mmm, what is it?",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01ad84",
   "jp": "えっと…『蒼き月の遺跡』って知ってますか？",
-  "en": "",
+  "en": "Well... have you ever heard of the \"Ruins of the Azure Moon\"?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01ad6c",
   "jp": "「『蒼き月の遺跡』？」",
-  "en": "",
+  "en": "The \"Ruins of the Azure Moon\"?",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01ad48",
   "jp": "う～ん…。ゴメンねぇ、知らないわ～",
-  "en": "",
+  "en": "Hmmm... Oh, honey, I'm sorry. Never heard of 'em.",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01ad38",
   "jp": "そうですか…",
-  "en": "",
+  "en": "Oh... I see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01acf0",
   "jp": "そういうことって港にいるガルが詳しいんじゃないかな？港に行ってみれば？",
-  "en": "",
+  "en": "You know who might know about that kind of thing? Gar, down at the harbor. Why don't you go see him?",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "11a758",
   "jp": "港？",
-  "en": "",
+  "en": "The harbor?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "01acc4",
   "jp": "あれぇ？あなた…まだ港に行ってなかったの？",
-  "en": "",
+  "en": "Wait, what? You mean to tell me... you haven't been to the harbor yet?",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "01acb8",
   "jp": "は、はぁ",
-  "en": "",
+  "en": "Um, no, not yet...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "01ac98",
   "jp": "いい機会だから行ってみたら？",
-  "en": "",
+  "en": "Well, here's your chance! Go have a look around.",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "01ac80",
   "jp": "あっ、はい。そうします",
-  "en": "",
+  "en": "Oh, okay. I'll do that.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

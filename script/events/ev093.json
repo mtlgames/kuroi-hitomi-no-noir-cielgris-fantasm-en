@@ -2,7 +2,7 @@
  {
   "id": "028e8c",
   "jp": "（前にもこんな事が…）",
-  "en": "",
+  "en": "(This has happened to me before...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "028e74",
   "jp": "（あっ、やっぱり！）",
-  "en": "",
+  "en": "(Oh, I knew it!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "028e3c",
   "jp": "あんたとは縁があるらしいな。[n]どうだ考えてくれたか？",
-  "en": "",
+  "en": "Looks like we were meant to meet again. So? Have you thought it over?",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "028ddc",
   "jp": "…そんな、考えるも何も…[n]まだ何をやるかもわからないのに[n]やるかどうかなんて、決められません",
-  "en": "",
+  "en": "Thought it over? I don't even know what the job is yet. How am I supposed to decide?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "028dac",
   "jp": "ふぅ、そうか…。じゃあ素直に全部、[n]話そう…",
-  "en": "",
+  "en": "*Sigh* Fair enough... Then I'll come clean and tell you everything...",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "028d68",
   "jp": "私の名前はアトレッタ。大きな声じゃ言えないが、盗賊家業を営んでる",
-  "en": "",
+  "en": "The name's Atretta. I can't say this too loudly, but I'm a thief by trade.",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "028d58",
   "jp": "と、盗賊！？",
-  "en": "",
+  "en": "A-A thief!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "028d28",
   "jp": "ば、ばか！大きな声で言うんじゃない！まったく…",
-  "en": "",
+  "en": "Y-You idiot! Don't shout it! Honestly...",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "028cd0",
   "jp": "盗賊といっても義賊だ。不正な商人や[n]貴族しか狙わない。それが私と私の[n]兄さんの誇りだ",
-  "en": "",
+  "en": "A thief, but an honorable one. We only go after crooked merchants and nobles. That's my pride, and my brother's.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "028cc4",
   "jp": "兄さん？",
-  "en": "",
+  "en": "Your brother?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "028c88",
   "jp": "ああ。私の兄はこの街の北にアジトを構える盗賊団の頭だった…",
-  "en": "",
+  "en": "Yeah. My brother was boss of the gang that has its hideout north of this town...",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "028c50",
   "jp": "だが、手下の一人が兄を罠にはめ、盗賊団を乗っ取ったんだ",
-  "en": "",
+  "en": "But one of his own men set him up and took over the gang.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "028c18",
   "jp": "その事を知ってから私はそいつに復讐してやろうと考えた",
-  "en": "",
+  "en": "Ever since I found out, I've meant to get my revenge on him.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "028bc0",
   "jp": "だけど相手は人数が多い。多勢に無勢だだから今は仲間が必要なんだ。頼む！[n]手伝ってくれ！",
-  "en": "",
+  "en": "But he's got numbers, and I'm badly outmatched. That's why I need allies now. Please! Help me!",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "028ba4",
   "jp": "ち、ちょっと…。そんな…",
-  "en": "",
+  "en": "W-Wait a minute... I can't just...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "028b88",
   "jp": "う～ん、どうしようかな？",
-  "en": "",
+  "en": "(Hmm, what should I do?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "028b68",
   "jp": "…わかりました。手伝いましょう",
-  "en": "",
+  "en": "...All right. I'll help you.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "028b58",
   "jp": "ホントか！？",
-  "en": "",
+  "en": "You mean it!?",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "028b10",
   "jp": "はい。でも私は復讐のためでなく、[n]この地に住む人たちのために戦います",
-  "en": "",
+  "en": "Yes. But I won't be fighting for revenge. I'll be fighting for the people who live here.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "028ad0",
   "jp": "あ、ああ、わかった。理由はどうあれ[n]目的は一緒だ。がんばろう",
-  "en": "",
+  "en": "R-Right, got it. Whatever our reasons, we're after the same thing. Let's get it done.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "11a95c",
   "jp": "はい",
-  "en": "",
+  "en": "Right!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -213,7 +213,7 @@
  {
   "id": "028aac",
   "jp": "じゃあ、あんたの名前を教えてくれ",
-  "en": "",
+  "en": "So, tell me your name.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -223,7 +223,7 @@
  {
   "id": "028aa0",
   "jp": "私はノア",
-  "en": "",
+  "en": "I'm Noir.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -233,7 +233,7 @@
  {
   "id": "028a5c",
   "jp": "ノアか。よしノア、私は街の外で待っているから準備が整ったら来てくれ",
-  "en": "",
+  "en": "Noir, huh? All right, Noir. I'll be waiting outside town. Come find me when you're ready.",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -243,7 +243,7 @@
  {
   "id": "028a30",
   "jp": "すいません。やっぱり手伝うことはできません",
-  "en": "",
+  "en": "I'm sorry. I just can't help you after all.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -253,7 +253,7 @@
  {
   "id": "0289f4",
   "jp": "アトレッタさんのしようとしてる事は正しいのかもしれません…",
-  "en": "",
+  "en": "What you're trying to do may be right, Atretta-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -263,7 +263,7 @@
  {
   "id": "0289e8",
   "jp": "ですが…",
-  "en": "",
+  "en": "But...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -273,7 +273,7 @@
  {
   "id": "0289b0",
   "jp": "…そうか。あんたなら手伝ってくれると思ったんだけどな…",
-  "en": "",
+  "en": "...I see. I really thought you'd be the one to help me...",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -283,7 +283,7 @@
  {
   "id": "02898c",
   "jp": "残念だが他を探すよ。じゃ元気でな！",
-  "en": "",
+  "en": "Too bad, but I'll look for someone else. Take care of yourself!",
   "box": "dialogue",
   "speaker": "アトレッタ",
   "slots": [
@@ -293,7 +293,7 @@
  {
   "id": "11a954",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -312,7 +312,7 @@
  {
   "id": "028ea4",
   "jp": "手伝わない",
-  "en": "",
+  "en": "Don't help",
   "box": "dialogue",
   "slots": [
    "w:0f9110"

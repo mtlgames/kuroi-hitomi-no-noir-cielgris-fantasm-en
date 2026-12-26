@@ -2,7 +2,7 @@
  {
   "id": "03b1ac",
   "jp": "あ！ノアお姉ちゃん！[n]こんにちは！",
-  "en": "",
+  "en": "Oh! Big Sis Noir![n]Hello!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03b18c",
   "jp": "こんにちは！ミッシェルちゃん",
-  "en": "",
+  "en": "Hello, Michelle-chan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "03b16c",
   "jp": "この前ね！パパが帰ってきたの！",
-  "en": "",
+  "en": "Guess what! Papa came home!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03b154",
   "jp": "本当！？良かったね～！",
-  "en": "",
+  "en": "Really!? That's great!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "03b0ec",
   "jp": "うん！それでね！この前川に行ったんだよ。ミッシェルまだ泳げないから、パパに手を持ってもらって泳いだの！",
-  "en": "",
+  "en": "Yeah! And, and, we went to the river! Michelle can't swim yet, so Papa held my hands and I swam!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "03b0a8",
   "jp": "あははっ、お姉ちゃんも最初はパパにそうやってもらって泳いだんだよ",
-  "en": "",
+  "en": "Ahaha! That's how I swam at first, too. My papa held my hands just like that.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "03b080",
   "jp": "ほんとー？[n]あははっ、おんなじだねっ！",
-  "en": "",
+  "en": "Really?[n]Ahaha, we're the same!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "03b074",
   "jp": "同じね！",
-  "en": "",
+  "en": "We sure are!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "03b05c",
   "jp": "……ノアお姉ちゃん！",
-  "en": "",
+  "en": "...Big Sis Noir!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "03b050",
   "jp": "なぁに？",
-  "en": "",
+  "en": "What is it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "03b004",
   "jp": "ノアお姉ちゃん、パパに『帰って』って言ってくれたんでしょ？[n]ありがとう！！",
-  "en": "",
+  "en": "Big Sis Noir, you're the one who told Papa, \"Go home,\" right?[n]Thank you!!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "03aff0",
   "jp": "どういたしまして！",
-  "en": "",
+  "en": "You're very welcome!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "03afb8",
   "jp": "パパね、これからはもっと沢山、帰ってきてくれるって！",
-  "en": "",
+  "en": "Papa says he's gonna come home lots and lots more from now on!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "03af84",
   "jp": "ほんと？じゃ、また泳ぎに連れていってもらえるね！",
-  "en": "",
+  "en": "Really? Then he can take you swimming again!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "03af28",
   "jp": "うん！でも、今度帰ってきたら、[n]栗拾いに連れていってもらうんだ！[n]じゃあね、お姉ちゃん！",
-  "en": "",
+  "en": "Yeah! But next time he comes home, he's gonna take me to pick up chestnuts![n]Bye, Big Sis!",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "03af14",
   "jp": "うん、バイバイ！",
-  "en": "",
+  "en": "Okay, bye-bye!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "03aedc",
   "jp": "（デュランさん…。[n]ちゃんと帰ってきてくれたんだ…）",
-  "en": "",
+  "en": "(Durand-san...[n]You really did go home to her...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

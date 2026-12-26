@@ -2,7 +2,7 @@
  {
   "id": "02cb00",
   "jp": "（…そういえば幽霊屋敷があるって言っていたっけ…）",
-  "en": "",
+  "en": "(...Come to think of it, didn't somebody say there was a haunted house here...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02cae0",
   "jp": "どうしたんだい、おまえさん？",
-  "en": "",
+  "en": "What's the matter with you, deary?",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02caa4",
   "jp": "…この村に幽霊屋敷があるって聞いたんですけど…本当ですか？",
-  "en": "",
+  "en": "...I heard there's a haunted house in this village... Is that true?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02ca78",
   "jp": "ふ～…あんたには特別に教えてあげるけど…",
-  "en": "",
+  "en": "*Sigh* Well, I'll make an exception and tell you, but...",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02ca14",
   "jp": "……ここだけの話だよ。こんなうわさが広まったら誰も気味悪がって、この村に来てくれなくなるからね…",
-  "en": "",
+  "en": "...It stays between us, hear? If a rumor like that gets around, folks'll get the creeps and nobody will come here anymore...",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02ca00",
   "jp": "はい、わかりました",
-  "en": "",
+  "en": "Okay. I understand.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -64,7 +64,7 @@
  {
   "id": "02c9b0",
   "jp": "で、その話だけど…本当だよ。[n]私も実際この耳で聞いたからね…。[n]屋敷の中から…",
-  "en": "",
+  "en": "Now, about that story... It's true, I tell you. I heard it with my own two ears... From inside the house...",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -74,7 +74,7 @@
  {
   "id": "02c968",
   "jp": "「『海に帰りたい…海に帰りたい…』って気味悪いったらありゃしないよ」",
-  "en": "",
+  "en": "\"I want to go back to the sea... back to the sea...\" it goes. Creepiest thing you ever heard, I tell you!",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -84,9 +84,9 @@
  {
   "id": "02c954",
   "jp": "海に…帰りたい…",
-  "en": "",
+  "en": "Back... to the sea...",
   "box": "dialogue",
-  "speaker": "ワイユ",
+  "speaker": "ノア",
   "slots": [
    "w:0fa510"
   ]
@@ -94,7 +94,7 @@
  {
   "id": "02c90c",
   "jp": "そうだ！あんた、その廃屋、調べてきてくれないか？もちろん報酬は出すよ",
-  "en": "",
+  "en": "I know! Why don't you go and look into that house for me? I'll pay you, of course.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -104,7 +104,7 @@
  {
   "id": "02c8cc",
   "jp": "期限は今すぐ、報酬は…銀貨５００枚。どうだい、やってみないか？",
-  "en": "",
+  "en": "I want it done right now, and the pay is... 500 silver. Well, deary? Care to give it a try?",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -114,7 +114,7 @@
  {
   "id": "02c8a8",
   "jp": "ええ、いいですよ。調べてきましょう",
-  "en": "",
+  "en": "Sure, okay. I'll go and look into it.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "02c890",
   "jp": "あんた怖くないのかい？",
-  "en": "",
+  "en": "You mean to say you're not scared?",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -134,7 +134,7 @@
  {
   "id": "02c878",
   "jp": "う～ん………あんまり",
-  "en": "",
+  "en": "Hmmm... Not really.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -144,7 +144,7 @@
  {
   "id": "02c854",
   "jp": "…ま、まぁ、そういうことで頼むよ",
-  "en": "",
+  "en": "...W-Well, anyway, it's all yours, then.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -154,7 +154,7 @@
  {
   "id": "02c834",
   "jp": "（ここが幽霊の出る廃屋か…）",
-  "en": "",
+  "en": "(So this is the abandoned house with the ghost...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -164,7 +164,7 @@
  {
   "id": "02c80c",
   "jp": "（とにかく何か手がかりを見つけなきゃ）",
-  "en": "",
+  "en": "(Anyway, I've got to find some kind of clue.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -174,7 +174,7 @@
  {
   "id": "02c7f8",
   "jp": "（何もないよ…）",
-  "en": "",
+  "en": "(There's nothing here...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -184,7 +184,7 @@
  {
   "id": "11aa04",
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -203,7 +203,7 @@
  {
   "id": "02c7e4",
   "jp": "（何もな～い…）",
-  "en": "",
+  "en": "(There's nothing heeere...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -213,7 +213,7 @@
  {
   "id": "11a9fc",
   "jp": "カタッ",
-  "en": "",
+  "en": "*Clack*",
   "box": "dialogue",
   "slots": [
    "w:0fa580"
@@ -222,7 +222,7 @@
  {
   "id": "02c7c0",
   "jp": "（ん？今…何か聞こえたような…）",
-  "en": "",
+  "en": "(Hm? Did I just... hear something...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "11a9f4",
   "jp": "コトッ",
-  "en": "",
+  "en": "*Clunk*",
   "box": "dialogue",
   "slots": [
    "w:0fa598"
@@ -241,7 +241,7 @@
  {
   "id": "02c7a4",
   "jp": "（やっぱり何か聞こえる…）",
-  "en": "",
+  "en": "(I knew it. I do hear something...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -251,7 +251,7 @@
  {
   "id": "02c768",
   "jp": "（下の方からみたい…。[n]　どこか降りられる場所を探そう）",
-  "en": "",
+  "en": "(It seems to be coming from below...[n]I'll look for a way down.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -261,7 +261,7 @@
  {
   "id": "02c748",
   "jp": "この階段で下に降りられそう…",
-  "en": "",
+  "en": "Looks like I can get down by these stairs...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -271,7 +271,7 @@
  {
   "id": "02c724",
   "jp": "ここは…地下室への通路みたいね…",
-  "en": "",
+  "en": "This must be... the passage to the cellar...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -281,7 +281,7 @@
  {
   "id": "02c718",
   "jp": "カタンッ",
-  "en": "",
+  "en": "*Clank*",
   "box": "dialogue",
   "slots": [
    "w:0fa5d0"
@@ -290,7 +290,7 @@
  {
   "id": "02c6e0",
   "jp": "（…さっきよりはっきり聞こえる…[n]　この奥からみたい）",
-  "en": "",
+  "en": "(...It's clearer than before...[n]I think it's coming from farther in.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -300,7 +300,7 @@
  {
   "id": "11a9f0",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:0fa5e0",
@@ -314,7 +314,7 @@
  {
   "id": "02c6bc",
   "jp": "ど、どこまで続いてるの…この通路…",
-  "en": "",
+  "en": "H-How far does this passage go...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -324,7 +324,7 @@
  {
   "id": "02c6a4",
   "jp": "はぁはぁ…行き止まり",
-  "en": "",
+  "en": "*Pant, pant*... It's a dead end.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -334,7 +334,7 @@
  {
   "id": "02c694",
   "jp": "ずりずりずり…",
-  "en": "",
+  "en": "*Drag... drag... drag...*",
   "box": "dialogue",
   "slots": [
    "w:0fa608"
@@ -343,7 +343,7 @@
  {
   "id": "02c688",
   "jp": "何かいる！",
-  "en": "",
+  "en": "Something's in there!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -353,7 +353,7 @@
  {
   "id": "02c664",
   "jp": "…この壁の向こうから聞こえるみたい",
-  "en": "",
+  "en": "...It sounds like it's coming from behind this wall.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -363,7 +363,7 @@
  {
   "id": "02c64c",
   "jp": "ん？この壁…動きそう…",
-  "en": "",
+  "en": "Hm? This wall... I think it moves...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -373,7 +373,7 @@
  {
   "id": "02c624",
   "jp": "（どこかに仕掛けがあるはず…探そう）",
-  "en": "",
+  "en": "(There must be a trick to it somewhere... Let's find it.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -383,7 +383,7 @@
  {
   "id": "02c608",
   "jp": "（だめだ見つからない…）",
-  "en": "",
+  "en": "(It's no use, I can't find it...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -393,7 +393,7 @@
  {
   "id": "02c5d4",
   "jp": "（ち、ちょっと一休みしよう。[n]　よいしょっと…）",
-  "en": "",
+  "en": "(I-I'll just take a little break.[n]Oof, there we go...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -403,7 +403,7 @@
  {
   "id": "11a9e8",
   "jp": "ガタン",
-  "en": "",
+  "en": "*Ka-chunk*",
   "box": "dialogue",
   "slots": [
    "w:0fa650"
@@ -412,7 +412,7 @@
  {
   "id": "02c5b4",
   "jp": "ガラガラガラガラガラガラ……",
-  "en": "",
+  "en": "*Rumble, rumble, rumble, rumble...*",
   "box": "dialogue",
   "slots": [
    "w:0fa660"
@@ -421,7 +421,7 @@
  {
   "id": "02c59c",
   "jp": "…あ、開いちゃった…",
-  "en": "",
+  "en": "...I-It opened...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -431,7 +431,7 @@
  {
   "id": "11a9e0",
   "jp": "！？",
-  "en": "",
+  "en": "!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -441,7 +441,7 @@
  {
   "id": "02c588",
   "jp": "……た、たすけて…",
-  "en": "",
+  "en": "...H-Help me...",
   "box": "dialogue",
   "speaker": "人魚",
   "slots": [
@@ -451,7 +451,7 @@
  {
   "id": "02c54c",
   "jp": "（うわぁ～。に、人魚だ…。[n]　って驚いてる場合じゃないや）",
-  "en": "",
+  "en": "(Oh, wow! It's a m-mermaid...[n]Wait, this is no time to be amazed!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -461,7 +461,7 @@
  {
   "id": "02c520",
   "jp": "ま、待ってて下さい。すぐに助けますから…",
-  "en": "",
+  "en": "H-Hold on! I'll get you out of there right away...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -471,7 +471,7 @@
  {
   "id": "02c508",
   "jp": "ありがとう…えっと…",
-  "en": "",
+  "en": "Thank you... um...",
   "box": "dialogue",
   "speaker": "人魚",
   "slots": [
@@ -481,7 +481,7 @@
  {
   "id": "02c4fc",
   "jp": "ノアです",
-  "en": "",
+  "en": "It's Noir.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -491,7 +491,7 @@
  {
   "id": "02c4e8",
   "jp": "ありがとう、ノア",
-  "en": "",
+  "en": "Thank you, Noir.",
   "box": "dialogue",
   "speaker": "人魚",
   "slots": [
@@ -501,7 +501,7 @@
  {
   "id": "02c4cc",
   "jp": "だ、大丈夫ですか…えっと…",
-  "en": "",
+  "en": "A-Are you all right... um...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -511,7 +511,7 @@
  {
   "id": "02c4c0",
   "jp": "メールよ",
-  "en": "",
+  "en": "It's Mer.",
   "box": "dialogue",
   "speaker": "人魚",
   "slots": [
@@ -521,7 +521,7 @@
  {
   "id": "02c4a8",
   "jp": "大丈夫、メールさん？",
-  "en": "",
+  "en": "Are you all right, Mer-san?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -531,7 +531,7 @@
  {
   "id": "02c454",
   "jp": "そうね大丈夫…と言いたい所だけど、[n]さすがに４０年近くも牢に繋がれてるときついわ",
-  "en": "",
+  "en": "Sure, I'm fine... is what I'd like to say, but nearly forty years on a chain does wear a girl out.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -541,7 +541,7 @@
  {
   "id": "02c444",
   "jp": "よ、４０年！？",
-  "en": "",
+  "en": "F-Forty years!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -551,7 +551,7 @@
  {
   "id": "02c3e8",
   "jp": "そう４０年。でも私たち人魚は人間に[n]比べてとっても長生きだから４０年位[n]なら大した事ないわ",
-  "en": "",
+  "en": "Yep, forty years. But we mermaids live so much longer than you humans do, forty years or so is no big deal.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -561,7 +561,7 @@
  {
   "id": "02c3b4",
   "jp": "…それにしても、一人じゃ海まで戻れ[n]そうにないし…",
-  "en": "",
+  "en": "...Still, I don't think I can make it back to the sea by myself...",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -571,7 +571,7 @@
  {
   "id": "02c384",
   "jp": "ねぇノア。私をここから連れ出して[n]くれない？",
-  "en": "",
+  "en": "Say, Noir. Could you get me out of here?",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -581,7 +581,7 @@
  {
   "id": "02c36c",
   "jp": "え、ええ。いいですけど",
-  "en": "",
+  "en": "Uh, sure. I don't mind, but...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -591,7 +591,7 @@
  {
   "id": "02c32c",
   "jp": "（この人本当に４０年もここにいたの？[n]　結構元気じゃない…）",
-  "en": "",
+  "en": "(Has she really been in here for forty years?[n]She seems awfully lively...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -601,7 +601,7 @@
  {
   "id": "02c314",
   "jp": "じゃあ、おねがいねっ！",
-  "en": "",
+  "en": "Great, I'm counting on you!",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -611,7 +611,7 @@
  {
   "id": "02c2f4",
   "jp": "う～ん。海の匂い…久しぶりだわ",
-  "en": "",
+  "en": "Mmmm, the smell of the sea... It's been ages.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -621,7 +621,7 @@
  {
   "id": "02c2b8",
   "jp": "あの～どうしてメールさんはあんな所に捕まっていたんですか？",
-  "en": "",
+  "en": "Um, Mer-san, why were you locked up in a place like that?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -631,7 +631,7 @@
  {
   "id": "02c29c",
   "jp": "…人間に売り飛ばされたのよ",
-  "en": "",
+  "en": "...I was sold off by a human, that's why.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -641,7 +641,7 @@
  {
   "id": "02c260",
   "jp": "４０年前、怪我して砂浜で倒れてた私を漁師が助けてくれたの",
-  "en": "",
+  "en": "Forty years ago, I got hurt and collapsed on the beach, and a fisherman rescued me.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -651,7 +651,7 @@
  {
   "id": "02c224",
   "jp": "その時は一生懸命看病してくれて、[n]いい人だと思ったのに！",
-  "en": "",
+  "en": "He took such good care of me back then! I really thought he was a good man!",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -661,7 +661,7 @@
  {
   "id": "02c1c0",
   "jp": "あ～今思い出しただけでも腹が立つわ。いくら自分の婚約者の命を助けるためって言ったって、許せないわ！",
-  "en": "",
+  "en": "Ooh, just remembering it makes me mad! So he did it to save his fiancee's life. So what? I can't forgive him!",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -671,7 +671,7 @@
  {
   "id": "02c1b0",
   "jp": "婚約者の…命？",
-  "en": "",
+  "en": "His fiancee's... life?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -681,7 +681,7 @@
  {
   "id": "02c180",
   "jp": "そ。なんでも大変な病気で薬が高価だったみたい",
-  "en": "",
+  "en": "Yep. She was terribly sick, it seems, and the medicine cost a fortune.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -691,7 +691,7 @@
  {
   "id": "02c140",
   "jp": "それでその男…私を助けた漁師がお金のために私を貴族に売ったの",
-  "en": "",
+  "en": "So that man... that fisherman who'd rescued me, he sold me to a noble for the money.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -701,7 +701,7 @@
  {
   "id": "02c114",
   "jp": "その貴族も私を牢に繋いだまま死んじゃうし…",
-  "en": "",
+  "en": "And then the noble goes and dies, leaving me chained up in there...",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -711,7 +711,7 @@
  {
   "id": "02c0f4",
   "jp": "あなたならその漁師、許せる？",
-  "en": "",
+  "en": "What about you? Could you forgive that fisherman?",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -721,7 +721,7 @@
  {
   "id": "02c0e0",
   "jp": "えっ！？えっと……",
-  "en": "",
+  "en": "Huh!? Um, well...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -731,7 +731,7 @@
  {
   "id": "02c098",
   "jp": "ま、まあ確かにその男に助けてもらわなかったら死んでいたかもしれないけど",
-  "en": "",
+  "en": "W-Well, sure, I might have died if that man hadn't saved me.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -741,7 +741,7 @@
  {
   "id": "02c044",
   "jp": "でもひどくない？だから私はその男の生まれてくる子供に、水に沈む呪いをかけてやったの",
-  "en": "",
+  "en": "But isn't it awful? So I put a curse on that man's unborn child, to make it sink in water.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -751,7 +751,7 @@
  {
   "id": "02bff0",
   "jp": "そうでしょう！だから私はその男の生まれてくる子供に、水に沈む呪いをかけてやったの",
-  "en": "",
+  "en": "I know, right!? So I put a curse on that man's unborn child, to make it sink in water.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -761,7 +761,7 @@
  {
   "id": "02bfd4",
   "jp": "（ち、ちょっと待って…）",
-  "en": "",
+  "en": "(W-Wait a minute...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -771,7 +771,7 @@
  {
   "id": "02bfa4",
   "jp": "（人魚に…呪い…？[n]　どこかで聞いたような…）",
-  "en": "",
+  "en": "(A curse... from a mermaid...?[n]I've heard that somewhere before...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -781,7 +781,7 @@
  {
   "id": "11a9d8",
   "jp": "！！！",
-  "en": "",
+  "en": "!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -792,7 +792,7 @@
  {
   "id": "02bf70",
   "jp": "（まさかデュランさんのこと！？[n]　だとしたら…）",
-  "en": "",
+  "en": "(She can't mean Durand-san!?[n]But if she does...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -802,7 +802,7 @@
  {
   "id": "02bf1c",
   "jp": "あ、あの、メールさんを助けた漁師さんの名前って…ラルジュっていう人じゃないですか？",
-  "en": "",
+  "en": "U-Um, that fisherman who rescued you, Mer-san... His name wasn't Largue, was it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -812,7 +812,7 @@
  {
   "id": "02bee0",
   "jp": "えっ！？確かそうだったと思うけど…。でもどうしてそれを？",
-  "en": "",
+  "en": "Huh!? Yeah, I'm pretty sure that was it... But how do you know that?",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -822,7 +822,7 @@
  {
   "id": "02bea0",
   "jp": "ええ、ちょっと。それよりメールさん、お願いがあるんですけど…",
-  "en": "",
+  "en": "Oh, it's just something I heard. Anyway, Mer-san, there's a favor I'd like to ask you...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -832,7 +832,7 @@
  {
   "id": "02be64",
   "jp": "そうね、助けてくれたお礼に私にできる事なら、叶えてみるけど",
-  "en": "",
+  "en": "Sure. You did save me, so if it's something I can do, I'll give it a try.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -842,7 +842,7 @@
  {
   "id": "02be24",
   "jp": "その漁師さんの子供にかけた呪いを解いてもらいたいんですけど…",
-  "en": "",
+  "en": "The curse you put on that fisherman's child... I'd like you to lift it.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -852,7 +852,7 @@
  {
   "id": "02bddc",
   "jp": "えっ！？それが…あなたの願いっていうのなら…いいわ、呪いを解いてあげる",
-  "en": "",
+  "en": "What!? Well... if that's your wish... okay. I'll lift the curse.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -862,7 +862,7 @@
  {
   "id": "02bd84",
   "jp": "えっ！？ま、まあその子には罪はないしそれがあなたの願いなら…いいわ、呪いを解いてあげる",
-  "en": "",
+  "en": "What!? W-Well, it's not the child's fault, and if that's your wish... okay. I'll lift the curse.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -872,7 +872,7 @@
  {
   "id": "02bd74",
   "jp": "本当ですか？",
-  "en": "",
+  "en": "Really?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -882,7 +882,7 @@
  {
   "id": "02bd10",
   "jp": "だって、しょうがないじゃない…この場合。でもそんなのでいいの？真珠くらいだったらあげられるけど…",
-  "en": "",
+  "en": "Well, what else can I do... in a case like this? But is that all you want? I could give you some pearls, at least...",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -892,7 +892,7 @@
  {
   "id": "02bd00",
   "jp": "いいんです！",
-  "en": "",
+  "en": "It's all I want!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -902,7 +902,7 @@
  {
   "id": "02bcd8",
   "jp": "そ。わかったわ。[n]じゃあ呪いを解くわね",
-  "en": "",
+  "en": "Yeah? All right, then.[n]Here goes. I'm lifting the curse.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -912,7 +912,7 @@
  {
   "id": "02bcb8",
   "jp": "…はい、ちゃんと呪いは解いたわ",
-  "en": "",
+  "en": "...There. The curse is good and gone.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -922,7 +922,7 @@
  {
   "id": "02bc9c",
   "jp": "あ、ありがとうございます！",
-  "en": "",
+  "en": "Th-Thank you so much!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -932,7 +932,7 @@
  {
   "id": "02bc7c",
   "jp": "あなたってホントに変わった子ね",
-  "en": "",
+  "en": "You really are a strange girl, you know that?",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -942,7 +942,7 @@
  {
   "id": "02bc50",
   "jp": "ま、いいわ。[n]それじゃ私は海に戻るから…",
-  "en": "",
+  "en": "Oh, well.[n]I'm off, then. Back to the sea...",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -952,7 +952,7 @@
  {
   "id": "02bc2c",
   "jp": "はい！…あのメールさん、お元気で！",
-  "en": "",
+  "en": "Okay! ...And, um, Mer-san, take care of yourself!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -962,7 +962,7 @@
  {
   "id": "02bc18",
   "jp": "ふふ。あなたもね",
-  "en": "",
+  "en": "Heehee. You too.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -972,7 +972,7 @@
  {
   "id": "02bbf0",
   "jp": "（デュランさんの呪いが解けてよかった）",
-  "en": "",
+  "en": "(I'm so glad Durand-san's curse is lifted.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -982,7 +982,7 @@
  {
   "id": "02bbcc",
   "jp": "そうそう。やっぱりこれもあげるわ",
-  "en": "",
+  "en": "Oh, that's right. I'm giving you this after all.",
   "box": "dialogue",
   "speaker": "メール",
   "slots": [
@@ -992,7 +992,7 @@
  {
   "id": "02bbb8",
   "jp": "パールを手に入れた",
-  "en": "",
+  "en": "Pearl acquired!",
   "box": "dialogue",
   "slots": [
    "w:0fa838"
@@ -1001,7 +1001,7 @@
  {
   "id": "02bba0",
   "jp": "イヤです。やりません！",
-  "en": "",
+  "en": "No way. I'm not doing it!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1011,7 +1011,7 @@
  {
   "id": "02bb4c",
   "jp": "そ、そんなにきっぱり言い切らなくてもいいじゃないかい。少しくらい考えて[n]おくれよ",
-  "en": "",
+  "en": "Y-You don't have to put it quite so flatly, do you? You might at least think it over a little, deary.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -1021,7 +1021,7 @@
  {
   "id": "02bb34",
   "jp": "い～え、やりません！",
-  "en": "",
+  "en": "Nope, I'm not doing it!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1031,7 +1031,7 @@
  {
   "id": "02bb18",
   "jp": "そ、そうかい…残念だねぇ",
-  "en": "",
+  "en": "I-Is that so... What a shame.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -1041,7 +1041,7 @@
  {
   "id": "02bb00",
   "jp": "え！？そ、それはねぇ…",
-  "en": "",
+  "en": "Huh!? W-Well, that's, you know...",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -1051,7 +1051,7 @@
  {
   "id": "02baf4",
   "jp": "それは！？",
-  "en": "",
+  "en": "That's what!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1061,7 +1061,7 @@
  {
   "id": "11a9d0",
   "jp": "うっ…",
-  "en": "",
+  "en": "Urk...",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -1071,7 +1071,7 @@
  {
   "id": "02bac0",
   "jp": "あぁ、あんた！[n]どうだった？なにかわかったかい？",
-  "en": "",
+  "en": "Ah, it's you, deary![n]How'd it go? Did you find anything out?",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -1081,7 +1081,7 @@
  {
   "id": "02ba94",
   "jp": "はい、実はあの廃屋の中には人魚がいたんです",
-  "en": "",
+  "en": "Yes. It turns out there was a mermaid in that abandoned house.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1091,7 +1091,7 @@
  {
   "id": "02ba34",
   "jp": "に、人魚！？そ、それで、あんた、その人魚をどうしたんだい？[n]ちゃんと退治してくれたんだろうねぇ",
-  "en": "",
+  "en": "A m-mermaid!? A-And? What did you do with this mermaid? You did get rid of her for us, I hope?",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -1101,7 +1101,7 @@
  {
   "id": "02b9e4",
   "jp": "た、退治って…。[n]その人魚はあの廃屋の中にずっと囚われたままになってたんです",
-  "en": "",
+  "en": "G-Get rid of her...?[n]That mermaid was being held prisoner in that house all this time.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1111,7 +1111,7 @@
  {
   "id": "02b9a4",
   "jp": "だから、鎖を解いて海に帰してあげました。ただ、それだけですよ",
-  "en": "",
+  "en": "So I took off her chains and let her go back to the sea. That's all I did.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1121,7 +1121,7 @@
  {
   "id": "02b96c",
   "jp": "なんだ、そうだったのかい。[n]はいよ、こいつは報酬だよ",
-  "en": "",
+  "en": "Oh, is that all it was?[n]Here you go, deary. Your pay.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -1131,7 +1131,7 @@
  {
   "id": "02b93c",
   "jp": "まあ、なんにせよこれで幽霊屋敷は[n]解決だねぇ！",
-  "en": "",
+  "en": "Well, whatever it was, that takes care of our haunted house!",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "013b74",
   "jp": "よお、ねぇちゃん！一緒に飲もうぜ～[n]ヒック",
-  "en": "",
+  "en": "Hey there, girlie! C'mon, have a drink with me! *Hic!*",
   "box": "dialogue",
   "speaker": "酔っ払い",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "11a698",
   "jp": "！？",
-  "en": "",
+  "en": "!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "013b40",
   "jp": "（ま、また酔っぱらい？もう、いい加減にしてよぉ）",
-  "en": "",
+  "en": "(A-Another drunk? Oh, come on, give me a break...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "013b24",
   "jp": "な？いいだろ、まぁ座れよぉ",
-  "en": "",
+  "en": "C'mon, why not? Have a seat...",
   "box": "dialogue",
   "speaker": "酔っ払い",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "013af8",
   "jp": "もう！お酒臭いからあっちに行ってください！",
-  "en": "",
+  "en": "Ugh! You reek of alcohol, so please go away!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "013ac0",
   "jp": "ちょっとそこのゲスな男！…いい加減にしたらどうかしら？",
-  "en": "",
+  "en": "You there, you vulgar man! ...Don't you think that's quite enough?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "013aa4",
   "jp": "な、なんだネーチャン！？",
-  "en": "",
+  "en": "Wh-Who're you, lady!?",
   "box": "dialogue",
   "speaker": "酔っ払い",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "013a88",
   "jp": "（セ、セリエナさん！？）",
-  "en": "",
+  "en": "(C-Celiena-san!?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "013a50",
   "jp": "じゃあ、あんたが代わりに相手してくれるのかぁ？ヒック",
-  "en": "",
+  "en": "So you're gonna keep me company instead, huuuh? *Hic!*",
   "box": "dialogue",
   "speaker": "酔っ払い",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "013a24",
   "jp": "相手…ねぇ。いいわ、お相手して差し上げるわ",
-  "en": "",
+  "en": "Company... you say? Very well, I'll keep you company.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "013a10",
   "jp": "こーんな風にね！",
-  "en": "",
+  "en": "Juuust like this!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "0139f8",
   "jp": "パシィィィーン！！！",
-  "en": "",
+  "en": "SMAAACK!!!",
   "box": "dialogue",
   "slots": [
    "w:0efb74"
@@ -121,7 +121,7 @@
  {
   "id": "0139d8",
   "jp": "さっ、今のうちに外に出るわよ",
-  "en": "",
+  "en": "Come, let's get outside while we can.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -131,7 +131,7 @@
  {
   "id": "0139cc",
   "jp": "は、はい",
-  "en": "",
+  "en": "R-Right.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -141,7 +141,7 @@
  {
   "id": "013974",
   "jp": "あ、あの…ありがとうございました。[n]でも、どうして助けてくれたりなんか[n]したんですか",
-  "en": "",
+  "en": "U-Um... Thank you very much. But why did you help me?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -151,7 +151,7 @@
  {
   "id": "01392c",
   "jp": "え！？[n]べ、別に…あなたが困っていたから[n]助けたってわけじゃないのよ…",
-  "en": "",
+  "en": "What!?[n]I-It's not as if... I helped you because you were in trouble or anything...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -161,7 +161,7 @@
  {
   "id": "013910",
   "jp": "…ふぅ、…なんていうか…",
-  "en": "",
+  "en": "Well... how should I put it...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -171,7 +171,7 @@
  {
   "id": "11a694",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -181,7 +181,7 @@
  {
   "id": "0138f8",
   "jp": "…ほっとけないのよね",
-  "en": "",
+  "en": "...I just can't leave you alone.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -191,7 +191,7 @@
  {
   "id": "11a68c",
   "jp": "え！？",
-  "en": "",
+  "en": "Huh!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -201,7 +201,7 @@
  {
   "id": "0138d8",
   "jp": "ほら、…何となく…似てるのよ",
-  "en": "",
+  "en": "You know, ...somehow... you remind me of someone.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -211,7 +211,7 @@
  {
   "id": "0138bc",
   "jp": "…え？……だれにですか？",
-  "en": "",
+  "en": "...Huh? ...Who?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -221,7 +221,7 @@
  {
   "id": "01389c",
   "jp": "も、もう！いいわ、この話は！",
-  "en": "",
+  "en": "Oh, honestly! That's enough of that!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -231,7 +231,7 @@
  {
   "id": "01386c",
   "jp": "ところで、魔神が復活するっていう話…本当なの？",
-  "en": "",
+  "en": "By the way, this story about the Demon God coming back... Is it true?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -241,7 +241,7 @@
  {
   "id": "013854",
   "jp": "え！？何でその話を！？",
-  "en": "",
+  "en": "What!? How do you know about that!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -251,7 +251,7 @@
  {
   "id": "013830",
   "jp": "この前ベルナールからちょっと、ね",
-  "en": "",
+  "en": "Bernard told me a little something the other day.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -261,7 +261,7 @@
  {
   "id": "0137ec",
   "jp": "そうですか…。[n]はい…信じて貰えないかもしれないですけど…本当です",
-  "en": "",
+  "en": "I see...[n]Yes... You may not believe me, but... it's true.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -271,7 +271,7 @@
  {
   "id": "0137d4",
   "jp": "…ふぅ～ん、大変なのね",
-  "en": "",
+  "en": "...Hmmm. That must be hard on you.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -281,7 +281,7 @@
  {
   "id": "013790",
   "jp": "いいわ、私も何か手伝ってあげるわ。[n]それらしい情報とか調べてあげる",
-  "en": "",
+  "en": "Very well, I'll lend you a hand. I'll look into it and see what I can find out.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -291,7 +291,7 @@
  {
   "id": "01377c",
   "jp": "え！？本当ですか！",
-  "en": "",
+  "en": "What!? Really!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -301,7 +301,7 @@
  {
   "id": "013734",
   "jp": "べ、別にあなたの為じゃないわよ。私の知的好奇心から手伝うだけなんだから",
-  "en": "",
+  "en": "I-It's not as if I'm doing it for you. I'm only helping out of intellectual curiosity.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -311,7 +311,7 @@
  {
   "id": "013718",
   "jp": "あ、ありがとうございます！",
-  "en": "",
+  "en": "Th-Thank you so much!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -321,7 +321,7 @@
  {
   "id": "013704",
   "jp": "（セリエナさん…）",
-  "en": "",
+  "en": "(Celiena-san...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

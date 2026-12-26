@@ -2,7 +2,7 @@
  {
   "id": "020584",
   "jp": "（カディード王子に来てくれって言われたけど…）",
-  "en": "",
+  "en": "(Prince Cadide did tell me to come, but...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "020540",
   "jp": "（…よく考えたらあの人が本当に王子様かどうかなんてわからないし…）",
-  "en": "",
+  "en": "(...now that I think about it, I have no idea if he's really a prince or not...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "020520",
   "jp": "（もし嘘だったら…どうしよう）",
-  "en": "",
+  "en": "(What if it was all a lie...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0204f4",
   "jp": "ここから先は通行許可証がなければ…[n]ん！？",
-  "en": "",
+  "en": "No one goes beyond this point without a Palace Pass...[n]Hm!?",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0204a4",
   "jp": "何だ、お嬢さんは通行許可証を持っているのか。ここから先は無礼の無いように頼むよ",
-  "en": "",
+  "en": "Oh, you have a Palace Pass, miss? Then go on in, and please mind your manners in there.",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "020490",
   "jp": "（ほ、本物だ！？）",
-  "en": "",
+  "en": "(I-It's real!?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "020460",
   "jp": "（…うわあ～、王宮の中ってこんなに広いんだぁ）",
-  "en": "",
+  "en": "(...Wooow! I had no idea it was this big inside the palace...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "020448",
   "jp": "（あっ、誰か来る！）",
-  "en": "",
+  "en": "(Oh! Someone's coming!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "020438",
   "jp": "あっ！君は…",
-  "en": "",
+  "en": "Ah! It's you...",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "020408",
   "jp": "えっと…あの、カ、カディード王子…[n]こんにちは",
-  "en": "",
+  "en": "Um... uh, P-Prince Cadide... Hello.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "0203ec",
   "jp": "来てくれたんだね、ノアさん",
-  "en": "",
+  "en": "You came, Noir-san.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "0203e0",
   "jp": "は、はい",
-  "en": "",
+  "en": "Y-Yes.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "02038c",
   "jp": "ちょっと父に紹介する前に少しつきあってもらいたいところがあるんだけど…[n]いいかな？",
-  "en": "",
+  "en": "Before I introduce you to my father, there's somewhere I'd like you to come with me for a bit... Would that be all right?",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "02036c",
   "jp": "…つきあってもらいたいところ？",
-  "en": "",
+  "en": "You want me to go somewhere with you...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "020330",
   "jp": "さて…久々にお会いしたということで[n]一戦お願いできますか？",
-  "en": "",
+  "en": "Now then... It has been quite a while, so may I have the pleasure of a bout?",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "020318",
   "jp": "えっ！？ち、ちょっと…",
-  "en": "",
+  "en": "Huh!? W-Wait a second...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "020304",
   "jp": "準備はいいかい？",
-  "en": "",
+  "en": "Are you ready?",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "0202ec",
   "jp": "さすがノアさん…強いね",
-  "en": "",
+  "en": "That's Noir-san for you... You are strong.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -183,7 +183,7 @@
  {
   "id": "0202b0",
   "jp": "カディード王子も強かったです。勝てたのが不思議なくらい…",
-  "en": "",
+  "en": "You were strong too, Prince Cadide. I don't even know how I won...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -193,7 +193,7 @@
  {
   "id": "020258",
   "jp": "まだまだ修行が足りないって事かな…それじゃ、そろそろ父に紹介するよ。謁見の間に行こう",
-  "en": "",
+  "en": "I suppose I still need more training... Well, it's time I introduced you to my father. Let's go to the audience chamber.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -203,7 +203,7 @@
  {
   "id": "020214",
   "jp": "ほぅ、おぬしがノアか…。[n]息子のカディードから、話は聞いておるぞ",
-  "en": "",
+  "en": "Oho, so you're Noir... My son Cadide has told me about you.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -213,7 +213,7 @@
  {
   "id": "0201e4",
   "jp": "なんでも…えらく腕の立つ娘だと聞いておるが…",
-  "en": "",
+  "en": "A girl of remarkable skill, or so I hear...",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -223,7 +223,7 @@
  {
   "id": "0201cc",
   "jp": "い、いえ…それほどでも",
-  "en": "",
+  "en": "Oh, n-no... I'm not all that good.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -233,7 +233,7 @@
  {
   "id": "0201a8",
   "jp": "謙遜する事はないですよ、ノアさん",
-  "en": "",
+  "en": "There's no need to be modest, Noir-san.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -243,7 +243,7 @@
  {
   "id": "02016c",
   "jp": "それにしてもおぬしその格好は…[n]まさかとは思うが冒険者か？",
-  "en": "",
+  "en": "But I must say, those clothes of yours... You're not an adventurer, by any chance, are you?",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -253,7 +253,7 @@
  {
   "id": "02013c",
   "jp": "はい。今は訳あって各地を旅して[n]暮らしています",
-  "en": "",
+  "en": "Yes, sir. I have my reasons, and right now I'm traveling from place to place.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -263,7 +263,7 @@
  {
   "id": "020100",
   "jp": "ほぉ、その若さでひとり旅とは。[n]なかなか気骨のある娘じゃな",
-  "en": "",
+  "en": "Oho, traveling alone at your age? You've got real mettle, my girl.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -273,7 +273,7 @@
  {
   "id": "0200ac",
   "jp": "よし、今日の夜はおぬしのために宴を[n]開こうではないか。[n]存分に楽しんでいくがよい",
-  "en": "",
+  "en": "Very well! Tonight we shall hold a feast in your honor. Enjoy yourself to the fullest!",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -283,7 +283,7 @@
  {
   "id": "020068",
   "jp": "（ええっ！どういうこと！？何か話が大げさな事になってきたような…）",
-  "en": "",
+  "en": "(Whaaat!? What's going on!? This is all turning into kind of a big deal...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -293,7 +293,7 @@
  {
   "id": "020048",
   "jp": "どうだノアよ。食べておるか？",
-  "en": "",
+  "en": "How is it, Noir? Are you eating?",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -303,7 +303,7 @@
  {
   "id": "020028",
   "jp": "は、はい。とても…おいしいです",
-  "en": "",
+  "en": "Y-Yes, sir. It's all... delicious.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -313,7 +313,7 @@
  {
   "id": "01fff8",
   "jp": "（き、緊張してて味なんか[n]わからないよぉ～）",
-  "en": "",
+  "en": "(I'm so nervous I can't taste a thiiing!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -323,7 +323,7 @@
  {
   "id": "01ffd4",
   "jp": "そうか。それではみんなを紹介しよう",
-  "en": "",
+  "en": "Good, good. Then let me introduce you to everyone.",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -333,7 +333,7 @@
  {
   "id": "01ffb8",
   "jp": "私の事はもう知っていますね",
-  "en": "",
+  "en": "You already know me, of course.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -343,7 +343,7 @@
  {
   "id": "01ff64",
   "jp": "私は王女でカレンといいます。…何だかノアさんとは、良いお友達になれそうな気がします",
-  "en": "",
+  "en": "I am Caren, the princess. ...I don't know why, but I have a feeling you and I could be good friends, Noir-san.",
   "box": "dialogue",
   "speaker": "カレン",
   "slots": [
@@ -353,7 +353,7 @@
  {
   "id": "01ff20",
   "jp": "八賢人の一人でブランドルと申します。王宮内の事や国政を司っています",
-  "en": "",
+  "en": "I am Brandol, one of the Eight Sages. I oversee the palace and affairs of state.",
   "box": "dialogue",
   "speaker": "ブランドル",
   "slots": [
@@ -363,7 +363,7 @@
  {
   "id": "01fed0",
   "jp": "…王宮護衛隊長のセイルーンだ。王国内の治安維持と国王の身辺警護が私の任務である",
-  "en": "",
+  "en": "...Seyrune, captain of the royal guard. Keeping the peace in the kingdom and protecting the king's person are my duties.",
   "box": "dialogue",
   "speaker": "セイルーン",
   "slots": [
@@ -373,7 +373,7 @@
  {
   "id": "01fe98",
   "jp": "そして、わしがセルエステス王国第２９代国王コルディアだ",
-  "en": "",
+  "en": "And I am King Cordia, 29th ruler of the Kingdom of Celestes!",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -383,7 +383,7 @@
  {
   "id": "01fe50",
   "jp": "父上、お話はそれくらいにしましょう。せっかくの料理が冷めてしまいます",
-  "en": "",
+  "en": "Father, why don't we leave the talk at that? This fine food is getting cold.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -393,7 +393,7 @@
  {
   "id": "01fe08",
   "jp": "おお、それもそうだな。[n]さぁ、ノアよ。遠慮せずにどんどん[n]食べてくれ",
-  "en": "",
+  "en": "Oh, quite right, quite right. Come, Noir! Don't be shy, eat up, eat up!",
   "box": "dialogue",
   "speaker": "コルディア王",
   "slots": [
@@ -403,7 +403,7 @@
  {
   "id": "01fdf8",
   "jp": "やあ、おはよう",
-  "en": "",
+  "en": "Hey, good morning!",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -413,7 +413,7 @@
  {
   "id": "01fdd4",
   "jp": "えっ！？ああ、おはようございます",
-  "en": "",
+  "en": "Huh!? Oh, good morning.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -423,7 +423,7 @@
  {
   "id": "01fd90",
   "jp": "えっと、俺は門番のドンベルドンって[n]いうんだ。君はノアちゃんだろ？",
-  "en": "",
+  "en": "So, uh, I'm Don Perdon, the gate guard. And you're Noir-chan, right?",
   "box": "dialogue",
   "speaker": "門番",
   "slots": [
@@ -433,7 +433,7 @@
  {
   "id": "11a80c",
   "jp": "はい",
-  "en": "",
+  "en": "Yes.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -444,7 +444,7 @@
  {
   "id": "01fd40",
   "jp": "君、カディード王子の知り合いだったんだね。それじゃ、これからも遊びにおいでよ",
-  "en": "",
+  "en": "I had no idea you were a friend of Prince Cadide's! Well then, come by and visit again anytime!",
   "box": "dialogue",
   "speaker": "ドンペルドン",
   "slots": [
@@ -454,7 +454,7 @@
  {
   "id": "01fd20",
   "jp": "は、はい。ありがとうございます",
-  "en": "",
+  "en": "O-Okay. Thank you very much.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -464,7 +464,7 @@
  {
   "id": "01fce0",
   "jp": "さすがノアさん…今回は何とか勝てたとはいえ…危ないところでした",
-  "en": "",
+  "en": "You are something, Noir-san... I managed to win this time, but... that was a close call.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -474,7 +474,7 @@
  {
   "id": "01fca4",
   "jp": "そんな…あの時、私が王子に勝てたのがまぐれだったんですよ",
-  "en": "",
+  "en": "Oh, no... It was just a fluke that I beat you that other time, Prince Cadide.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -484,7 +484,7 @@
  {
   "id": "01fc4c",
   "jp": "お互いまだまだ修行が必要という事ですね。ではそろそろ父を紹介するよ。謁見の間に行こう",
-  "en": "",
+  "en": "Then we both still need more training. Now, it's time I introduced you to my father. Let's go to the audience chamber.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [

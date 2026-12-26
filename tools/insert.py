@@ -12,6 +12,7 @@ sys.path += [str(ROOT / "tools"), str(ROOT / "tools/engine")]
 import engine  # noqa: E402
 import fit  # noqa: E402
 import gametext  # noqa: E402
+import gfx  # noqa: E402
 import mit  # noqa: E402
 
 BASE = gametext.BASE
@@ -180,11 +181,11 @@ def small_font_block(data, small):
     for y, row in enumerate(sheet):
         for x in range(0, width, 2):
             raw[pixels + y * 128 + x // 2] = row[x] | row[x + 1] << 4
-    block = mit.compress(bytes(raw))
+    block = mit.compress(bytes(raw), size)
     assert mit.decompress(block) == raw
-    assert len(block) <= size, f"small font: {len(block)} bytes compressed, {size} fit"
+    assert len(block) == size, f"small font: {len(block)} bytes compressed, {size} fit"
     out = bytearray(data)
-    out[SMALL_FONT:SMALL_FONT + size] = block.ljust(size, b"\0")
+    out[SMALL_FONT:SMALL_FONT + size] = block
     return bytes(out)
 
 
@@ -228,7 +229,7 @@ def build(mode="en", lines=(), name="noir_en"):
         assert o in entries, f"--line: no string {o:06x}"
         english[o] = to_engine(text)
     english = {**fixed, **english}
-    encoded = {o: full_width(t) if o in CARD_TITLE else words.encode(t) for o, t in english.items()}
+    encoded = {o: full_width(t) if o in CARD_TITLE else words.encode(t, plain=o == LIST_TIME) for o, t in english.items()}
     for o in CARD_TITLE:
         assert len(encoded[o]) == len(original[o][0]), f"{o:06x}: the card title needs {len(original[o][0]) // 2} letters"
     assert (len(encoded[LIST_DATE]), len(encoded[LIST_TIME])) == (1, 6), "the load list's lines moved: see LIST_LINES"
@@ -243,13 +244,19 @@ def build(mode="en", lines=(), name="noir_en"):
     tables = {**font.tables(), **words.tables(), **small.tables(), **engine.grid_table()}
     at, stats = insert_text(w, encoded, tables, original)
     symbols = engine.install(exe, w.put, at)
+    files = {"SYSTEM.DAT": small_font_block((TREE / "SYSTEM.DAT").read_bytes(), small)}
+    if mode == "en":
+        files, patches = gfx.build(files)
+        for off, data in patches.items():
+            w.put(off, data, "graphics table")
+        for off, who in gametext.speaker_fixes(exe).items():
+            w.put(off, bytes([who]), "right name plate")
     out = ROOT / "build"
     out.mkdir(exist_ok=True)
     (out / f"{name}.writes.txt").write_text(w.text(), encoding="ascii")
     (out / f"{name}.strings.lua").write_text("-- original address = address in this build (tools/debug/warp.lua)\nreturn {\n"
                                              + "".join(f"[{o + BASE:#x}]={a + BASE:#x},\n"
                                                        for o, a in stats["moved"].items()) + "}\n", encoding="ascii")
-    system = small_font_block((TREE / "SYSTEM.DAT").read_bytes(), small)
     print(f"text: {len(english)} of {len(entries)} strings in English, {stats['room'] - stats['left']} of {stats['room']} "
           f"bytes used, {len(small.pairs)} letter pairs in the small font")
-    return {"SLPS_014.50": bytes(w.new), "SYSTEM.DAT": system}, {**at, **symbols}
+    return {"SLPS_014.50": bytes(w.new), **files}, {**at, **symbols}

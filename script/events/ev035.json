@@ -2,7 +2,7 @@
  {
   "id": "01a698",
   "jp": "そこのお嬢さん！",
-  "en": "",
+  "en": "You there, young lady!",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01a684",
   "jp": "わ、私…ですか？",
-  "en": "",
+  "en": "M-Me...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01a658",
   "jp": "そうだよぉ～。ちょっとさぁ、見てってくれよ",
-  "en": "",
+  "en": "Yeees, you! C'mon now, have a little look, won't you?",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01a634",
   "jp": "ヒルヒラ名物、自由市場の大安売りさ",
-  "en": "",
+  "en": "It's the Free Market, the pride of Hilhira, and everything's going cheap!",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01a624",
   "jp": "ホントだって！",
-  "en": "",
+  "en": "It's the honest truth!",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01a5e8",
   "jp": "俺の名前はトム。ここで１０年商売してんだ。損はさせないよ",
-  "en": "",
+  "en": "Tom's the name. Ten years I've been in business on this spot. You won't be sorry you stopped!",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "03222c",
   "jp": "はっ！！！",
-  "en": "",
+  "en": "*Gasp!*",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "032214",
   "jp": "（こ、この臭いは…）",
-  "en": "",
+  "en": "(Th-That smell...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0321f8",
   "jp": "よう、ちびちゃんじゃないか",
-  "en": "",
+  "en": "Hey, if it isn't the squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0321dc",
   "jp": "あっ…ベ、ベルナールさん",
-  "en": "",
+  "en": "Oh... B-Bernard-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0321a4",
   "jp": "ちょうどいい、今から食事なんだけど、一緒にどうだい？",
-  "en": "",
+  "en": "Good timing. I was just about to eat. Want to join me?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "032170",
   "jp": "い、い、いえ！[n]さ、さっき食べたばっかりなので！",
-  "en": "",
+  "en": "N-N-No, thank you![n]I-I just ate a minute ago!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "03214c",
   "jp": "（お願い…おなか…鳴らないでっ！）",
-  "en": "",
+  "en": "(Please... stomach... don't growl!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,9 +72,9 @@
  {
   "id": "032134",
   "jp": "そうか、それは残念だな",
-  "en": "",
+  "en": "Oh, yeah? That's a shame.",
   "box": "dialogue",
-  "speaker": "ノア",
+  "speaker": "ベルナール",
   "slots": [
    "w:0fce18"
   ]
@@ -82,7 +82,7 @@
  {
   "id": "03211c",
   "jp": "じゃ、ちび助はどうだ？",
-  "en": "",
+  "en": "Then how about you, pipsqueak?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "032110",
   "jp": "みゅ～ぅ…",
-  "en": "",
+  "en": "Myuuu...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "0320ec",
   "jp": "ト、トトもおなかいっぱいみたいです",
-  "en": "",
+  "en": "T-Toto seems to be full, too.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "0320d0",
   "jp": "ん～？本当にそうなのか？",
-  "en": "",
+  "en": "Hmm? Is he, now?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "032098",
   "jp": "（ま、まずい。何でまたこんな時に…[n]べ、別の話を…）",
-  "en": "",
+  "en": "(Uh-oh. Why now, of all times...?[n]I-I've got to change the subject...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "032040",
   "jp": "あっ！そ、そうだ！前にベルナールさんが言っていた憧れの人って、一体どんな人なんですか？",
-  "en": "",
+  "en": "Oh! I-I know! That man you said you looked up to, Bernard-san. What kind of person was he?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "032034",
   "jp": "憧れの人？",
-  "en": "",
+  "en": "The man I looked up to?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "03201c",
   "jp": "…なんか唐突な話だな…",
-  "en": "",
+  "en": "...That's kind of out of nowhere...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "031fe0",
   "jp": "まあいいか…ちびちゃんが聞きたいって言うのなら話してやるよ",
-  "en": "",
+  "en": "Well, why not...? If you want to hear about him, squirt, I'll tell you.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "031fb4",
   "jp": "確か名前はバルザーさんっていってたっけ…",
-  "en": "",
+  "en": "If I remember right, his name was Balzar-san...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "031f9c",
   "jp": "え？バルザーさん！？",
-  "en": "",
+  "en": "What? Balzar-san!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "031f80",
   "jp": "ちびちゃん…知ってるのか？",
-  "en": "",
+  "en": "Squirt... You know him?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "031f44",
   "jp": "え、ええ。多分それディスティーンの[n]お父さんじゃないかと…",
-  "en": "",
+  "en": "Y-Yes. I think he might be Destin's father...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "031ef4",
   "jp": "ディスティーンって…[n]たしか魔神に石にされたっていう[n]ちびちゃんの幼なじみ…？",
-  "en": "",
+  "en": "Destin...[n]Isn't that your childhood friend, squirt? The one who got turned to stone by the Demon God...?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "031ea0",
   "jp": "ディスティーンって…[n]たしか魔神に石にされていたっていう[n]ちびちゃんの幼なじみ…？",
-  "en": "",
+  "en": "Destin...[n]Isn't that your childhood friend, squirt? The one who'd been turned to stone by the Demon God...?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "031e5c",
   "jp": "は、はい。確か冒険者でバルザーって[n]いう名前だったような気がします",
-  "en": "",
+  "en": "Y-Yes. I'm pretty sure his father was an adventurer, and that his name was Balzar.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "031e50",
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "11aa8c",
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "031e44",
   "jp": "そうか…",
-  "en": "",
+  "en": "I see...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "031e00",
   "jp": "それじゃ、なおのこと、ちびちゃんを[n]放っておくわけにはいかないな",
-  "en": "",
+  "en": "Then I've got all the more reason not to leave you on your own, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -282,7 +282,7 @@
  {
   "id": "031df4",
   "jp": "えっ！？",
-  "en": "",
+  "en": "Huh!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -292,7 +292,7 @@
  {
   "id": "031da8",
   "jp": "命の恩人の息子がそんな目に遭ってるとは…あの時の恩を返すときが来たって訳だ",
-  "en": "",
+  "en": "So that's what his son's going through... That man saved my life. It's time I paid him back.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -302,7 +302,7 @@
  {
   "id": "031d58",
   "jp": "命の恩人の息子がそんな目に遭っていたとは…あの時の恩を返すときが来たって訳だ",
-  "en": "",
+  "en": "So that's what his son went through... That man saved my life. It's time I paid him back.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -312,7 +312,7 @@
  {
   "id": "031d34",
   "jp": "それに、ちびちゃんの恋人だもんな",
-  "en": "",
+  "en": "Besides, he's your boyfriend, right, squirt?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -322,7 +322,7 @@
  {
   "id": "031d20",
   "jp": "ベルナールさん…",
-  "en": "",
+  "en": "Bernard-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

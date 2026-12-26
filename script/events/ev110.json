@@ -2,7 +2,7 @@
  {
   "id": "02e840",
   "jp": "フォルケンさん！",
-  "en": "",
+  "en": "Folken-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02e7fc",
   "jp": "ん！？おう、嬢ちゃん。どうした？[n]俺が突然恋しくなったか？ガハハッ",
-  "en": "",
+  "en": "Hm!? Hey, missy. What's up?[n]Couldn't stand bein' away from me? Gahaha!",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02e7cc",
   "jp": "冗談言ってる場合じゃないんです。大変なんです！",
-  "en": "",
+  "en": "This is no time for jokes! It's an emergency!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02e7a0",
   "jp": "と、とにかくフォルケンさんが造った大砲で…",
-  "en": "",
+  "en": "A-Anyway, that cannon you built, Folken-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02e77c",
   "jp": "今すぐこれを打ち上げて欲しいんです",
-  "en": "",
+  "en": "I need you to shoot this up into the sky with it, right now!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02e768",
   "jp": "何だぁ、これは？",
-  "en": "",
+  "en": "What the heck is this?",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02e758",
   "jp": "そ、それは……",
-  "en": "",
+  "en": "W-Well, it's...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "11aa24",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -84,7 +84,7 @@
  {
   "id": "02e72c",
   "jp": "いや、待った！嬢ちゃん。言わなくていい！",
-  "en": "",
+  "en": "No, hold it, missy! You don't have to tell me!",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -94,7 +94,7 @@
  {
   "id": "02e6f4",
   "jp": "嬢ちゃんを信じるからよ。別にヤバイ事には使わないだろ",
-  "en": "",
+  "en": "I trust you, missy. It's not like you'd use it for anything shady.",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -104,7 +104,7 @@
  {
   "id": "02e6b8",
   "jp": "よし！このフォルケン様に任せときな。急いで準備するからよっ",
-  "en": "",
+  "en": "All right! Leave it to the great Folken-sama! I'll have her ready in no time!",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -114,7 +114,7 @@
  {
   "id": "02e6a4",
   "jp": "フォルケンさんっ！",
-  "en": "",
+  "en": "Folken-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "02e684",
   "jp": "ここなら気兼ねなくぶっ放せるぞ",
-  "en": "",
+  "en": "Out here we can let her rip and nobody'll mind.",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -134,7 +134,7 @@
  {
   "id": "02e668",
   "jp": "用意はいいか、嬢ちゃん？",
-  "en": "",
+  "en": "You ready, missy?",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -144,7 +144,7 @@
  {
   "id": "02e65c",
   "jp": "は、はい！",
-  "en": "",
+  "en": "Y-Yes!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -155,7 +155,7 @@
  {
   "id": "02e648",
   "jp": "それじゃ、いくぞ…",
-  "en": "",
+  "en": "All right, here goes...",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -165,7 +165,7 @@
  {
   "id": "02e634",
   "jp": "ドーーーーン！！！",
-  "en": "",
+  "en": "KABOOOOOM!!!",
   "box": "dialogue",
   "slots": [
    "w:0fb7a0"
@@ -174,7 +174,7 @@
  {
   "id": "02e624",
   "jp": "す、すごい！",
-  "en": "",
+  "en": "W-Wow!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -184,7 +184,7 @@
  {
   "id": "02e600",
   "jp": "ど、どうだ。すごいだろ！ガハハッ",
-  "en": "",
+  "en": "H-How about that? Somethin' else, ain't she! Gahaha!",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -194,7 +194,7 @@
  {
   "id": "02e5cc",
   "jp": "フォルケンさん！…ありがとうございました。お礼は…",
-  "en": "",
+  "en": "Folken-san! ...Thank you so much. How can I repay...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -204,7 +204,7 @@
  {
   "id": "02e590",
   "jp": "おう。いいってことよ。嬢ちゃんのその笑顔がお代だ。ガハハッ",
-  "en": "",
+  "en": "Hey, don't mention it. That smile of yours is all the pay I need, missy. Gahaha!",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -214,7 +214,7 @@
  {
   "id": "02e548",
   "jp": "まぁ、また困った事があったら俺が力になってやるからいつでも尋ねてきな",
-  "en": "",
+  "en": "Anyway, if you're ever in a jam again, come see me anytime. I'll help you out.",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [

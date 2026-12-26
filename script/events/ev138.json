@@ -2,7 +2,7 @@
  {
   "id": "033aa0",
   "jp": "（ふう、ここって本当に賑やかな[n]ところね…。でも、なんか今日は特別[n]人が多いような……）",
-  "en": "",
+  "en": "(Whew, this place really is lively... But it feels like there are even more people than usual today...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "033a94",
   "jp": "（！！）",
-  "en": "",
+  "en": "(!!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "033a5c",
   "jp": "（あれ！トトがいない！[n]　まさか…はぐれちゃった！？）",
-  "en": "",
+  "en": "(Wait! Where's Toto!?[n]Don't tell me... we got separated!?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "033a50",
   "jp": "（……）",
-  "en": "",
+  "en": "(...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -43,7 +43,7 @@
  {
   "id": "033a40",
   "jp": "（……探そう）",
-  "en": "",
+  "en": "(...I have to find him.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -53,7 +53,7 @@
  {
   "id": "033a0c",
   "jp": "トトーーー！トトーーー！[n]出ておいでーーーー！！！",
-  "en": "",
+  "en": "Totooooo! Totooooo![n]Come ooooout!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -63,7 +63,7 @@
  {
   "id": "033a00",
   "jp": "みぅみぅ！",
-  "en": "",
+  "en": "Mew mew!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -74,7 +74,7 @@
  {
   "id": "0339b0",
   "jp": "トト！ダメじゃない、勝手にどこかに[n]行っちゃ！もう離れちゃダメだよ………あれ？",
-  "en": "",
+  "en": "Toto! You can't just go running off like that! Don't you leave my side again, okay? ...Huh?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -84,7 +84,7 @@
  {
   "id": "03398c",
   "jp": "この石は…？トトが持ってきたの？",
-  "en": "",
+  "en": "What's this stone...? Did you bring this, Toto?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -94,7 +94,7 @@
  {
   "id": "03397c",
   "jp": "…どこから！",
-  "en": "",
+  "en": "...Where did you get it!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -104,7 +104,7 @@
  {
   "id": "033970",
   "jp": "…みぅう～",
-  "en": "",
+  "en": "...Meeew...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -114,7 +114,7 @@
  {
   "id": "033930",
   "jp": "…まあ…いいか。どこにあったのか[n]わからないし…貰っちゃお…",
-  "en": "",
+  "en": "...Oh, well... I guess it's fine. There's no telling where it came from... so I'll just keep it...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "03391c",
   "jp": "石？を手に入れた",
-  "en": "",
+  "en": "Stone? acquired!",
   "box": "dialogue",
   "slots": [
    "w:0fd844"

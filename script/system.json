@@ -11,7 +11,7 @@
  {
   "id": "005854",
   "jp": "すでにこの魔法は持っています[n]宝箱に戻しました",
-  "en": "",
+  "en": "You already have this spell.[n]It was put back in the chest.",
   "box": "system",
   "slots": [
    "li:05dd88/05dd90"
@@ -20,7 +20,7 @@
  {
   "id": "005884",
   "jp": "アイテムはこれ以上持てません[n]宝箱に戻しました",
-  "en": "",
+  "en": "You can't carry any more items.[n]It was put back in the chest.",
   "box": "system",
   "slots": [
    "li:05ddf8/05de00"
@@ -47,7 +47,7 @@
  {
   "id": "005bf0",
   "jp": "近くの廃屋",
-  "en": "Nearby Ruin",
+  "en": "Nearby Abandoned House",
   "box": "system",
   "slots": [
    "w:0e7e80",
@@ -123,7 +123,7 @@
  {
   "id": "005c48",
   "jp": "期限切れだけど",
-  "en": "Overdue, but: []",
+  "en": "Overdue, but still active: []",
   "box": "system",
   "slots": [
    "li:065dc0/065dc4",
@@ -183,7 +183,7 @@
  {
   "id": "005ca8",
   "jp": "ソレイラントにある街外れの廃屋に出入りする怪しい男を調べる仕事だよ",
-  "en": "",
+  "en": "The job: look into a suspicious man seen going in and out of an abandoned house on the edge of Soleilant.",
   "box": "system",
   "slots": [
    "li:066120/066128"
@@ -192,7 +192,7 @@
  {
   "id": "005cec",
   "jp": "セルにある街の近くの洞窟に住むゴブリン退治の仕事だよ",
-  "en": "",
+  "en": "The job: wipe out the Goblins living in a cave near the city of Cel.",
   "box": "system",
   "slots": [
    "li:06613c/066144"
@@ -201,7 +201,7 @@
  {
   "id": "005d24",
   "jp": "アルディナ沖に住み着いたイカの化け物退治する仕事だよ",
-  "en": "",
+  "en": "The job: get rid of the monster squid that's settled in the waters off Aldina.",
   "box": "system",
   "slots": [
    "li:06614c/066154"
@@ -210,7 +210,7 @@
  {
   "id": "005d5c",
   "jp": "ソレイラントとヒルヒラの間にある湿地帯から燃える土を取ってくる仕事だよ",
-  "en": "",
+  "en": "The job: bring back some Burning Soil from the marsh between Soleilant and Hilhira.",
   "box": "system",
   "slots": [
    "li:066168/066170"
@@ -219,7 +219,7 @@
  {
   "id": "005da4",
   "jp": "ミレーヌさんから頼まれたエーファンのフィレイという仕立屋から新しいドレスを引き取ってくる仕事だよ",
-  "en": "",
+  "en": "The job: pick up a new dress for Mylene-san from a dressmaker named Filey in Ephan.",
   "box": "system",
   "slots": [
    "li:066178/066180"
@@ -246,7 +246,7 @@
  {
   "id": "005e38",
   "jp": "今から皿洗いをする仕事だよ",
-  "en": "",
+  "en": "The job: wash dishes, starting right now.",
   "box": "system",
   "slots": [
    "li:066294/06629c"
@@ -264,7 +264,7 @@
  {
   "id": "005e60",
   "jp": "今から注文取りをする仕事だよ",
-  "en": "",
+  "en": "The job: take orders, starting right now.",
   "box": "system",
   "slots": [
    "li:0662b0/0662b8"
@@ -273,7 +273,7 @@
  {
   "id": "005e80",
   "jp": "今から下働きをする仕事だよ",
-  "en": "",
+  "en": "The job: do odd chores, starting right now.",
   "box": "system",
   "slots": [
    "li:0662cc/0662d4"
@@ -282,7 +282,7 @@
  {
   "id": "005e9c",
   "jp": "今から調理をする仕事だよ",
-  "en": "",
+  "en": "The job: cook, starting right now.",
   "box": "system",
   "slots": [
    "li:0662e8/0662f0"
@@ -591,7 +591,7 @@
  {
   "id": "00616c",
   "jp": "街外れの廃屋",
-  "en": "Ruin at the Edge of Town",
+  "en": "Abandoned House on the Outskirts",
   "box": "system",
   "slots": [
    "li:06725c/067260"
@@ -627,7 +627,7 @@
  {
   "id": "0061b8",
   "jp": "期限切れで報酬はありません",
-  "en": "",
+  "en": "The deadline has passed, so there's no pay.",
   "box": "system",
   "slots": [
    "li:067558/06755c"
@@ -682,7 +682,7 @@
  {
   "id": "006300",
   "jp": "護衛依頼に失敗しちゃった…",
-  "en": "",
+  "en": "I failed the escort job...",
   "box": "system",
   "slots": [
    "li:068af8/068b00"
@@ -727,7 +727,7 @@
  {
   "id": "00634c",
   "jp": "これは『",
-  "en": "This is: []",
+  "en": "This is []",
   "box": "system",
   "slots": [
    "li:06aa54/06aa58"
@@ -736,7 +736,7 @@
  {
   "id": "006358",
   "jp": "』じゃ～",
-  "en": ". Yes indeed, hohoho~!",
+  "en": ". Yes, indeed!",
   "box": "system",
   "slots": [
    "li:06aad4/06aadc"
@@ -1044,7 +1044,7 @@
  {
   "id": "006528",
   "jp": "魔獣調教では[n]君の持つ魔法を[n]魔獣に教え込む事が出来る",
-  "en": "",
+  "en": "Monster Taming allows you[n]to teach the spells you possess[n]to a monster.",
   "box": "system",
   "slots": [
    "li:06bd50/06bd58"
@@ -1053,7 +1053,7 @@
  {
   "id": "006560",
   "jp": "但し、魔獣は８つまでしか魔法が覚えられない。一度覚えた魔法を取り消すことも不可能だ",
-  "en": "",
+  "en": "A monster, however, can learn no more than eight spells. Once learned, a spell cannot be forgotten.",
   "box": "system",
   "slots": [
    "li:06bd70/06bd78"
@@ -1062,7 +1062,7 @@
  {
   "id": "0065b4",
   "jp": "金額は教え込む魔法の価値に等しい。[n]強い魔法ほど教え込むのが[n]難しいからだ",
-  "en": "",
+  "en": "The fee is equal to the worth of the spell.[n]The stronger the spell, the harder it is to teach.",
   "box": "system",
   "slots": [
    "li:06bd88/06bd90"
@@ -1071,7 +1071,7 @@
  {
   "id": "006600",
   "jp": "だが、我がアカデミーでは失敗はない。その点は安心したまえ",
-  "en": "",
+  "en": "Our Academy, however, does not fail. On that point you may rest assured.",
   "box": "system",
   "slots": [
    "li:06bda0/06bda8"
@@ -1080,7 +1080,7 @@
  {
   "id": "00663c",
   "jp": "魔獣のＭＰと魔法ＭＰに気を付けよ",
-  "en": "",
+  "en": "Do bear in mind the monster's MP and the MP the spell requires.",
   "box": "system",
   "slots": [
    "li:06bdb8/06bdc0"
@@ -1089,7 +1089,7 @@
  {
   "id": "006660",
   "jp": "魔獣を選びたまえ",
-  "en": "",
+  "en": "You may choose a monster.",
   "box": "system",
   "slots": [
    "li:06bef4/06befc"
@@ -1098,7 +1098,7 @@
  {
   "id": "006674",
   "jp": "どの魔法を覚え込ませるのか？",
-  "en": "",
+  "en": "Which spell shall it be taught?",
   "box": "system",
   "slots": [
    "li:06c09c/06c0a4"
@@ -1107,7 +1107,7 @@
  {
   "id": "006694",
   "jp": "これから魔法を覚え込ませるが[n]本当に良いのかね？",
-  "en": "",
+  "en": "The spell will now be taught.[n]Are you quite certain?",
   "box": "system",
   "slots": [
    "li:06c150/06c158"
@@ -1116,7 +1116,7 @@
  {
   "id": "0066c8",
   "jp": "魔獣を持っていないようだ[n]出直したまえ",
-  "en": "",
+  "en": "You do not appear to have any monsters.[n]Come back when you do.",
   "box": "system",
   "slots": [
    "li:06c3a4/06c3ac"
@@ -1125,7 +1125,7 @@
  {
   "id": "0066f0",
   "jp": "名前を変更したい魔獣を選びたまえ",
-  "en": "",
+  "en": "You may choose the monster you wish to rename.",
   "box": "system",
   "slots": [
    "li:06c3c4/06c3cc"
@@ -1134,7 +1134,7 @@
  {
   "id": "006714",
   "jp": "君に見せられるのはこれだけだ。[n]レベルを上げたら[n]もっと見せて上げよう",
-  "en": "",
+  "en": "This is all that I can show you.[n]Raise your level,[n]and I shall show you more.",
   "box": "system",
   "slots": [
    "li:06cda8/06cdb0"
@@ -1143,7 +1143,7 @@
  {
   "id": "00675c",
   "jp": "これが合成できる魔獣の全てだ",
-  "en": "",
+  "en": "These are all the monsters that can be created by fusion.",
   "box": "system",
   "slots": [
    "li:06cdb8/06cdbc"
@@ -1396,7 +1396,7 @@
  {
   "id": "006960",
   "jp": "がほしいんですの。確か",
-  "en": " is my wish. I hear []",
+  "en": "would be lovely. I believe []",
   "box": "system",
   "slots": [
    "li:06e204/06e20c"
@@ -1442,7 +1442,7 @@
  {
   "id": "006a24",
   "jp": "どうしようかな～",
-  "en": "Hmm, what should I do~?",
+  "en": "Hmm, what should I do?",
   "box": "system",
   "slots": [
    "w:0e87d4"
@@ -1478,7 +1478,7 @@
  {
   "id": "006a64",
   "jp": "沢山買っちゃおうかな～",
-  "en": "Maybe I'll buy lots of things~!",
+  "en": "Maybe I'll buy lots of things!",
   "box": "system",
   "slots": [
    "w:0e87b4"
@@ -1541,7 +1541,7 @@
  {
   "id": "006b04",
   "jp": "お兄さま、素敵！",
-  "en": "Oh, big brother, you're dreamy!",
+  "en": "Oh, sir, you're dreamy!",
   "box": "system",
   "slots": [
    "w:0e877c"
@@ -1622,7 +1622,7 @@
  {
   "id": "006bc8",
   "jp": "どうしようかな～",
-  "en": "Hmm, what should I do~?",
+  "en": "Hmm, what should I do?",
   "box": "system",
   "slots": [
    "w:0e8864"
@@ -1658,7 +1658,7 @@
  {
   "id": "006c08",
   "jp": "沢山買っちゃおうかな～",
-  "en": "Maybe I'll buy lots of things~!",
+  "en": "Maybe I'll buy lots of things!",
   "box": "system",
   "slots": [
    "w:0e8844"
@@ -1820,7 +1820,7 @@
  {
   "id": "006d9c",
   "jp": "（…あと…",
-  "en": "(...Just []",
+  "en": "(...Days left: []",
   "box": "system",
   "slots": [
    "li:06fc6c/06fc80"
@@ -1829,7 +1829,7 @@
  {
   "id": "006da8",
   "jp": "日…[n]…ディス…ティーン…）",
-  "en": "",
+  "en": "...[n]...Des...tin...)",
   "box": "system",
   "slots": [
    "li:06fc98/06fca0"
@@ -1897,7 +1897,7 @@
  {
   "id": "006ffc",
   "jp": "（依頼を１つも受けていないよ）",
-  "en": "",
+  "en": "(I haven't taken on a single job.)",
   "box": "system",
   "slots": [
    "li:07fd34/07fd3c"
@@ -1906,7 +1906,7 @@
  {
   "id": "00701c",
   "jp": "メモリーカードの空きブロックが[n]不足しています",
-  "en": "",
+  "en": "There are not enough free blocks on the memory card.",
   "box": "system",
   "slots": [
    "li:07ff4c/07ff54"
@@ -1915,7 +1915,7 @@
  {
   "id": "00704c",
   "jp": "メモリーカードがありません[n]スロット１に差し込んでください",
-  "en": "",
+  "en": "There is no memory card.[n]Please insert one into slot 1.",
   "box": "system",
   "slots": [
    "li:07ff74/07ff7c",
@@ -1930,7 +1930,7 @@
  {
   "id": "007088",
   "jp": "セーブ中です[n]メモリーカードを抜かないでください",
-  "en": "",
+  "en": "Saving.[n]Do not remove the memory card.",
   "box": "system",
   "slots": [
    "li:080020/08002c"
@@ -1939,7 +1939,7 @@
  {
   "id": "0070bc",
   "jp": "セーブしました",
-  "en": "",
+  "en": "Saved.",
   "box": "system",
   "slots": [
    "li:07ffa4/07ffac"
@@ -1948,7 +1948,7 @@
  {
   "id": "0070cc",
   "jp": "セーブに失敗しました",
-  "en": "",
+  "en": "Save failed.",
   "box": "system",
   "slots": [
    "li:080060/080068"
@@ -1957,7 +1957,7 @@
  {
   "id": "0070e4",
   "jp": "メモリーカードが壊れています",
-  "en": "",
+  "en": "The memory card is damaged.",
   "box": "system",
   "slots": [
    "li:0801d4/0801d8",
@@ -1977,7 +1977,7 @@
  {
   "id": "007118",
   "jp": "ロード中です[n]メモリーカードを抜かないでください",
-  "en": "",
+  "en": "Loading.[n]Do not remove the memory card.",
   "box": "system",
   "slots": [
    "li:080354/08035c"
@@ -1986,7 +1986,7 @@
  {
   "id": "00714c",
   "jp": "ロード終了",
-  "en": "",
+  "en": "Loading complete.",
   "box": "system",
   "slots": [
    "li:0802e0/0802e8"
@@ -1995,7 +1995,7 @@
  {
   "id": "007158",
   "jp": "ロードに失敗しました",
-  "en": "",
+  "en": "Load failed.",
   "box": "system",
   "slots": [
    "li:080390/080394"
@@ -2004,7 +2004,7 @@
  {
   "id": "007170",
   "jp": "メモリーカードが初期化されていません",
-  "en": "",
+  "en": "The memory card is not formatted.",
   "box": "system",
   "slots": [
    "li:080500/080504"
@@ -2013,7 +2013,7 @@
  {
   "id": "007198",
   "jp": "メモリーカードが初期化されていません[n]フォーマットしてよろしいですか？",
-  "en": "",
+  "en": "The memory card is not formatted.[n]Do you want to format it?",
   "box": "system",
   "slots": [
    "li:080558/08055c"
@@ -2022,7 +2022,7 @@
  {
   "id": "0071e0",
   "jp": "フォーマット中です[n]メモリーカードを抜かないでください",
-  "en": "",
+  "en": "Formatting.[n]Do not remove the memory card.",
   "box": "system",
   "slots": [
    "li:08062c/080634"
@@ -2031,7 +2031,7 @@
  {
   "id": "007218",
   "jp": "フォーマットに成功しました",
-  "en": "",
+  "en": "Format complete.",
   "box": "system",
   "slots": [
    "li:080668/080670"
@@ -2040,7 +2040,7 @@
  {
   "id": "007234",
   "jp": "フォーマットに失敗しました",
-  "en": "",
+  "en": "Format failed.",
   "box": "system",
   "slots": [
    "li:08068c/080694"
@@ -2112,7 +2112,7 @@
  {
   "id": "0072cc",
   "jp": "効果音ボリューム",
-  "en": "Sound Volume",
+  "en": "Sound Effects Volume",
   "box": "system",
   "slots": [
    "w:0eb998"
@@ -2157,7 +2157,7 @@
  {
   "id": "0073fc",
   "jp": "水上都市アルディナに行けるようになった",
-  "en": "",
+  "en": "You can now travel to Aldina, City on the Water.",
   "box": "system",
   "slots": [
    "w:0ec9a4"
@@ -2166,7 +2166,7 @@
  {
   "id": "007424",
   "jp": "空中都市エーファンにいけるようになった",
-  "en": "",
+  "en": "You can now travel to Ephan, City in the Sky.",
   "box": "system",
   "slots": [
    "w:0ec99c"
@@ -2175,7 +2175,7 @@
  {
   "id": "00744c",
   "jp": "風の神殿に行けるようになった",
-  "en": "",
+  "en": "You can now travel to the Wind Temple.",
   "box": "system",
   "slots": [
    "w:0ec994"
@@ -2184,7 +2184,7 @@
  {
   "id": "00746c",
   "jp": "この魔獣はパーティーに組み込まれているね。どうしよう…",
-  "en": "",
+  "en": "This monster's in my party. What should I do...?",
   "box": "system",
   "slots": [
    "w:0ec98c"
@@ -2193,7 +2193,7 @@
  {
   "id": "0074a4",
   "jp": "この魔獣はパーティーに組み込まれているね。本当に売ろうかな…",
-  "en": "",
+  "en": "This monster's in my party. Should I really sell it...?",
   "box": "system",
   "slots": [
    "w:0ec984"
@@ -2202,7 +2202,7 @@
  {
   "id": "0074e4",
   "jp": "使ったり、捨てたりできないよ！",
-  "en": "",
+  "en": "I can't use that or throw it away!",
   "box": "system",
   "slots": [
    "w:0ec97c"
@@ -2211,7 +2211,7 @@
  {
   "id": "007504",
   "jp": "アイテムをひとつも持っていないよ",
-  "en": "",
+  "en": "I don't have a single item.",
   "box": "system",
   "slots": [
    "w:0ec974"
@@ -2220,7 +2220,7 @@
  {
   "id": "007528",
   "jp": "さぁいくよ！",
-  "en": "",
+  "en": "Okay, here we go!",
   "box": "system",
   "slots": [
    "w:0ec96c"
@@ -2229,7 +2229,7 @@
  {
   "id": "007538",
   "jp": "（えーっと、用があるのは…）",
-  "en": "",
+  "en": "(Let's see, the place I need to go is...)",
   "box": "system",
   "slots": [
    "w:0ec964"
@@ -2238,7 +2238,7 @@
  {
   "id": "007558",
   "jp": "（中庭かな？）",
-  "en": "",
+  "en": "(The courtyard, maybe?)",
   "box": "system",
   "slots": [
    "w:0ec95c"
@@ -2247,7 +2247,7 @@
  {
   "id": "007568",
   "jp": "（部屋にいるのかな？）",
-  "en": "",
+  "en": "(In their room, maybe?)",
   "box": "system",
   "slots": [
    "w:0ec954"
@@ -2256,7 +2256,7 @@
  {
   "id": "007580",
   "jp": "（誰もいない…）",
-  "en": "",
+  "en": "(There's nobody here...)",
   "box": "system",
   "slots": [
    "w:0ec94c"
@@ -2265,7 +2265,7 @@
  {
   "id": "007594",
   "jp": "何をしようかな？",
-  "en": "",
+  "en": "What should I do?",
   "box": "system",
   "slots": [
    "w:0ec944"
@@ -2274,7 +2274,7 @@
  {
   "id": "0075a8",
   "jp": "どこに行こうかな？",
-  "en": "",
+  "en": "Where should I go?",
   "box": "system",
   "slots": [
    "w:0ec93c"
@@ -2283,7 +2283,7 @@
  {
   "id": "0075bc",
   "jp": "ありがとうノアさん[n]また面白いアイテムを持ってきて[n]下さい",
-  "en": "",
+  "en": "Thank you, Noir-san.[n]Do bring me more[n]interesting items.",
   "box": "system",
   "slots": [
    "w:0ec934"
@@ -2292,7 +2292,7 @@
  {
   "id": "0075f8",
   "jp": "珍しいアイテムは持っていませんね[n]またの機会にしましょう",
-  "en": "",
+  "en": "You don't seem to have any rare items.[n]Another time, then.",
   "box": "system",
   "slots": [
    "w:0ec92c"
@@ -2301,7 +2301,7 @@
  {
   "id": "007634",
   "jp": "「ノアちゃん。城へは入れないよ。カレン様が倒れてから城内は大騒ぎなんだ」",
-  "en": "",
+  "en": "Noir-chan, you can't come into the castle. It's been in an uproar ever since Caren-sama collapsed.",
   "box": "system",
   "slots": [
    "w:0ec924"
@@ -2310,7 +2310,7 @@
  {
   "id": "007680",
   "jp": "ノアちゃ～ん退屈だよ～[n]…ってみんなには内緒だよ",
-  "en": "",
+  "en": "Noir-chan, I'm sooo bored![n]...But don't tell anybody I said that, okay?",
   "box": "system",
   "slots": [
    "w:0ec91c"
@@ -2319,7 +2319,7 @@
  {
   "id": "0076b4",
   "jp": "今日は天気がいいから…ふぁぁぁ～って眠くなっちゃうよ…",
-  "en": "",
+  "en": "The weather's so nice today... *Yaaawn*... It's making me sleepy...",
   "box": "system",
   "slots": [
    "w:0ec914"
@@ -2328,7 +2328,7 @@
  {
   "id": "0076ec",
   "jp": "やぁノアちゃん！[n]ふっ、俺に会いに来た……わけないか",
-  "en": "",
+  "en": "Hey there, Noir-chan![n]Heh, come to see little old me... Nah, 'course not.",
   "box": "system",
   "slots": [
    "w:0ec90c"
@@ -2337,7 +2337,7 @@
  {
   "id": "007724",
   "jp": "今日は何のようだい？",
-  "en": "",
+  "en": "So what brings you here today?",
   "box": "system",
   "slots": [
    "w:0ec904"
@@ -2346,7 +2346,7 @@
  {
   "id": "00773c",
   "jp": "う～ん、通行許可証がなければ通すわけには行かないんだよ…",
-  "en": "",
+  "en": "Hmm, I can't let you through without a Palace Pass, you see...",
   "box": "system",
   "slots": [
    "w:0ec8fc"
@@ -2355,7 +2355,7 @@
  {
   "id": "007778",
   "jp": "通行許可証がなければ通すわけにはいかない",
-  "en": "",
+  "en": "No one passes without a Palace Pass.",
   "box": "system",
   "slots": [
    "w:0ec8f4"
@@ -2364,7 +2364,7 @@
  {
   "id": "0077a4",
   "jp": "合成に使う魔獣が２体以上いる[n]どの魔獣を合成するのだ？",
-  "en": "",
+  "en": "You have more than one monster suitable for this fusion.[n]Which one shall we use?",
   "box": "system",
   "slots": [
    "w:0ec8ec"
@@ -2373,7 +2373,7 @@
  {
   "id": "0077dc",
   "jp": "では引き渡そう",
-  "en": "",
+  "en": "Then I shall hand it over.",
   "box": "system",
   "slots": [
    "w:0ec8e4"
@@ -2382,7 +2382,7 @@
  {
   "id": "0077ec",
   "jp": "どの魔獣を引き取るか選びたまえ",
-  "en": "",
+  "en": "You may choose the monster you wish to collect.",
   "box": "system",
   "slots": [
    "w:0ec8dc"
@@ -2391,7 +2391,7 @@
  {
   "id": "00780c",
   "jp": "引き取る余裕がないようだ[n]魔獣を整理してもう一度来たまえ",
-  "en": "",
+  "en": "You do not appear to have room to take it.[n]Put your monsters in order and come again.",
   "box": "system",
   "slots": [
    "w:0ec8d4"
@@ -2400,7 +2400,7 @@
  {
   "id": "007848",
   "jp": "期間を終了した魔獣がいない。[n]後日出直してくるが良い",
-  "en": "",
+  "en": "None of your monsters has finished training yet.[n]You may come back another day.",
   "box": "system",
   "slots": [
    "w:0ec8cc"
@@ -2409,7 +2409,7 @@
  {
   "id": "007880",
   "jp": "現在一体も預かっていないようだ",
-  "en": "",
+  "en": "We are not holding any monsters for you at present.",
   "box": "system",
   "slots": [
    "w:0ec8c4"
@@ -2418,7 +2418,7 @@
  {
   "id": "0078a0",
   "jp": "君から預かった魔獣は限度を超えている期間が終了した魔獣を引き取りたまえ",
-  "en": "",
+  "en": "We are holding as many of your monsters as we can. You may collect any that have finished training.",
   "box": "system",
   "slots": [
    "w:0ec8bc"
@@ -2427,7 +2427,7 @@
  {
   "id": "0078e8",
   "jp": "魔獣を持たぬ者には用はない",
-  "en": "",
+  "en": "I have no business with one who has no monsters.",
   "box": "system",
   "slots": [
    "w:0ec8b4"
@@ -2436,7 +2436,7 @@
  {
   "id": "007904",
   "jp": "では預かろう。忘れずに受け取りに来なさい",
-  "en": "",
+  "en": "Then I shall take charge of it. Do not forget to come and collect it.",
   "box": "system",
   "slots": [
    "w:0ec8ac"
@@ -2445,7 +2445,7 @@
  {
   "id": "007930",
   "jp": "所持金が足りないようだ。[n]訓練法や期間及び方針を変えることで[n]金額は変動する",
-  "en": "",
+  "en": "You appear to be short of money.[n]The fee changes with the training method, the period and the regimen.",
   "box": "system",
   "slots": [
    "w:0ec8a4"
@@ -2454,7 +2454,7 @@
  {
   "id": "007980",
   "jp": "本当に預かっても良いのか？",
-  "en": "",
+  "en": "Are you quite certain you wish to leave it with us?",
   "box": "system",
   "slots": [
    "w:0ec89c"
@@ -2463,7 +2463,7 @@
  {
   "id": "00799c",
   "jp": "選択された訓練ではこれ以上の能力アップは見込めない",
-  "en": "",
+  "en": "The training you have chosen will not raise its abilities any further.",
   "box": "system",
   "slots": [
    "w:0ec894"
@@ -2472,7 +2472,7 @@
  {
   "id": "0079d0",
   "jp": "方針はどうするのだ？[n]当然つらいほどその効果は上がる",
-  "en": "",
+  "en": "What of the regimen?[n]Naturally, the harsher it is, the greater the effect.",
   "box": "system",
   "slots": [
    "w:0ec88c"
@@ -2481,7 +2481,7 @@
  {
   "id": "007a08",
   "jp": "期間はどうするのかね？",
-  "en": "",
+  "en": "And for how long?",
   "box": "system",
   "slots": [
    "w:0ec884"
@@ -2490,7 +2490,7 @@
  {
   "id": "007a20",
   "jp": "訓練方法を選びたまえ[n]魔獣の特性に合わせた方が効果的だ",
-  "en": "",
+  "en": "You may choose a training method.[n]One suited to the monster's nature is most effective.",
   "box": "system",
   "slots": [
    "w:0ec87c"
@@ -2499,7 +2499,7 @@
  {
   "id": "007a58",
   "jp": "まず魔獣を選びなさい",
-  "en": "",
+  "en": "First, choose a monster.",
   "box": "system",
   "slots": [
    "w:0ec874"
@@ -2508,7 +2508,7 @@
  {
   "id": "007a70",
   "jp": "魔獣養成では魔獣を指定期間預かる。[n]君の希望通りに成長させよう",
-  "en": "",
+  "en": "In Monster Training, we keep your monster for a set period.[n]It will be raised just as you wish.",
   "box": "system",
   "slots": [
    "w:0ec86c"
@@ -2517,7 +2517,7 @@
  {
   "id": "007ab0",
   "jp": "調教出来る魔獣か…教え込む魔法が無いようだ",
-  "en": "",
+  "en": "You appear to have no monster that can be tamed... or no spell to teach it.",
   "box": "system",
   "slots": [
    "w:0ec864"
@@ -2526,7 +2526,7 @@
  {
   "id": "007adc",
   "jp": "…どうやら所持金が足りないようだ",
-  "en": "",
+  "en": "...You appear to be short of money.",
   "box": "system",
   "slots": [
    "w:0ec85c"
@@ -2535,7 +2535,7 @@
  {
   "id": "007b00",
   "jp": "合成には銀貨１０００枚が必要だ。[n]…どうやら所持金が足りないようだ",
-  "en": "",
+  "en": "A fusion requires 1000 silver.[n]...You appear to be short of money.",
   "box": "system",
   "slots": [
    "w:0ec854"
@@ -2544,7 +2544,7 @@
  {
   "id": "007b44",
   "jp": "魔獣に特定アイテムを加えることにより上位の魔獣に変化させる",
-  "en": "",
+  "en": "Adding a particular item to a monster transforms it into a higher-ranking monster.",
   "box": "system",
   "slots": [
    "w:0ec84c"
@@ -2553,7 +2553,7 @@
  {
   "id": "007b80",
   "jp": "合成に必要な魔獣か[n]アイテムが無いようだ",
-  "en": "",
+  "en": "You appear to lack the monster[n]or the item needed for the fusion.",
   "box": "system",
   "slots": [
    "w:0ec844"
@@ -2562,7 +2562,7 @@
  {
   "id": "007bac",
   "jp": "造りたい魔獣を選びたまえ",
-  "en": "",
+  "en": "You may choose the monster you wish to create.",
   "box": "system",
   "slots": [
    "w:0ec83c"
@@ -2571,7 +2571,7 @@
  {
   "id": "007bc8",
   "jp": "他に用はあるかね？",
-  "en": "",
+  "en": "Is there anything else you require?",
   "box": "system",
   "slots": [
    "w:0ec834"
@@ -2580,7 +2580,7 @@
  {
   "id": "007bdc",
   "jp": "何のようかね？",
-  "en": "",
+  "en": "What is your business here?",
   "box": "system",
   "slots": [
    "w:0ec82c"
@@ -2589,7 +2589,7 @@
  {
   "id": "007bec",
   "jp": "ではどうぞ",
-  "en": "",
+  "en": "Here you are, then.",
   "box": "system",
   "slots": [
    "w:0ec824"
@@ -2598,7 +2598,7 @@
  {
   "id": "007bf8",
   "jp": "アイテムが一杯です",
-  "en": "",
+  "en": "You can't carry any more items.",
   "box": "system",
   "slots": [
    "w:0ec81c"
@@ -2607,7 +2607,7 @@
  {
   "id": "007c0c",
   "jp": "そのアイテムでよろしいですか？",
-  "en": "",
+  "en": "Is that item all right?",
   "box": "system",
   "slots": [
    "w:0ec814"
@@ -2616,7 +2616,7 @@
  {
   "id": "007c2c",
   "jp": "申し訳ありません。勝利ポイントが足りません",
-  "en": "",
+  "en": "I'm very sorry. You don't have enough victory points.",
   "box": "system",
   "slots": [
    "w:0ec80c"
@@ -2625,7 +2625,7 @@
  {
   "id": "007c58",
   "jp": "どのアイテムにしましょうか？",
-  "en": "",
+  "en": "Which item would you like?",
   "box": "system",
   "slots": [
    "w:0ec804"
@@ -2634,7 +2634,7 @@
  {
   "id": "007c78",
   "jp": "すいません。大会に出られるのは１日に一度きりなんです",
-  "en": "",
+  "en": "I'm sorry. You may only enter the tournament once a day.",
   "box": "system",
   "slots": [
    "w:0ec7fc"
@@ -2643,7 +2643,7 @@
  {
   "id": "007cb0",
   "jp": "大丈夫ですか？また挑戦して下さいね",
-  "en": "",
+  "en": "Are you all right? Please come and try again.",
   "box": "system",
   "slots": [
    "w:0ec7f4"
@@ -2652,7 +2652,7 @@
  {
   "id": "007cd4",
   "jp": "ノアさんて強いんですね",
-  "en": "",
+  "en": "You really are strong, Noir-san.",
   "box": "system",
   "slots": [
    "w:0ec7ec"
@@ -2661,7 +2661,7 @@
  {
   "id": "007cec",
   "jp": "それではがんばって下さい",
-  "en": "",
+  "en": "Well then, good luck!",
   "box": "system",
   "slots": [
    "w:0ec7e4"
@@ -2670,7 +2670,7 @@
  {
   "id": "007d08",
   "jp": "え～っとノアさんですね？どのランクに出場しますか？",
-  "en": "",
+  "en": "Let's see... Noir-san, is it? Which rank would you like to enter?",
   "box": "system",
   "slots": [
    "w:0ec7dc"
@@ -2679,7 +2679,7 @@
  {
   "id": "007d3c",
   "jp": "それでは登録させていただきますね。[n]え～っとノアさんですね。以後、闘技場の施設がご利用になれます",
-  "en": "",
+  "en": "Then I'll sign you up.[n]Let's see... Noir-san, is it? From now on, you may use the arena's facilities.",
   "box": "system",
   "slots": [
    "w:0ec7d4"
@@ -2688,7 +2688,7 @@
  {
   "id": "007da0",
   "jp": "…武闘大会に出場するには選手登録していただくことになっています。それでもよろしいですか？",
-  "en": "",
+  "en": "...To enter the tournament, you'll need to register as a fighter. Is that all right with you?",
   "box": "system",
   "slots": [
    "w:0ec7cc"
@@ -2697,7 +2697,7 @@
  {
   "id": "007dfc",
   "jp": "勝利ポイントは交換所でアイテムと交換することが出来ます",
-  "en": "",
+  "en": "Victory points can be traded for items at the exchange counter.",
   "box": "system",
   "slots": [
    "w:0ec7c4"
@@ -2706,7 +2706,7 @@
  {
   "id": "007e34",
   "jp": "また、戦闘に勝つごとに勝利ポイントと呼ばれるものが手に入ります",
-  "en": "",
+  "en": "Also, every time you win a battle, you receive what we call victory points.",
   "box": "system",
   "slots": [
    "w:0ec7bc"
@@ -2715,7 +2715,7 @@
  {
   "id": "007e74",
   "jp": "初めての方はＥランクからのスタートとなります。そのランクで優勝すれば[n]ひとつ上のランクに上がります",
-  "en": "",
+  "en": "Newcomers start from Rank E. If you win the tournament at that rank,[n]you move up to the next rank.",
   "box": "system",
   "slots": [
    "w:0ec7b4"
@@ -2724,7 +2724,7 @@
  {
   "id": "007ed8",
   "jp": "当闘技場では毎日武闘大会が開かれています。大会にはＡからＥのランクがあります",
-  "en": "",
+  "en": "Here at the arena, we hold a tournament every day. The tournaments have ranks from A to E.",
   "box": "system",
   "slots": [
    "w:0ec7ac"
@@ -2733,7 +2733,7 @@
  {
   "id": "007f28",
   "jp": "出場者募集中です。腕に自信のある方は受付までどうぞ～",
-  "en": "",
+  "en": "Fighters wanted! If you're confident in your skills, come on over to the reception desk!",
   "box": "system",
   "slots": [
    "w:0ec7a4"
@@ -2742,7 +2742,7 @@
  {
   "id": "007f60",
   "jp": "交易船でひとやま当てれば大金持ちに…それを夢見て各地からいろんな人が[n]来ちゃうんだから、みんな単純よね～",
-  "en": "",
+  "en": "Strike it lucky with a trade ship, and you're rich... People come here from all over with that dream. They're all such simple souls, huh?",
   "box": "system",
   "slots": [
    "w:0ec79c"
@@ -2751,7 +2751,7 @@
  {
   "id": "007fcc",
   "jp": "風の強い日は海の近くに行っちゃダメよ波にさらわれちゃうから",
-  "en": "",
+  "en": "Oh, honey, don't go near the sea on a windy day. The waves'll carry you right off.",
   "box": "system",
   "slots": [
    "w:0ec794"
@@ -2760,7 +2760,7 @@
  {
   "id": "008008",
   "jp": "こうして街は栄えていても、海に出ったきり帰ってこない人も沢山いるのよね…どこかで無事だと良いんだけど…",
-  "en": "",
+  "en": "The town's doing well and all, but lots of folks go out to sea and never come back... I just hope they're safe somewhere...",
   "box": "system",
   "slots": [
    "w:0ec78c"
@@ -2769,7 +2769,7 @@
  {
   "id": "008070",
   "jp": "この街の人たちって暇な人が多かしら。昼間からここに集まってくるのよ",
-  "en": "",
+  "en": "I guess lots of folks in this town have time on their hands. They start gathering here in the middle of the day.",
   "box": "system",
   "slots": [
    "w:0ec784"
@@ -2778,7 +2778,7 @@
  {
   "id": "0080b4",
   "jp": "この街では商業都市ヒルヒラでも見た[n]ことがないような品物がたまにあったりするのよ。本当にたまにだけどね",
-  "en": "",
+  "en": "Every so often, this town gets goods you'd never see even in Hilhira, the city of commerce. And I do mean every so often.",
   "box": "system",
   "slots": [
    "w:0ec77c"
@@ -2787,7 +2787,7 @@
  {
   "id": "00811c",
   "jp": "うわさ話？そんなこと、ど～でもいい[n]じゃない。あんたも飲みなさいよぉ。[n]…ってあなたにはまだ早いかしらっ",
-  "en": "",
+  "en": "Gossip? Oh, who caaares about that! Have a drink, honey![n]...Oh, but I guess you're still too young for that.",
   "box": "system",
   "slots": [
    "w:0ec774"
@@ -2796,7 +2796,7 @@
  {
   "id": "008188",
   "jp": "ねぇ、港には行ってみた？あそこにいるガルって、昔は冒険者だったんだって",
-  "en": "",
+  "en": "Hey, have you been to the harbor yet? Get this: Gar, the guy down there, used to be an adventurer.",
   "box": "system",
   "slots": [
    "w:0ec76c"
@@ -2805,7 +2805,7 @@
  {
   "id": "0081d0",
   "jp": "空中都市なんてシャレた名前で呼ばれてるけど…ただのさびれた街さ…",
-  "en": "",
+  "en": "They call it by a fancy name, the City in the Sky, but... it's just a faded old town...",
   "box": "system",
   "slots": [
    "w:0ec764"
@@ -2814,7 +2814,7 @@
  {
   "id": "008214",
   "jp": "この辺は作物がなかなか育たないから、毎年秋の収穫祭はさびしいんだ",
-  "en": "",
+  "en": "Crops hardly grow around here, so the harvest festival is a lonely affair every autumn.",
   "box": "system",
   "slots": [
    "w:0ec75c"
@@ -2823,7 +2823,7 @@
  {
   "id": "008258",
   "jp": "この街も昔はアルディナに負けない[n]くらい栄えていたっていう話だけど…[n]君、信じられる？",
-  "en": "",
+  "en": "They say this town once thrived every bit as much as Aldina, but...[n]can you believe that?",
   "box": "system",
   "slots": [
    "w:0ec754"
@@ -2832,7 +2832,7 @@
  {
   "id": "0082b0",
   "jp": "この街がある大岩壁は昔…魔神と女神の戦いで出来たものなんだってさ。[n]君、知っていたかい？",
-  "en": "",
+  "en": "They say the Great Cliff this town stands on was made long ago, in the battle of the Demon God and the goddesses.[n]Did you know that?",
   "box": "system",
   "slots": [
    "w:0ec74c"
@@ -2841,7 +2841,7 @@
  {
   "id": "00830c",
   "jp": "君みたいなかわいい人がこの街には[n]いないのさ…",
-  "en": "",
+  "en": "There's no one in this town[n]as lovely as you...",
   "box": "system",
   "slots": [
    "w:0ec744"
@@ -2850,7 +2850,7 @@
  {
   "id": "00833c",
   "jp": "この街には腕のいい仕立屋がいるんです　君もいつか素敵な服を作ってもらうと[n]いいね",
-  "en": "",
+  "en": "There's a very skilled dressmaker in this town. I hope you'll have something beautiful made for you someday, too.",
   "box": "system",
   "slots": [
    "w:0ec73c"
@@ -2859,7 +2859,7 @@
  {
   "id": "008390",
   "jp": "ここは昔、鉱山を掘る人たちが集まって出来た街なんですよ",
-  "en": "",
+  "en": "Long ago, this town grew up around a community of miners.",
   "box": "system",
   "slots": [
    "w:0ec734"
@@ -2868,7 +2868,7 @@
  {
   "id": "0083c8",
   "jp": "王宮の中庭は素晴らしいが、わしら市民には一生縁のないものだろうな…",
-  "en": "",
+  "en": "The palace courtyard is a splendid thing, but I suppose we common folk will never set foot in it as long as we live...",
   "box": "system",
   "slots": [
    "w:0ec72c"
@@ -2877,7 +2877,7 @@
  {
   "id": "00840c",
   "jp": "商業都市が商人の街で工業都市が職人の街なら、この王都ソレイラントは騎士の街ってところだろうね",
-  "en": "",
+  "en": "If the city of commerce belongs to merchants and the city of industry to craftsmen, then Soleilant, the royal capital, belongs to knights.",
   "box": "system",
   "slots": [
    "w:0ec724"
@@ -2886,7 +2886,7 @@
  {
   "id": "00846c",
   "jp": "さすがに王都と呼ばれているだけあってここは王国の中で一番治安の良い街さ",
-  "en": "",
+  "en": "They don't call it the royal capital for nothing. This is the safest city in the whole kingdom.",
   "box": "system",
   "slots": [
    "w:0ec71c"
@@ -2895,7 +2895,7 @@
  {
   "id": "0084b4",
   "jp": "このソレイラントはその昔、偉～い建築家さんが設計した伝統ある都市なんだ。だから他の街とはちょっと違うだろ？",
-  "en": "",
+  "en": "A verrry great architect designed Soleilant long ago. It's a city with tradition. That's why it's a little different from the rest, see?",
   "box": "system",
   "slots": [
    "w:0ec714"
@@ -2904,7 +2904,7 @@
  {
   "id": "008520",
   "jp": "なんでも王宮のカディード王子がセルの闘技大会に出場しているってウワサだ。そんなものウソに決まってるだろうが",
-  "en": "",
+  "en": "Rumor has it Prince Cadide from the palace has been fighting in the tournaments in Cel. Has to be a lie, if you ask me.",
   "box": "system",
   "slots": [
    "w:0ec70c"
@@ -2913,7 +2913,7 @@
  {
   "id": "00858c",
   "jp": "王宮の門番がまじめな男でなぁ。[n]通行許可証がなけりゃ一歩も中に入れてくれないんだよ",
-  "en": "",
+  "en": "The palace gate guard's a serious fellow, you see. Without a Palace Pass, he won't let you take one step inside.",
   "box": "system",
   "slots": [
    "w:0ec704"
@@ -2922,7 +2922,7 @@
  {
   "id": "0085e0",
   "jp": "この街の職人にぁ作れない物なんてぇ[n]ねぇーんだ。何か必要な道具があるの[n]ならこの街で探すんだな",
-  "en": "",
+  "en": "There ain't a thing the craftsmen in this city can't make. If there's some tool you need, this is the place to look for it.",
   "box": "system",
   "slots": [
    "w:0ec6fc"
@@ -2931,7 +2931,7 @@
  {
   "id": "008640",
   "jp": "なんてーか最近の武闘大会にゃ女の子も出場するらしいな…。そんなに簡単に[n]勝てる大会じゃねえのになぁ…",
-  "en": "",
+  "en": "Hear there's even girls entering the arena tournament these days... Ain't the kind of tournament you win that easy, though...",
   "box": "system",
   "slots": [
    "w:0ec6f4"
@@ -2940,7 +2940,7 @@
  {
   "id": "0086a8",
   "jp": "ネーチャン、もしかして武闘大会に出るんじゃねーだろな！？武闘大会を甘く[n]見てるとケガするぜ",
-  "en": "",
+  "en": "Miss, don't tell me you're gonna enter the arena tournament!? Take that thing lightly and you'll get hurt.",
   "box": "system",
   "slots": [
    "w:0ec6ec"
@@ -2949,7 +2949,7 @@
  {
   "id": "008704",
   "jp": "北門から出れば商業都市ヒルヒラだ。[n]ここで作った物はあの街に運ばれんだ",
-  "en": "",
+  "en": "Head out the north gate and you'll hit Hilhira, the city of commerce. The stuff we make here gets hauled over there.",
   "box": "system",
   "slots": [
    "w:0ec6e4"
@@ -2958,7 +2958,7 @@
  {
   "id": "00874c",
   "jp": "西門から出れば王都ソレイラントだ。[n]田舎から来たといっても名前くらいは[n]聞いたことあんだろ？",
-  "en": "",
+  "en": "Out the west gate's the royal capital, Soleilant. Even coming from the sticks, you've at least heard the name, right?",
   "box": "system",
   "slots": [
    "w:0ec6dc"
@@ -2967,7 +2967,7 @@
  {
   "id": "0087ac",
   "jp": "街の連中…愛想が悪いけど気にしないでくれよな。みんな職人肌の気むずかしい連中ばかりなもんでよっ",
-  "en": "",
+  "en": "Folks in this city... they ain't too friendly, but don't let it get to you. They're craftsmen, see, and a prickly bunch.",
   "box": "system",
   "slots": [
    "w:0ec6d4"
@@ -2976,7 +2976,7 @@
  {
   "id": "00880c",
   "jp": "向こうの貴族や豪商の居住区には大きな屋敷がいっぱい建ってるよ。どれだけ[n]働いたらあそこに住めるのかねえ…",
-  "en": "",
+  "en": "Over where the nobles and rich merchants live, it's one big mansion after another. How long would a man have to work to live there, I wonder...",
   "box": "system",
   "slots": [
    "w:0ec6cc"
@@ -2985,7 +2985,7 @@
  {
   "id": "008878",
   "jp": "そうそう、ひったくりとかには気をつけるんだよ。結構、物騒だからね",
-  "en": "",
+  "en": "Oh, and watch out for purse snatchers and the like, miss. It's a fairly rough place.",
   "box": "system",
   "slots": [
    "w:0ec6c4"
@@ -2994,7 +2994,7 @@
  {
   "id": "0088bc",
   "jp": "商業都市ヒルヒラと工業都市セル…。[n]どちらもこの国を代表する大きな街さ",
-  "en": "",
+  "en": "Hilhira, the city of commerce, and Cel, the city of industry... Both are great cities, the pride of this kingdom.",
   "box": "system",
   "slots": [
    "w:0ec6bc"
@@ -3003,7 +3003,7 @@
  {
   "id": "008904",
   "jp": "お嬢さん…よその人だろ？だったら街をただ見て回るだけでも楽しいだろ？",
-  "en": "",
+  "en": "You're not from around here, are you, miss? Then just strolling around and seeing the city must be fun.",
   "box": "system",
   "slots": [
    "w:0ec6b4"
@@ -3012,7 +3012,7 @@
  {
   "id": "00894c",
   "jp": "ここでの名物は裏路地の露店に並んでる偽物と街のあちこちで行われている[n]値切り合戦…ってところだな",
-  "en": "",
+  "en": "What are we famous for? The fakes lined up in the back-alley stalls, and the haggling matches all over town... That's about the size of it.",
   "box": "system",
   "slots": [
    "w:0ec6ac"
@@ -3021,7 +3021,7 @@
  {
   "id": "0089b0",
   "jp": "北の森の中に千年樹と呼ばれる巨大な[n]樹があるんだ",
-  "en": "",
+  "en": "In the forest to the north stands a gigantic tree known as the Thousand-Year Tree.",
   "box": "system",
   "slots": [
    "w:0ec6a4"
@@ -3030,7 +3030,7 @@
  {
   "id": "0089e4",
   "jp": "最近、行商人の数が減って来ている…。魔獣の増加が原因だろうか…",
-  "en": "",
+  "en": "We've been seeing fewer and fewer traveling merchants... Is it because of all the monsters, I wonder...",
   "box": "system",
   "slots": [
    "w:0ec69c"
@@ -3039,7 +3039,7 @@
  {
   "id": "008a24",
   "jp": "この都市には常に新しい文化が入ってくるから、街の活気だけなら王都よりも上だろうね",
-  "en": "",
+  "en": "New culture is always flowing into this city, so for sheer liveliness, I'd say we beat even the royal capital.",
   "box": "system",
   "slots": [
    "w:0ec694"
@@ -3048,7 +3048,7 @@
  {
   "id": "008a78",
   "jp": "力になってやりたいけど、こんな小さな村じゃロクな話はないねぇ…",
-  "en": "",
+  "en": "I'd love to help you out, but in a tiny village like this, there's never any news worth telling...",
   "box": "system",
   "slots": [
    "w:0ec68c"
@@ -3057,7 +3057,7 @@
  {
   "id": "008ab8",
   "jp": "村の中の川を下っていくと大きな街が[n]あるんだけど気を付けるんだよ。[n]大きな街は治安が悪いから…",
-  "en": "",
+  "en": "Follow the river through the village downstream and you'll come to a big city. But be careful, you hear? Big cities aren't safe...",
   "box": "system",
   "slots": [
    "w:0ec684"
@@ -3066,7 +3066,7 @@
  {
   "id": "008b18",
   "jp": "旅の方は順調かい？大変ならいつでも[n]村に帰っておいで。みんな待ってるよ",
-  "en": "",
+  "en": "How's the journey going? If it gets too hard, come on home to the village anytime. We're all waiting for you.",
   "box": "system",
   "slots": [
    "w:0ec67c"
@@ -3075,7 +3075,7 @@
  {
   "id": "008b60",
   "jp": "この村のうわさと言ったらノアちゃんの話でもちきりさ。今度はいつ帰ってきてくれるのかってね…",
-  "en": "",
+  "en": "Gossip in this village? It's all about you, Noir-chan. Everybody wants to know when you're coming home next...",
   "box": "system",
   "slots": [
    "w:0ec674"
@@ -3084,7 +3084,7 @@
  {
   "id": "008bbc",
   "jp": "あの元気なディスティーンとノアちゃんがいなくなってから、この村も随分さびしくなったよ…",
-  "en": "",
+  "en": "With that lively Destin and you both gone, Noir-chan, this village has gotten awfully lonely...",
   "box": "system",
   "slots": [
    "w:0ec66c"
@@ -3093,7 +3093,7 @@
  {
   "id": "008c14",
   "jp": "うちに泊まるくらいだったら、自分の家に帰った方が良いんじゃないかい？[n]お父さんもきっと心配してるよ",
-  "en": "",
+  "en": "Instead of staying with us, wouldn't you be better off going home to your own house? I'm sure your father's worried about you.",
   "box": "system",
   "slots": [
    "w:0ec664"
@@ -3102,7 +3102,7 @@
  {
   "id": "008c78",
   "jp": "そうだね…お金に困ったら酒場の手伝いでもするんだよ。地道にやっていれば[n]結構なお金になるからね",
-  "en": "",
+  "en": "Let's see... If you're ever short on money, help out at a tavern. Keep plugging away and it adds up to a tidy sum.",
   "box": "system",
   "slots": [
    "w:0ec65c"
@@ -3111,7 +3111,7 @@
  {
   "id": "008cd8",
   "jp": "昔、この辺にも雪が降ったそうだ。[n]…と言ってもワシの婆さんが子供の頃の話なんだがな",
-  "en": "",
+  "en": "They say it used to snow around here, long ago. ...Mind you, that was back when my grandmother was a child.",
   "box": "system",
   "slots": [
    "w:0ec654"
@@ -3120,7 +3120,7 @@
  {
   "id": "008d2c",
   "jp": "この辺りの土地は肥沃で作物がよく育つ…だが、それ以外は何もない村だ",
-  "en": "",
+  "en": "The land around here is rich and crops grow well... but other than that, there's nothing to this village.",
   "box": "system",
   "slots": [
    "w:0ec64c"
@@ -3129,7 +3129,7 @@
  {
   "id": "008d70",
   "jp": "また南の森で旅人が魔獣に襲われた[n]らしい。お嬢さんも気を付けるんだな",
-  "en": "",
+  "en": "I hear another traveler was attacked by monsters in the forest to the south. You be careful too, miss.",
   "box": "system",
   "slots": [
    "w:0ec644"
@@ -3138,7 +3138,7 @@
  {
   "id": "008db8",
   "jp": "この辺りは森に恵まれ、小さいながらもよい作物の穫れる畑がある。それだけでこの村の人間は満足なんだ",
-  "en": "",
+  "en": "We're blessed with forests here, and our fields, small as they are, give good crops. That's enough to keep the people of this village content.",
   "box": "system",
   "slots": [
    "w:0ec63c"
@@ -3147,7 +3147,7 @@
  {
   "id": "008e1c",
   "jp": "最近、魔獣が増えてからというもの村に来るのはお嬢さんみたいな冒険者と商人だけだ",
-  "en": "",
+  "en": "Ever since the monsters multiplied, the only ones who come to the village are merchants and adventurers like you, miss.",
   "box": "system",
   "slots": [
    "w:0ec634"
@@ -3156,7 +3156,7 @@
  {
   "id": "008e6c",
   "jp": "南の森は強い魔獣が出没する。だから[n]この村に来る商人や旅人は冒険者を雇う場合が多い",
-  "en": "",
+  "en": "Strong monsters roam the forest to the south. That's why most merchants and travelers who come to this village hire adventurers.",
   "box": "system",
   "slots": [
    "w:0ec62c"
@@ -3165,7 +3165,7 @@
  {
   "id": "008ec0",
   "jp": "若い連中はみ～んなアルディナに行っちまって村にいるのは年寄りばかりだよ",
-  "en": "",
+  "en": "Every last one of the young folk's gone off to Aldina. There's nobody left in the village but us oldsters, I tell you.",
   "box": "system",
   "slots": [
    "w:0ec624"
@@ -3174,7 +3174,7 @@
  {
   "id": "008f08",
   "jp": "最近、海で船が怪物に襲われるんだ。[n]まあ、海に出るようなことがなければ[n]関係ないんだけどね",
-  "en": "",
+  "en": "Some monster's been attacking ships out at sea lately. Well, it's no concern of yours, deary, unless you're heading out on the water.",
   "box": "system",
   "slots": [
    "w:0ec61c"
@@ -3183,7 +3183,7 @@
  {
   "id": "008f64",
   "jp": "ここら辺ではヒカリウオっていう身体が光る珍しい魚が捕れて、これが意外と[n]大人気なのさ",
-  "en": "",
+  "en": "In these parts we catch a rare fish with a glowing body, called the glowfish. It's more popular than you'd think, I tell you.",
   "box": "system",
   "slots": [
    "w:0ec614"
@@ -3192,7 +3192,7 @@
  {
   "id": "008fbc",
   "jp": "そうだね…あんた、うちに泊まったら[n]早起きしてみな。この辺りで見る朝日はよそでは絶対に見られないからさっ",
-  "en": "",
+  "en": "Let's see... If you're staying with us, deary, try getting up early. The sunrise we get here, you'll never see anywhere else.",
   "box": "system",
   "slots": [
    "w:0ec60c"
@@ -3201,7 +3201,7 @@
  {
   "id": "009028",
   "jp": "ご苦労さん。また頼むな",
-  "en": "",
+  "en": "Nice work out there. I'll be counting on you again.",
   "box": "system",
   "slots": [
    "w:0ec604"
@@ -3210,7 +3210,7 @@
  {
   "id": "009040",
   "jp": "そうか…。残念だな…",
-  "en": "",
+  "en": "Yeah...? That's too bad...",
   "box": "system",
   "slots": [
    "w:0ec5fc"
@@ -3219,7 +3219,7 @@
  {
   "id": "009058",
   "jp": "それじゃ、頼むわ",
-  "en": "",
+  "en": "All right, it's all yours.",
   "box": "system",
   "slots": [
    "w:0ec5f4"
@@ -3228,7 +3228,7 @@
  {
   "id": "00906c",
   "jp": "今日はダメだな…",
-  "en": "",
+  "en": "No good today, sorry...",
   "box": "system",
   "slots": [
    "w:0ec5ec"
@@ -3237,7 +3237,7 @@
  {
   "id": "009080",
   "jp": "今日も漁に出るんだが手伝って[n]くれるのか？",
-  "en": "",
+  "en": "I'm heading out fishing again today. You gonna give me a hand?",
   "box": "system",
   "slots": [
    "w:0ec5e4"
@@ -3246,7 +3246,7 @@
  {
   "id": "0090ac",
   "jp": "ありがとう、ノアさん。助かったわ。[n]また、お願いね",
-  "en": "",
+  "en": "Thank you, Noir-san. You were such a help. Come and do it again sometime, okay?",
   "box": "system",
   "slots": [
    "w:0ec5dc"
@@ -3255,7 +3255,7 @@
  {
   "id": "0090e0",
   "jp": "そう…。残念ね…",
-  "en": "",
+  "en": "Oh... What a shame...",
   "box": "system",
   "slots": [
    "w:0ec5d4"
@@ -3264,7 +3264,7 @@
  {
   "id": "0090f4",
   "jp": "それじゃ、お願いねっ！",
-  "en": "",
+  "en": "All right then, I'm leaving it to you!",
   "box": "system",
   "slots": [
    "w:0ec5cc"
@@ -3273,7 +3273,7 @@
  {
   "id": "00910c",
   "jp": "ごめんなさい。今日は間に合ってるの",
-  "en": "",
+  "en": "I'm sorry. I've got all the help I need today.",
   "box": "system",
   "slots": [
    "w:0ec5c4"
@@ -3282,7 +3282,7 @@
  {
   "id": "009130",
   "jp": "今日も手伝ってくれるの？",
-  "en": "",
+  "en": "Are you going to help me out again today?",
   "box": "system",
   "slots": [
    "w:0ec5bc"
@@ -3291,7 +3291,7 @@
  {
   "id": "00914c",
   "jp": "お願いした件についてはまだみたいね",
-  "en": "",
+  "en": "It would seem you have yet to finish what I asked of you.",
   "box": "system",
   "slots": [
    "w:0ec5b4"
@@ -3300,7 +3300,7 @@
  {
   "id": "009170",
   "jp": "あら、あなたにお使いを頼んだ覚えは無いわ…",
-  "en": "",
+  "en": "My, I don't recall sending you on any errand...",
   "box": "system",
   "slots": [
    "w:0ec5ac"
@@ -3309,7 +3309,7 @@
  {
   "id": "00919c",
   "jp": "今は欲しい物がないのまた今度お願いするわね",
-  "en": "",
+  "en": "There is nothing I want at the moment. I shall ask you again another time.",
   "box": "system",
   "slots": [
    "w:0ec5a4"
@@ -3318,7 +3318,7 @@
  {
   "id": "0091c8",
   "jp": "引き受けていただけるかしら？",
-  "en": "",
+  "en": "Might I trouble you to take this on?",
   "box": "system",
   "slots": [
    "w:0ec59c"
@@ -3327,7 +3327,7 @@
  {
   "id": "0091e8",
   "jp": "仕事がいっぱいみたいねまた今度お願いするわ",
-  "en": "",
+  "en": "You seem to have your hands quite full with jobs. I shall ask you another time.",
   "box": "system",
   "slots": [
    "w:0ec594"
@@ -3336,7 +3336,7 @@
  {
   "id": "009214",
   "jp": "ほかに何か？",
-  "en": "",
+  "en": "Was there anything else?",
   "box": "system",
   "slots": [
    "w:0ec58c"
@@ -3345,7 +3345,7 @@
  {
   "id": "009224",
   "jp": "あらノアさん！[n]どのようなご用かしら？",
-  "en": "",
+  "en": "Why, Noir-san![n]And what brings you here?",
   "box": "system",
   "slots": [
    "w:0ec584"
@@ -3354,7 +3354,7 @@
  {
   "id": "00924c",
   "jp": "あなたがノアさん？[n]ふーん思っていたよりも若いのね。[n]まぁいいわ、あなたにお願いがあるの",
-  "en": "",
+  "en": "So you are Noir-san?[n]Hmm, you're younger than I imagined.[n]Well, no matter. I have a request for you.",
   "box": "system",
   "slots": [
    "w:0ec57c"
@@ -3363,7 +3363,7 @@
  {
   "id": "0092a8",
   "jp": "わりぃな。[n]もう品物無えんだ",
-  "en": "",
+  "en": "Sorry, miss.[n]Got nothing left to sell ya.",
   "box": "system",
   "slots": [
    "w:0ec574"
@@ -3372,7 +3372,7 @@
  {
   "id": "0092c8",
   "jp": "おまえ…[n]金持ってねーじゃねぇか！",
-  "en": "",
+  "en": "Hey, you...[n]You ain't got the money!",
   "box": "system",
   "slots": [
    "w:0ec56c"
@@ -3381,7 +3381,7 @@
  {
   "id": "0092ec",
   "jp": "買いに来たっていっても[n]アイテム持ちすぎだ",
-  "en": "",
+  "en": "You say you came to buy, but you're lugging around too many items already.",
   "box": "system",
   "slots": [
    "w:0ec55c"
@@ -3390,7 +3390,7 @@
  {
   "id": "009318",
   "jp": "いい加減にしろ！もうおまえにはつき合いきれねぇ！帰れ帰れ！",
-  "en": "",
+  "en": "That's enough! I'm through dealing with you! Go on, get outta here!",
   "box": "system",
   "slots": [
    "w:0ec544"
@@ -3399,7 +3399,7 @@
  {
   "id": "009354",
   "jp": "はっはっは！！負けたよ、ね～ちゃん！だがこっちも既に原価割ってるんだ。[n]これで勘弁してくれ！",
-  "en": "",
+  "en": "Ha ha ha!! You win, miss! But I'm already selling below cost here. Have a heart and settle for this!",
   "box": "system",
   "slots": [
    "w:0ec53c"
@@ -3408,7 +3408,7 @@
  {
   "id": "0093b4",
   "jp": "いい加減にしてくれ！[n]これ以上ダダコネるなら売らねえぞ！",
-  "en": "",
+  "en": "Give it a rest![n]Keep whining and I ain't selling you a thing!",
   "box": "system",
   "slots": [
    "w:0ec534"
@@ -3417,7 +3417,7 @@
  {
   "id": "0093f0",
   "jp": "おい…おまえ何様だ！？[n]くっ…これで買うだろ！？[n]もうこれ以上はまからねぇ！",
-  "en": "",
+  "en": "Hey... Who do you think you are!?[n]Urgh... You'll take it at this price, right!?[n]I ain't going any lower!",
   "box": "system",
   "slots": [
    "w:0ec52c"
@@ -3426,7 +3426,7 @@
  {
   "id": "009440",
   "jp": "ほほう～…なかなか上手いな。[n]だが、そろそろ限界だな",
-  "en": "",
+  "en": "Hoho... You're pretty good at this.[n]But I'm just about at my limit.",
   "box": "system",
   "slots": [
    "w:0ec524"
@@ -3435,7 +3435,7 @@
  {
   "id": "009478",
   "jp": "おいおい、俺はマケてる方だぜ！？[n]既に何処の店よりも安い自信がある！",
-  "en": "",
+  "en": "Whoa, whoa, I AM cutting you a deal here!?[n]I guarantee this already beats every other shop in town!",
   "box": "system",
   "slots": [
    "w:0ec51c"
@@ -3444,7 +3444,7 @@
  {
   "id": "0094c0",
   "jp": "なるほどねぇ…だが、そろそろ買っておいた方がいいぜ。俺はお前一人くらい、モノ売らなくても平気なんだからな",
-  "en": "",
+  "en": "I see, I see... But you'd better buy it soon. I can get by just fine without selling to you, y'know.",
   "box": "system",
   "slots": [
    "w:0ec514"
@@ -3453,7 +3453,7 @@
  {
   "id": "00952c",
   "jp": "値切り方を知ってやがるな…[n]何処で覚えたんだ？",
-  "en": "",
+  "en": "So you know how to haggle...[n]Where'd you pick that up?",
   "box": "system",
   "slots": [
    "w:0ec50c"
@@ -3462,7 +3462,7 @@
  {
   "id": "00955c",
   "jp": "ほほう…そう来たか…[n]じゃあこっちは…この位だな",
-  "en": "",
+  "en": "Hoho... So that's how you wanna play it...[n]Then I'll say... about this much.",
   "box": "system",
   "slots": [
    "w:0ec504"
@@ -3471,7 +3471,7 @@
  {
   "id": "009590",
   "jp": "まあ、こんなとこだ。[n]どうだ？いい感じだろ？",
-  "en": "",
+  "en": "Well, that's about right.[n]How's that? Pretty sweet, huh?",
   "box": "system",
   "slots": [
    "w:0ec4fc"
@@ -3480,7 +3480,7 @@
  {
   "id": "0095c0",
   "jp": "おっ、値切るか！[n]へっへ～、そうこなくちゃ面白くねえよな！",
-  "en": "",
+  "en": "Oh, haggling, are we!?[n]Heh heh, now you're talking! It ain't any fun otherwise!",
   "box": "system",
   "slots": [
    "w:0ec4f4"
@@ -3489,7 +3489,7 @@
  {
   "id": "0095fc",
   "jp": "これでいいか？",
-  "en": "",
+  "en": "This one do ya?",
   "box": "system",
   "slots": [
    "w:0ec4ec"
@@ -3498,7 +3498,7 @@
  {
   "id": "00960c",
   "jp": "他に欲しい物はあるか？",
-  "en": "",
+  "en": "Anything else you want?",
   "box": "system",
   "slots": [
    "w:0ec4e4"
@@ -3507,7 +3507,7 @@
  {
   "id": "009624",
   "jp": "安くしとくからよ、なんか買ってくれ",
-  "en": "",
+  "en": "I'll cut you a deal, so buy something, will ya?",
   "box": "system",
   "slots": [
    "w:0ec4dc"
@@ -3516,7 +3516,7 @@
  {
   "id": "009648",
   "jp": "う～ん[n]品切れなんだよね～",
-  "en": "",
+  "en": "Hmmm...[n]Sold out, no doubt!",
   "box": "system",
   "slots": [
    "w:0ec4d4"
@@ -3525,7 +3525,7 @@
  {
   "id": "009664",
   "jp": "う～ん[n]お金がナイジャンね～",
-  "en": "",
+  "en": "Hmmm...[n]No money, honey!",
   "box": "system",
   "slots": [
    "w:0ec4cc"
@@ -3534,7 +3534,7 @@
  {
   "id": "009684",
   "jp": "おっと！アイテムがいっぱいだな。[n]売ったり捨てたりしてから来てくれ",
-  "en": "",
+  "en": "Whoa! You're full up on items.[n]Go sell or toss some, then come back.",
   "box": "system",
   "slots": [
    "w:0ec4c4",
@@ -3544,7 +3544,7 @@
  {
   "id": "0096c8",
   "jp": "買いに来てくれたのはうれしいが[n]アイテム持ちすぎだよ",
-  "en": "",
+  "en": "I'm glad you came to buy,[n]but you're carrying too many items.",
   "box": "system",
   "slots": [
    "w:0ec4bc"
@@ -3553,7 +3553,7 @@
  {
   "id": "009700",
   "jp": "よっしゃ！売った。[n]ありがとうよ",
-  "en": "",
+  "en": "All right! Sold.[n]Thanks a lot!",
   "box": "system",
   "slots": [
    "w:0ec4b4",
@@ -3563,7 +3563,7 @@
  {
   "id": "009724",
   "jp": "今日はもう店じまいだ。また明日な",
-  "en": "",
+  "en": "I'm closed for the day. See you tomorrow.",
   "box": "system",
   "slots": [
    "w:0ec4ac",
@@ -3573,7 +3573,7 @@
  {
   "id": "009748",
   "jp": "もう駄目だ。おまえさんにはつき合いきれないね。さぁ、帰った帰った！",
-  "en": "",
+  "en": "That does it. I can't put up with you any longer. Go on, off you go!",
   "box": "system",
   "slots": [
    "w:0ec4a4"
@@ -3582,7 +3582,7 @@
  {
   "id": "00978c",
   "jp": "負けたよ。これ以上はボランティアに[n]なっちまう。これで勘弁してくれよ。",
-  "en": "",
+  "en": "You win. Any lower and I'd be doing charity work. Settle for this, will you?",
   "box": "system",
   "slots": [
    "w:0ec49c"
@@ -3591,7 +3591,7 @@
  {
   "id": "0097d4",
   "jp": "あのなあ。[n]商売は遊びじゃないんだぜ！[n]この値段でも不満か？",
-  "en": "",
+  "en": "Now listen.[n]Business isn't a game, you know![n]Still not happy with this price?",
   "box": "system",
   "slots": [
    "w:0ec48c",
@@ -3601,7 +3601,7 @@
  {
   "id": "009814",
   "jp": "見かけによらず粘るな。[n]この値段でいいだろう",
-  "en": "",
+  "en": "You're more stubborn than you look.[n]This price ought to do it.",
   "box": "system",
   "slots": [
    "w:0ec47c",
@@ -3611,7 +3611,7 @@
  {
   "id": "009844",
   "jp": "しょうがねえな。[n]じゃあこれで手を打とうぜ。",
-  "en": "",
+  "en": "Oh, all right.[n]Let's shake on this, then.",
   "box": "system",
   "slots": [
    "w:0ec474"
@@ -3620,7 +3620,7 @@
  {
   "id": "009874",
   "jp": "あのな、[n]原価を割ったら商売にならないんだよ",
-  "en": "",
+  "en": "Look, I can't stay in business[n]selling below cost.",
   "box": "system",
   "slots": [
    "w:0ec46c"
@@ -3629,7 +3629,7 @@
  {
   "id": "0098a4",
   "jp": "なに？だったらこれならどうだ？",
-  "en": "",
+  "en": "What? Then how about this?",
   "box": "system",
   "slots": [
    "w:0ec45c",
@@ -3639,7 +3639,7 @@
  {
   "id": "0098c4",
   "jp": "この値段でどうだ？",
-  "en": "",
+  "en": "How's this price?",
   "box": "system",
   "slots": [
    "w:0ec454"
@@ -3648,7 +3648,7 @@
  {
   "id": "0098d8",
   "jp": "これでいいかい？",
-  "en": "",
+  "en": "Will this one do?",
   "box": "system",
   "slots": [
    "w:0ec44c"
@@ -3657,7 +3657,7 @@
  {
   "id": "0098ec",
   "jp": "他に欲しい物はあるかい？",
-  "en": "",
+  "en": "Anything else you'd like?",
   "box": "system",
   "slots": [
    "w:0ec444"
@@ -3666,7 +3666,7 @@
  {
   "id": "009908",
   "jp": "安くしとくから、なんか買ってくれ",
-  "en": "",
+  "en": "I'll give you a good price, so buy something, won't you?",
   "box": "system",
   "slots": [
    "w:0ec43c"
@@ -3675,7 +3675,7 @@
  {
   "id": "00992c",
   "jp": "国王は風邪気味でご休養中です…。[n]……本当は狩りに出かけておってな。[n]国王の狩り好きには困ったものだ…",
-  "en": "",
+  "en": "His Majesty has a slight cold and is resting... In truth, he is out hunting. His Majesty's love of the hunt is quite a trial...",
   "box": "system",
   "slots": [
    "w:0ec434"
@@ -3684,7 +3684,7 @@
  {
   "id": "009994",
   "jp": "ノア殿、コルディア国王はただ今不在[n]ですぞ",
-  "en": "",
+  "en": "Noir-dono, I am afraid King Cordia is away at present.",
   "box": "system",
   "slots": [
    "w:0ec42c"
@@ -3693,7 +3693,7 @@
  {
   "id": "0099c0",
   "jp": "申し訳ないが、ただ今国王は大変お忙しいのだ。すまないがお引き取り願おう",
-  "en": "",
+  "en": "My apologies, but His Majesty is extremely busy just now. I am sorry, but I must ask you to leave.",
   "box": "system",
   "slots": [
    "w:0ec424"
@@ -3702,7 +3702,7 @@
  {
   "id": "009a08",
   "jp": "今年も終わりですなノア殿",
-  "en": "",
+  "en": "And so another year comes to an end, Noir-dono.",
   "box": "system",
   "slots": [
    "w:0ec41c"
@@ -3711,7 +3711,7 @@
  {
   "id": "009a24",
   "jp": "今年も残りひと月を切りましたな。[n]がんばりましょう、ノア殿",
-  "en": "",
+  "en": "Less than a month left in the year, I see. Let us see it through, Noir-dono.",
   "box": "system",
   "slots": [
    "w:0ec414"
@@ -3720,7 +3720,7 @@
  {
   "id": "009a60",
   "jp": "ノア殿、小言を言う年寄りをどう思われますか？…あ、いや…やっぱり返事は結構です…",
-  "en": "",
+  "en": "Noir-dono, what do you think of old men who nag? ...Ah, no... On second thought, you needn't answer...",
   "box": "system",
   "slots": [
    "w:0ec40c"
@@ -3729,7 +3729,7 @@
  {
   "id": "009ab4",
   "jp": "ノア殿、国内の様子はどうですかな？[n]報告では魔獣があちこちで出没してるようですが…",
-  "en": "",
+  "en": "Noir-dono, how do things look around the kingdom? Reports say monsters are appearing all over...",
   "box": "system",
   "slots": [
    "w:0ec404"
@@ -3738,7 +3738,7 @@
  {
   "id": "009b08",
   "jp": "近年魔獣による被害は拡大の一途を[n]たどっておる…。なんとかせねばならないのだが…。相手が魔獣では…",
-  "en": "",
+  "en": "The harm done by monsters has only grown in recent years... Something must be done, but... against monsters, what can we do...?",
   "box": "system",
   "slots": [
    "w:0ec3fc"
@@ -3747,7 +3747,7 @@
  {
   "id": "009b6c",
   "jp": "コルディア国王は狩りが大変お好きで。最近よくお出かけしているようです",
-  "en": "",
+  "en": "King Cordia is exceedingly fond of hunting. He has been going out quite often of late, it seems.",
   "box": "system",
   "slots": [
    "w:0ec3f4"
@@ -3756,7 +3756,7 @@
  {
   "id": "009bb4",
   "jp": "今年は大豊作で王国の民達も潤っているようですな。私も一国民としてうれしい限りです",
-  "en": "",
+  "en": "With this year's bumper crop, the people of the kingdom are prospering. As one of its citizens, I could not be happier.",
   "box": "system",
   "slots": [
    "w:0ec3ec"
@@ -3765,7 +3765,7 @@
  {
   "id": "009c08",
   "jp": "もうそろそろ、あちこちで収穫祭がありますな。今年はどうやら豊作みたいで。今年の祭りは賑やかになりそうですぞ",
-  "en": "",
+  "en": "The harvest festivals will soon be upon us. It seems to be a good crop this year, so they should be lively ones, I should think.",
   "box": "system",
   "slots": [
    "w:0ec3e4"
@@ -3774,7 +3774,7 @@
  {
   "id": "009c74",
   "jp": "ノア殿、冷たい飲み物などいかがです？すぐに用意させますぞ",
-  "en": "",
+  "en": "Noir-dono, may I offer you a cold drink? I shall have one brought at once.",
   "box": "system",
   "slots": [
    "w:0ec3dc"
@@ -3783,7 +3783,7 @@
  {
   "id": "009cb0",
   "jp": "やはり夏は暑いですな。ノア殿は暑いのは平気ですかな？",
-  "en": "",
+  "en": "Summer is hot, there's no denying it. Do you bear the heat well, Noir-dono?",
   "box": "system",
   "slots": [
    "w:0ec3d4"
@@ -3792,7 +3792,7 @@
  {
   "id": "009ce8",
   "jp": "王宮は自然の風が通るように設計されておるが、こう暑くては…",
-  "en": "",
+  "en": "The palace was designed to let the breeze pass through, but in heat like this...",
   "box": "system",
   "slots": [
    "w:0ec3cc"
@@ -3801,7 +3801,7 @@
  {
   "id": "009d24",
   "jp": "近隣の村々の様子はどうですかな？私も直に人々の暮らしぶりを見てこれからの政治に役立てたいのだが…",
-  "en": "",
+  "en": "How are things in the neighboring villages? I would like to see for myself how the people live, and govern the better for it...",
   "box": "system",
   "slots": [
    "w:0ec3c4"
@@ -3810,7 +3810,7 @@
  {
   "id": "009d88",
   "jp": "門番が時折、ふ抜けていると言う噂話があるのですが、ノア殿はどう思われますかな？",
-  "en": "",
+  "en": "I hear the gate guard occasionally slacks off. What do you make of it, Noir-dono?",
   "box": "system",
   "slots": [
    "w:0ec3bc"
@@ -3819,7 +3819,7 @@
  {
   "id": "009dd8",
   "jp": "北の方の魔獣は他の地域と違って強いらしいですな。…ああ、そのようなことはノアさんの方がよく知っておられるか",
-  "en": "",
+  "en": "They say the monsters up north are stronger than those elsewhere. ...Ah, but you would know more about that than I, Noir-san.",
   "box": "system",
   "slots": [
    "w:0ec3b4"
@@ -3828,7 +3828,7 @@
  {
   "id": "009e44",
   "jp": "今日は天気がよいですな、ノア殿。[n]このところ部屋の中にいてばかりなのでたまには外に出なくては…",
-  "en": "",
+  "en": "Fine weather today, Noir-dono. I have been cooped up indoors of late, so I ought to get outside now and then...",
   "box": "system",
   "slots": [
    "w:0ec3ac"
@@ -3837,7 +3837,7 @@
  {
   "id": "009ea4",
   "jp": "国を動かすのは王宮にいる者の使命…。だが、国を支える国民の意見も無視するわけには行かない…",
-  "en": "",
+  "en": "It is the duty of those of us in the palace to govern the kingdom... But we cannot ignore the voices of the people who sustain it...",
   "box": "system",
   "slots": [
    "w:0ec3a4"
@@ -3846,7 +3846,7 @@
  {
   "id": "009f00",
   "jp": "先日も辺境警備の兵士が一人、魔獣に襲われ大変なケガをしたらしいのです…。…ふむ、困ったものだ…",
-  "en": "",
+  "en": "Just the other day, a soldier on the frontier guard was attacked by a monster and badly wounded... Hmm, a troubling business...",
   "box": "system",
   "slots": [
    "w:0ec39c"
@@ -3855,7 +3855,7 @@
  {
   "id": "009f60",
   "jp": "私がいなくても政務は上手くいくのだろうか？…ふむ、後継者を育てるべきかもしれませんな…",
-  "en": "",
+  "en": "Would the government run smoothly without me, I wonder? ...Hmm, perhaps I ought to be training a successor...",
   "box": "system",
   "slots": [
    "w:0ec394"
@@ -3864,7 +3864,7 @@
  {
   "id": "009fb8",
   "jp": "魔獣討伐に兵士の数をあまり回せないのでノア殿のような冒険者の方々が魔獣を退治して下さるのは大変助かります",
-  "en": "",
+  "en": "We cannot spare many soldiers for hunting monsters, so it is a great help when adventurers like you slay them for us, Noir-dono.",
   "box": "system",
   "slots": [
    "w:0ec38c"
@@ -3873,7 +3873,7 @@
  {
   "id": "00a024",
   "jp": "暖かくなってきましたなぁ～ノア殿。[n]…ふむ、ということは、もうそろそろ春ですな…",
-  "en": "",
+  "en": "It has grown quite warm, hasn't it, Noir-dono?[n]...Hmm, which means spring must be just around the corner...",
   "box": "system",
   "slots": [
    "w:0ec384"
@@ -3882,7 +3882,7 @@
  {
   "id": "00a078",
   "jp": "やっと来年度の予算案が固まった…[n]…だが、これからが勝負だ",
-  "en": "",
+  "en": "At long last, next year's budget proposal has taken shape...[n]...But the real battle starts now.",
   "box": "system",
   "slots": [
    "w:0ec37c"
@@ -3891,7 +3891,7 @@
  {
   "id": "00a0b4",
   "jp": "ここの所予算案の会議つづきで忙しいのだ。すまないが君にかまっている暇は[n]無いのだよ",
-  "en": "",
+  "en": "I've had one budget meeting after another of late, and I am very busy. I'm sorry, but I have no time to spend on you.",
   "box": "system",
   "slots": [
    "w:0ec374"
@@ -3900,7 +3900,7 @@
  {
   "id": "00a108",
   "jp": "どうすれば、国民の税金をもっと有効に使うことができるのか。難しい問題だ",
-  "en": "",
+  "en": "How can we put the people's taxes to better use? It is a difficult question.",
   "box": "system",
   "slots": [
    "w:0ec36c"
@@ -3909,7 +3909,7 @@
  {
   "id": "00a150",
   "jp": "さて今年もがんばりましょう。…まずはあの件から片づけるとしようか…",
-  "en": "",
+  "en": "Well now, let us give this year our best. ...First, I suppose I should settle that one matter...",
   "box": "system",
   "slots": [
    "w:0ec364"
@@ -3918,7 +3918,7 @@
  {
   "id": "00a194",
   "jp": "訓練の成果かな？",
-  "en": "",
+  "en": "Has my training paid off, I wonder?",
   "box": "system",
   "slots": [
    "w:0ec35c"
@@ -3927,7 +3927,7 @@
  {
   "id": "00a1a8",
   "jp": "やっぱり強いね",
-  "en": "",
+  "en": "You really are strong.",
   "box": "system",
   "slots": [
    "w:0ec354"
@@ -3936,7 +3936,7 @@
  {
   "id": "00a1b8",
   "jp": "それじゃ行きますよ！ノアさん！",
-  "en": "",
+  "en": "Here I come, then, Noir-san!",
   "box": "system",
   "slots": [
    "w:0ec34c"
@@ -3945,7 +3945,7 @@
  {
   "id": "00a1d8",
   "jp": "やぁ、ノアさん。ちょうど良いところに一手お手合わせでも…どうです？",
-  "en": "",
+  "en": "Ah, Noir-san. You're just in time. Would you care for a little match?",
   "box": "system",
   "slots": [
    "w:0ec344"
@@ -3954,7 +3954,7 @@
  {
   "id": "00a21c",
   "jp": "ここ鍛錬の間は護衛隊の隊員も使っているのですが、彼らは早朝を訓練の時間に割り当てているんです",
-  "en": "",
+  "en": "The royal guard also uses this training hall, but they keep their practice to the early morning hours.",
   "box": "system",
   "slots": [
    "w:0ec33c"
@@ -3963,7 +3963,7 @@
  {
   "id": "00a27c",
   "jp": "ここは剣の技術だけでなく、心も鍛える場所なのです",
-  "en": "",
+  "en": "This is a place to train not only one's swordsmanship, but one's heart as well.",
   "box": "system",
   "slots": [
    "w:0ec334"
@@ -3972,7 +3972,7 @@
  {
   "id": "00a2b0",
   "jp": "…今年もセイルーンには勝てませんでした。去年よりは強くなってるはずなのですが…",
-  "en": "",
+  "en": "...I couldn't beat Seyrune this year, either. I should be stronger than I was last year, and yet...",
   "box": "system",
   "slots": [
    "w:0ec32c"
@@ -3981,7 +3981,7 @@
  {
   "id": "00a300",
   "jp": "今年こそは王宮内の親善試合、セイルーンに勝つつもりです",
-  "en": "",
+  "en": "This is the year I beat Seyrune in the palace friendship tournament. I'm determined to do it.",
   "box": "system",
   "slots": [
    "w:0ec324"
@@ -3990,7 +3990,7 @@
  {
   "id": "00a338",
   "jp": "腕試しに魔獣退治に出かけてみたいが…セイルーンが許さないだろうな…",
-  "en": "",
+  "en": "I'd love to go out and test my skills on some monsters... but I doubt Seyrune would allow it...",
   "box": "system",
   "slots": [
    "w:0ec31c"
@@ -3999,7 +3999,7 @@
  {
   "id": "00a37c",
   "jp": "これでも護衛隊の隊員と同等の強さなんですよ",
-  "en": "",
+  "en": "I may not look it, but I'm every bit as strong as the men of the royal guard, you know.",
   "box": "system",
   "slots": [
    "w:0ec314"
@@ -4008,7 +4008,7 @@
  {
   "id": "00a3a8",
   "jp": "父もここで剣の腕を磨いたそうです",
-  "en": "",
+  "en": "I'm told my father honed his swordsmanship here, too.",
   "box": "system",
   "slots": [
    "w:0ec30c"
@@ -4017,7 +4017,7 @@
  {
   "id": "00a3cc",
   "jp": "各地で収穫祭が開かれる季節ですね",
-  "en": "",
+  "en": "It's the season when harvest festivals are held all over the land, isn't it?",
   "box": "system",
   "slots": [
    "w:0ec304"
@@ -4026,7 +4026,7 @@
  {
   "id": "00a3f0",
   "jp": "さ、さすがにセイルーンと剣を交えると心身共に消耗しますよ…",
-  "en": "",
+  "en": "C-Crossing swords with Seyrune really does drain a man, body and soul...",
   "box": "system",
   "slots": [
    "w:0ec2fc"
@@ -4035,7 +4035,7 @@
  {
   "id": "00a42c",
   "jp": "ふぅ、セイルーンは暑くないというが…やはり暑いものは暑い…ですよね？",
-  "en": "",
+  "en": "Phew. Seyrune claims he doesn't feel the heat... but hot is hot... wouldn't you say?",
   "box": "system",
   "slots": [
    "w:0ec2f4"
@@ -4044,7 +4044,7 @@
  {
   "id": "00a474",
   "jp": "街から街へと旅をする…。私には一生、出来ないことでしょうね…",
-  "en": "",
+  "en": "Traveling from city to city... I suppose that's something I'll never be able to do in all my life...",
   "box": "system",
   "slots": [
    "w:0ec2ec"
@@ -4053,7 +4053,7 @@
  {
   "id": "00a4b4",
   "jp": "遺跡の中にはとても強い魔獣がいるのでしょうね、ノアさん",
-  "en": "",
+  "en": "There must be some terribly strong monsters inside those ruins, Noir-san.",
   "box": "system",
   "slots": [
    "w:0ec2e4"
@@ -4062,7 +4062,7 @@
  {
   "id": "00a4ec",
   "jp": "…私がもっと自由な身であれば魔獣などのさばらせてはおかないのに…",
-  "en": "",
+  "en": "...If only I had more freedom, I'd never let those monsters run wild like this...",
   "box": "system",
   "slots": [
    "w:0ec2dc"
@@ -4071,7 +4071,7 @@
  {
   "id": "00a530",
   "jp": "会う度にノアさんは強くなってますね",
-  "en": "",
+  "en": "You're stronger every time we meet, Noir-san.",
   "box": "system",
   "slots": [
    "w:0ec2d4"
@@ -4080,7 +4080,7 @@
  {
   "id": "00a554",
   "jp": "少しでも強くなりたい…。最近特にそう思います…",
-  "en": "",
+  "en": "I want to be stronger, even if only a little... I've been feeling that especially keenly of late...",
   "box": "system",
   "slots": [
    "w:0ec2cc"
@@ -4089,7 +4089,7 @@
  {
   "id": "00a584",
   "jp": "魔法ではノアさんに勝てないでしょう",
-  "en": "",
+  "en": "When it comes to magic, I doubt I could beat you, Noir-san.",
   "box": "system",
   "slots": [
    "w:0ec2c4"
@@ -4098,7 +4098,7 @@
  {
   "id": "00a5a8",
   "jp": "ここにいると心が落ち着きます…",
-  "en": "",
+  "en": "Being here calms my heart...",
   "box": "system",
   "slots": [
    "w:0ec2bc"
@@ -4107,7 +4107,7 @@
  {
   "id": "00a5c8",
   "jp": "こんにちは、ノアさん。どうです庭でもご一緒に…あっ！そう言えば先約が…。散歩はまた今度にしましょう",
-  "en": "",
+  "en": "Hello, Noir-san. How about joining me in the garden... Ah! Come to think of it, I have a prior engagement... Let's take that walk another time.",
   "box": "system",
   "slots": [
    "w:0ec2b4"
@@ -4116,7 +4116,7 @@
  {
   "id": "00a62c",
   "jp": "このあと政治についての勉強があるのですが、私は剣を振ってる方が楽しい…",
-  "en": "",
+  "en": "I have a lesson in politics after this, but I have much more fun swinging a sword...",
   "box": "system",
   "slots": [
    "w:0ec2ac"
@@ -4125,7 +4125,7 @@
  {
   "id": "00a674",
   "jp": "これから秘密の特訓なんですよ。だからノアさんに見せるわけにはいかないんですよ。はははっ",
-  "en": "",
+  "en": "I'm about to start some secret training. That's why I can't let you watch, Noir-san. Hahaha!",
   "box": "system",
   "slots": [
    "w:0ec2a4"
@@ -4134,7 +4134,7 @@
  {
   "id": "00a6cc",
   "jp": "何だかノアさんは妹のような感じがするんですよ。はははっ、どことなくカレンに似てるのかもしれませんね",
-  "en": "",
+  "en": "Somehow you feel like a little sister to me, Noir-san. Hahaha! Perhaps there's something of Caren in you.",
   "box": "system",
   "slots": [
    "w:0ec29c"
@@ -4143,7 +4143,7 @@
  {
   "id": "00a730",
   "jp": "……やはりノアさんには隙がないか…",
-  "en": "",
+  "en": "...No, not a single opening. That's Noir-san for you...",
   "box": "system",
   "slots": [
    "w:0ec294"
@@ -4152,7 +4152,7 @@
  {
   "id": "00a754",
   "jp": "ここはかなり冷え込むんですが訓練中は体を動かしているので気になりません",
-  "en": "",
+  "en": "It gets quite cold in here, but I'm always moving when I train, so it doesn't bother me.",
   "box": "system",
   "slots": [
    "w:0ec28c"
@@ -4161,7 +4161,7 @@
  {
   "id": "00a79c",
   "jp": "今年も剣に魔法に…より一層磨きをかけるつもりですよ",
-  "en": "",
+  "en": "Swordplay, magic... I intend to polish my skills even further this year.",
   "box": "system",
   "slots": [
    "w:0ec284"
@@ -4170,7 +4170,7 @@
  {
   "id": "00a7d0",
   "jp": "今年ももう終わりですね…",
-  "en": "",
+  "en": "And so another year is over...",
   "box": "system",
   "slots": [
    "w:0ec27c"
@@ -4179,7 +4179,7 @@
  {
   "id": "00a7ec",
   "jp": "寒い日が続きますね、ノアさん。風邪などひかないで下さいね",
-  "en": "",
+  "en": "These cold days just keep coming, don't they, Noir-san? Please don't catch a chill.",
   "box": "system",
   "slots": [
    "w:0ec274"
@@ -4188,7 +4188,7 @@
  {
   "id": "00a828",
   "jp": "セイルーンさんってとっても強いんですよ。親善試合…お兄様もがんばったのですが、負けてしまいました…",
-  "en": "",
+  "en": "Seyrune-san is ever so strong. My brother did his very best in the friendship tournament, too... but he lost, I'm afraid...",
   "box": "system",
   "slots": [
    "w:0ec26c"
@@ -4197,7 +4197,7 @@
  {
   "id": "00a88c",
   "jp": "最近お兄様の剣術の訓練が激しくて…。怪我などしなければいいのですが…",
-  "en": "",
+  "en": "My brother has been training so fiercely with his sword lately... I do hope he doesn't hurt himself...",
   "box": "system",
   "slots": [
    "w:0ec264"
@@ -4206,7 +4206,7 @@
  {
   "id": "00a8d4",
   "jp": "ごめんなさい、ノアさん。いま手が放せなくて…。このレース…編み上げたいんです",
-  "en": "",
+  "en": "I'm sorry, Noir-san. I can't put this down just now... I so want to finish knitting this lace...",
   "box": "system",
   "slots": [
    "w:0ec25c"
@@ -4215,7 +4215,7 @@
  {
   "id": "00a924",
   "jp": "ちょうど今、起きたところなんです。[n]…ちょっと気分が悪かったので…。でももう大丈夫ですよ",
-  "en": "",
+  "en": "I've only just gotten up.[n]...I was feeling a little unwell, you see... But I'm all right now.",
   "box": "system",
   "slots": [
    "w:0ec254"
@@ -4224,7 +4224,7 @@
  {
   "id": "00a980",
   "jp": "そういえば国のあちこちで収穫祭があるらしいですね",
-  "en": "",
+  "en": "That reminds me, I hear there are harvest festivals all around the kingdom.",
   "box": "system",
   "slots": [
    "w:0ec24c"
@@ -4233,7 +4233,7 @@
  {
   "id": "00a9b4",
   "jp": "暑さもだんだんやわらいで、すごし易くなりましたね",
-  "en": "",
+  "en": "The heat is easing little by little, and it's become so much more pleasant, hasn't it?",
   "box": "system",
   "slots": [
    "w:0ec244"
@@ -4242,7 +4242,7 @@
  {
   "id": "00a9e8",
   "jp": "あらっ、ノアさん。暑い中お疲れさま。なにか冷たい物を用意させますね",
-  "en": "",
+  "en": "Oh, Noir-san! How good of you to come in this heat. I'll have something cold brought for you.",
   "box": "system",
   "slots": [
    "w:0ec23c"
@@ -4251,7 +4251,7 @@
  {
   "id": "00aa2c",
   "jp": "まぁ、ノアさん、いらっしゃい。それにしてもこんなに暑い中外を歩き回るのは大変ですね",
-  "en": "",
+  "en": "Oh, Noir-san, welcome. It must be so hard on you, walking about outside in all this heat.",
   "box": "system",
   "slots": [
    "w:0ec234"
@@ -4260,7 +4260,7 @@
  {
   "id": "00aa80",
   "jp": "うそみたい、ノアさんが来てくれるなんて！…今日は何だかノアさんが来てくれるような気がしていたのです！",
-  "en": "",
+  "en": "I can hardly believe it! You came, Noir-san! ...Somehow, I just had a feeling that you would visit me today!",
   "box": "system",
   "slots": [
    "w:0ec22c"
@@ -4269,7 +4269,7 @@
  {
   "id": "00aae8",
   "jp": "これから礼儀作法を習う時間なの…。[n]ごめんなさい、せっかく来ていただいたのに…",
-  "en": "",
+  "en": "It's time for my etiquette lesson...[n]I'm so sorry. And you've come all this way to see me...",
   "box": "system",
   "slots": [
    "w:0ec224"
@@ -4278,7 +4278,7 @@
  {
   "id": "00ab38",
   "jp": "街の外では魔獣がたくさんいるらしいですね…",
-  "en": "",
+  "en": "I hear there are a great many monsters outside the city...",
   "box": "system",
   "slots": [
    "w:0ec21c"
@@ -4287,7 +4287,7 @@
  {
   "id": "00ab64",
   "jp": "今から詩集でも読もうかと…ノアさんもご一緒にどうです？",
-  "en": "",
+  "en": "I was just about to read some poetry... Would you care to join me, Noir-san?",
   "box": "system",
   "slots": [
    "w:0ec214"
@@ -4296,7 +4296,7 @@
  {
   "id": "00ab9c",
   "jp": "先日メイドのみなさんと洗濯をやったんです。おしゃべりは楽しかったのですが後で洗濯などと怒られてしまいました",
-  "en": "",
+  "en": "The other day I did the laundry with the maids. Chatting with them was fun, but afterward I was scolded for doing such a thing as laundry.",
   "box": "system",
   "slots": [
    "w:0ec20c"
@@ -4305,7 +4305,7 @@
  {
   "id": "00ac08",
   "jp": "今からレースを編もうかと…ノアさんもご一緒にどうです？",
-  "en": "",
+  "en": "I was just about to knit some lace... Would you care to join me, Noir-san?",
   "box": "system",
   "slots": [
    "w:0ec204"
@@ -4314,7 +4314,7 @@
  {
   "id": "00ac40",
   "jp": "こんにちは、ノアさん。お天気が良くて何だか気持ちが良いですね",
-  "en": "",
+  "en": "Hello, Noir-san. The weather is so lovely, it makes one feel wonderful, doesn't it?",
   "box": "system",
   "slots": [
    "w:0ec1fc"
@@ -4323,7 +4323,7 @@
  {
   "id": "00ac80",
   "jp": "魔獣に襲われる人が後を絶たないんですってね…。何とかならないのかしら…",
-  "en": "",
+  "en": "They say there's no end to the people being attacked by monsters... I wonder if something can't be done...",
   "box": "system",
   "slots": [
    "w:0ec1f4"
@@ -4332,7 +4332,7 @@
  {
   "id": "00acc8",
   "jp": "中庭で読書…とっても好きなんです",
-  "en": "",
+  "en": "Reading in the courtyard... It's one of my favorite things.",
   "box": "system",
   "slots": [
    "w:0ec1ec"
@@ -4341,7 +4341,7 @@
  {
   "id": "00acec",
   "jp": "春になったら中庭でお茶を飲むのが日課なんです。今度ご一緒にいかがです？",
-  "en": "",
+  "en": "Once spring comes, I have tea in the courtyard every day. Would you care to join me sometime?",
   "box": "system",
   "slots": [
    "w:0ec1e4"
@@ -4350,7 +4350,7 @@
  {
   "id": "00ad34",
   "jp": "もうそろそろ暖かくなる季節ですね。[n]…でもやっぱりまだ寒いですけどね",
-  "en": "",
+  "en": "It will be getting warm before long, won't it?[n]...Though it's still cold for now, I must say.",
   "box": "system",
   "slots": [
    "w:0ec1dc"
@@ -4359,7 +4359,7 @@
  {
   "id": "00ad7c",
   "jp": "私、部屋の中でも薬草を育てようかなって思っているんです",
-  "en": "",
+  "en": "I've been thinking I might try growing medicinal herbs in my room, too.",
   "box": "system",
   "slots": [
    "w:0ec1d4"
@@ -4368,7 +4368,7 @@
  {
   "id": "00adb4",
   "jp": "お父様もブランドルさんも、このところ忙しいみたい…。体を壊さなければいいけど…",
-  "en": "",
+  "en": "Father and Brandol-san both seem so busy these days... I do hope they don't ruin their health...",
   "box": "system",
   "slots": [
    "w:0ec1cc"
@@ -4377,7 +4377,7 @@
  {
   "id": "00ae04",
   "jp": "ノアさんの旅が良い形で終わるよう祈っています…。こんな事しか言えないですけど…頑張って下さい",
-  "en": "",
+  "en": "I pray that your journey comes to a happy end, Noir-san... It's all I can offer you, I'm afraid... but please don't give up.",
   "box": "system",
   "slots": [
    "w:0ec1c4"
@@ -4386,7 +4386,7 @@
  {
   "id": "00ae64",
   "jp": "おお、ノア。今年も色々あったなぁ。[n]来年はいい年だと良いのぉ",
-  "en": "",
+  "en": "Ah, Noir! What a year it's been, eh?[n]Let us hope the next one is a good one.",
   "box": "system",
   "slots": [
    "w:0ec1bc"
@@ -4395,7 +4395,7 @@
  {
   "id": "00aea4",
   "jp": "やはり年末は何かと慌ただしいのぉ",
-  "en": "",
+  "en": "The end of the year is always such a bustle, eh?",
   "box": "system",
   "slots": [
    "w:0ec1b4"
@@ -4404,7 +4404,7 @@
  {
   "id": "00aec8",
   "jp": "やはりセイルーンは強い。今年も王宮内の親善試合はあの男が優勝だからな",
-  "en": "",
+  "en": "Seyrune is strong, no two ways about it. He won the palace friendship tournament again this year, after all.",
   "box": "system",
   "slots": [
    "w:0ec1ac"
@@ -4413,7 +4413,7 @@
  {
   "id": "00af10",
   "jp": "今年の王宮内の親善試合は、あの常勝セイルーンを破る者が出てくるか…",
-  "en": "",
+  "en": "Will anyone turn up to beat our unbeaten Seyrune in this year's palace friendship tournament, I wonder...",
   "box": "system",
   "slots": [
    "w:0ec1a4"
@@ -4422,7 +4422,7 @@
  {
   "id": "00af54",
   "jp": "ブランドルがわしの狩り好きを困っているのは分かってはおるが…こればかりは止められない",
-  "en": "",
+  "en": "I know full well that my love of hunting is a trial to Brandol... but that's one thing I simply can't give up.",
   "box": "system",
   "slots": [
    "w:0ec19c"
@@ -4431,7 +4431,7 @@
  {
   "id": "00afac",
   "jp": "今日も狩り、明日も狩り。いや～狩りは楽しいぞ、ノアよ。はっはっはっ",
-  "en": "",
+  "en": "Hunting today, hunting tomorrow. Ah, hunting is splendid fun, Noir, my girl! Ha ha ha!",
   "box": "system",
   "slots": [
    "w:0ec194"
@@ -4440,7 +4440,7 @@
  {
   "id": "00aff0",
   "jp": "今年の狩りは獲物を魔獣にしてみるか…もちろん冗談だがな。はっはっはっ！",
-  "en": "",
+  "en": "Perhaps I'll make monsters our quarry in this year's hunt... Only a joke, of course. Ha ha ha!",
   "box": "system",
   "slots": [
    "w:0ec18c"
@@ -4449,7 +4449,7 @@
  {
   "id": "00b038",
   "jp": "今年も豊作みたいじゃ。だが魔獣の被害も豊作なのは困ったものじゃ…",
-  "en": "",
+  "en": "We've another bumper crop this year, it seems. But a bumper crop of monster attacks as well, and that's a sorry business...",
   "box": "system",
   "slots": [
    "w:0ec184"
@@ -4458,7 +4458,7 @@
  {
   "id": "00b07c",
   "jp": "暑い、暑い。だがこればかりは国民全て平等じゃ。みんなも暑いんじゃ",
-  "en": "",
+  "en": "Hot, hot, hot! But in this, at least, every one of my subjects is equal. They're all hot too, eh?",
   "box": "system",
   "slots": [
    "w:0ec17c"
@@ -4467,7 +4467,7 @@
  {
   "id": "00b0c0",
   "jp": "おお、ノアか。どうだ旅の方はがんばっておるか？",
-  "en": "",
+  "en": "Ah, Noir, is it? How goes the journey, my girl? Giving it your all?",
   "box": "system",
   "slots": [
    "w:0ec174"
@@ -4476,7 +4476,7 @@
  {
   "id": "00b0f0",
   "jp": "わしも国民のことを考え精一杯やってるつもりだが、国民はどう思ってるのだろう…",
-  "en": "",
+  "en": "I think of my people and do the very best I can for them, but what do they think of me, I wonder...",
   "box": "system",
   "slots": [
    "w:0ec16c"
@@ -4485,7 +4485,7 @@
  {
   "id": "00b140",
   "jp": "うむ、この国を動かすのにはブランドルのような真面目な男が必要じゃ…",
-  "en": "",
+  "en": "Hmm, to run this kingdom, we need an earnest man like Brandol...",
   "box": "system",
   "slots": [
    "w:0ec164"
@@ -4494,7 +4494,7 @@
  {
   "id": "00b184",
   "jp": "うむ、カレンも…死んだ王妃にだんだん似てきたな。…何も体の弱いところまで似んでもよかったのにな…",
-  "en": "",
+  "en": "Hmm, Caren grows more and more like my late queen... If only she hadn't inherited her poor health, too...",
   "box": "system",
   "slots": [
    "w:0ec15c"
@@ -4503,7 +4503,7 @@
  {
   "id": "00b1e8",
   "jp": "うむ、カディードのやつ、ますます若い頃のわしに似てきおったな…",
-  "en": "",
+  "en": "Hmm, that Cadide grows more and more like I was in my younger days...",
   "box": "system",
   "slots": [
    "w:0ec154"
@@ -4512,7 +4512,7 @@
  {
   "id": "00b228",
   "jp": "この国は他国との戦いということがないから十分な数の兵士がおらぬ。おかげで魔獣から街を守るだけで精一杯じゃ",
-  "en": "",
+  "en": "This kingdom has no wars with other lands, so we haven't soldiers enough. Just guarding the cities from monsters takes all we have.",
   "box": "system",
   "slots": [
    "w:0ec14c"
@@ -4521,7 +4521,7 @@
  {
   "id": "00b294",
   "jp": "おお、ノア。すまない、これから大事な会議があるのじゃ…",
-  "en": "",
+  "en": "Ah, Noir. Forgive me, I have an important meeting to attend...",
   "box": "system",
   "slots": [
    "w:0ec144"
@@ -4530,7 +4530,7 @@
  {
   "id": "00b2cc",
   "jp": "…だいぶブランドルも魔獣には参ってるみたいだな…。なんとかせねばと思っているのはわしも同じじゃ…",
-  "en": "",
+  "en": "...The monsters seem to be wearing Brandol down badly... I'm of the same mind as he is: something must be done...",
   "box": "system",
   "slots": [
    "w:0ec13c"
@@ -4539,7 +4539,7 @@
  {
   "id": "00b330",
   "jp": "ラヴィッサの調子が良くないらしい…。ああ、ラヴィッサはわしの愛馬だ",
-  "en": "",
+  "en": "I hear Lavissa isn't doing too well... Ah, Lavissa is my beloved horse.",
   "box": "system",
   "slots": [
    "w:0ec134"
@@ -4548,7 +4548,7 @@
  {
   "id": "00b374",
   "jp": "こんな姿はしておるが、わしの剣の突きは鋭いぞ。はっはっはっ！",
-  "en": "",
+  "en": "I may not look like much, but I can still deliver a mighty quick thrust! Ha ha ha!",
   "box": "system",
   "slots": [
    "w:0ec12c"
@@ -4557,7 +4557,7 @@
  {
   "id": "00b3b4",
   "jp": "実はな、わしは昔、剣聖と呼ばれておったんじゃよ",
-  "en": "",
+  "en": "Truth be told, my girl, back in my day they used to call me the Sword Saint.",
   "box": "system",
   "slots": [
    "w:0ec124"
@@ -4566,7 +4566,7 @@
  {
   "id": "00b3e4",
   "jp": "季節が変わろうとも、国王の仕事は変わらぬ。退屈そうに見えるかもしれんが、それは国が平和な証拠じゃよ",
-  "en": "",
+  "en": "The seasons may change, but a king's job never does. It may seem dull, but that's proof the kingdom is at peace, eh?",
   "box": "system",
   "slots": [
    "w:0ec11c"
@@ -4575,7 +4575,7 @@
  {
   "id": "00b448",
   "jp": "おお、ノア、よくぞ参った。[n]…だが、わしは忙しくてな…相手をしてやれんのだ",
-  "en": "",
+  "en": "Ah, Noir, how good of you to come![n]...But I'm a busy man, you see... I can't keep you company.",
   "box": "system",
   "slots": [
    "w:0ec114"
@@ -4584,7 +4584,7 @@
  {
   "id": "00b494",
   "jp": "うう、寒い。わしは寒いのが苦手だ",
-  "en": "",
+  "en": "Brrr, it's cold. I never could abide the cold.",
   "box": "system",
   "slots": [
    "w:0ec10c"
@@ -4593,7 +4593,7 @@
  {
   "id": "00b4b8",
   "jp": "今日は皆の前で挨拶をしなくてはならないのでな…悪いが手短に頼めるかな？",
-  "en": "",
+  "en": "I have to give a speech in front of everyone today, you see... Sorry, my girl, but could you keep it short?",
   "box": "system",
   "slots": [
    "w:0ec104"
@@ -4602,7 +4602,7 @@
  {
   "id": "00b500",
   "jp": "…この時期、皆が浮かれているのを良いことに王宮に賊が入ることがある…。[n]気を引き締めんと…",
-  "en": "",
+  "en": "...At this time of year, burglars sometimes take advantage of the merrymaking to slip into the palace...[n]We must stay on our guard...",
   "box": "system",
   "slots": [
    "w:0ec0fc"
@@ -4611,7 +4611,7 @@
  {
   "id": "00b55c",
   "jp": "カディード王子！カディード王子！[n]おおノア殿。王子を見かけませんでしたか？この忙しいときに…",
-  "en": "",
+  "en": "Prince Cadide! Prince Cadide![n]Ah, Noir-dono. Have you seen the prince? At a busy time like this...",
   "box": "system",
   "slots": [
    "w:0ec0f4"
@@ -4620,7 +4620,7 @@
  {
   "id": "00b5bc",
   "jp": "今年も王宮内の親善試合、私の優勝でしたぞ。はっはっはっ！",
-  "en": "",
+  "en": "I won the palace friendship tournament again this year. Ha ha ha!",
   "box": "system",
   "slots": [
    "w:0ec0ec"
@@ -4629,7 +4629,7 @@
  {
   "id": "00b5f8",
   "jp": "今年も王宮内の親善試合があるんだが、ノア殿も……と言いたいところですが、さすがに部外者は無理ですな…",
-  "en": "",
+  "en": "The palace friendship tournament will be held again this year. I would invite you to compete, Noir-dono... but outsiders cannot participate...",
   "box": "system",
   "slots": [
    "w:0ec0e4"
@@ -4638,7 +4638,7 @@
  {
   "id": "00b660",
   "jp": "先日も狩りに出かけたばかりだが…。[n]私の使命は狩り場で国王を魔獣からお守りすること…",
-  "en": "",
+  "en": "We went out hunting only the other day...[n]My mission is to protect His Majesty from monsters on the hunting grounds...",
   "box": "system",
   "slots": [
    "w:0ec0dc"
@@ -4647,7 +4647,7 @@
  {
   "id": "00b6b8",
   "jp": "王宮の外では、いつ魔獣が襲って来るか分からぬ…。狩り場でしっかり護衛しなければ…",
-  "en": "",
+  "en": "Outside the palace, there is no telling when monsters may attack... I must guard him well on the hunting grounds...",
   "box": "system",
   "slots": [
    "w:0ec0d4"
@@ -4656,7 +4656,7 @@
  {
   "id": "00b70c",
   "jp": "ああ、ノア殿。これからコルディア王の狩りの準備があるので失礼する…",
-  "en": "",
+  "en": "Ah, Noir-dono. I must prepare for King Cordia's hunt. If you will excuse me...",
   "box": "system",
   "slots": [
    "w:0ec0cc"
@@ -4665,7 +4665,7 @@
  {
   "id": "00b750",
   "jp": "このごろは食べ物がおいしい時期…。[n]たくさん食べて強い体を作るのも武人の基本",
-  "en": "",
+  "en": "This is the season when food tastes best...[n]Eating well to build a strong body is one of the first things a warrior learns.",
   "box": "system",
   "slots": [
    "w:0ec0c4"
@@ -4674,7 +4674,7 @@
  {
   "id": "00b7a0",
   "jp": "暑いときにこそ鍛錬ですぞノア殿！",
-  "en": "",
+  "en": "Hot weather is just the time to train, Noir-dono!",
   "box": "system",
   "slots": [
    "w:0ec0bc"
@@ -4683,7 +4683,7 @@
  {
   "id": "00b7c4",
   "jp": "暑いですなノア殿。…この格好、本当はすごく暑いんだが…規則は破れん…",
-  "en": "",
+  "en": "It is hot, Noir-dono. ...To be honest, this outfit is terribly hot... but I cannot break regulations...",
   "box": "system",
   "slots": [
    "w:0ec0b4"
@@ -4692,7 +4692,7 @@
  {
   "id": "00b80c",
   "jp": "馬術の練習もせねば…。どうも私は馬が苦手で。男なら自分の足で戦いものだ",
-  "en": "",
+  "en": "I must practice my riding as well... I am no good with horses. A man should fight on his own two feet.",
   "box": "system",
   "slots": [
    "w:0ec0ac"
@@ -4701,7 +4701,7 @@
  {
   "id": "00b854",
   "jp": "鎧を磨かなくては…。いつ何時、賊が現れるか分からない。手入れはしっかりとしておかなければ…",
-  "en": "",
+  "en": "I must polish my armor... There is no telling when an intruder may appear. It must be kept in good order...",
   "box": "system",
   "slots": [
    "w:0ec0a4"
@@ -4710,7 +4710,7 @@
  {
   "id": "00b8b0",
   "jp": "剣の手入れの時間なので失礼する。武人は武具を大切にするものだ…",
-  "en": "",
+  "en": "It is time to tend to my sword. Excuse me. A warrior takes good care of his arms...",
   "box": "system",
   "slots": [
    "w:0ec09c"
@@ -4719,7 +4719,7 @@
  {
   "id": "00b8f0",
   "jp": "小難しい話など大臣のブランドルに任せておけばよい…。私はただ王族の方々を守るのみ",
-  "en": "",
+  "en": "Complicated matters can be left to Minister Brandol... I simply protect the royal family.",
   "box": "system",
   "slots": [
    "w:0ec094"
@@ -4728,7 +4728,7 @@
  {
   "id": "00b944",
   "jp": "私も闘技大会に出てノア殿と手合わせしたいものだ。はっはっはっ！",
-  "en": "",
+  "en": "I would like to enter the arena tournament myself and cross swords with you, Noir-dono. Ha ha ha!",
   "box": "system",
   "slots": [
    "w:0ec08c"
@@ -4737,7 +4737,7 @@
  {
   "id": "00b984",
   "jp": "私はこの仕事に誇りを持っている。[n]ノア殿はどうですかな？",
-  "en": "",
+  "en": "I take pride in my job.[n]What about you, Noir-dono?",
   "box": "system",
   "slots": [
    "w:0ec084"
@@ -4746,7 +4746,7 @@
  {
   "id": "00b9c0",
   "jp": "これでも花を眺めるのが好きなのだ…。うむ、春はいい…",
-  "en": "",
+  "en": "You may not think it, but I like to gaze at flowers... Yes. Spring is good...",
   "box": "system",
   "slots": [
    "w:0ec07c"
@@ -4755,7 +4755,7 @@
  {
   "id": "00b9f8",
   "jp": "暖かくなってきましたなノア殿。これで更に鍛錬に励むことが出来ますな…",
-  "en": "",
+  "en": "It has grown warm, Noir-dono. Now I can devote myself to training all the more...",
   "box": "system",
   "slots": [
    "w:0ec074"
@@ -4764,7 +4764,7 @@
  {
   "id": "00ba40",
   "jp": "私も少しは魔法を勉強した方がよいのだろうか、ふ～む……",
-  "en": "",
+  "en": "Should I study a little magic as well, I wonder? Hmmm...",
   "box": "system",
   "slots": [
    "w:0ec06c"
@@ -4773,7 +4773,7 @@
  {
   "id": "00ba78",
   "jp": "剣の腕が鈍らぬよう、毎朝の鍛錬は欠かせない。ノア殿も腕が鈍らぬよう、がんばりなさい…",
-  "en": "",
+  "en": "I never miss my morning training, so that my sword arm does not grow dull. See that your skills do not grow dull either, Noir-dono...",
   "box": "system",
   "slots": [
    "w:0ec064"
@@ -4782,7 +4782,7 @@
  {
   "id": "00bad0",
   "jp": "カディード王子も立派になられた…。[n]私と試合をしても５本に１本は取るまでになったからな…",
-  "en": "",
+  "en": "Prince Cadide has become a fine man...[n]He can now take one bout in five from me...",
   "box": "system",
   "slots": [
    "w:0ec05c"
@@ -4791,7 +4791,7 @@
  {
   "id": "00bb2c",
   "jp": "ノア殿、カディード王子をどう思う。[n]…ああ、いや、深い意味はない…",
-  "en": "",
+  "en": "Noir-dono, what do you think of Prince Cadide?[n]...Ah, no. I mean nothing in particular by it...",
   "box": "system",
   "slots": [
    "w:0ec054"
@@ -4800,7 +4800,7 @@
  {
   "id": "00bb70",
   "jp": "この寒さが体と精神をひきしめる…。[n]さぁ王宮内の見回りだ…",
-  "en": "",
+  "en": "This cold braces body and mind...[n]Now, to patrol the palace...",
   "box": "system",
   "slots": [
    "w:0ec04c"
@@ -4809,7 +4809,7 @@
  {
   "id": "00bbac",
   "jp": "おお、ノア殿。これから護衛隊の隊員と新年の初稽古なので失礼する…",
-  "en": "",
+  "en": "Ah, Noir-dono. The royal guard is about to hold its first training session of the new year. If you will excuse me...",
   "box": "system",
   "slots": [
    "w:0ec044"
@@ -4818,7 +4818,7 @@
  {
   "id": "00bbf0",
   "jp": "ノア…気を付けて…",
-  "en": "",
+  "en": "Noir... be careful out there...",
   "box": "system",
   "slots": [
    "w:0ec03c"
@@ -4827,7 +4827,7 @@
  {
   "id": "00bc04",
   "jp": "今日はゆっくりしていきなさい",
-  "en": "",
+  "en": "Stay and take it easy today.",
   "box": "system",
   "slots": [
    "w:0ec034"
@@ -4836,7 +4836,7 @@
  {
   "id": "00bc24",
   "jp": "最近ノアの夢をよく見るよ…",
-  "en": "",
+  "en": "I dream about you a lot lately, Noir...",
   "box": "system",
   "slots": [
    "w:0ec02c"
@@ -4845,7 +4845,7 @@
  {
   "id": "00bc40",
   "jp": "父さんノアの成長を楽しみにしてるよ",
-  "en": "",
+  "en": "Your old dad's looking forward to seeing you grow, Noir.",
   "box": "system",
   "slots": [
    "w:0ec024"
@@ -4854,7 +4854,7 @@
  {
   "id": "00bc64",
   "jp": "目先の利益にとらわれてはダメだよ",
-  "en": "",
+  "en": "Don't let yourself be blinded by quick gains, now.",
   "box": "system",
   "slots": [
    "w:0ec01c"
@@ -4863,7 +4863,7 @@
  {
   "id": "00bc88",
   "jp": "素質を伸ばすには努力だけだよノア",
-  "en": "",
+  "en": "Hard work is the only thing that brings out talent, Noir.",
   "box": "system",
   "slots": [
    "w:0ec014"
@@ -4872,7 +4872,7 @@
  {
   "id": "00bcac",
   "jp": "最近、母さんに似てきたな…",
-  "en": "",
+  "en": "You're getting to be like your mother...",
   "box": "system",
   "slots": [
    "w:0ec00c"
@@ -4881,7 +4881,7 @@
  {
   "id": "00bcc8",
   "jp": "友達は出来たかい？友達は宝だよノア",
-  "en": "",
+  "en": "Have you made any friends? Friends are a treasure, Noir.",
   "box": "system",
   "slots": [
    "w:0ec004"
@@ -4890,7 +4890,7 @@
  {
   "id": "00bcec",
   "jp": "焦らないで、落ち着いて頑張りなさい",
-  "en": "",
+  "en": "Don't rush. Keep calm and do what you can.",
   "box": "system",
   "slots": [
    "w:0ebffc"
@@ -4899,7 +4899,7 @@
  {
   "id": "00bd10",
   "jp": "悩みがあるなら父さんに話しなさい",
-  "en": "",
+  "en": "If something's troubling you, talk to your dad about it.",
   "box": "system",
   "slots": [
    "w:0ebff4"
@@ -4908,7 +4908,7 @@
  {
   "id": "00bd34",
   "jp": "旅は順調かい？体に気を付けるんだぞ",
-  "en": "",
+  "en": "Is the journey going well? Take care of yourself, all right?",
   "box": "system",
   "slots": [
    "w:0ebfec"
@@ -4917,7 +4917,7 @@
  {
   "id": "00bd58",
   "jp": "お帰りノア。ゆっくりしていきなさい",
-  "en": "",
+  "en": "Welcome home, Noir. Stay and take it easy.",
   "box": "system",
   "slots": [
    "w:0ebfe4"
@@ -4926,7 +4926,7 @@
  {
   "id": "00bd7c",
   "jp": "わっ！ビックリした～。ミッシェルも今外に行こうとしてたんだ！",
-  "en": "",
+  "en": "Waah! You scared me! Michelle was just gonna go outside, too!",
   "box": "system",
   "slots": [
    "w:0ebfdc"
@@ -4935,7 +4935,7 @@
  {
   "id": "00bdbc",
   "jp": "ノアお姉ちゃん…村の外で魔獣と戦ってるんだよね。[n]ケガ…しないでね",
-  "en": "",
+  "en": "Big Sis Noir... You fight monsters outside the village, don't you?[n]Don't... don't get hurt, okay?",
   "box": "system",
   "slots": [
    "w:0ebfd4"
@@ -4944,7 +4944,7 @@
  {
   "id": "00be00",
   "jp": "おウチでじっとしてるのって、たいくつだなぁ…",
-  "en": "",
+  "en": "Staying still inside the house is sooo boring...",
   "box": "system",
   "slots": [
    "w:0ebfcc"
@@ -4953,7 +4953,7 @@
  {
   "id": "00be30",
   "jp": "ノアお姉ちゃん！遊ぼうよ！",
-  "en": "",
+  "en": "Big Sis Noir! Let's play!",
   "box": "system",
   "slots": [
    "w:0ebfc4"
@@ -4962,7 +4962,7 @@
  {
   "id": "00be4c",
   "jp": "あしたも晴れるといいなぁ。だってミッシェルお日様大好きだもん！",
-  "en": "",
+  "en": "I hope it's sunny tomorrow, too. 'Cause Michelle loves Mister Sun!",
   "box": "system",
   "slots": [
    "w:0ebfbc"
@@ -4971,7 +4971,7 @@
  {
   "id": "00be8c",
   "jp": "ミッシェルねぇ、ママもパパもだぁ～いすき。ノアお姉ちゃんのこともだよ！",
-  "en": "",
+  "en": "You know what? Michelle looooves Mommy and Daddy. And you too, Big Sis Noir!",
   "box": "system",
   "slots": [
    "w:0ebfb4"
@@ -4980,7 +4980,7 @@
  {
   "id": "00bed4",
   "jp": "ミッシェル、ピンクのリボンが大好きなんだ！だってママと一緒だもん！",
-  "en": "",
+  "en": "Michelle loves pink ribbons! 'Cause then I match Mommy!",
   "box": "system",
   "slots": [
    "w:0ebfac"
@@ -4989,7 +4989,7 @@
  {
   "id": "00bf18",
   "jp": "このお洋服ママが作ってくれたんだ！",
-  "en": "",
+  "en": "Mommy made me these clothes!",
   "box": "system",
   "slots": [
    "w:0ebfa4"
@@ -4998,7 +4998,7 @@
  {
   "id": "00bf3c",
   "jp": "ミッシェルねぇ、お花がだぁ～いすき！ママもお花がだぁ～いすきなんだよ！",
-  "en": "",
+  "en": "You know what? Michelle looooves flowers! And Mommy looooves flowers, too!",
   "box": "system",
   "slots": [
    "w:0ebf9c"
@@ -5007,7 +5007,7 @@
  {
   "id": "00bf84",
   "jp": "ノアお姉ちゃん、今日もアグリア様ねぇおこってるよ。もくもくもくってケムリが出てるもん！",
-  "en": "",
+  "en": "Big Sis Noir, Agria-sama's mad again today! 'Cause there's smoke coming out, puff, puff, puff!",
   "box": "system",
   "slots": [
    "w:0ebf94"
@@ -5016,7 +5016,7 @@
  {
   "id": "00bfdc",
   "jp": "この不便な街が私は好きだよ…。おまえさんはどうだい？",
-  "en": "",
+  "en": "For all the trouble it is living here, I love this city... How about you, dear?",
   "box": "system",
   "slots": [
    "w:0ebf8c"
@@ -5025,7 +5025,7 @@
  {
   "id": "00c014",
   "jp": "おや、おまえさんかい？悪いねこれから急ぎの仕事があって相手してやれないんだよ…",
-  "en": "",
+  "en": "Oh, is that you, dear? I'm sorry, I've got a rush job to get to, so I can't keep you company...",
   "box": "system",
   "slots": [
    "w:0ebf84"
@@ -5034,7 +5034,7 @@
  {
   "id": "00c064",
   "jp": "よく来たね。そうだアイルとおやつでも食べてきなさいよ",
-  "en": "",
+  "en": "Good to see you, dear. I know, why don't you go have a snack with Aile?",
   "box": "system",
   "slots": [
    "w:0ebf7c"
@@ -5043,7 +5043,7 @@
  {
   "id": "00c09c",
   "jp": "おまえさん…幸せにならなきゃね。おまえさんにはその権利が十分あるよ…。[n]私が保証するって",
-  "en": "",
+  "en": "You've got to find happiness, dear. You've got every right to it...[n]Take it from me.",
   "box": "system",
   "slots": [
    "w:0ebf74"
@@ -5052,7 +5052,7 @@
  {
   "id": "00c0f8",
   "jp": "おまえさんって子は不思議な子だね…。何だか世話を焼きたくなるよ",
-  "en": "",
+  "en": "You're a funny sort of girl, you know that...? Something about you makes me want to look after you.",
   "box": "system",
   "slots": [
    "w:0ebf6c"
@@ -5061,7 +5061,7 @@
  {
   "id": "00c138",
   "jp": "おやおや。これはまた、ひどくやられたみたいだね。服がぼろぼろじゃないか",
-  "en": "",
+  "en": "My, my. You've really been through the wringer this time, haven't you? Your clothes are in tatters.",
   "box": "system",
   "slots": [
    "w:0ebf64"
@@ -5070,7 +5070,7 @@
  {
   "id": "00c180",
   "jp": "はぁ～あ。ちょうど今、ひと仕事終えたところだよ。思っていたより上手くいったんで気分がいいね",
-  "en": "",
+  "en": "Phew! I've just this minute finished a job. It came out better than I expected, so I'm in a fine mood.",
   "box": "system",
   "slots": [
    "w:0ebf5c"
@@ -5079,7 +5079,7 @@
  {
   "id": "00c1dc",
   "jp": "おまえさんも大変な人生歩んでるねぇ",
-  "en": "",
+  "en": "You're walking a hard road in life too, aren't you, dear?",
   "box": "system",
   "slots": [
    "w:0ebf54"
@@ -5088,7 +5088,7 @@
  {
   "id": "00c200",
   "jp": "どうだいおまえさん、旅は順調かい？",
-  "en": "",
+  "en": "Well, dear, is your journey going smoothly?",
   "box": "system",
   "slots": [
    "w:0ebf4c"
@@ -5097,7 +5097,7 @@
  {
   "id": "00c224",
   "jp": "私に出来ることがあったら何でも言っとくれ。力になるよ",
-  "en": "",
+  "en": "If there's anything I can do, dear, just say the word. I'll help you out.",
   "box": "system",
   "slots": [
    "w:0ebf44"
@@ -5106,7 +5106,7 @@
  {
   "id": "00c25c",
   "jp": "あの人が…無事でいますようにって毎日ニル様にお祈りしてるんです",
-  "en": "",
+  "en": "I pray to Nil-sama every day... that my husband is safe out there.",
   "box": "system",
   "slots": [
    "w:0ebf3c"
@@ -5115,7 +5115,7 @@
  {
   "id": "00c29c",
   "jp": "いつか…お花屋さんを開くのが夢なの",
-  "en": "",
+  "en": "Someday... I'd love to open a flower shop. That's my dream.",
   "box": "system",
   "slots": [
    "w:0ebf34"
@@ -5124,7 +5124,7 @@
  {
   "id": "00c2c0",
   "jp": "私、昔からお花が大好きなの…。だってお花を見てるとホッとするもの。[n]ふふっ",
-  "en": "",
+  "en": "I've always loved flowers, ever since I was little... Just looking at them puts me at ease, you know?[n]Hee hee!",
   "box": "system",
   "slots": [
    "w:0ebf2c"
@@ -5133,7 +5133,7 @@
  {
   "id": "00c30c",
   "jp": "ウチの人に会ったら、たまには帰ってきてって、くぎを差しておいて下さいね。ふふふっ",
-  "en": "",
+  "en": "If you see that husband of mine, do give him a good talking-to and tell him to come home once in a while. Hee hee hee!",
   "box": "system",
   "slots": [
    "w:0ebf24"
@@ -5142,7 +5142,7 @@
  {
   "id": "00c360",
   "jp": "今日もいいお天気で良かったわ。洗濯物も早く乾いてくれるし。ねっノアさん",
-  "en": "",
+  "en": "Oh my, I'm so glad it's another lovely day. The laundry dries so quickly, too. Right, Noir-san?",
   "box": "system",
   "slots": [
    "w:0ebf1c"
@@ -5151,7 +5151,7 @@
  {
   "id": "00c3a8",
   "jp": "数年前より魔獣の数が増えてるって…。どうしてかしら…？",
-  "en": "",
+  "en": "They say there have been more and more monsters these past few years... I wonder why that is...",
   "box": "system",
   "slots": [
    "w:0ebf14"
@@ -5160,7 +5160,7 @@
  {
   "id": "00c3e0",
   "jp": "村の近くの街道でも魔獣に襲われる人が後を絶たないんですって…。ノアさんも気を付けて下さいね…",
-  "en": "",
+  "en": "People keep getting attacked by monsters, even on the road near the village... Please be careful too, Noir-san...",
   "box": "system",
   "slots": [
    "w:0ebf0c"
@@ -5169,7 +5169,7 @@
  {
   "id": "00c440",
   "jp": "あら、ノアさん。ミッシェルを見かけませんでした？…もうあの子ったらじっとしてられないんだから…",
-  "en": "",
+  "en": "Oh, Noir-san. Have you seen Michelle anywhere? ...Honestly, that child just can't sit still...",
   "box": "system",
   "slots": [
    "w:0ebf04"
@@ -5178,7 +5178,7 @@
  {
   "id": "00c4a0",
   "jp": "まぁ、ノアさん。今ちょうど、お花を活けたところなの。いい香りでしょ",
-  "en": "",
+  "en": "Oh my, Noir-san. I've just finished arranging some flowers. Don't they smell nice?",
   "box": "system",
   "slots": [
    "w:0ebefc"
@@ -5187,7 +5187,7 @@
  {
   "id": "00c4e4",
   "jp": "ノアさん…あまり危険なことはしないで下さいね。私もう心配で…",
-  "en": "",
+  "en": "Noir-san... Please don't do anything too dangerous. I worry so much about you...",
   "box": "system",
   "slots": [
    "w:0ebef4"
@@ -5196,7 +5196,7 @@
  {
   "id": "00c524",
   "jp": "さぁ～て、次は何を造ろ～かな～？",
-  "en": "",
+  "en": "Let's see... What'll I make next?",
   "box": "system",
   "slots": [
    "w:0ebeec"
@@ -5205,7 +5205,7 @@
  {
   "id": "00c548",
   "jp": "釜の側は暑くてかなわねぇ。ん？これはさぼってるんじゃないぜ涼んでるんだ。ガハハッ",
-  "en": "",
+  "en": "It's too blasted hot by the furnace. Hm? I ain't slacking off here, I'm cooling down. Gahaha!",
   "box": "system",
   "slots": [
    "w:0ebee4"
@@ -5214,7 +5214,7 @@
  {
   "id": "00c59c",
   "jp": "おう、嬢ちゃん！なんだ、なんだぁ～？元気がないな～もっと元気ださんか！[n]ガハハッ",
-  "en": "",
+  "en": "Hey, missy! What's this, what's this? You're looking glum! Come on, perk up a little![n]Gahaha!",
   "box": "system",
   "slots": [
    "w:0ebedc"
@@ -5223,7 +5223,7 @@
  {
   "id": "00c5f0",
   "jp": "嬢ちゃんも若ぇのに苦労してるな。将来いい嫁さんになるよ。どうだ俺の嫁さんにならないか？ガハハッ",
-  "en": "",
+  "en": "So young, and life's already hard on you, missy. You'll make a fine wife someday. How about being mine? Gahaha!",
   "box": "system",
   "slots": [
    "w:0ebed4"
@@ -5232,7 +5232,7 @@
  {
   "id": "00c650",
   "jp": "今釜の温度がいい具合なんだ…。悪ぃな嬢ちゃん、相手してる暇はねぇんだ",
-  "en": "",
+  "en": "The furnace is at just the right heat... Sorry, missy, I got no time to keep you company.",
   "box": "system",
   "slots": [
    "w:0ebecc"
@@ -5241,7 +5241,7 @@
  {
   "id": "00c698",
   "jp": "今日もお天道様出てぇ気持ちがいいや！ガハハッ",
-  "en": "",
+  "en": "Sun's out again today, and don't it feel great! Gahaha!",
   "box": "system",
   "slots": [
    "w:0ebec4"
@@ -5250,7 +5250,7 @@
  {
   "id": "00c6c8",
   "jp": "おう、嬢ちゃん！だめだな職人ってヤツは～気難しくって。[n]ガハハッ",
-  "en": "",
+  "en": "Hey, missy! Craftsmen are hopeless, ain't they? What a cranky bunch![n]Gahaha!",
   "box": "system",
   "slots": [
    "w:0ebebc"
@@ -5259,7 +5259,7 @@
  {
   "id": "00c70c",
   "jp": "悪ぃな、嬢ちゃん。今日は誰とも会いたくねぇんだ。だから帰ってくれ！",
-  "en": "",
+  "en": "Sorry, missy. I don't wanna see anybody today. So go on home!",
   "box": "system",
   "slots": [
    "w:0ebeb4"
@@ -5268,7 +5268,7 @@
  {
   "id": "00c750",
   "jp": "おう、嬢ちゃん！悪いんだけど今、手が離せねぇんだ…すまねっ！",
-  "en": "",
+  "en": "Hey, missy! Sorry, but I got my hands full right now... Forgive me!",
   "box": "system",
   "slots": [
    "w:0ebeac"
@@ -5277,7 +5277,7 @@
  {
   "id": "00c790",
   "jp": "俺に出来ることがあったら何でも言ってくれ。手伝ってやるからよ！[n]ガハハッ",
-  "en": "",
+  "en": "If there's anything I can do, just say the word. I'll lend you a hand![n]Gahaha!",
   "box": "system",
   "slots": [
    "w:0ebea4"
@@ -5286,7 +5286,7 @@
  {
   "id": "00c7dc",
   "jp": "「おばさん、ノアちゃんのこと、本当の娘だと思ってる。[n]だから、また遊びに来てね」",
-  "en": "",
+  "en": "I think of you as my own daughter, Noir-chan.[n]So come and see your auntie again, won't you?",
   "box": "system",
   "slots": [
    "w:0ebe9c"
@@ -5295,7 +5295,7 @@
  {
   "id": "00c830",
   "jp": "「ノアちゃん、お父さんのことは心配しないで。おばさんがしっかり面倒見て上げてるから！」",
-  "en": "",
+  "en": "Don't you worry about your father, Noir-chan. Your auntie's taking good care of him!",
   "box": "system",
   "slots": [
    "w:0ebe8c"
@@ -5304,7 +5304,7 @@
  {
   "id": "00c888",
   "jp": "「家の男たちは人に心配かけるのが本当に好きね…。ねぇノアちゃん、そう思うでしょ？」",
-  "en": "",
+  "en": "The men in my family really do love to make people worry... Don't you think so, Noir-chan?",
   "box": "system",
   "slots": [
    "w:0ebe84"
@@ -5313,7 +5313,7 @@
  {
   "id": "00c8dc",
   "jp": "「おばさん、ノアちゃんみたいな、かわいい娘が欲しかったのよ…」",
-  "en": "",
+  "en": "You know, I always wanted a sweet daughter like you, Noir-chan...",
   "box": "system",
   "slots": [
    "w:0ebe7c"
@@ -5322,7 +5322,7 @@
  {
   "id": "00c91c",
   "jp": "「ノアちゃんが無事な姿で顔を見せてくれるのが、おばさんとってもうれしいわ。また来てね」",
-  "en": "",
+  "en": "It makes your auntie so happy when you come and show me you're safe, Noir-chan. Come again, won't you?",
   "box": "system",
   "slots": [
    "w:0ebe74"
@@ -5331,7 +5331,7 @@
  {
   "id": "00c974",
   "jp": "「街の外は危険らしいけど大丈夫？」",
-  "en": "",
+  "en": "They say it's dangerous outside the city. Are you all right?",
   "box": "system",
   "slots": [
    "w:0ebe6c"
@@ -5340,7 +5340,7 @@
  {
   "id": "00c998",
   "jp": "「ノアちゃんが小さかったとき、よくあの子と一緒にお昼寝してたっけね…」",
-  "en": "",
+  "en": "When you were little, Noir-chan, you and that boy used to take naps together all the time...",
   "box": "system",
   "slots": [
    "w:0ebe64"
@@ -5349,7 +5349,7 @@
  {
   "id": "00c9e0",
   "jp": "「…家の中から子供の声が消えるのって、結構寂しいものね…。バロンさんもそうなのかしら…」",
-  "en": "",
+  "en": "...When there are no more children's voices in the house, it gets so lonely... I wonder if Baron-san feels it, too...",
   "box": "system",
   "slots": [
    "w:0ebe5c",
@@ -5359,7 +5359,7 @@
  {
   "id": "00ca3c",
   "jp": "「ノアちゃん……うちの子のためにいつも頑張ってくれているのね。[n]ありがとう…」",
-  "en": "",
+  "en": "Noir-chan... You're always working so hard for my boy's sake.[n]Thank you...",
   "box": "system",
   "slots": [
    "w:0ebe54"
@@ -5368,7 +5368,7 @@
  {
   "id": "00ca8c",
   "jp": "「辛くなったら…あの子のこと……。[n]ううん、やっぱりなんでもないわ」",
-  "en": "",
+  "en": "If it ever gets too hard... about my boy...[n]No, never mind. It's nothing.",
   "box": "system",
   "slots": [
    "w:0ebe4c"
@@ -5377,7 +5377,7 @@
  {
   "id": "00cad4",
   "jp": "「ノアちゃん、あまり無理しないで…」",
-  "en": "",
+  "en": "Noir-chan, please don't push yourself too hard...",
   "box": "system",
   "slots": [
    "w:0ebe44"
@@ -5386,7 +5386,7 @@
  {
   "id": "00cafc",
   "jp": "「あの子…今頃どんな思いで洞窟に…」",
-  "en": "",
+  "en": "That boy... I wonder what he's feeling right now, in that cave...",
   "box": "system",
   "slots": [
    "w:0ebe3c"
@@ -5395,7 +5395,7 @@
  {
   "id": "00cb24",
   "jp": "「ノアちゃん……[n]ううん、何でもないわ」",
-  "en": "",
+  "en": "Noir-chan...[n]No, it's nothing.",
   "box": "system",
   "slots": [
    "w:0ebe34"
@@ -5404,7 +5404,7 @@
  {
   "id": "00cb50",
   "jp": "「……」",
-  "en": "",
+  "en": "...",
   "box": "system",
   "slots": [
    "w:0ebe2c"
@@ -5413,7 +5413,7 @@
  {
   "id": "00cb5c",
   "jp": "これは～…[n]ちょ～っとワシにはわからんのぉ～",
-  "en": "",
+  "en": "Weeell now, this one...[n]This one's a liiittle beyond me, I'm afraid.",
   "box": "system",
   "slots": [
    "w:0ebe24"
@@ -5422,7 +5422,7 @@
  {
   "id": "00cb8c",
   "jp": "すいません。鑑定できません[n]どこかの学者さんにでも鑑定してもらってください",
-  "en": "",
+  "en": "I'm sorry, but I can't appraise this.[n]Perhaps you could ask a scholar somewhere to do it.",
   "box": "system",
   "slots": [
    "w:0ebe1c"
@@ -5431,7 +5431,7 @@
  {
   "id": "00cbd8",
   "jp": "お金が足りないよ",
-  "en": "",
+  "en": "I don't have enough money.",
   "box": "system",
   "slots": [
    "w:0ebe0c",
@@ -5441,7 +5441,7 @@
  {
   "id": "00cbec",
   "jp": "鑑定してもらうよ",
-  "en": "",
+  "en": "I'll have something appraised.",
   "box": "system",
   "slots": [
    "w:0ebdfc",
@@ -5451,7 +5451,7 @@
  {
   "id": "00cc00",
   "jp": "ど～れ～を見るんじゃ～",
-  "en": "",
+  "en": "Nooow then, which one shall I look at?",
   "box": "system",
   "slots": [
    "w:0ebdf4"
@@ -5460,7 +5460,7 @@
  {
   "id": "00cc18",
   "jp": "どれを鑑定いたしましょう？",
-  "en": "",
+  "en": "Which item shall I appraise for you?",
   "box": "system",
   "slots": [
    "w:0ebdec"
@@ -5469,7 +5469,7 @@
  {
   "id": "00cc34",
   "jp": "未鑑定のアイテムは…ないなぁ～",
-  "en": "",
+  "en": "Unappraised items... Nooo, you haven't got any.",
   "box": "system",
   "slots": [
    "w:0ebde4"
@@ -5478,7 +5478,7 @@
  {
   "id": "00cc54",
   "jp": "未鑑定のアイテムは…持ってませんね",
-  "en": "",
+  "en": "Unappraised items... You don't have any, I see.",
   "box": "system",
   "slots": [
    "w:0ebddc"
@@ -5487,7 +5487,7 @@
  {
   "id": "00cc78",
   "jp": "へっへっへ、毎度あり",
-  "en": "",
+  "en": "Heh heh heh. Much obliged.",
   "box": "system",
   "slots": [
    "w:0ebdcc"
@@ -5496,7 +5496,7 @@
  {
   "id": "00cc90",
   "jp": "本当に売ってもいい？",
-  "en": "",
+  "en": "Is it really okay to sell this?",
   "box": "system",
   "slots": [
    "w:0ebdbc",
@@ -5506,7 +5506,7 @@
  {
   "id": "00cca8",
   "jp": "ない物は買いとれんぞぉ～",
-  "en": "",
+  "en": "Can't buy what you haven't got, now can I?",
   "box": "system",
   "slots": [
    "w:0ebdb4"
@@ -5515,7 +5515,7 @@
  {
   "id": "00ccc4",
   "jp": "お嬢さん、冗談はよして下さいよ。[n]ひとつも持ってないじゃないですか",
-  "en": "",
+  "en": "Please, miss, no jokes.[n]You don't have a single one, do you?",
   "box": "system",
   "slots": [
    "w:0ebdac"
@@ -5524,7 +5524,7 @@
  {
   "id": "00cd08",
   "jp": "毎度あり～",
-  "en": "",
+  "en": "Muuuch obliged.",
   "box": "system",
   "slots": [
    "w:0ebd94",
@@ -5534,7 +5534,7 @@
  {
   "id": "00cd14",
   "jp": "へっへっへ毎度あり",
-  "en": "",
+  "en": "Heh heh heh. Much obliged.",
   "box": "system",
   "slots": [
    "w:0ebd8c"
@@ -5543,7 +5543,7 @@
  {
   "id": "00cd28",
   "jp": "これ以上持てないよぉ…",
-  "en": "",
+  "en": "I can't carry any more...",
   "box": "system",
   "slots": [
    "w:0ebd7c",
@@ -5553,7 +5553,7 @@
  {
   "id": "00cd40",
   "jp": "年寄りをからかうモンじゃ～ない",
-  "en": "",
+  "en": "It's not nice to tease an old man, you know.",
   "box": "system",
   "slots": [
    "w:0ebd74"
@@ -5562,7 +5562,7 @@
  {
   "id": "00cd60",
   "jp": "冷やかしなら帰ってくれ",
-  "en": "",
+  "en": "If you're not going to buy, kindly leave.",
   "box": "system",
   "slots": [
    "w:0ebd6c"
@@ -5571,7 +5571,7 @@
  {
   "id": "00cd78",
   "jp": "これでいいんじゃな～？",
-  "en": "",
+  "en": "This is the one you want, eh?",
   "box": "system",
   "slots": [
    "w:0ebd64"
@@ -5580,7 +5580,7 @@
  {
   "id": "00cd90",
   "jp": "これでよろしいですか？",
-  "en": "",
+  "en": "Will this be all right for you?",
   "box": "system",
   "slots": [
    "w:0ebd5c"
@@ -5589,7 +5589,7 @@
  {
   "id": "00cda8",
   "jp": "あ～あ、そいつぁないねぇ～",
-  "en": "",
+  "en": "Ahh, that one we haven't got, I'm afraid.",
   "box": "system",
   "slots": [
    "w:0ebd44"
@@ -5598,7 +5598,7 @@
  {
   "id": "00cdc4",
   "jp": "ど～もすいません。あいにく品切れで",
-  "en": "",
+  "en": "I'm so very sorry. Unfortunately, it's out of stock.",
   "box": "system",
   "slots": [
    "w:0ebd3c"
@@ -5607,7 +5607,7 @@
  {
   "id": "00cde8",
   "jp": "いらっしゃ～い、お客さ～ん。よぉ～く見とってくれ～",
-  "en": "",
+  "en": "Weeelcome, dear customer! Have a gooood long look.",
   "box": "system",
   "slots": [
    "w:0ebd24"
@@ -5616,7 +5616,7 @@
  {
   "id": "00ce1c",
   "jp": "これはこれはお嬢さん、本日はどの様なご用で？",
-  "en": "",
+  "en": "Well, well, young miss. And how may I help you today?",
   "box": "system",
   "slots": [
    "w:0ebd1c"
@@ -5625,7 +5625,7 @@
  {
   "id": "00ce4c",
   "jp": "…確かに受け取りました",
-  "en": "",
+  "en": "...Payment received, with thanks.",
   "box": "system",
   "slots": [
    "w:0ebd14"
@@ -5634,7 +5634,7 @@
  {
   "id": "00ce64",
   "jp": "…ありがとうございます",
-  "en": "",
+  "en": "...Thank you very much.",
   "box": "system",
   "slots": [
    "w:0ebcfc"
@@ -5643,7 +5643,7 @@
  {
   "id": "00ce7c",
   "jp": "…ありがとう、お嬢ちゃん",
-  "en": "",
+  "en": "...Thanks, young lady.",
   "box": "system",
   "slots": [
    "w:0ebcf4",
@@ -5653,7 +5653,7 @@
  {
   "id": "00ce98",
   "jp": "毎度あり……じゃ",
-  "en": "",
+  "en": "Much obliged... indeed.",
   "box": "system",
   "slots": [
    "w:0ebcec",
@@ -5663,7 +5663,7 @@
  {
   "id": "00ceac",
   "jp": "どうやら所持金が足りないようですね",
-  "en": "",
+  "en": "It would appear you don't have enough money.",
   "box": "system",
   "slots": [
    "w:0ebce4"
@@ -5672,7 +5672,7 @@
  {
   "id": "00ced0",
   "jp": "…お金が足りないよ",
-  "en": "",
+  "en": "...You're short on money.",
   "box": "system",
   "slots": [
    "w:0ebcdc"
@@ -5681,7 +5681,7 @@
  {
   "id": "00cee4",
   "jp": "魔法の価値が分からんヤツには売れん",
-  "en": "",
+  "en": "I'll sell nothing to a fool who can't see what magic is worth.",
   "box": "system",
   "slots": [
    "w:0ebcd4"
@@ -5690,7 +5690,7 @@
  {
   "id": "00cf08",
   "jp": "…その魔法を買うのですか？",
-  "en": "",
+  "en": "...Will you be buying that spell?",
   "box": "system",
   "slots": [
    "w:0ebccc"
@@ -5699,7 +5699,7 @@
  {
   "id": "00cf24",
   "jp": "…買うのかい？",
-  "en": "",
+  "en": "...You buying?",
   "box": "system",
   "slots": [
    "w:0ebcc4"
@@ -5708,7 +5708,7 @@
  {
   "id": "00cf34",
   "jp": "この魔法でいいんじゃな？",
-  "en": "",
+  "en": "So this is the spell you want, eh?",
   "box": "system",
   "slots": [
    "w:0ebcbc"
@@ -5717,7 +5717,7 @@
  {
   "id": "00cf50",
   "jp": "魔獣は連れていないよ",
-  "en": "",
+  "en": "I don't have any monsters with me.",
   "box": "system",
   "slots": [
    "w:0ebca4",
@@ -5728,7 +5728,7 @@
  {
   "id": "00cf68",
   "jp": "魔法をひとつも持ってないよ",
-  "en": "",
+  "en": "I don't know a single spell.",
   "box": "system",
   "slots": [
    "w:0ebc8c",
@@ -5739,7 +5739,7 @@
  {
   "id": "00cf84",
   "jp": "これでいいかな？",
-  "en": "",
+  "en": "Is this one okay?",
   "box": "system",
   "slots": [
    "w:0ebc74",
@@ -5750,7 +5750,7 @@
  {
   "id": "00cf98",
   "jp": "どれを売ろうかな？",
-  "en": "",
+  "en": "Which one should I sell?",
   "box": "system",
   "slots": [
    "w:0ebc5c",
@@ -5763,7 +5763,7 @@
  {
   "id": "00cfac",
   "jp": "もう、この魔法は持ってるよ",
-  "en": "",
+  "en": "I already have this spell.",
   "box": "system",
   "slots": [
    "w:0ebc44",
@@ -5774,7 +5774,7 @@
  {
   "id": "00cfc8",
   "jp": "どれにしようかな？",
-  "en": "",
+  "en": "Which one should I pick?",
   "box": "system",
   "slots": [
    "w:0ebc2c",
@@ -5787,7 +5787,7 @@
  {
   "id": "00cfdc",
   "jp": "それじゃ、ごゆっくり…",
-  "en": "",
+  "en": "Well then, make yourself at home...",
   "box": "system",
   "slots": [
    "w:0ebbd4",
@@ -5803,7 +5803,7 @@
  {
   "id": "00cff4",
   "jp": "お金ないの？……しょうがないなぁ。[n]タダでいいよ",
-  "en": "",
+  "en": "No money? ...Oh, honey, what am I gonna do with you?[n]It's on the house.",
   "box": "system",
   "slots": [
    "w:0ebbcc"
@@ -5812,7 +5812,7 @@
  {
   "id": "00d028",
   "jp": "お金がない？お金なんて要りませんよ…。[n]君のその悲しそうな顔で十分です…",
-  "en": "",
+  "en": "No money? Why, I don't need any money...[n]That sad little face of yours is payment enough...",
   "box": "system",
   "slots": [
    "w:0ebbc4"
@@ -5821,7 +5821,7 @@
  {
   "id": "00d074",
   "jp": "ふ～む。お金が足りないなら仕方ない。無料でいいよ",
-  "en": "",
+  "en": "Hmmm. Well, if you're short on money, that's that. You can stay for free, young lady.",
   "box": "system",
   "slots": [
    "w:0ebbbc"
@@ -5830,7 +5830,7 @@
  {
   "id": "00d0a8",
   "jp": "ネーチャン、金…持ってないのか？[n]…ったく、しょうがねぇタダでいいや",
-  "en": "",
+  "en": "Miss, you ain't got... any money?[n]...Sheesh. Ah, what the heck, it's free.",
   "box": "system",
   "slots": [
    "w:0ebbb4"
@@ -5839,7 +5839,7 @@
  {
   "id": "00d0f0",
   "jp": "お金が足りないなら仕方ない。[n]特別、無料でいいよ",
-  "en": "",
+  "en": "If you're short on money, there's nothing for it, miss.[n]Just this once, you can stay for free.",
   "box": "system",
   "slots": [
    "w:0ebbac"
@@ -5848,7 +5848,7 @@
  {
   "id": "00d124",
   "jp": "しょうがないねぇ…。ノアちゃんだからタダでいいよ…",
-  "en": "",
+  "en": "Oh, what am I to do with you...? Since it's you, Noir-chan, you can stay for free...",
   "box": "system",
   "slots": [
    "w:0ebba4"
@@ -5857,7 +5857,7 @@
  {
   "id": "00d158",
   "jp": "……お金が足りないのか…。[n]仕方ないなお金は取らないよ…",
-  "en": "",
+  "en": "Short on money, are you...?[n]Very well, miss, I won't charge you...",
   "box": "system",
   "slots": [
    "w:0ebb9c"
@@ -5866,7 +5866,7 @@
  {
   "id": "00d194",
   "jp": "なんだってぇ？あんたお金ないのかい？…しょうがないねぇ、タダでいいよ",
-  "en": "",
+  "en": "What's that? You've got no money, deary? ...Oh, for heaven's sake. Stay for free, then.",
   "box": "system",
   "slots": [
    "w:0ebb94"
@@ -5875,7 +5875,7 @@
  {
   "id": "00d1dc",
   "jp": "悪いけど報酬は引かせて貰うわねっ…",
-  "en": "",
+  "en": "Sorry, honey, but I'm gonna have to dock your pay...",
   "box": "system",
   "slots": [
    "w:0ebb8c"
@@ -5884,7 +5884,7 @@
  {
   "id": "00d200",
   "jp": "こんな事になって残念です。君を信じていたのに…。報酬は…解ってるね？",
-  "en": "",
+  "en": "I'm so sorry it came to this. And I believed in you... As for your pay... you do understand, don't you?",
   "box": "system",
   "slots": [
    "w:0ebb84"
@@ -5893,7 +5893,7 @@
  {
   "id": "00d248",
   "jp": "う～ん悪いけど報酬は引かせて貰うよ",
-  "en": "",
+  "en": "Hmmm. Sorry, young lady, but I'm docking your pay.",
   "box": "system",
   "slots": [
    "w:0ebb7c"
@@ -5902,7 +5902,7 @@
  {
   "id": "00d26c",
   "jp": "わりぃなネーチャン。報酬引かせて[n]もらうぜ",
-  "en": "",
+  "en": "Sorry, miss. I'm gonna have to dock your pay.",
   "box": "system",
   "slots": [
    "w:0ebb74"
@@ -5911,7 +5911,7 @@
  {
   "id": "00d298",
   "jp": "悪いけど報酬は引かせて貰うよ…",
-  "en": "",
+  "en": "I'm sorry, miss, but I'll have to dock your pay...",
   "box": "system",
   "slots": [
    "w:0ebb6c"
@@ -5920,7 +5920,7 @@
  {
   "id": "00d2b8",
   "jp": "悪いわね、ノアちゃん。報酬…引かせて貰うよ…",
-  "en": "",
+  "en": "I'm sorry, Noir-chan. Your pay... I'll have to dock it...",
   "box": "system",
   "slots": [
    "w:0ebb64"
@@ -5929,7 +5929,7 @@
  {
   "id": "00d2e8",
   "jp": "当然、報酬は引かせて貰うよ…",
-  "en": "",
+  "en": "Naturally, I'll be docking your pay...",
   "box": "system",
   "slots": [
    "w:0ebb5c"
@@ -5938,7 +5938,7 @@
  {
   "id": "00d308",
   "jp": "あんたお金が欲しきゃ真面目にやんな",
-  "en": "",
+  "en": "If it's money you're after, deary, then do the job properly.",
   "box": "system",
   "slots": [
    "w:0ebb54"
@@ -5947,7 +5947,7 @@
  {
   "id": "00d32c",
   "jp": "頼むわねぇ～",
-  "en": "",
+  "en": "I'm counting on you, honeyyy!",
   "box": "system",
   "slots": [
    "w:0ebb4c"
@@ -5956,7 +5956,7 @@
  {
   "id": "00d33c",
   "jp": "頼みましたよ。僕をガッカリさせないでくださいね",
-  "en": "",
+  "en": "I leave it in your hands. Please don't disappoint me, now.",
   "box": "system",
   "slots": [
    "w:0ebb44"
@@ -5965,7 +5965,7 @@
  {
   "id": "00d36c",
   "jp": "よろしく頼むよ、お嬢ちゃん",
-  "en": "",
+  "en": "I'm counting on you, young lady.",
   "box": "system",
   "slots": [
    "w:0ebb3c"
@@ -5974,7 +5974,7 @@
  {
   "id": "00d388",
   "jp": "よっしゃ、頼んだぜ！",
-  "en": "",
+  "en": "All right, it's all yours!",
   "box": "system",
   "slots": [
    "w:0ebb34"
@@ -5983,7 +5983,7 @@
  {
   "id": "00d3a0",
   "jp": "よろしく頼むよ",
-  "en": "",
+  "en": "I'm counting on you, miss.",
   "box": "system",
   "slots": [
    "w:0ebb2c"
@@ -5992,7 +5992,7 @@
  {
   "id": "00d3b0",
   "jp": "ノアちゃん、よろしくね",
-  "en": "",
+  "en": "Thanks for doing this, Noir-chan.",
   "box": "system",
   "slots": [
    "w:0ebb24"
@@ -6001,7 +6001,7 @@
  {
   "id": "00d3c8",
   "jp": "ちゃんとやってくれよお嬢さん",
-  "en": "",
+  "en": "See that you do it right, miss.",
   "box": "system",
   "slots": [
    "w:0ebb1c"
@@ -6010,7 +6010,7 @@
  {
   "id": "00d3e8",
   "jp": "しっかりやっとくれ",
-  "en": "",
+  "en": "Do a proper job of it, you hear?",
   "box": "system",
   "slots": [
    "w:0ebb14"
@@ -6019,7 +6019,7 @@
  {
   "id": "00d3fc",
   "jp": "早速やってくれる？",
-  "en": "",
+  "en": "Can you get started right away, honey?",
   "box": "system",
   "slots": [
    "w:0ebb0c"
@@ -6028,7 +6028,7 @@
  {
   "id": "00d410",
   "jp": "早速手伝ってもらえるかな？",
-  "en": "",
+  "en": "Might I ask you to help me right away?",
   "box": "system",
   "slots": [
    "w:0ebb04"
@@ -6037,7 +6037,7 @@
  {
   "id": "00d42c",
   "jp": "早速やってもらおうかな？",
-  "en": "",
+  "en": "How about getting started right away, young lady?",
   "box": "system",
   "slots": [
    "w:0ebafc"
@@ -6046,7 +6046,7 @@
  {
   "id": "00d448",
   "jp": "早速やってくれるかぁ？",
-  "en": "",
+  "en": "You gonna get right to it, miss?",
   "box": "system",
   "slots": [
    "w:0ebaf4"
@@ -6055,7 +6055,7 @@
  {
   "id": "00d460",
   "jp": "早速やってもらおうかね？",
-  "en": "",
+  "en": "Shall I have you start right away, miss?",
   "box": "system",
   "slots": [
    "w:0ebae4"
@@ -6064,7 +6064,7 @@
  {
   "id": "00d47c",
   "jp": "早速やってもらおうか？",
-  "en": "",
+  "en": "Shall we have you get right to work?",
   "box": "system",
   "slots": [
    "w:0ebadc",
@@ -6074,7 +6074,7 @@
  {
   "id": "00d494",
   "jp": "早速やってくれるかねぇ？",
-  "en": "",
+  "en": "You'll get to it right away, won't you, deary?",
   "box": "system",
   "slots": [
    "w:0ebad4"
@@ -6083,7 +6083,7 @@
  {
   "id": "00d4b0",
   "jp": "おっはよう～！",
-  "en": "",
+  "en": "Good mooorning!",
   "box": "system",
   "slots": [
    "w:0ebacc"
@@ -6092,7 +6092,7 @@
  {
   "id": "00d4c0",
   "jp": "おはよう。今日もかわいいね",
-  "en": "",
+  "en": "Good morning. You look lovely again today.",
   "box": "system",
   "slots": [
    "w:0ebac4"
@@ -6101,7 +6101,7 @@
  {
   "id": "00d4dc",
   "jp": "おはよう、お嬢ちゃん！",
-  "en": "",
+  "en": "Good morning, young lady!",
   "box": "system",
   "slots": [
    "w:0ebabc"
@@ -6110,7 +6110,7 @@
  {
   "id": "00d4f4",
   "jp": "今日も一日張り切って行こー！",
-  "en": "",
+  "en": "Let's give it all we got again today!",
   "box": "system",
   "slots": [
    "w:0ebab4"
@@ -6119,7 +6119,7 @@
  {
   "id": "00d514",
   "jp": "おはよう、よく眠れたかい？",
-  "en": "",
+  "en": "Good morning, miss. Did you sleep well?",
   "box": "system",
   "slots": [
    "w:0ebaac"
@@ -6128,7 +6128,7 @@
  {
   "id": "00d530",
   "jp": "おはよう、ノアちゃん！",
-  "en": "",
+  "en": "Good morning, Noir-chan!",
   "box": "system",
   "slots": [
    "w:0ebaa4"
@@ -6137,7 +6137,7 @@
  {
   "id": "00d548",
   "jp": "おはよう、お嬢さん…",
-  "en": "",
+  "en": "Good morning, miss...",
   "box": "system",
   "slots": [
    "w:0eba9c"
@@ -6146,7 +6146,7 @@
  {
   "id": "00d560",
   "jp": "目が覚めたかい、あんた？[n]今日もいい天気だよ～！",
-  "en": "",
+  "en": "You awake, deary?[n]It's another fine day, I tell you!",
   "box": "system",
   "slots": [
    "w:0eba94"
@@ -6155,7 +6155,7 @@
  {
   "id": "00d594",
   "jp": "ごめんねぇ～。もう話すことないわ…",
-  "en": "",
+  "en": "Sooorry, honey. I'm all out of things to tell you...",
   "box": "system",
   "slots": [
    "w:0eba8c"
@@ -6164,7 +6164,7 @@
  {
   "id": "00d5b8",
   "jp": "すみません。話のネタが尽きてしまったようです…",
-  "en": "",
+  "en": "My apologies. I seem to have run out of stories to tell...",
   "box": "system",
   "slots": [
    "w:0eba84"
@@ -6173,7 +6173,7 @@
  {
   "id": "00d5e8",
   "jp": "う～ん…ほかに何かあったかな？",
-  "en": "",
+  "en": "Hmmm... Was there anything else, now?",
   "box": "system",
   "slots": [
    "w:0eba7c"
@@ -6182,7 +6182,7 @@
  {
   "id": "00d608",
   "jp": "わりぃネーチャン。もう話ねぇ～や",
-  "en": "",
+  "en": "Sorry, miss. Got nothin' left to tell ya.",
   "box": "system",
   "slots": [
    "w:0eba74"
@@ -6191,7 +6191,7 @@
  {
   "id": "00d62c",
   "jp": "うわさ話ねぇ…。ないなぁ…",
-  "en": "",
+  "en": "Rumors, eh...? No, I've got none...",
   "box": "system",
   "slots": [
    "w:0eba6c"
@@ -6200,7 +6200,7 @@
  {
   "id": "00d648",
   "jp": "ごめんよノアちゃん。もうないよ…",
-  "en": "",
+  "en": "I'm sorry, Noir-chan. That's all I've got...",
   "box": "system",
   "slots": [
    "w:0eba64"
@@ -6209,7 +6209,7 @@
  {
   "id": "00d66c",
   "jp": "今の所、話すことはない…",
-  "en": "",
+  "en": "I've nothing to tell you for now...",
   "box": "system",
   "slots": [
    "w:0eba5c"
@@ -6218,7 +6218,7 @@
  {
   "id": "00d688",
   "jp": "あんた、まだ聞きたいってぇ？[n]そりゃ贅沢ってモンだよ",
-  "en": "",
+  "en": "You want to hear even more, deary?[n]Now that's just being greedy.",
   "box": "system",
   "slots": [
    "w:0eba54"
@@ -6227,7 +6227,7 @@
  {
   "id": "00d6c0",
   "jp": "どこに入れようかな？",
-  "en": "",
+  "en": "Where should I put it?",
   "box": "system",
   "slots": [
    "w:0eba4c"
@@ -6236,7 +6236,7 @@
  {
   "id": "00d6d8",
   "jp": "パーティーが一杯で護衛は受けられないなぁ…",
-  "en": "",
+  "en": "My party's full, so I can't take an escort job...",
   "box": "system",
   "slots": [
    "w:0eba44"
@@ -6245,7 +6245,7 @@
  {
   "id": "00d704",
   "jp": "銀貨１００枚を失いました",
-  "en": "",
+  "en": "You lost 100 silver.",
   "box": "system",
   "slots": [
    "w:0eba3c"
@@ -6254,7 +6254,7 @@
  {
   "id": "00d720",
   "jp": "キャンセル料は銀貨１００枚かぁ…",
-  "en": "",
+  "en": "The cancellation fee is 100 silver, huh...",
   "box": "system",
   "slots": [
    "w:0eba34"
@@ -6263,7 +6263,7 @@
  {
   "id": "00d744",
   "jp": "依頼なんて受けてないよぉ…",
-  "en": "",
+  "en": "I haven't taken any jobs...",
   "box": "system",
   "slots": [
    "w:0eba2c"
@@ -6272,7 +6272,7 @@
  {
   "id": "00d760",
   "jp": "私にできそうな依頼は…もうないなぁ",
-  "en": "",
+  "en": "There aren't any jobs left... that I could do, anyway.",
   "box": "system",
   "slots": [
    "w:0eba24"
@@ -6281,7 +6281,7 @@
  {
   "id": "00d784",
   "jp": "やった～、依頼成功！",
-  "en": "",
+  "en": "Yay! Job complete!",
   "box": "system",
   "slots": [
    "w:0eba1c"
@@ -6290,7 +6290,7 @@
  {
   "id": "00d79c",
   "jp": "依頼…引き受けすぎだよ…",
-  "en": "",
+  "en": "I've taken on too many jobs...",
   "box": "system",
   "slots": [
    "w:0eba14"
@@ -6299,7 +6299,7 @@
  {
   "id": "00d7b8",
   "jp": "この依頼…受けようかな？",
-  "en": "",
+  "en": "Should I take this job?",
   "box": "system",
   "slots": [
    "w:0eba0c"
@@ -6308,7 +6308,7 @@
  {
   "id": "00d7d4",
   "jp": "泊まろっかな？",
-  "en": "",
+  "en": "Should I stay the night?",
   "box": "system",
   "slots": [
    "w:0eba04"
@@ -6317,7 +6317,7 @@
  {
   "id": "00d7e4",
   "jp": "お金が足りないみたい…",
-  "en": "",
+  "en": "I don't think I have enough money...",
   "box": "system",
   "slots": [
    "w:0eb9fc"
@@ -6326,7 +6326,7 @@
  {
   "id": "00d7fc",
   "jp": "どうしようかな？",
-  "en": "",
+  "en": "What should I do?",
   "box": "system",
   "slots": [
    "w:0eb9f4",
@@ -6380,7 +6380,7 @@
  {
   "id": "00d840",
   "jp": "セーブできます　　　",
-  "en": "",
+  "en": "OK to save here",
   "box": "system",
   "slots": [
    "li:084d98/084db0",
@@ -6432,7 +6432,7 @@
  {
   "id": "00d870",
   "jp": "空きがありません　　",
-  "en": "",
+  "en": "No free space",
   "box": "system",
   "slots": [
    "li:084e80/084e94",
@@ -6452,7 +6452,7 @@
  {
   "id": "00d888",
   "jp": "～水上都市アルディナ～[n][n]メルバール海に面した都市で[n]異国との交易により栄えている[n][n]港には交易船から降ろされたばかりの[n]珍しいアイテムなどが売られている",
-  "en": "",
+  "en": "~ Aldina, City on the Water ~[n][n]A city on the shores of the Melbar Sea,[n]grown prosperous on foreign trade.[n][n]At its harbor, rare items and more are sold[n]fresh off the trading ships.",
   "box": "system",
   "slots": [
    "w:0ecc50"
@@ -6461,7 +6461,7 @@
  {
   "id": "00d924",
   "jp": "～空中都市エーファン～[n][n]大岩壁に張り出した[n]台地にある小さな都市[n][n]昔は鉱山の街として栄えていたが[n]相次ぐ廃坑と大貫洞を通る人の減少が[n]街を徐々にさびれさせている",
-  "en": "",
+  "en": "~ Ephan, City in the Sky ~[n][n]A small city on a plateau[n]jutting out from the Great Cliff.[n][n]It once flourished as a mining town,[n]but as mine after mine shuts down[n]and fewer people use the Great Tunnel,[n]it is slowly falling into decline.",
   "box": "system",
   "slots": [
    "w:0ecc4c"
@@ -6470,7 +6470,7 @@
  {
   "id": "00d9cc",
   "jp": "～王都ソレイラント～[n][n]セルエステス王国のほぼ中央に位置し[n]行政・経済・文化の中心地である[n][n]この街の南北を走る王宮通りには[n]多くの店が建ち並び[n]通りの先にはマーグル宮殿があり[n]王族や大臣などが暮らしている",
-  "en": "",
+  "en": "~ Soleilant, the Royal Capital ~[n][n]Near the center of the Kingdom of Celestes,[n]it is the heart of the realm's[n]government, economy, and culture.[n][n]Along Palace Street, running north to south,[n]stand a great many shops.[n]At its end lies Margle Palace, home to[n]the royal family, ministers, and others.",
   "box": "system",
   "slots": [
    "w:0ecc48"
@@ -6479,7 +6479,7 @@
  {
   "id": "00da9c",
   "jp": "～工業都市セル～[n][n]住人の大半が職人であるというセルは[n]技術の進んだ都市である[n][n]腕のいい職人が街中いたる所にいて[n]剣や鎧、家具や日常雑貨にいたるまで[n]あらゆる物を日夜作り続けている",
-  "en": "",
+  "en": "~ Cel, City of Industry ~[n][n]Most who live in Cel are craftsmen,[n]and its technology is advanced.[n][n]Skilled hands in every corner of the city[n]work day and night, making everything[n]from swords and armor[n]to furniture and household goods.",
   "box": "system",
   "slots": [
    "w:0ecc44"
@@ -6488,7 +6488,7 @@
  {
   "id": "00db54",
   "jp": "～商業都市ヒルヒラ～[n][n]商業都市ヒルヒラは[n]王都に次ぐ規模の都市で[n]商業の発達した都市である[n][n]街の中心には自由市場があり[n]各地から集まる商品を売っている[n][n]この街で商人とお客の活気あるやり取りは[n]絶えることがない",
-  "en": "",
+  "en": "~ Hilhira, City of Commerce ~[n][n]Second in size only to the royal capital,[n]Hilhira is a city[n]where commerce thrives.[n][n]At its center is the Free Market, selling[n]goods gathered from all over the land.[n][n]The lively back-and-forth between[n]merchants and customers never ends.",
   "box": "system",
   "slots": [
    "w:0ecc40"
@@ -6497,7 +6497,7 @@
  {
   "id": "00dc2c",
   "jp": "～シャムール村～[n][n]セルエステス王国内を流れる[n]フォルドー川の上流に位置し[n]川と森に囲まれた豊かな村[n][n]村の中に立ち並ぶ風車小屋は[n]ディース山脈から吹き下ろす風を使っている",
-  "en": "",
+  "en": "~ Chamour Village ~[n][n]On the upper reaches of the Fordeau River,[n]which runs through the Kingdom of Celestes,[n]lies this rich village of rivers and woods.[n][n]The windmills standing in the village[n]turn on the winds that blow down[n]from the Dis Mountains.",
   "box": "system",
   "slots": [
    "w:0ecc3c"
@@ -6506,7 +6506,7 @@
  {
   "id": "00dcdc",
   "jp": "～バスター村～[n][n]ノルディア大森林の中にある小さな村[n][n]村人の生活は森での狩猟と[n]小さな農地からの生産物で成り立っている[n]村の西にはコルセス火山があり[n]絶えず噴煙を上げている",
-  "en": "",
+  "en": "~ Bastor Village ~[n][n]A small village in the great Nordia Forest.[n][n]The villagers live by hunting in the woods[n]and on what their small fields yield.[n]To the west of the village is Mount Corses,[n]a volcano that never stops smoking.",
   "box": "system",
   "slots": [
    "w:0ecc38"
@@ -6515,7 +6515,7 @@
  {
   "id": "00dd8c",
   "jp": "～ニーケ村～[n][n]アルディナ沖の小島にある小さな漁村[n][n]村人の大半は漁師であり獲れた魚を[n]アルディナで売って生計を立てている",
-  "en": "",
+  "en": "~ Nieke Village ~[n][n]A small fishing village on a little island[n]off the coast of Aldina.[n][n]Most of the villagers are fishermen,[n]who make their living[n]selling their catch in Aldina.",
   "box": "system",
   "slots": [
    "w:0ecc34"
@@ -6524,7 +6524,7 @@
  {
   "id": "00de08",
   "jp": "もう少し旅を…",
-  "en": "",
+  "en": "Travel a little longer...",
   "box": "system",
   "slots": [
    "w:0ed8a0"
@@ -6533,7 +6533,7 @@
  {
   "id": "00de18",
   "jp": "あなたと一緒に…",
-  "en": "",
+  "en": "Together with you...",
   "box": "system",
   "slots": [
    "w:0ed89c"
@@ -6542,7 +6542,7 @@
  {
   "id": "00de2c",
   "jp": "私の体を使って下さいっ！",
-  "en": "",
+  "en": "Please, use my body!",
   "box": "system",
   "slots": [
    "w:0ed8a4"
@@ -6551,7 +6551,7 @@
  {
   "id": "00de48",
   "jp": "イヤですよ！",
-  "en": "",
+  "en": "No way!",
   "box": "system",
   "slots": [
    "w:0ed8b0"
@@ -6560,7 +6560,7 @@
  {
   "id": "00de58",
   "jp": "いいですよ",
-  "en": "",
+  "en": "Sure",
   "box": "system",
   "slots": [
    "w:0ed8ac",
@@ -6570,7 +6570,7 @@
  {
   "id": "00de64",
   "jp": "許せない",
-  "en": "",
+  "en": "I can't forgive him",
   "box": "system",
   "slots": [
    "w:0ed8b8"
@@ -6579,7 +6579,7 @@
  {
   "id": "00de70",
   "jp": "都合が悪いので…",
-  "en": "",
+  "en": "It's a bad time for me...",
   "box": "system",
   "slots": [
    "w:0ed8c0"
@@ -6588,7 +6588,7 @@
  {
   "id": "00de84",
   "jp": "私が倒します！",
-  "en": "",
+  "en": "I'll take it down!",
   "box": "system",
   "slots": [
    "li:08b600/08b604"
@@ -6597,7 +6597,7 @@
  {
   "id": "00de94",
   "jp": "このエリクサーなら…",
-  "en": "",
+  "en": "Maybe with this Elixir...",
   "box": "system",
   "slots": [
    "li:08b62c/08b638"
@@ -6606,7 +6606,7 @@
  {
   "id": "00deac",
   "jp": "私の魔法なら…",
-  "en": "",
+  "en": "Maybe with my magic...",
   "box": "system",
   "slots": [
    "li:08b658/08b65c"
@@ -6624,7 +6624,7 @@
  {
   "id": "014b20",
   "jp": "女の子を助ける",
-  "en": "",
+  "en": "Help the girl",
   "box": "system",
   "slots": [
    "w:0f0144"
@@ -6633,7 +6633,7 @@
  {
   "id": "015b18",
   "jp": "買っておこう",
-  "en": "",
+  "en": "Buy it now",
   "box": "system",
   "slots": [
    "w:0f0844"
@@ -6642,7 +6642,7 @@
  {
   "id": "01a5dc",
   "jp": "指輪を買う",
-  "en": "",
+  "en": "Buy the rings",
   "box": "system",
   "slots": [
    "w:0f26e8"
@@ -6651,7 +6651,7 @@
  {
   "id": "01b9ac",
   "jp": "遠慮します…",
-  "en": "",
+  "en": "No, thank you...",
   "box": "system",
   "slots": [
    "w:0f30b4"
@@ -6660,7 +6660,7 @@
  {
   "id": "01b9bc",
   "jp": "じゃ、一回だけ…",
-  "en": "",
+  "en": "Well, just once...",
   "box": "system",
   "slots": [
    "w:0f30b0"
@@ -6669,7 +6669,7 @@
  {
   "id": "01c5b0",
   "jp": "引き受けない",
-  "en": "",
+  "en": "Turn it down",
   "box": "system",
   "slots": [
    "w:0f3594"
@@ -6678,7 +6678,7 @@
  {
   "id": "01c5c0",
   "jp": "引き受ける",
-  "en": "",
+  "en": "Take it on",
   "box": "system",
   "slots": [
    "w:0f3590"
@@ -6687,7 +6687,7 @@
  {
   "id": "01d220",
   "jp": "はい、ぜひ！",
-  "en": "",
+  "en": "Yes, I'd love to!",
   "box": "system",
   "slots": [
    "w:0f3a18"
@@ -6696,7 +6696,7 @@
  {
   "id": "022a54",
   "jp": "いいですよ！",
-  "en": "",
+  "en": "Sure!",
   "box": "system",
   "slots": [
    "w:0f625c"
@@ -6705,7 +6705,7 @@
  {
   "id": "0253d4",
   "jp": "やります！",
-  "en": "",
+  "en": "I'll do it!",
   "box": "system",
   "slots": [
    "w:0f7558"
@@ -6714,7 +6714,7 @@
  {
   "id": "026174",
   "jp": "引き受ける",
-  "en": "",
+  "en": "Take it on",
   "box": "system",
   "slots": [
    "w:0f7bc8"
@@ -6723,7 +6723,7 @@
  {
   "id": "02b28c",
   "jp": "引き受ける",
-  "en": "",
+  "en": "Take it on",
   "box": "system",
   "slots": [
    "w:0fa270"
@@ -6732,7 +6732,7 @@
  {
   "id": "02d518",
   "jp": "やってみる",
-  "en": "",
+  "en": "I'll give it a try",
   "box": "system",
   "slots": [
    "w:0fadc4"
@@ -6741,7 +6741,7 @@
  {
   "id": "02e50c",
   "jp": "あきらめる…",
-  "en": "",
+  "en": "Give up...",
   "box": "system",
   "slots": [
    "w:0fb2bc"
@@ -6750,7 +6750,7 @@
  {
   "id": "02e538",
   "jp": "魔法の力で…",
-  "en": "",
+  "en": "With the power of magic...",
   "box": "system",
   "slots": [
    "w:0fb2b4"
@@ -6759,7 +6759,7 @@
  {
   "id": "030ef4",
   "jp": "そうですよ！",
-  "en": "",
+  "en": "Yes, I do!",
   "box": "system",
   "slots": [
    "w:0fc798"
@@ -6768,7 +6768,7 @@
  {
   "id": "032a14",
   "jp": "もう…行ってしまいましたよ",
-  "en": "",
+  "en": "I've... already been there",
   "box": "system",
   "slots": [
    "w:0fd1a8"
@@ -6777,7 +6777,7 @@
  {
   "id": "035aa0",
   "jp": "やります！",
-  "en": "",
+  "en": "I'll do it!",
   "box": "system",
   "slots": [
    "w:0fe318"
@@ -6795,7 +6795,7 @@
  {
   "id": "03c568",
   "jp": "運命の洗濯",
-  "en": "Laundry of Destiny",
+  "en": "A Fate Worse Than Laundry",
   "box": "system",
   "slots": [
    "w:100be8"
@@ -6831,7 +6831,7 @@
  {
   "id": "03c5a0",
   "jp": "おサルのように皿洗い",
-  "en": "Washing Dishes Like a Monkey",
+  "en": "Monkey See, Monkey Do Dishes",
   "box": "system",
   "slots": [
    "w:100bd8"
@@ -6840,7 +6840,7 @@
  {
   "id": "03c5b8",
   "jp": "あきらめた…",
-  "en": "",
+  "en": "I give up...",
   "box": "system",
   "slots": [
    "w:100bf8"
@@ -6849,7 +6849,7 @@
  {
   "id": "03c5c8",
   "jp": "まだまだ！",
-  "en": "",
+  "en": "Not yet!",
   "box": "system",
   "slots": [
    "w:100bf4"
@@ -6858,7 +6858,7 @@
  {
   "id": "03c5d4",
   "jp": "あきらめるの？",
-  "en": "",
+  "en": "Give up?",
   "box": "system",
   "slots": [
    "li:08bd70/08bd74"
@@ -6867,7 +6867,7 @@
  {
   "id": "03c5e4",
   "jp": "続行！！",
-  "en": "",
+  "en": "Keep going!!",
   "box": "system",
   "slots": [
    "li:08bdc4/08bdcc"
@@ -6876,7 +6876,7 @@
  {
   "id": "03c5f0",
   "jp": "でもあまりに連打速度が速いと、[n]雑に洗っていると判断されて[n]お皿が割れてしまうので気を付けよう！",
-  "en": "",
+  "en": "But if you tap too fast, it counts as careless washing and the plate will break, so watch out!",
   "box": "system",
   "slots": [
    "w:100c00"
@@ -6885,7 +6885,7 @@
  {
   "id": "03c654",
   "jp": "○ボタンを連打するゲームです。[n]１０回押すとお皿を１枚洗ったことになり洗った合計枚数で報酬が変わります",
-  "en": "",
+  "en": "In this game, you tap the ○ button rapidly. 10 presses wash one plate, and your pay depends on how many you wash in all.",
   "box": "system",
   "slots": [
    "w:100bfc"
@@ -6894,7 +6894,7 @@
  {
   "id": "03c6bc",
   "jp": "間に合わなかったり、違うボタンを押してしまうとお手つきで、報酬額が少し減ってしまうので気を付けよう！",
-  "en": "",
+  "en": "If you're too slow or press the wrong button, it counts as a mistake and your pay drops a little, so watch out!",
   "box": "system",
   "slots": [
    "w:100c10"
@@ -6903,7 +6903,7 @@
  {
   "id": "03c724",
   "jp": "お客が注文を出すときはふきだしが出るので、吹き出しが出ている間に対応するボタンを押して下さい",
-  "en": "",
+  "en": "When a customer wants to order, a speech bubble appears. Press the matching button while the bubble is showing.",
   "box": "system",
   "slots": [
    "w:100c0c"
@@ -6912,7 +6912,7 @@
  {
   "id": "03c784",
   "jp": "方向キーと、○×△□ボタンを使って、[n]お客の出す注文に応対するゲームです。[n]応対した注文数で報酬が変わります",
-  "en": "",
+  "en": "In this game, you use the directional buttons and ○×△□ to take customers' orders.[n]Your pay depends on how many orders you take.",
   "box": "system",
   "slots": [
    "w:100c08"
@@ -6921,7 +6921,7 @@
  {
   "id": "03c7f4",
   "jp": "カゴにニワトリが入っているときにノアが他のニワトリにぶつかると転んでニワトリが逃げてしまうので気を付けよう！",
-  "en": "",
+  "en": "If Noir bumps into another chicken while there are chickens in her basket, she'll fall and they'll get away, so watch out!",
   "box": "system",
   "slots": [
    "w:100c24"
@@ -6930,7 +6930,7 @@
  {
   "id": "03c864",
   "jp": "○ボタンでニワトリを捕まえます。左上の柵まで行きもう一度○ボタンを押すとカゴに入っているニワトリを放します",
-  "en": "",
+  "en": "Press ○ to catch it. Go to the pen at the upper left and press ○ again to let out the chickens in your basket.",
   "box": "system",
   "slots": [
    "w:100c20"
@@ -6939,7 +6939,7 @@
  {
   "id": "03c8d0",
   "jp": "方向キーでノアを動かします。[n]同時に□ボタンを押しているとノアがダッシュします。ニワトリのそばに行き、",
-  "en": "",
+  "en": "Move Noir with the directional buttons.[n]Hold □ at the same time to make her dash. Go up to a chicken, and...",
   "box": "system",
   "slots": [
    "w:100c1c"
@@ -6948,7 +6948,7 @@
  {
   "id": "03c938",
   "jp": "走り回るニワトリを捕まえて柵の中に入れていくゲームです。柵の中に入れたニワトリの数で報酬が変わります",
-  "en": "",
+  "en": "In this game, you catch chickens on the run and put them in the pen. Your pay depends on how many you put in the pen.",
   "box": "system",
   "slots": [
    "w:100c18"
@@ -6957,7 +6957,7 @@
  {
   "id": "03c9a0",
   "jp": "地面に落ちてしまった野菜はトス出来ないので気を付けよう！",
-  "en": "",
+  "en": "Vegetables that have fallen on the ground can't be tossed, so watch out!",
   "box": "system",
   "slots": [
    "w:100c38"
@@ -6966,7 +6966,7 @@
  {
   "id": "03c9dc",
   "jp": "ジャガイモが一番安く、ニンジンが一番高いので、よく考えてトスしよう！[n]また、野菜によって動き方も違います",
-  "en": "",
+  "en": "Potatoes pay the least and carrots pay the most, so think before you toss![n]Each vegetable also moves in its own way.",
   "box": "system",
   "slots": [
    "w:100c34"
@@ -6975,7 +6975,7 @@
  {
   "id": "03ca48",
   "jp": "同時に□ボタンを押しているとノアがダッシュします。鍋に入れた野菜の数で報酬額が変わります",
-  "en": "",
+  "en": "Hold □ at the same time to make Noir dash. Your pay depends on how many vegetables you get into the pot.",
   "box": "system",
   "slots": [
    "w:100c30"
@@ -6984,7 +6984,7 @@
  {
   "id": "03caa4",
   "jp": "コックが放り投げた野菜をトスしながら鍋の中に入れていくゲームです。[n]方向キーの左右でノアを動かします",
-  "en": "",
+  "en": "In this game, you toss the vegetables the cook throws until they land in the pot.[n]Move Noir with the left and right buttons.",
   "box": "system",
   "slots": [
    "w:100c2c"
@@ -6993,7 +6993,7 @@
  {
   "id": "03cb0c",
   "jp": "たまに降ってくる植木鉢に当たると、ノアが目を回して一定時間動けなくなるので気を付けよう！",
-  "en": "",
+  "en": "Now and then a flowerpot comes down. If it hits Noir, she'll get dizzy and won't be able to move for a while, so watch out!",
   "box": "system",
   "slots": [
    "w:100c4c"
@@ -7002,7 +7002,7 @@
  {
   "id": "03cb68",
   "jp": "ハンカチが一番安く、靴下が一番高いのでよく考えてキャッチしよう！洗濯物によって落ちる速度や動きが違います",
-  "en": "",
+  "en": "Handkerchiefs pay the least and socks pay the most, so think before you catch! Each item falls at its own speed and in its own way.",
   "box": "system",
   "slots": [
    "w:100c48"
@@ -7011,7 +7011,7 @@
  {
   "id": "03cbd4",
   "jp": "方向キーの左右でノアを動かします。[n]キャッチした洗濯物の数で報酬額が変わります",
-  "en": "",
+  "en": "Move Noir with the left and right buttons.[n]Your pay depends on how much laundry you catch.",
   "box": "system",
   "slots": [
    "w:100c44"
@@ -7020,7 +7020,7 @@
  {
   "id": "03cc24",
   "jp": "頭上から落ちてくる洗濯物を、地面に落ちる前にキャッチしていくゲームです",
-  "en": "",
+  "en": "In this game, you catch the laundry falling from above before it hits the ground.",
   "box": "system",
   "slots": [
    "w:100c40"
@@ -7029,7 +7029,7 @@
  {
   "id": "03cc6c",
   "jp": "竿が上まで上がりきっているとそれ以上針を引き上げられなくなるのでたまに竿を寝かせよう！",
-  "en": "",
+  "en": "Once the rod is raised all the way, you can't pull the hook up any further, so lower the rod now and then!",
   "box": "system",
   "slots": [
    "w:100c60"
@@ -7038,7 +7038,7 @@
  {
   "id": "03ccc4",
   "jp": "釣った魚の数で報酬額が変わります。青い魚が一番安く、赤い魚が一番高いのでよく考えてキャッチしよう！",
-  "en": "",
+  "en": "Your pay depends on how many fish you catch. Blue fish pay the least and red fish pay the most, so think before you catch!",
   "box": "system",
   "slots": [
    "w:100c5c"
@@ -7047,7 +7047,7 @@
  {
   "id": "03cd28",
   "jp": "針を魚の下まで持ってきて上『もしくは○ボタン』を押して魚を引っかけます。竿を上下させて魚を取り込みましょう",
-  "en": "",
+  "en": "Bring the hook under a fish and press up (or the ○ button) to hook it. Then raise and lower the rod to reel it in.",
   "box": "system",
   "slots": [
    "w:100c58"
@@ -7056,7 +7056,7 @@
  {
   "id": "03cd94",
   "jp": "魚釣りゲームです。方向キー左右で船を動かし、上下で針を動かします。同時に□ボタンを押していると早く動きます",
-  "en": "",
+  "en": "This is a fishing game. Left and right move the boat, and up and down move the hook. Hold □ at the same time to move faster.",
   "box": "system",
   "slots": [
    "w:100c54"
@@ -7065,7 +7065,7 @@
  {
   "id": "03ce00",
   "jp": "それじゃあ…準備はいい？",
-  "en": "",
+  "en": "All right... Are you ready?",
   "box": "system",
   "slots": [
    "li:08b964/08b968"
@@ -7074,7 +7074,7 @@
  {
   "id": "03ce1c",
   "jp": "ゴッ！！",
-  "en": "",
+  "en": "Go!!",
   "box": "system",
   "slots": [
    "li:08ba20/08ba28"
@@ -7083,7 +7083,7 @@
  {
   "id": "03ce28",
   "jp": "それまで！！",
-  "en": "",
+  "en": "That's it!!",
   "box": "system",
   "slots": [
    "li:08baac/08bab4"
@@ -7481,7 +7481,7 @@
  {
   "id": "03d01c",
   "jp": "枚！、花瓶",
-  "en": ", vases []",
+  "en": ", flowerpots []",
   "box": "system",
   "slots": [
    "li:094394/094398",
@@ -7584,7 +7584,7 @@
  {
   "id": "03d088",
   "jp": "匹！！[n]",
-  "en": " fish!![n]",
+  "en": "!![n]",
   "box": "system",
   "slots": [
    "li:096958/09695c",
@@ -7654,7 +7654,7 @@
  {
   "id": "03d0d0",
   "jp": "メモリーカードがありません[n]スロット１に差し込んでください",
-  "en": "",
+  "en": "There is no MEMORY CARD.[n]Please insert one into MEMORY CARD slot 1.",
   "box": "system",
   "slots": [
    "li:097d6c/097d74",
@@ -7667,7 +7667,7 @@
  {
   "id": "03d10c",
   "jp": "メモリーカードが壊れています",
-  "en": "",
+  "en": "The MEMORY CARD is damaged.",
   "box": "system",
   "slots": [
    "li:097d8c/097d94",
@@ -7677,7 +7677,7 @@
  {
   "id": "03d12c",
   "jp": "メモリーカードが初期化されていません",
-  "en": "",
+  "en": "The MEMORY CARD is not formatted.",
   "box": "system",
   "slots": [
    "li:09804c/098050"
@@ -7686,7 +7686,7 @@
  {
   "id": "03d154",
   "jp": "ロードできるデータがありません",
-  "en": "",
+  "en": "There is no data to load.",
   "box": "system",
   "slots": [
    "li:097ea8/097eb0"
@@ -7695,7 +7695,7 @@
  {
   "id": "03d174",
   "jp": "ロード中です[n]メモリーカードを抜かないでください",
-  "en": "",
+  "en": "Loading...[n]Do not remove the MEMORY CARD.",
   "box": "system",
   "slots": [
    "li:097f78/097f80"
@@ -7704,7 +7704,7 @@
  {
   "id": "03d1a8",
   "jp": "データロード失敗",
-  "en": "",
+  "en": "Failed to load data.",
   "box": "system",
   "slots": [
    "li:098098/0980a0"
@@ -7713,7 +7713,7 @@
  {
   "id": "03d1bc",
   "jp": "アナログコントローラ[n]（ＤＵＡＬ　ＳＨＯＣＫ）の[n]振動機能を使いますか？",
-  "en": "",
+  "en": "Use the vibration function of the[n]Analog Controller (DUAL SHOCK)?",
   "box": "system",
   "slots": [
    "li:098264/09829c"

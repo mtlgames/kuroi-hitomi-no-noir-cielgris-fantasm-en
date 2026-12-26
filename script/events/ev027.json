@@ -2,7 +2,7 @@
  {
   "id": "017ebc",
   "jp": "ただいま、お父さん！",
-  "en": "",
+  "en": "Dad, I'm home!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "017e98",
   "jp": "お帰りノア。どうだい旅は順調かい？",
-  "en": "",
+  "en": "Welcome home, Noir. How are your travels? Going well?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "017e68",
   "jp": "うん！順調よ。[n]だからお父さん、心配しないで！",
-  "en": "",
+  "en": "Uh-huh! They're going great. So don't you worry, Dad!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "017e38",
   "jp": "あははっ、う～ん、実は結構怪我が絶えなくて…",
-  "en": "",
+  "en": "Ahaha! Um, actually, I keep getting hurt all the time...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "017e0c",
   "jp": "おいおい、あまり怖いこと言わないでくれよ",
-  "en": "",
+  "en": "Now, now, don't go scaring your old dad like that.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "017dec",
   "jp": "そうだ！お父さん聞いてもいい？",
-  "en": "",
+  "en": "Oh, yeah! Dad, can I ask you something?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -63,7 +63,7 @@
  {
   "id": "017de0",
   "jp": "何をだい？",
-  "en": "",
+  "en": "What is it?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -73,7 +73,7 @@
  {
   "id": "017db4",
   "jp": "うん。私ね今、白き星の塔って所を探してるの",
-  "en": "",
+  "en": "Well, I'm looking for a place called the Tower of the White Star.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -83,7 +83,7 @@
  {
   "id": "017da0",
   "jp": "白き星の塔…ねぇ…",
-  "en": "",
+  "en": "The Tower of the White Star... Hmm...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "017d48",
   "jp": "…ああ、そういえば…ディスティーンのお父さん…バルザーさんから聞いた事があるような…",
-  "en": "",
+  "en": "...Ah, come to think of it... I have a feeling I heard about it from Destin's father... from Balzar-san...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "017d3c",
   "jp": "ホント！？",
-  "en": "",
+  "en": "Really!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -115,7 +115,7 @@
  {
   "id": "017cd0",
   "jp": "この村の南の森の中に小さな湖があってその湖畔に確か白き星の塔とか呼ばれる古代遺跡があるって言ってたような",
-  "en": "",
+  "en": "I think he said there's a little lake in the forest south of here, and on its shore, ancient ruins called the Tower of the White Star...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -125,7 +125,7 @@
  {
   "id": "017cc0",
   "jp": "それ！それよ！",
-  "en": "",
+  "en": "That's it! That's the one!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -135,7 +135,7 @@
  {
   "id": "017ca4",
   "jp": "う～ん、詳しい場所は……",
-  "en": "",
+  "en": "Hmm, as for exactly where...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -145,7 +145,7 @@
  {
   "id": "017c4c",
   "jp": "うん。私ね今、紅き太陽の遺跡っていう古代遺跡と白き星の塔っていう古代遺跡を探してるの",
-  "en": "",
+  "en": "Well, I'm looking for some ancient ruins called the Ruins of the Crimson Sun and the Tower of the White Star.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -155,7 +155,7 @@
  {
   "id": "017c30",
   "jp": "紅き太陽に…白き星ねぇ…",
-  "en": "",
+  "en": "Crimson Sun... and White Star, hmm...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -165,7 +165,7 @@
  {
   "id": "017bd4",
   "jp": "ああ、紅き太陽の遺跡については[n]わからないけど白き星の塔についてなら聞いた事があるかも…",
-  "en": "",
+  "en": "Ah, I don't know about the Ruins of the Crimson Sun, but I may have heard of the Tower of the White Star...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -175,7 +175,7 @@
  {
   "id": "017b7c",
   "jp": "確か、この村の南の森の中に小さな湖があって、その湖畔に塔が建っているって聞いたような…",
-  "en": "",
+  "en": "If I remember right, there's a little lake in the forest south of the village, and a tower on its shore, or so I heard...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -185,7 +185,7 @@
  {
   "id": "017b40",
   "jp": "待てよ…小さな湖は南だったかな？[n]それとも北だったかな？",
-  "en": "",
+  "en": "Wait, now... Was the little lake to the south? Or was it to the north?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -195,7 +195,7 @@
  {
   "id": "017b2c",
   "jp": "もう！どっちなの？",
-  "en": "",
+  "en": "Oh, Dad! Which is it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -205,7 +205,7 @@
  {
   "id": "017b0c",
   "jp": "う、うん…どうだったかなぁ…",
-  "en": "",
+  "en": "W-Well... I wonder, which was it...?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -215,7 +215,7 @@
  {
   "id": "017ad0",
   "jp": "思い出したぞ！確か塔の位置を示した[n]地図を描いてもらったよ",
-  "en": "",
+  "en": "I've got it! I'm sure I had a map drawn up showing where the tower is.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -225,7 +225,7 @@
  {
   "id": "017aa0",
   "jp": "ノア、ちょっと待ってなさい。今探してくるから",
-  "en": "",
+  "en": "Wait here a moment, Noir. I'll go and look for it.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -235,7 +235,7 @@
  {
   "id": "11a6fc",
   "jp": "うん！",
-  "en": "",
+  "en": "Okay!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -245,7 +245,7 @@
  {
   "id": "017a88",
   "jp": "ふぅ～。あったよノア",
-  "en": "",
+  "en": "Whew. I found it, Noir.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -255,7 +255,7 @@
  {
   "id": "017a78",
   "jp": "ああ、これだ",
-  "en": "",
+  "en": "Yes, this is it.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -265,7 +265,7 @@
  {
   "id": "017a48",
   "jp": "この村の…南東ね。歩いて…３日って[n]感じね…",
-  "en": "",
+  "en": "So from the village it's... southeast. On foot, that's... about three days, I guess...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -275,7 +275,7 @@
  {
   "id": "017a24",
   "jp": "余り無茶なことはしないでくれよノア",
-  "en": "",
+  "en": "Please don't do anything too reckless, Noir.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -285,7 +285,7 @@
  {
   "id": "017a08",
   "jp": "大丈夫、わかってるって！",
-  "en": "",
+  "en": "I'll be fine. I know, I know!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -295,7 +295,7 @@
  {
   "id": "0179e8",
   "jp": "白き星の塔に行けるようになった",
-  "en": "",
+  "en": "You can now travel to the Tower of the White Star.",
   "box": "dialogue",
   "slots": [
    "w:0f1430"

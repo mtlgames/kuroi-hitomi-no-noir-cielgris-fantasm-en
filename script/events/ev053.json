@@ -2,7 +2,7 @@
  {
   "id": "01d34c",
   "jp": "おう、嬢ちゃんか。いいところに来た",
-  "en": "",
+  "en": "Yo, missy! You're just in time.",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "11a7cc",
   "jp": "はい？",
-  "en": "",
+  "en": "I am?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01d31c",
   "jp": "前に嬢ちゃんに持ってきてもらったあの燃える土…",
-  "en": "",
+  "en": "Remember that burning soil you brought me a while back...?",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01d2e8",
   "jp": "あれ以来釜の調子がよくってなぁ。[n]いや～助かったよ",
-  "en": "",
+  "en": "Well, my furnace has been running like a dream ever since.[n]You really helped me out!",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01d2d0",
   "jp": "それはよかったですね",
-  "en": "",
+  "en": "Oh, I'm glad to hear it.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01d294",
   "jp": "おう、それでな剣を鍛えたんだ。[n]で、それを嬢ちゃんにやるよ",
-  "en": "",
+  "en": "So listen, I went and forged a sword.[n]And I'm giving it to you!",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01d278",
   "jp": "えっ！？で、でも私、剣は…",
-  "en": "",
+  "en": "What!? B-But I don't use swords...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01d254",
   "jp": "つべこべ言わずに貰っとけ。ガハハッ",
-  "en": "",
+  "en": "Quit your grumbling and take it! Gahaha!",
   "box": "dialogue",
   "speaker": "フォルケン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "01d248",
   "jp": "は、はぁ",
-  "en": "",
+  "en": "O-Okay...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "01d230",
   "jp": "騎士の剣を手に入れた",
-  "en": "",
+  "en": "Knight's Sword acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f3b70"

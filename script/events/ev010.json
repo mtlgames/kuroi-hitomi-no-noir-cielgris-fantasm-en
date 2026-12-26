@@ -2,7 +2,7 @@
  {
   "id": "0129ac",
   "jp": "ねぇ、トト…",
-  "en": "",
+  "en": "Hey, Toto...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "11a658",
   "jp": "みゅ？",
-  "en": "",
+  "en": "Myu?",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "012964",
   "jp": "怪我もすっかりなおったし、森が恋しくなったら、いつでも戻っていいんだよ",
-  "en": "",
+  "en": "You're all healed up now, so if you start to miss the forest, you can go back anytime you want, okay?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "012954",
   "jp": "みぃみぃ…？",
-  "en": "",
+  "en": "Mii mii...?",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "012918",
   "jp": "違うの。別にあなたのこと嫌いになったわけじゃないの。ただ…",
-  "en": "",
+  "en": "No, that's not it. It's not that I don't like you anymore. It's just...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0128d8",
   "jp": "ただ、あなたがさみしい思いをしてるんじゃないかなって思ったの",
-  "en": "",
+  "en": "It's just, I thought maybe you were feeling lonely.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0128cc",
   "jp": "みぅみぅ！",
-  "en": "",
+  "en": "Mew mew!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01289c",
   "jp": "ホント？ホントに私と一緒にいるのが楽しいの？",
-  "en": "",
+  "en": "Really? You really like being with me?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "11a650",
   "jp": "みう！",
-  "en": "",
+  "en": "Mew!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "012888",
   "jp": "…ありがとう、トト",
-  "en": "",
+  "en": "...Thank you, Toto.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "012868",
   "jp": "じゃあ、これからもよろしくね！",
-  "en": "",
+  "en": "Then let's keep on being friends!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "01285c",
   "jp": "みゅ～！！",
-  "en": "",
+  "en": "Myuuu!!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [

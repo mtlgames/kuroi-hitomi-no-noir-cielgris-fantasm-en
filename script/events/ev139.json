@@ -2,7 +2,7 @@
  {
   "id": "033e38",
   "jp": "（あっ……あそこにいるのは…）",
-  "en": "",
+  "en": "(Oh... Is that who I think it is...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "033dfc",
   "jp": "（ルーシアちゃんとワーズ…[n]行き先は私と同じだったんだ…）",
-  "en": "",
+  "en": "(Lucia-chan and Waz...[n]So they were headed the same way I was...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "033db4",
   "jp": "（えと、前に宿屋に一緒に泊まった…[n]名前は…あ、ルーシアちゃんだ！）",
-  "en": "",
+  "en": "(Let's see, we shared a room at an inn that time...[n]Her name was... Oh, Lucia-chan!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "033d98",
   "jp": "こんにちは！ルーシアちゃん",
-  "en": "",
+  "en": "Hello, Lucia-chan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "033d78",
   "jp": "…こんなところで何してるの？",
-  "en": "",
+  "en": "...What are you doing in a place like this?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "11aac4",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "033d48",
   "jp": "あ、あの、別に無理に答えなくても[n]いいけど…",
-  "en": "",
+  "en": "U-Um, you don't have to tell me if you don't want to...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "033d24",
   "jp": "……思い出してたの…昔のこと……",
-  "en": "",
+  "en": "...I was remembering... The old days...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "033d14",
   "jp": "昔…のこと？",
-  "en": "",
+  "en": "The old... days?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "033ccc",
   "jp": "私…サーカスでここに来たことあるの。この広場、昔と全然変わってない…",
-  "en": "",
+  "en": "I... came here once, with the circus. This square hasn't changed at all...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "033c90",
   "jp": "サーカス？……ルーシアちゃんって[n]サーカス団にいたんだ！",
-  "en": "",
+  "en": "The circus? ...You were in a circus, Lucia-chan!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "033c6c",
   "jp": "私、サーカスなんて見たことないよ",
-  "en": "",
+  "en": "I've never even seen a circus.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "033c28",
   "jp": "……でももうみんな離ればなれ…。[n]私にはワーズだけしかいない……",
-  "en": "",
+  "en": "...But now everyone is scattered...[n]Waz is all I have left...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "033c18",
   "jp": "ど、どうして",
-  "en": "",
+  "en": "Wh-What happened?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "033bcc",
   "jp": "……お金がなくなっちゃったの。[n]だからみんなお別れしたの…生きてくために…",
-  "en": "",
+  "en": "...The money ran out.[n]So we all said goodbye... We had to find a way to get by...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "033b9c",
   "jp": "そ、そう…。ごめんね、変なこと聞い[n]ちゃって…",
-  "en": "",
+  "en": "O-Oh... I'm sorry. I shouldn't have asked...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "033b7c",
   "jp": "…ううん、気にしてないから……",
-  "en": "",
+  "en": "...No, I don't mind...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "033b4c",
   "jp": "……それじゃ、お姉ちゃん、私もう行くから……",
-  "en": "",
+  "en": "...Well, Big Sis, I'm going now...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "033b3c",
   "jp": "……バイバイ",
-  "en": "",
+  "en": "...Bye-bye.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "033b20",
   "jp": "あ…、う、うん、バイバイ",
-  "en": "",
+  "en": "Oh... O-Okay, bye-bye.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "033afc",
   "jp": "（…やっぱり気にしてるよね……）",
-  "en": "",
+  "en": "(...She does mind, doesn't she...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

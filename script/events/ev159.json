@@ -2,7 +2,7 @@
  {
   "id": "039dfc",
   "jp": "よく会いますね、ノアさん",
-  "en": "",
+  "en": "We do run into each other often, Noir-san.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "039de8",
   "jp": "…あ、ジェノさん…",
-  "en": "",
+  "en": "...Oh, Geno-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -23,7 +23,7 @@
  {
   "id": "039da4",
   "jp": "ここまで頻繁に会う方も珍しい…。何か運命のようなものを感じます…",
-  "en": "",
+  "en": "It is rare to meet anyone quite this often... I sense something like destiny in it...",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -33,7 +33,7 @@
  {
   "id": "039d88",
   "jp": "…そ、そうですか？あはは…",
-  "en": "",
+  "en": "...Y-You do? Ahaha...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -43,7 +43,7 @@
  {
   "id": "039d6c",
   "jp": "お久しぶりですね、ノアさん",
-  "en": "",
+  "en": "It has been a long time, Noir-san.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -53,7 +53,7 @@
  {
   "id": "039d44",
   "jp": "またお顔を拝見できて、とても光栄です",
-  "en": "",
+  "en": "I am truly honored to look upon your face once more.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -63,7 +63,7 @@
  {
   "id": "039d2c",
   "jp": "…そ、そんな…あはは…",
-  "en": "",
+  "en": "...Oh, p-please... Ahaha...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -73,7 +73,7 @@
  {
   "id": "039cf4",
   "jp": "では、私は奥で食事をしてきます。[n]どうぞ、ごゆっくり…",
-  "en": "",
+  "en": "Well then, I shall have my meal in the back.[n]Please, take your time...",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -83,7 +83,7 @@
  {
   "id": "039ce8",
   "jp": "…は、はい",
-  "en": "",
+  "en": "...O-Okay.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "039cd0",
   "jp": "…ちょっと、ちょっと！",
-  "en": "",
+  "en": "...Psst! Hey, you!",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "039cc4",
   "jp": "…はい？",
-  "en": "",
+  "en": "...Yes?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "039ca8",
   "jp": "ここだけの話しだけどね…",
-  "en": "",
+  "en": "Now, this is just between you and me, deary...",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "039c78",
   "jp": "あの男…ワインにはちみつを入れて[n]飲むんだよ",
-  "en": "",
+  "en": "That fella there... He puts honey in his wine and drinks it!",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "039c5c",
   "jp": "…それが何か…ヘンですか？",
-  "en": "",
+  "en": "...Is that... strange?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "039c20",
   "jp": "変だろう？この店じゃ、そんな飲み方をする客は他にいないよ",
-  "en": "",
+  "en": "'Course it's strange! There's not another customer in this place who drinks it like that.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "039be0",
   "jp": "私ね、あの男…実は貴族の出なんじゃ[n]ないかとにらんでいるんだよ",
-  "en": "",
+  "en": "You know what I think? I've got a hunch that fella... is really of noble birth.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "039bd4",
   "jp": "えっ！？",
-  "en": "",
+  "en": "What!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "039b90",
   "jp": "何となく高貴な顔立ちだしさ。そんなに的は外れちゃいないと思うがね…",
-  "en": "",
+  "en": "He's got sort of a highborn look about him, too. I tell you, I can't be too far off the mark...",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -183,7 +183,7 @@
  {
   "id": "039b74",
   "jp": "お勘定、ここに置きますよ",
-  "en": "",
+  "en": "I'll leave the money here.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -193,7 +193,7 @@
  {
   "id": "039b48",
   "jp": "お先に失礼します。[n]ごきげんようノアさん…",
-  "en": "",
+  "en": "Forgive me for leaving first.[n]Farewell, Noir-san...",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -203,7 +203,7 @@
  {
   "id": "039b30",
   "jp": "（…そういえば……）",
-  "en": "",
+  "en": "(...Now that she mentions it...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -213,7 +213,7 @@
  {
   "id": "039b10",
   "jp": "（私たちとはどこか違うかも…）",
-  "en": "",
+  "en": "(Maybe he is a little different from the rest of us...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

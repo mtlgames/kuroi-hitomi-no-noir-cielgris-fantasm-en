@@ -2,7 +2,7 @@
  {
   "id": "030e94",
   "jp": "（ふぅ…この通りって、いつも賑やかね。でも、この人達もあと何年かしたら…）",
-  "en": "",
+  "en": "(Whew... This street is always so lively. But a few years from now, all these people will be...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "030e78",
   "jp": "（ううん、そんなこと…）",
-  "en": "",
+  "en": "(No, I can't think like that...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "030e30",
   "jp": "あら！誰かと思えばノアじゃない。[n]ちょうどよかった、私の話聞いてよ！",
-  "en": "",
+  "en": "Oh! Well, look who it is. Noir![n]You're just in time. Listen to this!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "030df8",
   "jp": "え！？[n]わ！セ、セリエナさん！[n]…ベルナールさんも！",
-  "en": "",
+  "en": "Huh!?[n]Whoa! C-Celiena-san![n]...And Bernard-san, too!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "030d90",
   "jp": "（セリエナさんだ…。この前の感じだと、変に誤解されているみたいだし…。[n]今度は何を言われるんだろう…）",
-  "en": "",
+  "en": "(It's Celiena-san... I think she got the wrong idea about me last time...[n]What's she going to say to me now...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "030d78",
   "jp": "…何びくびくしてるの？",
-  "en": "",
+  "en": "...What are you cringing for?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "030d3c",
   "jp": "え？あ、いえ、何でも…[n]ところで、今日はどうしたんですか？",
-  "en": "",
+  "en": "Huh? Oh, no, it's nothing...[n]So, um, what's going on today?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "030d1c",
   "jp": "あなた！ちょっとそこのあなた！",
-  "en": "",
+  "en": "You! Yes, you there!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "030ce0",
   "jp": "え？[n]…あ、セリエナさんとベルナールさん。お久しぶりです",
-  "en": "",
+  "en": "Huh?[n]...Oh, Celiena-san and Bernard-san. It's been a long time.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "030cbc",
   "jp": "えと、何という名前だったかしら？",
-  "en": "",
+  "en": "Let me see, what was your name again?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "030cac",
   "jp": "……ノアです",
-  "en": "",
+  "en": "...It's Noir.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "030c68",
   "jp": "そう、ノア。しばらく逢ってなかったものだから、忘れてしまっていたわ",
-  "en": "",
+  "en": "Noir, that's it. It's been so long since I saw you that I'd quite forgotten.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "030c34",
   "jp": "………。[n]で、その名前も忘れた私に何かご用ですか？",
-  "en": "",
+  "en": "...[n]So, what can I do for you, seeing as you couldn't even remember my name?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "030be0",
   "jp": "聞いてよ！[n]素敵なネックレスがあったから買おうとしたら、ベルナールが怒るのよぉ！",
-  "en": "",
+  "en": "Listen to this![n]I found a lovely necklace, and when I went to buy it, Bernard got angry with me!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "030bb4",
   "jp": "自分のお金で買うんだから、いいと思わない？",
-  "en": "",
+  "en": "It's my own money I'm spending, so what's wrong with that?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "030b54",
   "jp": "だから俺は、おまえが衝動買いで無駄遣いし過ぎるから、おまえの為を思って[n]注意してやっているんだ",
-  "en": "",
+  "en": "Like I said, you're always wasting money on impulse buys. I'm telling you this for your own good.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "030af4",
   "jp": "よけいなお世話だわ。今、買わなくて[n]今度来て無かったらどんなに悔しいか…ノアもそう思うでしょ？",
-  "en": "",
+  "en": "Mind your own business! If I don't buy it now and it's gone next time, I'll be sick about it... You think so too, don't you, Noir?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "030a8c",
   "jp": "そうですね。次に来たときって思って買わないでいると、もう二度と手に入らないなんて事はよくある事ですし",
-  "en": "",
+  "en": "I guess so. You tell yourself you'll get it next time, and then you never see it again. That happens a lot.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "030a7c",
   "jp": "ほら見なさい！",
-  "en": "",
+  "en": "There, you see!?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "030a38",
   "jp": "この娘だってこう言ってるわ。自分の[n]お金ぐらい自分で管理出来るわよ",
-  "en": "",
+  "en": "Even this girl says so. I'm perfectly capable of managing my own money, thank you.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "0309e4",
   "jp": "いや、だから、…俺が言いたいのはそういう事じゃなくてだな、もう少し節度を持って…",
-  "en": "",
+  "en": "No, look... That's not what I'm getting at. I'm saying, show a little more restraint...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "0309d8",
   "jp": "………ふぅ",
-  "en": "",
+  "en": "...*Sigh*",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "0309b8",
   "jp": "もういい、好きにすればいいさ",
-  "en": "",
+  "en": "Forget it. Do whatever you want.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "0309a4",
   "jp": "な、何よあの態度！",
-  "en": "",
+  "en": "Wh-What kind of attitude is that!?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "030984",
   "jp": "（………まずかったかなぁ…）",
-  "en": "",
+  "en": "(...Did I say the wrong thing...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "030920",
   "jp": "私は…ベルナールさんの言ってる事が正しいと思います。普段から節制しないといざという時困ると思うし…",
-  "en": "",
+  "en": "I... think Bernard-san is right. If you're not careful with money every day, you'll be in trouble when you really need it...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "030914",
   "jp": "その通り！",
-  "en": "",
+  "en": "Exactly!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "0308c0",
   "jp": "ふん！い、田舎育ちのあなたに聞くだけ無駄だったようね。[n]そ、それじゃ、失礼するわ",
-  "en": "",
+  "en": "Hmph! I-I see it was a waste of time asking a girl raised in the country.[n]W-Well then, good day to you.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -282,7 +282,7 @@
  {
   "id": "0308a8",
   "jp": "お、おい！セリエナ…",
-  "en": "",
+  "en": "H-Hey! Celiena...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -292,7 +292,7 @@
  {
   "id": "030888",
   "jp": "（………い、田舎育ちって！…）",
-  "en": "",
+  "en": "(...R-Raised in the country!? Why, she...!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -302,7 +302,7 @@
  {
   "id": "030860",
   "jp": "（ふぅ…この通りっていつも賑やかね…）",
-  "en": "",
+  "en": "(Whew... This street is always so lively...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -312,7 +312,7 @@
  {
   "id": "030ee0",
   "jp": "いえ、思いません",
-  "en": "",
+  "en": "No, I don't think so",
   "box": "dialogue",
   "slots": [
    "w:0fc79c"

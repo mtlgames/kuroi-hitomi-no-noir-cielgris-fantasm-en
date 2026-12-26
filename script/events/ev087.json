@@ -2,7 +2,7 @@
  {
   "id": "028018",
   "jp": "あなたがニル姉様が言ってたノア？",
-  "en": "",
+  "en": "Are you the Noir my sister Nil-sama was talking about?",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "027ff4",
   "jp": "私はニル姉様の妹で火の女神アグリア",
-  "en": "",
+  "en": "I'm Nil-sama's little sister, Agria, goddess of fire!",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "027fe4",
   "jp": "アグリア様…",
-  "en": "",
+  "en": "Agria-sama...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "027fac",
   "jp": "ちょっと頼りなさげだけど…今はあなたしかいないものね",
-  "en": "",
+  "en": "You look kind of unreliable, but... you're all we've got right now.",
   "box": "dialogue",
   "speaker": "火の女神アグリア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "027f9c",
   "jp": "す、すいません",
-  "en": "",
+  "en": "I-I'm sorry.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "027f60",
   "jp": "少しでも強くなって…魔神を…魔神を[n]倒してもらわないと…",
-  "en": "",
+  "en": "You have to get stronger, even just a little... and the Demon God... You have to defeat the Demon God for us...",
   "box": "dialogue",
   "speaker": "火の女神アグリア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "027f28",
   "jp": "じゃあ、黒髪の聖女から預かってる魔法あなたに授けるわ",
-  "en": "",
+  "en": "Okay, I'm giving you the spell I've been keeping for the Black-Haired Saint.",
   "box": "dialogue",
   "speaker": "火の女神アグリア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "027f04",
   "jp": "封印魔法ジャッジメントを手に入れた",
-  "en": "",
+  "en": "Sealed spell Judgment acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f8960",
@@ -82,7 +82,7 @@
  {
   "id": "027eec",
   "jp": "最大ＭＰが２５あがった",
-  "en": "",
+  "en": "Maximum MP rose by 25.",
   "box": "dialogue",
   "slots": [
    "w:0f8968",
@@ -92,7 +92,7 @@
  {
   "id": "027ed4",
   "jp": "ＩＮＴが１２あがった",
-  "en": "",
+  "en": "INT rose by 12.",
   "box": "dialogue",
   "slots": [
    "w:0f8970",
@@ -102,7 +102,7 @@
  {
   "id": "027ea8",
   "jp": "魔法だけじゃ、まだ足りないから…[n]これも！",
-  "en": "",
+  "en": "A spell's not going to be enough, so... take this, too!",
   "box": "dialogue",
   "speaker": "火の女神アグリア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "027e90",
   "jp": "太陽の宝玉を手に入れた",
-  "en": "",
+  "en": "Sun Orb acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f8980"
@@ -121,7 +121,7 @@
  {
   "id": "027e6c",
   "jp": "この宝石…すごい魔法力を感じる…",
-  "en": "",
+  "en": "This jewel... I can feel incredible magic power in it...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "027e54",
   "jp": "じゃ、がんばりなさいよ",
-  "en": "",
+  "en": "Well, you'd better do your best!",
   "box": "dialogue",
   "speaker": "火の女神アグリア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "027e24",
   "jp": "ア、アグリア様！待って下さい。この[n]宝石は…？",
-  "en": "",
+  "en": "A-Agria-sama! Please wait. What is this jewel...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "027df4",
   "jp": "説明してる時間がないから、自分で調べなさいよ",
-  "en": "",
+  "en": "I don't have time to explain, so go look it up yourself!",
   "box": "dialogue",
   "speaker": "火の女神アグリア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "027ddc",
   "jp": "ち、ちょっと待って…",
-  "en": "",
+  "en": "W-Wait a second...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "027dcc",
   "jp": "…下さいよぉ",
-  "en": "",
+  "en": "...Pleeease...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "027d90",
   "jp": "頼りなさそうに見えるけど…魔神を[n]倒したのは事実だものね",
-  "en": "",
+  "en": "You don't look very reliable, but... you did defeat the Demon God, and that's a fact.",
   "box": "dialogue",
   "speaker": "火の女神アグリア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "027d48",
   "jp": "私からのお礼も兼ねて、黒髪の聖女から預かってる魔法、あなたに授けるわ",
-  "en": "",
+  "en": "So, partly as thanks, I'm giving you the spell I've been keeping for the Black-Haired Saint.",
   "box": "dialogue",
   "speaker": "火の女神アグリア",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "027d24",
   "jp": "じゃあね。これからも頑張りなさいね",
-  "en": "",
+  "en": "Well, bye. You'd better keep working hard, okay?",
   "box": "dialogue",
   "speaker": "火の女神アグリア",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "027d08",
   "jp": "あ、ありがとうございます",
-  "en": "",
+  "en": "Th-Thank you very much.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "027ce8",
   "jp": "（はっ！…か、身体が…熱い…）",
-  "en": "",
+  "en": "(Ah! ...M-My body... It's burning up...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

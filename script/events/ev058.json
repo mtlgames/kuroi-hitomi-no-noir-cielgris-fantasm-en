@@ -2,7 +2,7 @@
  {
   "id": "01fac4",
   "jp": "（また、この人だ…）",
-  "en": "",
+  "en": "(It's him again...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01fa84",
   "jp": "（この人とっても強いし…それになんだか戦いにくいんだよなぁ…）",
-  "en": "",
+  "en": "(He's awfully strong... and on top of that, there's something about him that makes him hard to fight...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01fa64",
   "jp": "どうしたんですか、ノアさん？",
-  "en": "",
+  "en": "Is something the matter, Noir-san?",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01fa50",
   "jp": "手加減はなしですよ",
-  "en": "",
+  "en": "No holding back, now.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01fa30",
   "jp": "謝る事はないですよ、ノアさん。",
-  "en": "",
+  "en": "There's no need to apologize, Noir-san.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01f9fc",
   "jp": "あ…申し遅れていました。[n]私の名前はカディード…",
-  "en": "",
+  "en": "Oh... I never introduced myself, did I?[n]My name is Cadide...",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01f9e8",
   "jp": "カディード…さん…",
-  "en": "",
+  "en": "Cadide... Cadide-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01f9c4",
   "jp": "こ、今度こそ勝たせてもらいますよ",
-  "en": "",
+  "en": "Th-This time I'm going to win!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "01f984",
   "jp": "はははっ。私もそう簡単には負けない[n]つもりですよ、ノアさん！",
-  "en": "",
+  "en": "Ha ha ha! I don't intend to go down so easily myself, Noir-san!",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "01f968",
   "jp": "今度は負けてしまいましたね",
-  "en": "",
+  "en": "It seems I've lost this time.",
   "box": "dialogue",
   "speaker": "カディード",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "01f944",
   "jp": "今回も私の勝ちでしたね、ノアさん",
-  "en": "",
+  "en": "The win is mine this time too, Noir-san.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "01f924",
   "jp": "何度でも挑戦、お受けしますよ",
-  "en": "",
+  "en": "I'll accept your challenge as many times as you like.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [

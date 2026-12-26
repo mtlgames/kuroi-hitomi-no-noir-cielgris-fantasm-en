@@ -2,7 +2,7 @@
  {
   "id": "0325dc",
   "jp": "よう、ちびちゃん。元気そうだな",
-  "en": "",
+  "en": "Hey, squirt. You're looking good.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0325bc",
   "jp": "ベルナールさん！こんにちは！",
-  "en": "",
+  "en": "Bernard-san! Hello!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "03256c",
   "jp": "どうだい？少しは状況は変わったかい？何か出来る事があったら何でも言ってくれよ",
-  "en": "",
+  "en": "How's it going? Any change in the situation? If there's anything I can do, just say the word.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "032550",
   "jp": "あ、ありがとうございます",
-  "en": "",
+  "en": "Th-Thank you very much.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "032514",
   "jp": "でも、今のところ一番足りないのは、[n]私の力だと思いますから",
-  "en": "",
+  "en": "But right now, I think what's missing most is strength of my own.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0324c8",
   "jp": "でも、今のところ順調ですから！[n]後は、これからまた幾つか遺跡を[n]まわって…",
-  "en": "",
+  "en": "But it's all going well so far![n]Now I just have to visit a few more ruins, and then...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "032484",
   "jp": "そうか…でも恋人を助けるためにそこまで真剣になれるっていいことだ…",
-  "en": "",
+  "en": "I see... You know, it's a fine thing, being able to get that serious about saving your boyfriend...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "032464",
   "jp": "ちびちゃんは純粋な心を持ってる",
-  "en": "",
+  "en": "You've got a pure heart, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "032428",
   "jp": "そ、そんな…純粋だなんて。[n]そ、それにまだ恋人って訳じゃ…",
-  "en": "",
+  "en": "P-Pure? Oh, I don't know about that...[n]A-And he's not exactly my boyfriend yet...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "0323cc",
   "jp": "（恋人…。あっ！そういえば、ベルナールさんってセリエナさんのこと、どう思ってるんだろう…）",
-  "en": "",
+  "en": "(Boyfriend... Oh! That reminds me, I wonder how Bernard-san feels about Celiena-san...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "032370",
   "jp": "ベ、ベルナールさんこそ、セリエナさんとはどうなんですか？[n]ほら二人とも仲良さそうですし…",
-  "en": "",
+  "en": "Wh-What about you, Bernard-san? How are things with Celiena-san?[n]I mean, you two seem so close...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "03235c",
   "jp": "セ、セリエナ！？",
-  "en": "",
+  "en": "C-Celiena!?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "0322f8",
   "jp": "ははは、セリエナはただの幼なじみさ。別にちびちゃんが考えているような[n]仲じゃないよ。残念だったな",
-  "en": "",
+  "en": "Ha ha ha! Celiena's just a childhood friend. It's nothing like what you're thinking, squirt. Sorry to disappoint you.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "0322e0",
   "jp": "そ、そうなんですか…？",
-  "en": "",
+  "en": "O-Oh, is that so...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "0322a4",
   "jp": "（本当かなぁ…。セリエナさんが聞いたら何て思うかなぁ…）",
-  "en": "",
+  "en": "(I'm not so sure... What would Celiena-san think if she heard that...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "032238",
   "jp": "でも、今のところ順調ですから！遺跡の方も一段落しましたし…後必要なのは、魔神を倒すだけの力をつけること…",
-  "en": "",
+  "en": "But it's all going well so far! I'm pretty much done with the ruins, too... All I need now is the strength to defeat the Demon God...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

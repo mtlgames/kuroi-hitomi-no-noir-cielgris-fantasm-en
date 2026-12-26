@@ -2,7 +2,7 @@
  {
   "id": "02aa04",
   "jp": "いらっしゃい！…あぁ、おまえさんか",
-  "en": "",
+  "en": "Welcome! ...Oh, it's you, dear.",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02a9c8",
   "jp": "フィレイさん。ウェディングドレスっていくら位するんですか？",
-  "en": "",
+  "en": "Filey-san, about how much does a wedding dress cost?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02a998",
   "jp": "どうしたんだい、そんな突然…って…[n]まさか！",
-  "en": "",
+  "en": "Now, where did that come from, all of a sudden...?[n]Don't tell me!",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02a978",
   "jp": "おまえさん、結婚するのかい！？",
-  "en": "",
+  "en": "Are you getting married, dear!?",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02a954",
   "jp": "わ、私じゃなくて…し、知り合いです",
-  "en": "",
+  "en": "N-Not me... It's for, um, someone I know.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02a940",
   "jp": "何だ、そうなのかい",
-  "en": "",
+  "en": "Oh, is that all?",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02a8f8",
   "jp": "えっと、ウェディングドレスねぇ？[n]大体…銀貨１００００枚くらいかね？",
-  "en": "",
+  "en": "Let's see, a wedding dress, hmm?[n]I'd say... around 10000 silver?",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02a8dc",
   "jp": "ぎ、銀貨１００００枚！？",
-  "en": "",
+  "en": "T-Ten thousand silver!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02a8ac",
   "jp": "ウチにある一番安いので銀貨５０００枚はするねぇ",
-  "en": "",
+  "en": "Even the cheapest one I have here would run you 5000 silver, dear.",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "11a9b0",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -118,7 +118,7 @@
  {
   "id": "02a8a0",
   "jp": "ふふっ…",
-  "en": "",
+  "en": "Heh heh...",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -128,7 +128,7 @@
  {
   "id": "02a874",
   "jp": "ああ、そういえばもっと安いのがあってねぇ…",
-  "en": "",
+  "en": "Oh, but now that I think of it, I do have a cheaper one...",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -138,7 +138,7 @@
  {
   "id": "02a868",
   "jp": "えっ！？",
-  "en": "",
+  "en": "Really!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "02a850",
   "jp": "値段は…なんとタダ！",
-  "en": "",
+  "en": "And the price is... free!",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "02a840",
   "jp": "た、タダ！？",
-  "en": "",
+  "en": "F-Free!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "02a7e0",
   "jp": "ああ。生地の切れ端とカーテンやシーツなんかで作るんだけど、これがなかなか馬鹿に出来ないんだよ",
-  "en": "",
+  "en": "That's right. I make them out of cloth scraps, curtains, sheets and such, but don't you go turning up your nose at them.",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "11a9a8",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -195,7 +195,7 @@
  {
   "id": "02a7a8",
   "jp": "何だい、おまえさん。信じてないね。[n]ちょっと待ってな…",
-  "en": "",
+  "en": "What's that look, dear? You don't believe me.[n]Just you wait there a moment...",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -205,7 +205,7 @@
  {
   "id": "02a760",
   "jp": "どうだい。私の手にかかればカーテンでこんな素敵なドレスが出来るんだよ～",
-  "en": "",
+  "en": "Well? In my hands, even a curtain can turn into a lovely dress like this!",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -215,7 +215,7 @@
  {
   "id": "02a73c",
   "jp": "すごい！これ本当にカーテンから！？",
-  "en": "",
+  "en": "Amazing! This was really made from a curtain!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -225,7 +225,7 @@
  {
   "id": "02a704",
   "jp": "それ、おまえさんにやるよ。どうせ売り物じゃないんだし",
-  "en": "",
+  "en": "It's yours, dear. It's not as if it's for sale, anyway.",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -235,7 +235,7 @@
  {
   "id": "02a6f4",
   "jp": "えっ！？でも…",
-  "en": "",
+  "en": "What!? But...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -245,7 +245,7 @@
  {
   "id": "02a6d8",
   "jp": "タダなんだから貰っておきな",
-  "en": "",
+  "en": "It's free, so go on and take it.",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -255,7 +255,7 @@
  {
   "id": "02a6b8",
   "jp": "ウェディングドレスを手に入れた",
-  "en": "",
+  "en": "Wedding Dress acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f9e48"
@@ -264,7 +264,7 @@
  {
   "id": "02a698",
   "jp": "…ありがとう、フィレイさん！",
-  "en": "",
+  "en": "...Thank you, Filey-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -274,7 +274,7 @@
  {
   "id": "02a688",
   "jp": "なんの、なんの",
-  "en": "",
+  "en": "Think nothing of it, dear.",
   "box": "dialogue",
   "speaker": "フィレイ",
   "slots": [
@@ -284,7 +284,7 @@
  {
   "id": "02a644",
   "jp": "（メイラさんにこのドレスをプレゼントしたら喜んでくれるかなぁ…）",
-  "en": "",
+  "en": "(I wonder if Mayla-san would be happy if I gave her this dress as a present...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

@@ -33,6 +33,10 @@ def test_mit_roundtrip():
     for raw in (b"", b"a", b"abcd" * 90 + bytes(700), bytes(rng.randrange(256) for _ in range(900)),
                 bytes(rng.choice(b"\0\0\0\x11\x12") for _ in range(6000))):
         assert mit.decompress(mit.compress(raw)) == raw
+    for more in (1, 7, 300):  # filled to a size: the game decodes all the bytes the header counts
+        size = len(mit.compress(raw)) + more
+        block = mit.compress(raw, size)
+        assert len(block) == size and mit.decompress(block) == raw
 
 
 @pytest.fixture(scope="module")

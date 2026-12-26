@@ -2,7 +2,7 @@
  {
   "id": "034084",
   "jp": "（う…ううん…）",
-  "en": "",
+  "en": "(Mm... Mmm...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "034064",
   "jp": "（…そこにいるのは……誰？）",
-  "en": "",
+  "en": "(...Who's there...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "034054",
   "jp": "…君がノアだね",
-  "en": "",
+  "en": "...You are Noir, are you not?",
   "box": "dialogue",
   "speaker": "白い竜",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03402c",
   "jp": "（そ、そうよ。そういうあなたは、誰？）",
-  "en": "",
+  "en": "(Y-Yes, I am. And who might you be?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "034014",
   "jp": "ノア…。魔神は手強い…",
-  "en": "",
+  "en": "Noir... The Demon God is a formidable foe...",
   "box": "dialogue",
   "speaker": "白い竜",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "033ff8",
   "jp": "……油断してはならない……",
-  "en": "",
+  "en": "...You must not let down your guard...",
   "box": "dialogue",
   "speaker": "白い竜",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "033fac",
   "jp": "君には申し訳ないと思っている…。[n]本来ならば魔神を倒さねばならないのは私…",
-  "en": "",
+  "en": "I feel I have wronged you...[n]By rights, I am the one who should defeat the Demon God...",
   "box": "dialogue",
   "speaker": "白い竜",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "033f50",
   "jp": "だが今の私はこうして夢の中に現れる[n]ことだけで精一杯なのだ…。実体のない精神体にすぎない",
-  "en": "",
+  "en": "But as I am now, it takes all I have just to appear in your dream like this... I am only a spirit, with no body of my own.",
   "box": "dialogue",
   "speaker": "白い竜",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "033f18",
   "jp": "ノア…。私に代わって、魔神を倒して[n]おくれ。……頼む…",
-  "en": "",
+  "en": "Noir... Defeat the Demon God in my stead.[n]...I beg of you...",
   "box": "dialogue",
   "speaker": "白い竜",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "033ed8",
   "jp": "（あ！ちょっと…ちょっと待ってよ！[n]あなたは一体誰なの！？）",
-  "en": "",
+  "en": "(Oh! Wait... Wait a minute![n]Who in the world are you!?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "033eb8",
   "jp": "（汗で服がぐっしょりだ……）",
-  "en": "",
+  "en": "(My clothes are soaked with sweat...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "033e7c",
   "jp": "（……変な夢見たなあ。何だっけ……。[n]白い…白い竜…？）",
-  "en": "",
+  "en": "(...What a strange dream. What was it about, again...?[n]A white... a white dragon...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "033e58",
   "jp": "（…………何か…引っかかるなぁ…）",
-  "en": "",
+  "en": "(...Something about it... keeps nagging at me...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

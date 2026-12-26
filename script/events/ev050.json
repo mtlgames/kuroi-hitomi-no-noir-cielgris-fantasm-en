@@ -2,7 +2,7 @@
  {
   "id": "01c8c4",
   "jp": "ネーチャン！ネーチャン！",
-  "en": "",
+  "en": "Miss! Hey, miss!",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01c8b8",
   "jp": "は、はい？",
-  "en": "",
+  "en": "Y-Yes?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01c870",
   "jp": "なぁ、ちょっと頼まれてくれねえか？[n]俺の知り合いの依頼なんだけどよぉ",
-  "en": "",
+  "en": "Say, could ya do a little something for me?[n]It's a job from a guy I know.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01c858",
   "jp": "どんな仕事なんですか？",
-  "en": "",
+  "en": "What kind of job is it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01c820",
   "jp": "ああ、そいつ…フォルケンっていう鍛冶職人なんだけどな…",
-  "en": "",
+  "en": "Well, this guy... He's a smith by the name of Folken, see...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01c7e0",
   "jp": "釜に入れる燃える土っていうのを取ってきてくれっていう依頼なんだ",
-  "en": "",
+  "en": "He wants somebody to go fetch him some burning soil to put in his furnace.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01c7d4",
   "jp": "燃える土？",
-  "en": "",
+  "en": "Burning soil?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01c76c",
   "jp": "ああ、そうだ。ソレイラントとヒルヒラの間にある湿地帯の土なんだけどな、[n]これがよく燃えるんだってよぉ",
-  "en": "",
+  "en": "Yep, that's the stuff. It's from the marsh between Soleilant and Hilhira, and they say it burns like nobody's business.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "01c750",
   "jp": "土が…燃えるんですか！？",
-  "en": "",
+  "en": "Soil... that burns!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "01c708",
   "jp": "そうらしい。で、期限は４０日、報酬は銀貨８００枚だ。どうだ、やるか？",
-  "en": "",
+  "en": "So they say. Anyway, you'd have 40 days, and it pays 800 silver. How 'bout it? You in?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "01c6f4",
   "jp": "どうしようかな？",
-  "en": "",
+  "en": "What should I do?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "01c6b8",
   "jp": "わかりました。ソレイラントとヒルヒラの間の湿地帯ですね？",
-  "en": "",
+  "en": "All right. The marsh between Soleilant and Hilhira, right?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "01c694",
   "jp": "おう、やってくれるか！ありがとよ！",
-  "en": "",
+  "en": "Hey, you'll do it? Thanks a million!",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "01c644",
   "jp": "あ、そうそう…燃える土はな、赤色のちょっとクサイ土だ。ま、行きゃすぐにわかるさ",
-  "en": "",
+  "en": "Oh, right, one more thing... Burning soil's red, and it's a little smelly. Ah, you'll know it when ya get there.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "11a798",
   "jp": "え！？",
-  "en": "",
+  "en": "Huh!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "01c624",
   "jp": "じゃあ、頼んだぜ！ネーチャン",
-  "en": "",
+  "en": "All right, it's all yours! Thanks, miss!",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "01c60c",
   "jp": "（ク、クサイのかぁ…）",
-  "en": "",
+  "en": "(S-Smelly, huh...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "01c5ec",
   "jp": "すいません。遠慮しておきます…",
-  "en": "",
+  "en": "I'm sorry. I think I'll pass...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "01c5cc",
   "jp": "そうかぁ…そいつぁ、残念だ…",
-  "en": "",
+  "en": "Yeah? Aw, that's a real shame...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [

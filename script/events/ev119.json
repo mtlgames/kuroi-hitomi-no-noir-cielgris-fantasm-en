@@ -2,7 +2,7 @@
  {
   "id": "02f954",
   "jp": "（…そういえば、いま貰った宝玉）",
-  "en": "",
+  "en": "(...Come to think of it, this orb I was just given...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02f940",
   "jp": "（これは一体…）",
-  "en": "",
+  "en": "(What in the world is it...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "11aa44",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -33,7 +33,7 @@
  {
   "id": "11aa3c",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -44,7 +44,7 @@
  {
   "id": "02f930",
   "jp": "（な、何！？）",
-  "en": "",
+  "en": "(Wh-What!?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -54,7 +54,7 @@
  {
   "id": "02f914",
   "jp": "『…我を…所持する者よ…』",
-  "en": "",
+  "en": "\"...You... who possess me...\"",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -64,7 +64,7 @@
  {
   "id": "02f8fc",
   "jp": "（宝玉が…喋った！？）",
-  "en": "",
+  "en": "(The orb... talked!?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -74,7 +74,7 @@
  {
   "id": "02f8d4",
   "jp": "（…ううん…直接心に呼びかけてくる…）",
-  "en": "",
+  "en": "(...No... It's speaking straight into my heart...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -84,7 +84,7 @@
  {
   "id": "02f8c0",
   "jp": "『我は宝玉の精…』",
-  "en": "",
+  "en": "\"I am the spirit of the orb...\"",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -94,7 +94,7 @@
  {
   "id": "02f8b0",
   "jp": "ほ、宝玉の精？",
-  "en": "",
+  "en": "Th-The spirit of the orb?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -104,7 +104,7 @@
  {
   "id": "02f890",
   "jp": "『我は蘇生の力を秘める宝玉…』",
-  "en": "",
+  "en": "\"I am the orb that holds the power of revival...\"",
   "box": "dialogue",
   "speaker": "宝玉の精",
   "slots": [
@@ -114,7 +114,7 @@
  {
   "id": "02f884",
   "jp": "蘇生…？",
-  "en": "",
+  "en": "Revival...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "02f84c",
   "jp": "『そうだ。その力が使いたければ我を掲げ　願えばよい…』",
-  "en": "",
+  "en": "\"Yes. Should you wish to use that power, hold me aloft and make your wish...\"",
   "box": "dialogue",
   "speaker": "宝玉の精",
   "slots": [
@@ -134,7 +134,7 @@
  {
   "id": "02f82c",
   "jp": "『ただし願いは一度きりだ…』",
-  "en": "",
+  "en": "\"But you may wish only once...\"",
   "box": "dialogue",
   "speaker": "宝玉の精",
   "slots": [
@@ -144,7 +144,7 @@
  {
   "id": "02f810",
   "jp": "一度きり…。……そ、そうだ",
-  "en": "",
+  "en": "Only once... Oh! Th-That's it!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -154,7 +154,7 @@
  {
   "id": "02f7d4",
   "jp": "その力は…その蘇生の力は石化した人間にも…効くんですか？",
-  "en": "",
+  "en": "That power... that power of revival... would it work on someone who's been turned to stone?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -164,7 +164,7 @@
  {
   "id": "02f794",
   "jp": "『否…。我の力は蘇生のみ。肉体から離れ　た魂を呼び戻すのみ…』",
-  "en": "",
+  "en": "\"No... My power is revival alone. I can only call back a soul that has left its body...\"",
   "box": "dialogue",
   "speaker": "宝玉の精",
   "slots": [
@@ -174,7 +174,7 @@
  {
   "id": "02f754",
   "jp": "『魂を入れられる肉体がなければ魂を呼び　戻すことは出来ぬ…』",
-  "en": "",
+  "en": "\"Without a body to hold it, a soul cannot be called back...\"",
   "box": "dialogue",
   "speaker": "宝玉の精",
   "slots": [
@@ -184,7 +184,7 @@
  {
   "id": "02f740",
   "jp": "……そう…ですか…",
-  "en": "",
+  "en": "...Oh... I see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -194,7 +194,7 @@
  {
   "id": "02f704",
   "jp": "『では我を所持する者…我の力が欲しけれ　ば願うがよい…』",
-  "en": "",
+  "en": "\"Then, you who possess me... if you desire my power, make your wish...\"",
   "box": "dialogue",
   "speaker": "宝玉の精",
   "slots": [
@@ -204,7 +204,7 @@
  {
   "id": "02f6ec",
   "jp": "宝玉が…一つになった…",
-  "en": "",
+  "en": "The orbs... became one...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -214,7 +214,7 @@
  {
   "id": "02f6d4",
   "jp": "蘇生の秘宝を手に入れた",
-  "en": "",
+  "en": "Relic of Revival acquired!",
   "box": "dialogue",
   "slots": [
    "w:0fbff8"

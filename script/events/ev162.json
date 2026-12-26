@@ -2,7 +2,7 @@
  {
   "id": "03a9e8",
   "jp": "（あっ！雨…）",
-  "en": "",
+  "en": "(Oh! Rain...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03a9cc",
   "jp": "（少し雨宿りでもしよう…）",
-  "en": "",
+  "en": "(I'll take shelter for a little while...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "11abf8",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:100030",
@@ -32,7 +32,7 @@
  {
   "id": "11abf0",
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:100038",
@@ -42,7 +42,7 @@
  {
   "id": "03a9c0",
   "jp": "（……）",
-  "en": "",
+  "en": "(...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -54,7 +54,7 @@
  {
   "id": "03a9b4",
   "jp": "（………）",
-  "en": "",
+  "en": "(...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -64,7 +64,7 @@
  {
   "id": "03a9a4",
   "jp": "………トト…",
-  "en": "",
+  "en": "...Toto...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -74,7 +74,7 @@
  {
   "id": "11abe8",
   "jp": "みぅ？",
-  "en": "",
+  "en": "Mew?",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -86,7 +86,7 @@
  {
   "id": "03a990",
   "jp": "雨、やまないね…",
-  "en": "",
+  "en": "It just won't let up, will it...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -97,7 +97,7 @@
  {
   "id": "03a980",
   "jp": "みぅみぅみぅ！",
-  "en": "",
+  "en": "Mew mew mew!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -108,7 +108,7 @@
  {
   "id": "03a95c",
   "jp": "……トト～…あなた、雨好きなの？",
-  "en": "",
+  "en": "...Totooo... Don't tell me you like the rain?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -118,7 +118,7 @@
  {
   "id": "03a944",
   "jp": "みぅみぅみぅみぅ！！",
-  "en": "",
+  "en": "Mew mew mew mew!!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -128,7 +128,7 @@
  {
   "id": "03a924",
   "jp": "ふ～ん…[n]トトは気楽でいいわね",
-  "en": "",
+  "en": "Hmmm...[n]It must be nice to be so carefree, Toto.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -138,7 +138,7 @@
  {
   "id": "03a918",
   "jp": "みぅ～？",
-  "en": "",
+  "en": "Meeew?",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -148,7 +148,7 @@
  {
   "id": "03a8c4",
   "jp": "このままず～っと雨がやまないで、毎日毎日毎～日、ず～っと雨だったら…[n]どうするの？",
-  "en": "",
+  "en": "What if it never, ever stops? What if it rains every day, and every day, and eeevery single day...?[n]What'll you do then?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -158,7 +158,7 @@
  {
   "id": "03a8b8",
   "jp": "……ふぅ…",
-  "en": "",
+  "en": "...*Sigh*...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -168,7 +168,7 @@
  {
   "id": "03a8ac",
   "jp": "み…ぅ…？",
-  "en": "",
+  "en": "M... Mew...?",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -178,7 +178,7 @@
  {
   "id": "03a850",
   "jp": "いいわよ。雨でどんどん水が貯まって、トトが溺れて流されていっても助けて[n]あげないんだから",
-  "en": "",
+  "en": "Fine, then. When the water gets higher and higher, and you're drowning and floating away, Toto, I'm not going to save you.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -188,7 +188,7 @@
  {
   "id": "03a830",
   "jp": "みぅみぅみぅみぅみぅみぅ！！",
-  "en": "",
+  "en": "Mew mew mew mew mew mew!!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -198,7 +198,7 @@
  {
   "id": "03a818",
   "jp": "はははっ、冗談よ、冗談",
-  "en": "",
+  "en": "Ha ha ha, I'm kidding, just kidding!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -208,7 +208,7 @@
  {
   "id": "11abe0",
   "jp": "みぅ…",
-  "en": "",
+  "en": "Mew...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -218,7 +218,7 @@
  {
   "id": "03a7f4",
   "jp": "なんか…眠く…なってきちゃった…",
-  "en": "",
+  "en": "I'm getting... kind of... sleepy...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -228,7 +228,7 @@
  {
   "id": "03a7e4",
   "jp": "（はっ！！）",
-  "en": "",
+  "en": "(Ah!!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -238,7 +238,7 @@
  {
   "id": "03a7c0",
   "jp": "（私、いつの間にか寝ちゃった！？）",
-  "en": "",
+  "en": "(Did I fall asleep!?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -248,7 +248,7 @@
  {
   "id": "03a79c",
   "jp": "（あれ？雨…降り止んだみたい…）",
-  "en": "",
+  "en": "(Huh? I think the rain... stopped...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -258,7 +258,7 @@
  {
   "id": "03a774",
   "jp": "あ！あれは！[n]ほら、トト！見て見て！！",
-  "en": "",
+  "en": "Ah! Is that...!?[n]Toto, look! Look!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -268,7 +268,7 @@
  {
   "id": "03a764",
   "jp": "…綺麗な虹！",
-  "en": "",
+  "en": "...What a beautiful rainbow!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -278,7 +278,7 @@
  {
   "id": "03a74c",
   "jp": "よ～し！がんばろっ！",
-  "en": "",
+  "en": "All riiight! Let's do this!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -288,7 +288,7 @@
  {
   "id": "03a740",
   "jp": "みぅ～！",
-  "en": "",
+  "en": "Meeew!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -298,7 +298,7 @@
  {
   "id": "03a71c",
   "jp": "っていうのは嘘。自分で泳ぎなさいね",
-  "en": "",
+  "en": "Actually, I meant it. You'll have to swim for it yourself, okay?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -308,7 +308,7 @@
  {
   "id": "03a708",
   "jp": "み～ぅみ～ぅ！！",
-  "en": "",
+  "en": "Meeew! Meeew!!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -318,7 +318,7 @@
  {
   "id": "03a6d0",
   "jp": "ははははっ、うそうそ。[n]トトってすぐに信じちゃうのね",
-  "en": "",
+  "en": "Ha ha ha ha, not really, not really![n]You believe anything I say, don't you, Toto?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -328,7 +328,7 @@
  {
   "id": "11abd8",
   "jp": "み～ぅ",
-  "en": "",
+  "en": "Meeew.",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -338,7 +338,7 @@
  {
   "id": "03a6b0",
   "jp": "…え？からかってるのかって？",
-  "en": "",
+  "en": "...Huh? Am I teasing you?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -348,7 +348,7 @@
  {
   "id": "11abd0",
   "jp": "みぅ！",
-  "en": "",
+  "en": "Mew!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -358,7 +358,7 @@
  {
   "id": "03a65c",
   "jp": "ごめんごめん。普段あまりトトに構ってあげられないから、寂しがってるかなと思って…",
-  "en": "",
+  "en": "Sorry, sorry. I don't get to play with you much, Toto, so I thought you might be feeling lonely...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -368,7 +368,7 @@
  {
   "id": "11abc8",
   "jp": "みぅ～",
-  "en": "",
+  "en": "Meeew.",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -378,7 +378,7 @@
  {
   "id": "03a620",
   "jp": "あはは…。[n]でも、本当に寂しがってるのは…[n]私なのかもね",
-  "en": "",
+  "en": "Ahaha...[n]But maybe the one who's really lonely...[n]is me.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -388,7 +388,7 @@
  {
   "id": "03a5dc",
   "jp": "うん！何かとっても良いこと有りそうな予感…。よしっ！頑張るぞ～！",
-  "en": "",
+  "en": "Yes! I've got a feeling something really good is about to happen... Okay! Let's gooo!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -398,7 +398,7 @@
  {
   "id": "03a5d0",
   "jp": "え……？",
-  "en": "",
+  "en": "Huh...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

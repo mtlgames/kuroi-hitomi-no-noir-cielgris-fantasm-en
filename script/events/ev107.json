@@ -2,7 +2,7 @@
  {
   "id": "02d0e0",
   "jp": "（あっ！デュランさんだ！）",
-  "en": "",
+  "en": "(Oh! It's Durand-san!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02d0cc",
   "jp": "デュランさ～ん！",
-  "en": "",
+  "en": "Durand-saaan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -23,7 +23,7 @@
  {
   "id": "02d098",
   "jp": "やぁ、ノアさん。[n]いや～、先日はどうもすいません",
-  "en": "",
+  "en": "Hello, Noir-san.[n]Oh, I really must apologize for the other day.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -33,7 +33,7 @@
  {
   "id": "02d064",
   "jp": "私としたことが、つまらない話しを長々としてしまい…",
-  "en": "",
+  "en": "It was most unlike me to go on and on with such a tiresome story...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -43,7 +43,7 @@
  {
   "id": "02d044",
   "jp": "それそれ、その話なんですよ～",
-  "en": "",
+  "en": "That's it! That story is just what I wanted to talk about!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -53,7 +53,7 @@
  {
   "id": "02cffc",
   "jp": "（あれ？デュランさんだ…[n]そういえば水恐怖症、本当に治ってるかなぁ）",
-  "en": "",
+  "en": "(Huh? It's Durand-san...[n]That reminds me, is his fear of water really cured?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -63,7 +63,7 @@
  {
   "id": "02cfc4",
   "jp": "やぁ、ノアさん。お久しぶりですね。[n]最近はどうですか？",
-  "en": "",
+  "en": "Hello, Noir-san. It has been a long time.[n]How have you been of late?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -73,7 +73,7 @@
  {
   "id": "02cf70",
   "jp": "はい、おかげさまで。[n]ところでデュランさん、以前水恐怖症の話をされていましたよね？",
-  "en": "",
+  "en": "Just fine, thank you.[n]By the way, Durand-san, you told me once about your fear of water, right?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -83,7 +83,7 @@
  {
   "id": "02cf08",
   "jp": "水恐怖症…あ、あっははは、あの話[n]ですか。その節は私の話につき合わせてしまい、申し訳ありませんでした",
-  "en": "",
+  "en": "My fear of water... Ah, ahahaha, that story? I must apologize for making you sit through it back then.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "02cee8",
   "jp": "いえ、その話しの事なんです！",
-  "en": "",
+  "en": "No, that story is what I want to talk about!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "02ced0",
   "jp": "え？その話が…何か？",
-  "en": "",
+  "en": "Pardon? What... about it?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "02ceb0",
   "jp": "聞いて下さいよ～デュランさん",
-  "en": "",
+  "en": "Durand-san, you've got to hear this!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "02ce78",
   "jp": "私たまたまニーケ村で幽霊屋敷の調査を頼まれたんですよ",
-  "en": "",
+  "en": "I just happened to get asked to look into a haunted house in Nieke.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "02ce68",
   "jp": "そうしたら…",
-  "en": "",
+  "en": "And then...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "02ce58",
   "jp": "そうしたら…？",
-  "en": "",
+  "en": "And then...?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "02ce20",
   "jp": "デュランさんに呪いをかけた人魚に会う事ができたんです",
-  "en": "",
+  "en": "I got to meet the mermaid who put the curse on you, Durand-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "02cdd0",
   "jp": "その人魚…メールさんっていうんですが廃屋の地下牢に閉じこめられていたん[n]です",
-  "en": "",
+  "en": "The mermaid's name is Mer-san, and she was locked up in a dungeon under that abandoned house.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "02cd9c",
   "jp": "で、お礼にデュランさんの呪いを解いてもらったんです",
-  "en": "",
+  "en": "And to thank me, she lifted your curse, Durand-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -183,7 +183,7 @@
  {
   "id": "02cd88",
   "jp": "ほ、本当ですか！？",
-  "en": "",
+  "en": "I-Is that true!?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -193,7 +193,7 @@
  {
   "id": "02cd50",
   "jp": "はい！…それから呪いをかけられた[n]理由もわかったんです",
-  "en": "",
+  "en": "Yes! ...And I found out why you were cursed, too.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -203,7 +203,7 @@
  {
   "id": "02cd10",
   "jp": "デュランさんのお父さんが怪我をした[n]メールさんを助けたんです",
-  "en": "",
+  "en": "Mer-san was hurt, and your father rescued her, Durand-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -213,7 +213,7 @@
  {
   "id": "02cce4",
   "jp": "なぜ、それで呪いをかけられるような[n]目に…",
-  "en": "",
+  "en": "Then why would she put a curse on me for that...?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -223,7 +223,7 @@
  {
   "id": "02ccc0",
   "jp": "ええ、そこまでならよかったんですが",
-  "en": "",
+  "en": "Well, if it had ended there, everything would have been fine, but...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -233,7 +233,7 @@
  {
   "id": "02cc70",
   "jp": "その後デュランさんのお父さん、メールさんを地元の貴族に売ってしまったん[n]ですよ",
-  "en": "",
+  "en": "After that, your father sold Mer-san to a local noble, Durand-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -243,7 +243,7 @@
  {
   "id": "02cc4c",
   "jp": "何ですって！私の父がそんなことを…",
-  "en": "",
+  "en": "What!? My father did such a thing...?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -253,7 +253,7 @@
  {
   "id": "02cbe8",
   "jp": "…多分しようがなかったんですよ…。[n]その時婚約していた恋人…デュランさんのお母さんが大変な病気で…",
-  "en": "",
+  "en": "...I don't think he had any choice... The woman he was engaged to... your mother, Durand-san, was terribly sick...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -263,7 +263,7 @@
  {
   "id": "02cbd0",
   "jp": "その薬代を作るために…",
-  "en": "",
+  "en": "And to pay for her medicine, he...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -273,7 +273,7 @@
  {
   "id": "02cba0",
   "jp": "…そ、そうだったんですか。それで人魚の恨みを…",
-  "en": "",
+  "en": "...I-I see. So that is why the mermaid held a grudge...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -283,7 +283,7 @@
  {
   "id": "02cb80",
   "jp": "でも、これで全て解決しましたね",
-  "en": "",
+  "en": "But now it's all been settled!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -293,7 +293,7 @@
  {
   "id": "02cb44",
   "jp": "え、ええ…。ノアさんのお陰です。[n]ありがとうございました",
-  "en": "",
+  "en": "Y-Yes... And it is all thanks to you, Noir-san.[n]I am very grateful.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -303,7 +303,7 @@
  {
   "id": "02cb34",
   "jp": "いいんですよ",
-  "en": "",
+  "en": "Oh, it was nothing.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

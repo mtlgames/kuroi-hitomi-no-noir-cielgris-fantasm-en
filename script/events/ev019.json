@@ -2,7 +2,7 @@
  {
   "id": "015840",
   "jp": "（デュランさんだ！）",
-  "en": "",
+  "en": "(It's Durand-san!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "015824",
   "jp": "こんにちは。デュランさん",
-  "en": "",
+  "en": "Hello, Durand-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "015800",
   "jp": "あぁ、ノアさんですか…こんにちは…",
-  "en": "",
+  "en": "Ah, Noir-san, it's you... Hello...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0157c8",
   "jp": "？？[n]どうしたんですか？何か元気がないみたいですけど…",
-  "en": "",
+  "en": "??[n]What's wrong? You seem kind of down...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "11a6c0",
   "jp": "実は…",
-  "en": "",
+  "en": "The truth is...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "015790",
   "jp": "え～！？この前の『虹色の円盤』なくしちゃったんですか？",
-  "en": "",
+  "en": "Whaaat!? You lost the \"Rainbow Disc\" you showed me the other day?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "015754",
   "jp": "なくすはずはないんですが…。盗まれてしまったのでしょうか…",
-  "en": "",
+  "en": "I cannot believe I would have lost it... Could it have been stolen, I wonder...?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "015744",
   "jp": "そうですか…",
-  "en": "",
+  "en": "Oh, no...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0156ec",
   "jp": "私も色々探してみます。見かけたら必ずお知らせしますから…そんなに気を落とさないで下さい",
-  "en": "",
+  "en": "I'll look all over for it, too. If I see it, I promise I'll tell you... so please don't be so down.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "0156d0",
   "jp": "ありがとう、ノアさん…ふぅ",
-  "en": "",
+  "en": "Thank you, Noir-san... *Sigh*",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "0156c4",
   "jp": "それでは…",
-  "en": "",
+  "en": "Well, then...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "01567c",
   "jp": "（デュランさん…相当ショックだったんだろうな…少しやつれてたみたい）",
-  "en": "",
+  "en": "(Poor Durand-san... It must have been a terrible shock... He even looked a little thinner.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "015634",
   "jp": "（…そういえばヒルヒラの自由市場では盗品も売られてるって聞いたっけ…）",
-  "en": "",
+  "en": "(...Come to think of it, didn't I hear they sell stolen goods at the Free Market in Hilhira, too...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "0155f4",
   "jp": "（もしかしたら自由市場にあるかもしれない。行ってみようかな？）",
-  "en": "",
+  "en": "(Maybe it's there, at the Free Market. Should I go and take a look?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "028978",
   "jp": "いやぁ～、参ったね",
-  "en": "",
+  "en": "Maaan, this is a real headache.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "028964",
   "jp": "どうしたんですか？",
-  "en": "",
+  "en": "What's the matter?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "028928",
   "jp": "あん？ああ、この街の北の森の中に盗賊団の住処があるんだが…",
-  "en": "",
+  "en": "Huh? Oh, there's a gang of thieves holed up in the forest north of town, see...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0288e0",
   "jp": "最近活動が活発になってきてなぁ。うわさじゃ頭が変わったのが原因らしい",
-  "en": "",
+  "en": "And they've been gettin' busier lately. Word is, it's 'cause they've got a new boss.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0288a8",
   "jp": "前は弱い者や女子供には手ぇださねぇ、義賊だったのにな",
-  "en": "",
+  "en": "Used to be they were honorable thieves. Never laid a hand on the weak, or on women and kids.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02886c",
   "jp": "今じゃ旅人やら商人やら、端から襲いやがって…ひでーもんだ",
-  "en": "",
+  "en": "Now they're hittin' travelers, merchants, anybody who comes along... It's just rotten.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02884c",
   "jp": "ネーチャンも気をつけるんだな",
-  "en": "",
+  "en": "You watch yourself out there too, miss.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [

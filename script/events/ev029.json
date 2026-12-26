@@ -2,7 +2,7 @@
  {
   "id": "0182d8",
   "jp": "セ、セリエナさんどうしてここに！？",
-  "en": "",
+  "en": "C-Celiena-san, what are you doing here!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0182bc",
   "jp": "どうしてって…ここ私の家よ",
-  "en": "",
+  "en": "What am I doing here...? This is my house.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0182a0",
   "jp": "あははっ、そ、そうでしたね",
-  "en": "",
+  "en": "Ahaha, th-that's right, it is.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "018264",
   "jp": "はっはっはっ。私もこの子が突然帰ってきたのでびっくりしたよ",
-  "en": "",
+  "en": "Ha ha ha! I was surprised myself when the girl came home out of the blue.",
   "box": "dialogue",
   "speaker": "ジャン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "018240",
   "jp": "なぁに、パパまでそんなこと言うの",
-  "en": "",
+  "en": "Honestly, Papa, not you, too.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "018200",
   "jp": "それより聞いて下さいよノアさん、[n]この子突然帰ったかと思えば…",
-  "en": "",
+  "en": "But listen to this, Noir-san. No sooner does she turn up out of the blue than...",
   "box": "dialogue",
   "speaker": "ジャン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0181b8",
   "jp": "「『パパ、魔神について書いてある本を[n]集めて！』なんて言い出すんだ」",
-  "en": "",
+  "en": "...she says to me, \"Papa, collect me some books about the Demon God!\"",
   "box": "dialogue",
   "speaker": "ジャン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "0181ac",
   "jp": "パ、パパ！",
-  "en": "",
+  "en": "P-Papa!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "018188",
   "jp": "セリエナさん…それってもしかして…",
-  "en": "",
+  "en": "Celiena-san... Do you mean you...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "018144",
   "jp": "ち、違うわよ。魔神について調べてたらもっと色々知りたくなったのよ",
-  "en": "",
+  "en": "Y-You've got it wrong. I was looking into the Demon God, and it made me want to know more, that's all.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "01810c",
   "jp": "前にも言ったけどあなたの為じゃないわ私の知的好奇心よ",
-  "en": "",
+  "en": "As I told you before, it's not as if I'm doing it for you. It's my intellectual curiosity.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "0180ec",
   "jp": "（セリエナさん…ありがとう）",
-  "en": "",
+  "en": "(Celiena-san... Thank you.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

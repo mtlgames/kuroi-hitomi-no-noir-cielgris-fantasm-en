@@ -2,7 +2,7 @@
  {
   "id": "01b97c",
   "jp": "ああ、ノアさん、ノアさん！[n]はぁ…はぁ…　…",
-  "en": "",
+  "en": "Ah, Noir-san, Noir-san![n]Hah... hah...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01b944",
   "jp": "デ…デュランさん…[n]どうしたんですか？そんなに急いで…",
-  "en": "",
+  "en": "D-Durand-san...[n]What's wrong? Why are you in such a rush...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01b92c",
   "jp": "いや…はぁ…　はぁ…",
-  "en": "",
+  "en": "Well... hah... hah...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01b8e4",
   "jp": "先日お逢いしたときに、伝えなければいけない事をすっかり忘れていまして…",
-  "en": "",
+  "en": "When we met the other day, I completely forgot to tell you something important...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01b8b8",
   "jp": "実は、もう一つの魔法の在処が分かったのです",
-  "en": "",
+  "en": "You see, I have found out where another of the spells is.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01b89c",
   "jp": "（あっ、デュランさんだ）",
-  "en": "",
+  "en": "(Oh, it's Durand-san.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01b868",
   "jp": "（風の神殿のこと、デュランさんに話しておこう…）",
-  "en": "",
+  "en": "(I should tell Durand-san about the Temple of the Wind...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01b84c",
   "jp": "デュランさん！こんにちは！",
-  "en": "",
+  "en": "Durand-san! Hello!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "01b804",
   "jp": "ああ、ノアさん。ちょうどよい所に…。もう一つ魔法の在処がわかりました",
-  "en": "",
+  "en": "Ah, Noir-san. You have come at just the right time... I have found out where another of the spells is.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "01b7ec",
   "jp": "風の神殿にあるそうです",
-  "en": "",
+  "en": "I am told it is in the Temple of the Wind.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "01b7dc",
   "jp": "風の神殿は…",
-  "en": "",
+  "en": "The Temple of the Wind is...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "01b7c4",
   "jp": "あ、あのデュランさん…",
-  "en": "",
+  "en": "U-Um, Durand-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "01b7a8",
   "jp": "な、何ですか、ノアさん？",
-  "en": "",
+  "en": "Y-Yes, Noir-san? What is it?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "01b778",
   "jp": "その魔法なんですけど…偶然風の神殿を見つけて…",
-  "en": "",
+  "en": "About that spell... I sort of stumbled across the Temple of the Wind...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "01b738",
   "jp": "えっ？もう魔法を手に入れたのですか？それは、よかったですね！",
-  "en": "",
+  "en": "Oh? You already have the spell? Why, that is wonderful!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "01b718",
   "jp": "となると残る魔法はあと１つ…",
-  "en": "",
+  "en": "That would leave only one more spell...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "01b6f8",
   "jp": "となると残る魔法はあと２つ…",
-  "en": "",
+  "en": "That would leave only two more spells...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "01b6e0",
   "jp": "もう少しです、ノアさん",
-  "en": "",
+  "en": "You are almost there, Noir-san.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "01b6d4",
   "jp": "は、はい！",
-  "en": "",
+  "en": "Y-Yes!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "01b6c0",
   "jp": "よう、ちびちゃん！",
-  "en": "",
+  "en": "Hey, squirt!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "01b69c",
   "jp": "あ、ベルナールさん、こんにちは！",
-  "en": "",
+  "en": "Oh, Bernard-san, hello!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "01b668",
   "jp": "そういえば、ちびちゃん、遺跡まわってるんだっけな",
-  "en": "",
+  "en": "Come to think of it, squirt, you're making the rounds of the ruins, right?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "01b650",
   "jp": "…はい、そうですけど",
-  "en": "",
+  "en": "...Yes, I am.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "01b62c",
   "jp": "風の神殿ってのを見つけたんだが…",
-  "en": "",
+  "en": "Well, I found this place called the Temple of the Wind...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "01b5fc",
   "jp": "あはっ、そこならもう行って来ちゃいましたよ！",
-  "en": "",
+  "en": "Aha, I've already been there!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "01b5cc",
   "jp": "な、なに！？[n]やれやれ、先を越されちまったな…",
-  "en": "",
+  "en": "Wh-What!?[n]Well, well. Looks like you beat me to it...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "01b5bc",
   "jp": "残念でしたっ！",
-  "en": "",
+  "en": "Better luck next time!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

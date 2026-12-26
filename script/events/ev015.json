@@ -2,7 +2,7 @@
  {
   "id": "014488",
   "jp": "あら、ノア！また会ったわね",
-  "en": "",
+  "en": "Why, Noir! We meet again.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "014464",
   "jp": "あっ、セリエナさん！こんにちは！",
-  "en": "",
+  "en": "Oh, Celiena-san! Hello!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "014440",
   "jp": "あら、久しぶりね。元気にしてた？",
-  "en": "",
+  "en": "Why, it's been a while. Have you been well?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "014428",
   "jp": "あっ、セリエナさん！",
-  "en": "",
+  "en": "Oh, Celiena-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0143cc",
   "jp": "いいお天気ねぇ。あっ、そうだ、あなたこれから一緒にお茶しない？なかなかいいお店見つけたの",
-  "en": "",
+  "en": "Isn't the weather lovely? Oh, I know. Why don't you come and have tea with me? I've found a rather nice little place.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0143bc",
   "jp": "お茶…ですか？",
-  "en": "",
+  "en": "Have... tea?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "014370",
   "jp": "そこのお店ねぇ…マロンクリームパイがすっごく美味しいのよ。[n]さあ、いくわよ",
-  "en": "",
+  "en": "The chestnut cream pie at this place... is simply divine.[n]Come along, let's go.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "014350",
   "jp": "ちょ、ちょっと！セリエナさん！",
-  "en": "",
+  "en": "W-Wait a second! Celiena-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0142f0",
   "jp": "一体、今日はどうしたんですか？[n]とってもご機嫌みたいですけど…[n]何かいい事でもあったんですか？",
-  "en": "",
+  "en": "What's gotten into you today?[n]You're in such a good mood...[n]Did something nice happen?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "0142a4",
   "jp": "聞きたい！？しょうがないわねえ？本当は秘密なんだけど…特別に教えてあげるわ",
-  "en": "",
+  "en": "Do you want to know!? Oh, what am I to do with you? It's really a secret... but I'll tell you, just this once.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "014278",
   "jp": "実はね…ベルナールに…デート、誘われたのよ",
-  "en": "",
+  "en": "You see... Bernard... asked me out on a date.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "01424c",
   "jp": "うわあ、よかったですね！！セリエナさん！",
-  "en": "",
+  "en": "Wow, that's great, Celiena-san!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "014234",
   "jp": "えっ…よかったって？",
-  "en": "",
+  "en": "Huh...? What's so great about it?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "0141e4",
   "jp": "だって、ベルナールさんにデートに[n]誘われたから、こんなに機嫌がいいんでしょう？",
-  "en": "",
+  "en": "Well, Bernard-san asked you out, and that's why you're in such a good mood, right?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "014188",
   "jp": "べ、別にそんなことないわよ。こ、今度のデートだってベルナールがどぉ～してもっていうから…",
-  "en": "",
+  "en": "I-It's not as if I'm happy about it. Th-This date is only happening because Bernard simply insisted...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "014150",
   "jp": "そ、それよりここのパイ美味しいでしょう。あ、あはははっ",
-  "en": "",
+  "en": "N-Never mind that. Isn't the pie here delicious? Ah, ahahaha!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [

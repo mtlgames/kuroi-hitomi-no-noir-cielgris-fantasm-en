@@ -20,6 +20,9 @@ CODE = (0x3D204, 0xB5E00)
 EVENTS, EVENT_COUNT = 0x800FC55C, 173  # {setup, script, message table, extra}; docs/re/events.md
 SPEAKERS = 0x800F72A0  # name pointer per speaker id (low byte of a message's command word), id 1 up to 82
 SPEAKER_COUNT = 83
+# lines the game shows under the wrong name (docs/decisions.md D19): who really says them. The build corrects them.
+SPOKEN_BY = {0x01A870: "ベルナール", 0x032134: "ベルナール", 0x020D50: "バロン", 0x02E95C: "カレン",
+             **dict.fromkeys((0x01BA98, 0x01B9FC, 0x02288C, 0x0227D8, 0x01D690, 0x02C954), "ノア")}
 RANGES = {"data": (0x800, 0x5338), "main": (0x5840, 0x3D204), "save": (0xB93C8, 0xB940C),
           "short": (0x119CAC, 0x11ACCE)}
 GRID, GRID_ROWS, GRID_SIZE = 0xE7BF0, 10, 41  # name-entry character grid: fixed-size records
@@ -176,6 +179,20 @@ def speaker_slots(d):
     return [(i, u32(d, SPEAKERS - BASE + 4 * i) - BASE) for i in range(1, SPEAKER_COUNT)]
 
 
+def speaker_fixes(d):
+    """{file offset of a message's speaker byte: right speaker id}, for SPOKEN_BY"""
+    used = {who for _, table in messages(d) for _, who in table}  # ノア is in the list twice: the messages use 3, not 2
+    names = {decode(d[o:d.index(0, o)]): i for i, o in speaker_slots(d) if i in used}
+    out = {}
+    for n in range(EVENT_COUNT):
+        o = u32(d, EVENTS - BASE + 16 * n + 8) - BASE
+        while is_pointer(u32(d, o + 4)):
+            if name := SPOKEN_BY.get(u32(d, o + 4) - BASE):
+                out[o] = names[name]
+            o += 8
+    return out
+
+
 def extract(d):
     """{path under script/: [entry]}. Every string is listed once: speaker names first, then each event's lines in
     story order, then the rest by range."""
@@ -199,7 +216,7 @@ def extract(d):
         add("speakers.json", "speaker", o)
     for n, table in messages(d):
         for o, who in table:
-            add(f"events/ev{n:03d}.json", "dialogue", o, names.get(who, ""))
+            add(f"events/ev{n:03d}.json", "dialogue", o, SPOKEN_BY.get(o) or names.get(who, ""))
     for name, box in (("main", "system"), ("data", "data"), ("short", "short"), ("grid", "grid"), ("save", "save")):
         path = {"main": "system.json", "data": "data.json", "short": "short.json", "grid": "grid.json",
                 "save": "save.json"}[name]

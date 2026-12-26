@@ -2,7 +2,7 @@
  {
   "id": "039318",
   "jp": "やあ、ノア！ひっさしぶり～",
-  "en": "",
+  "en": "Heya, Noir! Long time no seeee!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03930c",
   "jp": "コペさん！",
-  "en": "",
+  "en": "Coppe-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0392fc",
   "jp": "元気そうだね！",
-  "en": "",
+  "en": "You're looking great!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0392e4",
   "jp": "ええ、まぁ…なんとか",
-  "en": "",
+  "en": "Well, yes... I'm getting by, somehow.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0392c0",
   "jp": "その様子じゃあ、また腕をあげたね",
-  "en": "",
+  "en": "And from the look of you, you've gotten even better!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "03929c",
   "jp": "そんな、コペさんほどじゃないですよ",
-  "en": "",
+  "en": "Oh, no, I'm nowhere near as good as you, Coppe-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "03923c",
   "jp": "へへへ…自分で言うのもなんだけど、[n]今のボクは闘技場で戦ったときとは技の切れがひと味ちがうよ！",
-  "en": "",
+  "en": "Heh heh heh... I hate to brag, but I'm a whole lot faster and I hit a whole lot harder than when we fought in the arena!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "039210",
   "jp": "そうだ！久しぶりにノアと戦ってみたいなあ",
-  "en": "",
+  "en": "I know! I wanna fight you again, Noir! It's been ages!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0391ec",
   "jp": "い、いまですか！？それはちょっと…",
-  "en": "",
+  "en": "R-Right now!? Um, I don't really think...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "039194",
   "jp": "ハハハ、冗談だよ。でも、最近歯ごたえのある依頼もないし、チカラがあまっているんだよね！",
-  "en": "",
+  "en": "Ha ha ha, just kidding! But I haven't had a job I could sink my teeth into lately, and I've got power to spare!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "039180",
   "jp": "ブンッ、バキッ！！",
-  "en": "",
+  "en": "Whoosh... CRUNCH!!",
   "box": "dialogue",
   "slots": [
    "w:0ff744"
@@ -111,7 +111,7 @@
  {
   "id": "11abb8",
   "jp": "あっ！",
-  "en": "",
+  "en": "Oh!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -121,7 +121,7 @@
  {
   "id": "039150",
   "jp": "（うわぁ～！コ、コペさんのパンチで壁に穴が…）",
-  "en": "",
+  "en": "(Oh, nooo! C-Coppe-san punched a hole in the wall...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -131,7 +131,7 @@
  {
   "id": "03912c",
   "jp": "ボ、ボク、き、急用を思い出したから",
-  "en": "",
+  "en": "I-I just remembered, I've got somewhere I've gotta be!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -141,7 +141,7 @@
  {
   "id": "039110",
   "jp": "ち、ちょっとコペさんっ！",
-  "en": "",
+  "en": "W-Wait a minute, Coppe-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -151,7 +151,7 @@
  {
   "id": "0390dc",
   "jp": "だ、誰でぇ！うちの店の壁にこんな穴をあけたのは！",
-  "en": "",
+  "en": "Wh-Who did this!? Who put a hole like that in my wall!?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -161,7 +161,7 @@
  {
   "id": "0390c4",
   "jp": "（ああっ、どうしよう）",
-  "en": "",
+  "en": "(Oh, no, what do I do!?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -171,7 +171,7 @@
  {
   "id": "039088",
   "jp": "ネーチャンかい？こんな乱暴な事を[n]しちゃ困るじゃねえか！",
-  "en": "",
+  "en": "Was it you, miss? You can't go smashin' up the place like that!",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -181,7 +181,7 @@
  {
   "id": "039078",
   "jp": "わ、私じゃ…",
-  "en": "",
+  "en": "I-It wasn't me...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -191,7 +191,7 @@
  {
   "id": "039034",
   "jp": "ごまかそうとしてもだめだぜ！ここにはネーチャンしかいないんだからな",
-  "en": "",
+  "en": "Don't try and wriggle out of it! There ain't nobody here but you, miss!",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -201,7 +201,7 @@
  {
   "id": "038fdc",
   "jp": "（す、すごい逃げ足…たしかにチカラも[n]スピードもパワーアップしてるって言ってたけど…）",
-  "en": "",
+  "en": "(Sh-She sure can run... She did say she'd gotten stronger and faster, but still...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -211,7 +211,7 @@
  {
   "id": "038fac",
   "jp": "とにかく！！この修理代は払ってもらうからっ！",
-  "en": "",
+  "en": "Anyway!! You're payin' for the repairs!",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -221,7 +221,7 @@
  {
   "id": "038f94",
   "jp": "銀貨３００枚を失った",
-  "en": "",
+  "en": "Lost 300 silver.",
   "box": "dialogue",
   "slots": [
    "w:0ff7a4"
@@ -230,7 +230,7 @@
  {
   "id": "038f74",
   "jp": "（あ～、なんでこんな目に…）",
-  "en": "",
+  "en": "(Ohh, why do these things happen to me...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

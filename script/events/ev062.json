@@ -2,7 +2,7 @@
  {
   "id": "0209a4",
   "jp": "お帰り、ノア",
-  "en": "",
+  "en": "Welcome back, Noir.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "020998",
   "jp": "…ただいま",
-  "en": "",
+  "en": "...I'm home.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "020964",
   "jp": "ん？どうしたんだい？何か元気がない[n]みたいだけど",
-  "en": "",
+  "en": "Hm? What's the matter? You seem a little down.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "020958",
   "jp": "う、うん…",
-  "en": "",
+  "en": "Y-Yeah...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "020928",
   "jp": "お父さんがこの前言いかけた事が[n]気になって…",
-  "en": "",
+  "en": "It's that thing you started to tell me the other day, Dad... It's been bothering me...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "020914",
   "jp": "何だ、そのことか",
-  "en": "",
+  "en": "Oh, is that all?",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0208e0",
   "jp": "はははっ、心配しなくてもいいよ。[n]あれ、冗談だから",
-  "en": "",
+  "en": "Ha ha ha, you don't need to worry about that. I was only joking.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "020898",
   "jp": "じ、冗談って…。も、もうお父さん！[n]私、色んな事考えちゃったじゃない！",
-  "en": "",
+  "en": "J-Joking...? Oh, Dad, come on![n]I've been imagining all kinds of things!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "020854",
   "jp": "はははっ、ノアは真面目すぎるんだよ。父さんみたいにユーモアをだな…",
-  "en": "",
+  "en": "Ha ha ha, you're too serious, Noir. You need a sense of humor, like your old dad's...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "020844",
   "jp": "もー知らない！",
-  "en": "",
+  "en": "Ugh, I'm not talking to you!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "02081c",
   "jp": "（…でも、本当に冗談だったのかな……）",
-  "en": "",
+  "en": "(...But was it really just a joke...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

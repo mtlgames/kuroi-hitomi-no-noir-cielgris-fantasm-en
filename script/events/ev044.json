@@ -2,7 +2,7 @@
  {
   "id": "01b494",
   "jp": "…魔獣の数が増えてからというもの、[n]景気が悪くてねえ…",
-  "en": "",
+  "en": "...Ever since the monsters started multiplying, business has been awful, I tell you...",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01b430",
   "jp": "お嬢さんみたいな冒険者は、魔獣退治の仕事や護衛の仕事が入って良いかもしれないけど…こっちはねえ…",
-  "en": "",
+  "en": "It may be fine for adventurers like you, miss, what with all the monster hunts and guard work coming in... but for the likes of me...",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01b424",
   "jp": "は、はぁ",
-  "en": "",
+  "en": "O-Oh... I see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

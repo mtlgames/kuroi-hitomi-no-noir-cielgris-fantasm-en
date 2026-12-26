@@ -2,7 +2,7 @@
  {
   "id": "02587c",
   "jp": "おっ！あんたか、イカの化け物退治してくれるっていう娘さんは？",
-  "en": "",
+  "en": "Oh! So you're the girl who's gonna get rid of that squid beast for us?",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "025864",
   "jp": "はい。冒険者のノアです",
-  "en": "",
+  "en": "Yes. I'm Noir, an adventurer.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "025834",
   "jp": "俺はバイテス。ニーケ村の漁師だ。[n]よろしくな",
-  "en": "",
+  "en": "Name's Baites. I'm a fisherman from Nieke Village. Good to meet ya.",
   "box": "dialogue",
   "speaker": "おじさん",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "025810",
   "jp": "そんじゃ、一丁化け物退治と行こうか",
-  "en": "",
+  "en": "All right, let's go bag ourselves a monster!",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "025800",
   "jp": "準備はいいか？",
-  "en": "",
+  "en": "All set?",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0257ec",
   "jp": "よっしゃ！行くぞ",
-  "en": "",
+  "en": "All right! Off we go!",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "11a8c8",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:0f75f0",
@@ -74,7 +74,7 @@
  {
   "id": "11a8c0",
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:0f75f8",
@@ -84,7 +84,7 @@
  {
   "id": "0257e0",
   "jp": "…………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:0f7600"
@@ -93,7 +93,7 @@
  {
   "id": "0257a8",
   "jp": "…もうすぐ化け物の住みかだ！船が揺れるから気を付けな！",
-  "en": "",
+  "en": "...We're almost at the beast's lair! The boat's gonna rock, so hang on!",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "02579c",
   "jp": "は、はい！",
-  "en": "",
+  "en": "O-Okay!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "11a8b8",
   "jp": "！！！",
-  "en": "",
+  "en": "!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "025788",
   "jp": "ヤツだ！来るぞ！",
-  "en": "",
+  "en": "There it is! Here it comes!",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -134,7 +134,7 @@
  {
   "id": "025774",
   "jp": "ゴォーーーーー！",
-  "en": "",
+  "en": "RRRUUUUUMBLE!",
   "box": "dialogue",
   "slots": [
    "w:0f7628"
@@ -143,7 +143,7 @@
  {
   "id": "025750",
   "jp": "ま、まずい！これじゃ船がもたねえ！",
-  "en": "",
+  "en": "Th-This is bad! The boat ain't gonna hold at this rate!",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "02573c",
   "jp": "頼む、急いでくれ！",
-  "en": "",
+  "en": "Hurry it up, will ya!? Please!",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "025728",
   "jp": "あらっ、あなた…",
-  "en": "",
+  "en": "Oh! It's you, honey...",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "0256fc",
   "jp": "ジーナさん。イカの化け物倒してきましたよ！",
-  "en": "",
+  "en": "Gina-san! We beat the squid monster!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -183,7 +183,7 @@
  {
   "id": "0256d8",
   "jp": "おうジーナちゃん。この娘すごいな！",
-  "en": "",
+  "en": "Hey there, Gina-chan. This girl's really somethin'!",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -193,7 +193,7 @@
  {
   "id": "0256b4",
   "jp": "へぇ～、やったわね！じゃあ報酬よ",
-  "en": "",
+  "en": "Wooow, you did it! Well then, here's your reward!",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -203,7 +203,7 @@
  {
   "id": "025698",
   "jp": "銀貨２０００枚を手に入れた",
-  "en": "",
+  "en": "2000 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f7660"
@@ -212,7 +212,7 @@
  {
   "id": "025674",
   "jp": "あなた、この街とニーケ村じゃ英雄ね",
-  "en": "",
+  "en": "You're a hero in this town and in Nieke Village now, honey.",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "025668",
   "jp": "まったくだ",
-  "en": "",
+  "en": "You said it!",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "11a8b4",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:0f7678",
@@ -243,7 +243,7 @@
  {
   "id": "025650",
   "jp": "おお、目が覚めたかい？",
-  "en": "",
+  "en": "Oh, you awake?",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -253,7 +253,7 @@
  {
   "id": "02562c",
   "jp": "あ、あの…バイテスさん、ここは…？",
-  "en": "",
+  "en": "U-Um... Baites-san, where are we...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -263,7 +263,7 @@
  {
   "id": "0255f0",
   "jp": "アルディナの酒場だ。気ぃ失ったあんたをここまで運んだんだ",
-  "en": "",
+  "en": "The tavern in Aldina. You passed out, so I carried you here.",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -273,7 +273,7 @@
  {
   "id": "0255e0",
   "jp": "…すいません",
-  "en": "",
+  "en": "...I'm sorry.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -283,7 +283,7 @@
  {
   "id": "0255b0",
   "jp": "いいってことよ。沖の海も渡れるようになったし…",
-  "en": "",
+  "en": "Don't mention it. And hey, ships can cross those waters again...",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -293,7 +293,7 @@
  {
   "id": "02558c",
   "jp": "えっ！？で、でも…私負けたんじゃ…",
-  "en": "",
+  "en": "What!? B-But... didn't I lose...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -303,7 +303,7 @@
  {
   "id": "025568",
   "jp": "ああ、さすがに俺もダメだと思った",
-  "en": "",
+  "en": "Yeah, even I thought we were done for.",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -313,7 +313,7 @@
  {
   "id": "025524",
   "jp": "そしたら応援が駆けつけてな。応援っていってもあんたくらいの女の子さ",
-  "en": "",
+  "en": "Then help showed up. And when I say help, I mean a girl about your age.",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -323,7 +323,7 @@
  {
   "id": "025504",
   "jp": "確かコップだかコッペだったか…",
-  "en": "",
+  "en": "Her name was Cup, or maybe Copper, or somethin'...",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -333,7 +333,7 @@
  {
   "id": "0254cc",
   "jp": "とにかく、その女の子があの化け物を[n]倒しちまったんだよ",
-  "en": "",
+  "en": "Anyway, that girl went and beat the beast.",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -343,7 +343,7 @@
  {
   "id": "0254b8",
   "jp": "（コペさんだ！）",
-  "en": "",
+  "en": "(It was Coppe-san!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -353,7 +353,7 @@
  {
   "id": "025498",
   "jp": "化け物を倒した事も驚いたけど…",
-  "en": "",
+  "en": "Her beatin' that beast was a surprise all right, but...",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -363,7 +363,7 @@
  {
   "id": "025458",
   "jp": "倒した化け物焼いて食おうとしたときは俺も心底驚いたね。はははっ",
-  "en": "",
+  "en": "When she tried to grill the thing and eat it, now that really floored me! Ha ha ha!",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -373,7 +373,7 @@
  {
   "id": "02543c",
   "jp": "（……り、理解できない）",
-  "en": "",
+  "en": "(...I-I just don't understand her...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -383,7 +383,7 @@
  {
   "id": "02540c",
   "jp": "すいません。もう少し待っていただけませんか？",
-  "en": "",
+  "en": "I'm sorry. Could you wait just a little longer?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -393,7 +393,7 @@
  {
   "id": "0253fc",
   "jp": "まだ、準備が…",
-  "en": "",
+  "en": "I'm not ready yet...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -403,7 +403,7 @@
  {
   "id": "0253e0",
   "jp": "わかった。だが急いでくれ",
-  "en": "",
+  "en": "Got it. But make it quick.",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -413,7 +413,7 @@
  {
   "id": "0258bc",
   "jp": "すいません、準備が…",
-  "en": "",
+  "en": "Sorry, I'm not ready...",
   "box": "dialogue",
   "slots": [
    "w:0f7718"

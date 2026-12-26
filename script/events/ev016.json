@@ -2,7 +2,7 @@
  {
   "id": "014abc",
   "jp": "……だからお嬢ちゃん、動物は一緒には泊まれないんだよ。それにねお金も少し足りないし…",
-  "en": "",
+  "en": "...Like I said, little miss, animals can't stay here with you. And besides, you're a little short on money...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "014a88",
   "jp": "……お願い…します。もう…行くところがないんです…",
-  "en": "",
+  "en": "...Please... I'm begging you. I don't... have anywhere else to go...",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "014a6c",
   "jp": "う～ん、そう言われてもね…",
-  "en": "",
+  "en": "Hmm, well, even so...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "014a4c",
   "jp": "あのう…。どうしたんですか？",
-  "en": "",
+  "en": "Um... Is something the matter?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0149e0",
   "jp": "えっ？ああ、この子がこの犬と一緒に[n]泊めてくれって…他のお客様にも迷惑になるから動物と一緒っていうのは…",
-  "en": "",
+  "en": "Huh? Oh, this girl wants a room for her and her dog... but it'd bother the other guests, so having an animal in here is...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0149b0",
   "jp": "それに、今日は空き部屋がひとつしか[n]ないし…",
-  "en": "",
+  "en": "Besides, I've only got one room open tonight...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "11a6b0",
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -75,7 +75,7 @@
  {
   "id": "01499c",
   "jp": "（どうしよう？）",
-  "en": "",
+  "en": "(What should I do?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -85,7 +85,7 @@
  {
   "id": "014954",
   "jp": "おじさん！私、この子と一緒に泊まります。それだったら良いんですよね？",
-  "en": "",
+  "en": "Mister! I'll share a room with her. That would be all right, wouldn't it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -95,7 +95,7 @@
  {
   "id": "0148f4",
   "jp": "いや、だからそういう問題じゃなくて、さっきから言ってるように他のお客様の迷惑になるから動物は…",
-  "en": "",
+  "en": "No, see, that's not the problem. Like I've been saying, it'd bother the other guests, so animals are...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -106,7 +106,7 @@
  {
   "id": "0148a0",
   "jp": "絶対に迷惑にならないように気をつけますから…。お願いです、泊めてあげてください！",
-  "en": "",
+  "en": "We'll make absolutely sure we don't bother anyone... Please, won't you let them stay?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -116,7 +116,7 @@
  {
   "id": "014888",
   "jp": "そうは言ってもねえ…",
-  "en": "",
+  "en": "That's all well and good, but...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -126,7 +126,7 @@
  {
   "id": "014874",
   "jp": "お願いしますっ…",
-  "en": "",
+  "en": "Please... I'm begging you...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -136,7 +136,7 @@
  {
   "id": "014810",
   "jp": "あーもう、分かった分かった。そこまで言うなら特別に許可するよ。その代わりちゃんと責任持ってくれよ",
-  "en": "",
+  "en": "Oh, all right, all right. If it means that much to you, I'll make an exception. But he's your responsibility, you hear?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -146,7 +146,7 @@
  {
   "id": "0147f8",
   "jp": "おじさん、ありがとう！",
-  "en": "",
+  "en": "Thank you, mister!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -156,7 +156,7 @@
  {
   "id": "014798",
   "jp": "……ルーシアちゃんっていうんだ名前。いい名前だね。そっちのワンちゃんの[n]名前はなんていうの？",
-  "en": "",
+  "en": "...So your name's Lucia-chan. That's a pretty name. And what's your doggy's name?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -166,7 +166,7 @@
  {
   "id": "01478c",
   "jp": "……ワーズ",
-  "en": "",
+  "en": "...Waz.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -176,7 +176,7 @@
  {
   "id": "01476c",
   "jp": "……ワーズは犬じゃない…狼…",
-  "en": "",
+  "en": "...Waz isn't a dog... He's a wolf...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -186,7 +186,7 @@
  {
   "id": "014730",
   "jp": "ふうん、ワーズっていうんだ。[n]大人しくて優しそうな子だね",
-  "en": "",
+  "en": "Oh, so his name is Waz.[n]He seems so quiet and gentle.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -196,7 +196,7 @@
  {
   "id": "0146f8",
   "jp": "……うん…ワーズいい子、私の友達…。……いつも一緒…",
-  "en": "",
+  "en": "...Yes... Waz is good. He's my friend... We're always together...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -206,7 +206,7 @@
  {
   "id": "0146bc",
   "jp": "お姉ちゃんにもいつも一緒にいるお友達がいるんだよ……ほらっ",
-  "en": "",
+  "en": "Your big sis has a friend who's always with her, too, you know... See?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -216,7 +216,7 @@
  {
   "id": "11a6a8",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -228,7 +228,7 @@
  {
   "id": "0146b0",
   "jp": "かわいい！",
-  "en": "",
+  "en": "He's cute!",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -239,7 +239,7 @@
  {
   "id": "01469c",
   "jp": "トトっていうのよ",
-  "en": "",
+  "en": "His name's Toto.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -250,7 +250,7 @@
  {
   "id": "01464c",
   "jp": "ねぇ聞いてもいいかな？[n]ルーシアちゃんのお父さんとお母さんはどうしているの？",
-  "en": "",
+  "en": "Say, can I ask you something?[n]Where are your mom and dad, Lucia-chan?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -261,7 +261,7 @@
  {
   "id": "01462c",
   "jp": "……いないよ…死んじゃった…",
-  "en": "",
+  "en": "...They're gone... They died...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "014608",
   "jp": "…でも淋しくないよワーズがいるから",
-  "en": "",
+  "en": "...But I'm not lonely. I have Waz.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -283,7 +283,7 @@
  {
   "id": "0145c0",
   "jp": "…そっか、お姉ちゃんもねお母さんが[n]いないんだ。病気で死んじゃった…",
-  "en": "",
+  "en": "...I see. I don't have a mom either, you know. She got sick and died...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -293,7 +293,7 @@
  {
   "id": "0145ac",
   "jp": "………お姉ちゃん…",
-  "en": "",
+  "en": "...Big Sis...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -303,7 +303,7 @@
  {
   "id": "014574",
   "jp": "なんだか、お姉ちゃんとルーシアちゃんってどこか似てるね",
-  "en": "",
+  "en": "You know, I think you and I are kind of alike, Lucia-chan.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -314,7 +314,7 @@
  {
   "id": "014560",
   "jp": "……お姉ちゃん…",
-  "en": "",
+  "en": "...Big Sis...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -325,7 +325,7 @@
  {
   "id": "014550",
   "jp": "ん？なぁに？",
-  "en": "",
+  "en": "Hm? What is it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -335,7 +335,7 @@
  {
   "id": "014530",
   "jp": "……あのね…あ、ありがとう…",
-  "en": "",
+  "en": "...Um... Th-Thank you...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -345,7 +345,7 @@
  {
   "id": "01450c",
   "jp": "えっ！？あっ、ううん。いいのよ…",
-  "en": "",
+  "en": "Huh!? Oh, no, don't worry about it...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -355,7 +355,7 @@
  {
   "id": "0144d4",
   "jp": "……お姉ちゃん…私、もう寝るね…。[n]…おやすみなさい…",
-  "en": "",
+  "en": "...Big Sis... I'm going to sleep now...[n]...Good night...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -365,7 +365,7 @@
  {
   "id": "0144c4",
   "jp": "うん。おやすみ",
-  "en": "",
+  "en": "Okay. Good night.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -375,7 +375,7 @@
  {
   "id": "0144a4",
   "jp": "（やっぱり私には関係ないか…）",
-  "en": "",
+  "en": "(I guess it's really none of my business...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -385,7 +385,7 @@
  {
   "id": "014b14",
   "jp": "ほっとく",
-  "en": "",
+  "en": "Leave them be",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [

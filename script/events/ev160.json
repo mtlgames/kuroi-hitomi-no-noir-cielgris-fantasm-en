@@ -2,7 +2,7 @@
  {
   "id": "03a1b8",
   "jp": "ノ、ノア！？[n]なんであなたがこんな所に！？",
-  "en": "",
+  "en": "N-Noir!?[n]What are you doing in a place like this!?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03a154",
   "jp": "セ、セリエナさん！？セリエナさんこそなんで武闘大会なんかに出ているんですか？しかもこんな上位に…",
-  "en": "",
+  "en": "C-Celiena-san!? What are you doing in an arena tournament? And this high up in the ranks, too...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "03a0f8",
   "jp": "え、え～と…ほら！ここってアカデミーで鍛えた魔獣たちの実力を試すには丁度いい場所じゃない？",
-  "en": "",
+  "en": "W-Well, you see... Look! Isn't this just the place to test the strength of the monsters I trained at the Academy?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03a0b8",
   "jp": "１回負けたりすると悔しくて…[n]次は！っていう感じでここまで…",
-  "en": "",
+  "en": "Whenever I lost a match, it was so vexing...[n]I'd think, \"Next time!\" And before I knew it, here I was...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "03a050",
   "jp": "ベルナールさんはこの事を当然、知らないんですよね？きっと心配するでしょうから、こんな事はやめてください",
-  "en": "",
+  "en": "Bernard-san doesn't know about this, does he? I'm sure he'd be worried, so please stop doing this.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "03a008",
   "jp": "あ、あなたにそんなことまで言われる筋合いは無いわ。でも、そうねえ……",
-  "en": "",
+  "en": "Y-You have no business telling me what to do. But, let me see...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "039fa4",
   "jp": "ここであなたが私に勝ったら、もう武闘大会に出るのはやめてあげるわ。あなたが私に勝てたらの話だけど",
-  "en": "",
+  "en": "If you beat me here, I'll stop entering arena tournaments. That is, if you can beat me.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "039f88",
   "jp": "本当ですね？約束ですよ！",
-  "en": "",
+  "en": "Really? That's a promise, then!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "039f4c",
   "jp": "さあ、約束ですよ。もうこんな危ないことはやめてくださいね",
-  "en": "",
+  "en": "Now, you promised. Please don't do anything this dangerous again.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "039f1c",
   "jp": "そうね…約束だものね…もう武闘大会には出ないわ",
-  "en": "",
+  "en": "Yes... A promise is a promise... I won't enter any more arena tournaments.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "039ee8",
   "jp": "これからは外に出て本格的に魔獣を鍛えることにするわ",
-  "en": "",
+  "en": "From now on, I'll go out into the wild and train my monsters in earnest.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "039ecc",
   "jp": "えっ？セ、セリエナさん！？",
-  "en": "",
+  "en": "Huh? C-Celiena-san!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "039e8c",
   "jp": "まあ、こんなところかしら？[n]惜しかったわねもう少しだったのに…",
-  "en": "",
+  "en": "Well, I suppose that's about how it goes.[n]Too bad. You were so close, too...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "039e38",
   "jp": "また私に挑みたいんだったら、いつでも相手になってあげるからこれからも頑張ることね",
-  "en": "",
+  "en": "If you want to challenge me again, I'll take you on anytime, so do keep at it.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "039e18",
   "jp": "またあなたなの？こりないわね…",
-  "en": "",
+  "en": "You again? You never do learn, do you...?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [

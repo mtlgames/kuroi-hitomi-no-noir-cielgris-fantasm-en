@@ -2,7 +2,7 @@
  {
   "id": "03c2e0",
   "jp": "（…そういえば、もう旅に出て３年近く[n]経つけど…）",
-  "en": "",
+  "en": "(...Come to think of it, it's been almost three years since I set out...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03c2bc",
   "jp": "（ディスティーン…大丈夫…かな…）",
-  "en": "",
+  "en": "(Destin... I hope... you're all right...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "11ac18",
   "jp": "（…）",
-  "en": "",
+  "en": "(...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03c2b0",
   "jp": "（……）",
-  "en": "",
+  "en": "(...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -43,7 +43,7 @@
  {
   "id": "03c260",
   "jp": "（ううん、大丈夫だよね！[n]３年経ったらすぐに…って訳じゃないかもしれないし…）",
-  "en": "",
+  "en": "(No, he's fine! I'm sure he is![n]It might not happen the very moment three years are up...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -53,7 +53,7 @@
  {
   "id": "03c240",
   "jp": "（とにかく…頑張らないと！！）",
-  "en": "",
+  "en": "(Anyway... I have to keep going!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

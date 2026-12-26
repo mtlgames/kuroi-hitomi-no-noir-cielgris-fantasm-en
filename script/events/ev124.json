@@ -2,7 +2,7 @@
  {
   "id": "03081c",
   "jp": "あら、誰かと思ったらノアじゃない。[n]相変わらずさえない顔してるわね",
-  "en": "",
+  "en": "Well, look who it is. Noir.[n]You look as dull as ever, I see.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0307d8",
   "jp": "あ！セリエナさん、こんにちは。[n]こんなところで逢うなんて奇遇ですね",
-  "en": "",
+  "en": "Oh! Hello, Celiena-san.[n]What a coincidence, meeting you in a place like this!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0307c0",
   "jp": "あら、ノアじゃない！",
-  "en": "",
+  "en": "Why, if it isn't Noir!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0307ac",
   "jp": "あ！セリエナさん！",
-  "en": "",
+  "en": "Oh! Celiena-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "030774",
   "jp": "あなた、しばらく見てなかったけど、[n]何処へ行ってたの！",
-  "en": "",
+  "en": "I haven't seen you in ages. Where on earth have you been!?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "03071c",
   "jp": "セリエナさんこそ、この前仕事を[n]紹介してくれてからずっと、何処へ[n]行ってたんですか？",
-  "en": "",
+  "en": "Where have you been, Celiena-san? I haven't seen you since you found me that job!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0306c4",
   "jp": "セリエナさんこそ、この前酔っぱらいを追い払ってくれて以来、何処へ行って[n]たんですか？",
-  "en": "",
+  "en": "Where have you been, Celiena-san? I haven't seen you since you chased off that drunk for me!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "0306a0",
   "jp": "え？私？…実はね、この間ソレイラ…",
-  "en": "",
+  "en": "Hm? Me? ...Well, you see, the other day, in Soleil--",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "11aa60",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "11aa58",
   "jp": "…？？",
-  "en": "",
+  "en": "...??",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "030670",
   "jp": "…って、そんなこと、あなたには関係ないでしょ！",
-  "en": "",
+  "en": "...Wait, that's none of your business!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "030618",
   "jp": "え！？は、はぁ、すいません…[n]そ、それにしても奇遇ですね。こんな遠い地で会うなんて！",
-  "en": "",
+  "en": "Huh!? O-Oh, I'm sorry...[n]B-But this really is a coincidence, isn't it? Meeting you in a land so far from home!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "03060c",
   "jp": "奇遇…？",
-  "en": "",
+  "en": "A coincidence...?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "0305ac",
   "jp": "そうね、あなたがここにいる事そのものが奇遇だものね。私は、自分の別荘に[n]来ているだけなんだもの",
-  "en": "",
+  "en": "I suppose it is. Your being here at all is the coincidence. I, on the other hand, am simply visiting my own villa.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "03059c",
   "jp": "べ…別荘！？",
-  "en": "",
+  "en": "Your... villa!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "030540",
   "jp": "そうよ。田舎育ちのあなたには、別荘がどういうものなのか、よくわからない[n]かもしれませんけど",
-  "en": "",
+  "en": "That's right. Though I suppose a girl raised in the country might not quite understand what a villa is.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "0304f8",
   "jp": "子供の頃は私もベルナールも、しばらくこの街で過ごしていた事があったの…",
-  "en": "",
+  "en": "When we were children, Bernard and I both spent some time in this town...",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "0304e0",
   "jp": "そうだったんですか…",
-  "en": "",
+  "en": "Oh, I didn't know that...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -183,7 +183,7 @@
  {
   "id": "0304b0",
   "jp": "じゃ、私はこれから用があるので失礼[n]するわね",
-  "en": "",
+  "en": "Well, I have business to attend to, so if you'll excuse me.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -193,7 +193,7 @@
  {
   "id": "0304a4",
   "jp": "あ、はい",
-  "en": "",
+  "en": "Oh, of course.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -203,7 +203,7 @@
  {
   "id": "030490",
   "jp": "（別荘…かぁ…）",
-  "en": "",
+  "en": "(A villa... Wow...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

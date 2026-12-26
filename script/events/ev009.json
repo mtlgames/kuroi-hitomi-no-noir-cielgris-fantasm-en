@@ -2,7 +2,7 @@
  {
   "id": "01283c",
   "jp": "あ、あの…ノアさん…ですよね？",
-  "en": "",
+  "en": "U-Um, pardon me... You are Noir-san... aren't you?",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "012818",
   "jp": "えっ！？あ、はい。そうですけど…",
-  "en": "",
+  "en": "Huh!? Oh, yes. That's me, but...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0127e0",
   "jp": "よかった。私…女性に声かけるの馴れてないものですから…",
-  "en": "",
+  "en": "Thank goodness. You see, I'm... not at all used to approaching women...",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0127bc",
   "jp": "いや人違いだったらどうしようかと…",
-  "en": "",
+  "en": "Oh, I was so worried I might have the wrong person...",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0127a8",
   "jp": "えっと…あなたは？",
-  "en": "",
+  "en": "Um... and you are?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "012778",
   "jp": "あっ、私は大地の神殿の神官でデュランといいます",
-  "en": "",
+  "en": "Ah, forgive me. I am a priest of the Earth Temple. My name is Durand.",
   "box": "dialogue",
   "speaker": "男の人",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "012754",
   "jp": "えっ！？あなたが…デュランさん？",
-  "en": "",
+  "en": "What!? You're... Durand-san?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "012710",
   "jp": "私の事を知っているということは…[n]ニル様にお聞きになったのですね？",
-  "en": "",
+  "en": "If you know of me, then...[n]you must have heard my name from Nil-sama?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0126e0",
   "jp": "そうですか。私もノアさんのことはニル様から…",
-  "en": "",
+  "en": "I see. I have heard about you from Nil-sama as well, Noir-san...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "012674",
   "jp": "洞窟であった事は大体聞いています。[n]ノアさんが魔神を倒さなければならない訳…ディスティーンさんのことも…",
-  "en": "",
+  "en": "I know most of what happened in the cave. The reason you must defeat the Demon God, Noir-san... and about Destin-san, too...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "012634",
   "jp": "ニル様はデュランさんに会って私の行くべき道を示してもらえと…",
-  "en": "",
+  "en": "Nil-sama said I should meet you, Durand-san, and that you'd show me the path I have to take...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "012604",
   "jp": "そうですか。それでは順を追ってお話ししましょう",
-  "en": "",
+  "en": "I see. In that case, allow me to tell you everything from the beginning.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "0125a8",
   "jp": "…今から千年余り昔のこと、この地に[n]突如魔神が現れ…魔獣を率い殺戮と破壊をもたらしました…",
-  "en": "",
+  "en": "...A little over a thousand years ago, the Demon God suddenly appeared in this land... He led an army of monsters, bringing slaughter and ruin...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "012560",
   "jp": "その有り様を見てこの地を治める４人の女神達は魔神の退治に乗り出しました",
-  "en": "",
+  "en": "Seeing this, the four goddesses who governed this land set out to destroy the Demon God.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "012520",
   "jp": "女神達はこの地に住みし人間達を率いて魔神と魔獣に対抗しました",
-  "en": "",
+  "en": "The goddesses led the humans who lived here, and together they stood against the Demon God and his monsters.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "0124c4",
   "jp": "戦いは均衡し何年もの間続きました。[n]しかしある時を境に魔神軍と女神軍の力に差が出始めました",
-  "en": "",
+  "en": "The two sides were evenly matched, and the war went on for years. But then the balance of power began to shift.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "0124a4",
   "jp": "ある一人の女性が現れたのです",
-  "en": "",
+  "en": "A certain woman had appeared.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "01246c",
   "jp": "その女性はその風貌から『黒髪の聖女』と呼ばれていました",
-  "en": "",
+  "en": "Because of her looks, people called her \"the Black-Haired Saint.\"",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "012414",
   "jp": "その黒髪の聖女はどこからともなく現れその強力な魔法で次々と魔獣を倒して[n]いったそうです",
-  "en": "",
+  "en": "The Black-Haired Saint came out of nowhere, they say, and struck down monster after monster with her powerful magic.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "0123b0",
   "jp": "その力と優しい人柄であっという間に[n]人間達のリーダーとなり、最後は女神と一緒に魔神と戦ったそうです",
-  "en": "",
+  "en": "With her power and her kind heart, she soon became the leader of the humans, and in the end she fought the Demon God alongside the goddesses.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "01238c",
   "jp": "女神様と一緒に？すごい人なんですね",
-  "en": "",
+  "en": "Alongside the goddesses? She must have been an amazing person.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "01233c",
   "jp": "ええ。しかし魔神はとても強く４人いた女神のうち３人の女神までも倒していました",
-  "en": "",
+  "en": "Yes. But the Demon God was terribly strong. Of the four goddesses, he had already struck down three.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "012320",
   "jp": "だが魔神もそこまででした…",
-  "en": "",
+  "en": "Yet that was as far as even the Demon God could go...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "0122c4",
   "jp": "最後に残った大地の女神ニル様とその[n]黒髪の聖女によって地の底に封じ込められてしまいました",
-  "en": "",
+  "en": "Nil-sama, goddess of the earth and the last who remained, joined with the Black-Haired Saint and sealed him deep beneath the ground.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "012280",
   "jp": "そしてニル様は長年続いた戦いにより[n]疲弊した大地を甦らせるため…",
-  "en": "",
+  "en": "Then Nil-sama, to restore the land, worn out by the long years of war...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "01224c",
   "jp": "その残った力を使い切り、永い眠りに[n]ついたのです",
-  "en": "",
+  "en": "used up all the power she had left, and fell into a long, long sleep.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "012228",
   "jp": "…これが魔神戦記と呼ばれる伝承です",
-  "en": "",
+  "en": "...This is the legend known as the Chronicle of the Demon God War.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "012218",
   "jp": "魔神…戦記…",
-  "en": "",
+  "en": "The Chronicle... of the Demon God War...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -282,7 +282,7 @@
  {
   "id": "0121f4",
   "jp": "はい。この伝承には続きがあります",
-  "en": "",
+  "en": "Yes. And there is more to the legend.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -292,7 +292,7 @@
  {
   "id": "0121a0",
   "jp": "最後の戦いの唯一の生き残りである黒髪の聖女は後世、魔神が復活したときの[n]ために…",
-  "en": "",
+  "en": "The Black-Haired Saint was the only one to survive that final battle. For the sake of those who came after, should the Demon God ever return...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -302,7 +302,7 @@
  {
   "id": "012168",
   "jp": "自分の使っていた７つの魔法をこの地に封印したそうです",
-  "en": "",
+  "en": "she sealed away the seven spells she had used, here in this land. Or so it is said.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -312,7 +312,7 @@
  {
   "id": "012144",
   "jp": "…それを探し出せ…ということですね",
-  "en": "",
+  "en": "...And I have to go and find them... That's what you're saying, isn't it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -322,7 +322,7 @@
  {
   "id": "0120e8",
   "jp": "ええ。まずはシャムール村の西に歩いて４日ほどの所にある大地の神殿に行かれるのがよいでしょう",
-  "en": "",
+  "en": "Yes. I suggest you begin with the Earth Temple. It lies about four days' walk west of Chamour village.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -332,7 +332,7 @@
  {
   "id": "0120a4",
   "jp": "えっ！？シャムール村の西にそんなものがあったなんて知らなかった…",
-  "en": "",
+  "en": "What!? There's something like that west of Chamour village? I had no idea...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -342,7 +342,7 @@
  {
   "id": "012040",
   "jp": "実は私も先日ニル様に教えていただいたのですが…。多分ごく一部の冒険者にしか知られてないでしょう…",
-  "en": "",
+  "en": "To tell the truth, I only learned of it from Nil-sama the other day myself... I expect only a handful of adventurers know it is there...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -352,7 +352,7 @@
  {
   "id": "011fe8",
   "jp": "後の６カ所についても急いで調べてみます。ですからノアさんは一刻も早く封印された魔法を…",
-  "en": "",
+  "en": "I will hurry and look into the other six places as well. So please, Noir-san, find the sealed spell as soon as you possibly can...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -362,7 +362,7 @@
  {
   "id": "011fc4",
   "jp": "それでは、ご健闘をお祈りしています",
-  "en": "",
+  "en": "Well then, I wish you the very best of luck.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -372,7 +372,7 @@
  {
   "id": "011fa4",
   "jp": "大地の神殿に行けるようになった",
-  "en": "",
+  "en": "You can now travel to the Earth Temple.",
   "box": "dialogue",
   "slots": [
    "w:0ef5ec"

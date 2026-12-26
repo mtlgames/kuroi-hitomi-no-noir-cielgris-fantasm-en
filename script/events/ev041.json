@@ -2,7 +2,7 @@
  {
   "id": "01b220",
   "jp": "このところ私と同じ様な仕事をやってる連中が魔獣に襲われて大けがをしたって話をよく聞くよ…",
-  "en": "",
+  "en": "I keep hearing about it lately. Folks in the same line of work as me, attacked by monsters and badly hurt...",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01b1ec",
   "jp": "お嬢さん…高いお金を払ってるんだからしっかり頼むよ",
-  "en": "",
+  "en": "I'm paying you good money, miss... so I'm counting on you to do the job right.",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "028478",
   "jp": "よくここまで来ましたね…ノア",
-  "en": "",
+  "en": "You have done well to come this far... Noir.",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "028458",
   "jp": "私はニルの姉で水の女神エーナ…",
-  "en": "",
+  "en": "I am Nil's elder sister, Aena, goddess of water...",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02844c",
   "jp": "エーナ様…",
-  "en": "",
+  "en": "Aena-sama...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "028404",
   "jp": "私たちがこの世界に留まっていたならばもう少しあなたの力になれたのですが",
-  "en": "",
+  "en": "If only we had been able to remain in this world, we could have been of a little more help to you.",
   "box": "dialogue",
   "speaker": "水の女神エーナ",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0283bc",
   "jp": "い、いえ…千年前に女神様が命をかけて戦ったおかげで今日があるんですから",
-  "en": "",
+  "en": "N-No, please... We're only here today because you goddesses fought and risked your lives a thousand years ago.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02838c",
   "jp": "…ニルの言っていた通り、本当に素直で良い子ね…",
-  "en": "",
+  "en": "...It's just as Nil told me. What a sweet, honest girl you are...",
   "box": "dialogue",
   "speaker": "水の女神エーナ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "028374",
   "jp": "そ、そんな、私なんて…",
-  "en": "",
+  "en": "Oh, n-no, I'm really not...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "11a93c",
   "jp": "ふふふ",
-  "en": "",
+  "en": "Hee hee hee.",
   "box": "dialogue",
   "speaker": "水の女神エーナ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "028340",
   "jp": "では、黒髪の聖女から頼まれていた魔法を授けるわ…",
-  "en": "",
+  "en": "Now then, let me give you the spell the Black-Haired Saint left in my care...",
   "box": "dialogue",
   "speaker": "水の女神エーナ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "028318",
   "jp": "封印魔法カオスフィールドを手に入れた",
-  "en": "",
+  "en": "Sealed spell Chaos Field acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f8b6c"
@@ -101,7 +101,7 @@
  {
   "id": "028300",
   "jp": "最大ＭＰが１８あがった",
-  "en": "",
+  "en": "Maximum MP rose by 18.",
   "box": "dialogue",
   "slots": [
    "w:0f8b74"
@@ -110,7 +110,7 @@
  {
   "id": "0282e8",
   "jp": "ＩＮＴが１５あがった",
-  "en": "",
+  "en": "INT rose by 15.",
   "box": "dialogue",
   "slots": [
    "w:0f8b7c"
@@ -119,7 +119,7 @@
  {
   "id": "0282c4",
   "jp": "それと、これも持ってお行きなさい…",
-  "en": "",
+  "en": "And do take this with you, my dear...",
   "box": "dialogue",
   "speaker": "水の女神エーナ",
   "slots": [
@@ -129,7 +129,7 @@
  {
   "id": "0282ac",
   "jp": "月の宝玉を手に入れた",
-  "en": "",
+  "en": "Moon Orb acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f8b8c"
@@ -138,7 +138,7 @@
  {
   "id": "028254",
   "jp": "ごめんなさい。私…もう行かないと…。余り長い時間こちらの世界に居ることができないの…",
-  "en": "",
+  "en": "Forgive me. I... really must be going... I can't stay in this world for very long, you see...",
   "box": "dialogue",
   "speaker": "水の女神エーナ",
   "slots": [
@@ -148,7 +148,7 @@
  {
   "id": "028224",
   "jp": "あとはニルが説明してくれるわ…。[n]ねっ、ニル…",
-  "en": "",
+  "en": "Nil will explain the rest to you...[n]Won't you, Nil?",
   "box": "dialogue",
   "speaker": "水の女神エーナ",
   "slots": [
@@ -158,7 +158,7 @@
  {
   "id": "028214",
   "jp": "はい、お姉様",
-  "en": "",
+  "en": "Yes, dear sister.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -168,7 +168,7 @@
  {
   "id": "0281f0",
   "jp": "それではニルあとは頼みましたよ…",
-  "en": "",
+  "en": "Then I leave the rest in your hands, Nil...",
   "box": "dialogue",
   "speaker": "水の女神エーナ",
   "slots": [
@@ -178,7 +178,7 @@
  {
   "id": "11a934",
   "jp": "ノア…",
-  "en": "",
+  "en": "Noir...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -188,7 +188,7 @@
  {
   "id": "0281b4",
   "jp": "あなたは黒髪の聖女の残した７つの魔法を全て復活させました…",
-  "en": "",
+  "en": "You have awakened all seven of the spells the Black-Haired Saint left behind...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -198,7 +198,7 @@
  {
   "id": "028188",
   "jp": "これで魔神の力をいくらか弱める事が出来ます",
-  "en": "",
+  "en": "With them, you can weaken the Demon God's power, at least a little.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -208,7 +208,7 @@
  {
   "id": "028168",
   "jp": "よく、がんばりましたね、ノア…",
-  "en": "",
+  "en": "You've done so well, Noir...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -218,7 +218,7 @@
  {
   "id": "028128",
   "jp": "後は一刻も早く魔神を倒さなければ…。がんばって下さい、ノア…",
-  "en": "",
+  "en": "Now the Demon God must be defeated, and as soon as possible... Be strong, Noir...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -228,7 +228,7 @@
  {
   "id": "0280f4",
   "jp": "…私はもう行かなくてはなりません。[n]最後に…ノア…",
-  "en": "",
+  "en": "...I have to be going now.[n]But before I do... Noir...",
   "box": "dialogue",
   "speaker": "水の女神エーナ",
   "slots": [
@@ -238,7 +238,7 @@
  {
   "id": "0280e8",
   "jp": "…はい…",
-  "en": "",
+  "en": "...Yes?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -248,7 +248,7 @@
  {
   "id": "0280b4",
   "jp": "魔神と戦い、そして倒してくれて…本当にありがとう…",
-  "en": "",
+  "en": "You fought the Demon God, and you defeated him... Thank you, from the bottom of my heart...",
   "box": "dialogue",
   "speaker": "水の女神エーナ",
   "slots": [
@@ -258,7 +258,7 @@
  {
   "id": "0280a4",
   "jp": "…それでは…",
-  "en": "",
+  "en": "...Farewell...",
   "box": "dialogue",
   "speaker": "水の女神エーナ",
   "slots": [
@@ -268,7 +268,7 @@
  {
   "id": "028090",
   "jp": "あっ！エーナ様…",
-  "en": "",
+  "en": "Oh! Aena-sama...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -278,7 +278,7 @@
  {
   "id": "028064",
   "jp": "（ここにも気配を感じる…[n]…女神様…？）",
-  "en": "",
+  "en": "(I can feel a presence here, too...[n]...Is it a goddess...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -288,7 +288,7 @@
  {
   "id": "02803c",
   "jp": "（でも…今までと違う、優しい感じ…）",
-  "en": "",
+  "en": "(But... it's different from the others. It feels gentle...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

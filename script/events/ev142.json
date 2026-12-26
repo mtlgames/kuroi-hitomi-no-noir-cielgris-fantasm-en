@@ -2,7 +2,7 @@
  {
   "id": "034f98",
   "jp": "（あれ？ルーシアちゃん…）",
-  "en": "",
+  "en": "(Huh? Lucia-chan...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "034f4c",
   "jp": "（あっ！そういえば…シエルグリスのこと調べてあげるって言ったきりだった…）",
-  "en": "",
+  "en": "(Oh! Come to think of it... I said I'd find out about Cielgris for her, and I never did a thing about it...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "034f1c",
   "jp": "（でも、私も色々あったし…[n]仕方ないよね…）",
-  "en": "",
+  "en": "(But I've had a lot going on, too...[n]I couldn't really help it, could I...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "034ee4",
   "jp": "こんにちは、ルーシアちゃん。今日は[n]ここに泊まるの？",
-  "en": "",
+  "en": "Hello, Lucia-chan. Are you staying here tonight?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "034eb4",
   "jp": "うん。…お店の人がワーズも泊めても[n]いいって",
-  "en": "",
+  "en": "Yes. ...The man here said Waz can stay, too.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "034e6c",
   "jp": "良かったね！[n]そういえば、あれから何か分かった？[n]シエルグリスのこと",
-  "en": "",
+  "en": "That's great![n]By the way, have you found out anything since then?[n]About Cielgris, I mean.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "11aaf4",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -83,7 +83,7 @@
  {
   "id": "034e24",
   "jp": "そっか…。[n]あ、そうだ！今日、お姉ちゃんも一緒に泊まってもいいかな？",
-  "en": "",
+  "en": "I see...[n]Oh, I know! Would it be okay if your big sis stayed with you tonight?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "11aaec",
   "jp": "…うん",
-  "en": "",
+  "en": "...Yes.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "034db8",
   "jp": "…なんだか私たちが初めて会ったときのこと思い出しちゃった。確かあのときもこうして二人で宿に泊まったんだよね",
-  "en": "",
+  "en": "...This kind of takes me back to when we first met. We stayed at an inn together that time, too, just the two of us, didn't we?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "034dac",
   "jp": "…ワーズも",
-  "en": "",
+  "en": "...And Waz.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "034d98",
   "jp": "そう、ワーズもね",
-  "en": "",
+  "en": "That's right, and Waz.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "11aae8",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -146,7 +146,7 @@
  {
   "id": "034d64",
   "jp": "…そ、そろそろ寝ようか？あんまり話すことないし…",
-  "en": "",
+  "en": "...S-So, should we go to sleep? There isn't really much to talk about...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -156,7 +156,7 @@
  {
   "id": "11aae0",
   "jp": "うん…",
-  "en": "",
+  "en": "Okay...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -166,7 +166,7 @@
  {
   "id": "034d4c",
   "jp": "それじゃ、おやすみ…",
-  "en": "",
+  "en": "Well, good night...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -176,7 +176,7 @@
  {
   "id": "034d34",
   "jp": "（う…、ううん……）",
-  "en": "",
+  "en": "(Mm... Mmm...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -186,7 +186,7 @@
  {
   "id": "034d24",
   "jp": "（何だろう…）",
-  "en": "",
+  "en": "(What is this...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -196,7 +196,7 @@
  {
   "id": "034cfc",
   "jp": "（どうしてこんなに悲しいんだろう…）",
-  "en": "",
+  "en": "(Why do I feel so sad...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -206,7 +206,7 @@
  {
   "id": "034cd4",
   "jp": "（お母さん…。お父さん…。会いたい…）",
-  "en": "",
+  "en": "(Mom... Dad... I want to see you...)",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -216,7 +216,7 @@
  {
   "id": "034cb8",
   "jp": "（ルーシアちゃんの声……）",
-  "en": "",
+  "en": "(That's Lucia-chan's voice...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -226,7 +226,7 @@
  {
   "id": "034c9c",
   "jp": "（私……今どこにいるの？）",
-  "en": "",
+  "en": "(Where... am I?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -236,7 +236,7 @@
  {
   "id": "034c4c",
   "jp": "そこにいるのはノアか…？どうやら君はルーシアの夢の中に紛れ込んでしまったようだ",
-  "en": "",
+  "en": "Is that you, Noir...? It seems you have strayed into Lucia's dream.",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -246,7 +246,7 @@
  {
   "id": "034c40",
   "jp": "（誰…？）",
-  "en": "",
+  "en": "(Who's there...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -256,7 +256,7 @@
  {
   "id": "034c14",
   "jp": "私の名はシエルグリス。また会ったな、ノア…",
-  "en": "",
+  "en": "My name is Cielgris. So we meet again, Noir...",
   "box": "dialogue",
   "speaker": "白い竜",
   "slots": [
@@ -266,7 +266,7 @@
  {
   "id": "034bcc",
   "jp": "シエルグリス…あなたがこの世界の…創造主と言われているシエルグリス…？",
-  "en": "",
+  "en": "Cielgris... You're Cielgris... the one they call the creator... of this world...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -276,7 +276,7 @@
  {
   "id": "034ba0",
   "jp": "そうだ…。そしてあの魔神の片割れでもある…",
-  "en": "",
+  "en": "I am... And I am also the other half of the Demon God...",
   "box": "dialogue",
   "speaker": "神竜シエルグリス",
   "slots": [
@@ -286,7 +286,7 @@
  {
   "id": "11aad8",
   "jp": "！？",
-  "en": "",
+  "en": "!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -296,7 +296,7 @@
  {
   "id": "034b90",
   "jp": "どういうこと？",
-  "en": "",
+  "en": "What do you mean?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -306,7 +306,7 @@
  {
   "id": "034b3c",
   "jp": "…私はかつて一人の神だった。…そしてその中には私と、あの魔神の精神体が共存していた",
-  "en": "",
+  "en": "...Once, I was a single god. ...And within that god, my spirit and the spirit of the Demon God lived side by side.",
   "box": "dialogue",
   "speaker": "神竜シエルグリス",
   "slots": [
@@ -316,7 +316,7 @@
  {
   "id": "034ad0",
   "jp": "その中で私は光や善の精神を受け持ち、魔神は闇と悪の精神を受け持っていた。だが魔神はそれに耐えられなかった",
-  "en": "",
+  "en": "There, I held the spirit of light and good, and the Demon God that of darkness and evil. But the Demon God could not bear it.",
   "box": "dialogue",
   "speaker": "神竜シエルグリス",
   "slots": [
@@ -326,7 +326,7 @@
  {
   "id": "034ac4",
   "jp": "（……）",
-  "en": "",
+  "en": "(...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -337,7 +337,7 @@
  {
   "id": "034a68",
   "jp": "…常に光の中にいた私を恨めしく思った魔神は私から離れようとした。だが、元々我々は二人で一人",
-  "en": "",
+  "en": "...I was always in the light. The Demon God resented me for it, and tried to part from me. But from the first, we two were one.",
   "box": "dialogue",
   "speaker": "神竜シエルグリス",
   "slots": [
@@ -347,7 +347,7 @@
  {
   "id": "034a04",
   "jp": "我々がそれぞれ分離したとき、今まで[n]持っていた、世界をも創造できた力も…同時に消え失せてしまった…",
-  "en": "",
+  "en": "When we split apart, the power we had held until then, a power that could create even worlds... vanished in the same instant...",
   "box": "dialogue",
   "speaker": "神竜シエルグリス",
   "slots": [
@@ -357,7 +357,7 @@
  {
   "id": "0349f4",
   "jp": "（そんな…）",
-  "en": "",
+  "en": "(Oh, no...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -367,7 +367,7 @@
  {
   "id": "034994",
   "jp": "（だって…ルーシアちゃんはあなたの力でお父さんやお母さんを生き返らせよう…って…！…ずっと…）",
-  "en": "",
+  "en": "(But... Lucia-chan's been hoping your power could bring her mom and dad back to life...! ...All this time...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -377,7 +377,7 @@
  {
   "id": "034950",
   "jp": "（お母さん…。お父さん…。会いたい…。お願い…シエルグリス……）",
-  "en": "",
+  "en": "(Mom... Dad... I want to see you... Please... Cielgris...)",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -387,7 +387,7 @@
  {
   "id": "0348e8",
   "jp": "…今の私には、世界を創造することは[n]おろか、人間一人の生命を創造する事すら出来ないのだ。すまない……",
-  "en": "",
+  "en": "...As I am now, I cannot create even a single human life, let alone a world. I am sorry...",
   "box": "dialogue",
   "speaker": "神竜シエルグリス",
   "slots": [
@@ -397,7 +397,7 @@
  {
   "id": "0348cc",
   "jp": "（そ、そんなことって…！）",
-  "en": "",
+  "en": "(Th-That can't be true...!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -407,7 +407,7 @@
  {
   "id": "034888",
   "jp": "（神様なんでしょう？それじゃルーシアがあんまりにもかわいそう…）",
-  "en": "",
+  "en": "(You're a god, aren't you? This is just too cruel to Lucia...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -417,7 +417,7 @@
  {
   "id": "03483c",
   "jp": "すまない……。だがこうして夢に出る事すらも…、私には力が残っていないのだ…",
-  "en": "",
+  "en": "I am sorry... But even appearing in a dream like this... takes what little strength I have left...",
   "box": "dialogue",
   "speaker": "神竜シエルグリス",
   "slots": [
@@ -427,7 +427,7 @@
  {
   "id": "034820",
   "jp": "（……そんな…ひどいよ…）",
-  "en": "",
+  "en": "(...But... that's so unfair...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -437,7 +437,7 @@
  {
   "id": "034810",
   "jp": "すまない……",
-  "en": "",
+  "en": "I am sorry...",
   "box": "dialogue",
   "speaker": "神竜シエルグリス",
   "slots": [
@@ -447,7 +447,7 @@
  {
   "id": "0347e0",
   "jp": "（そうだ、ルーシアちゃん！[n]…あれ、いない）",
-  "en": "",
+  "en": "(Oh! Lucia-chan![n]...Huh? She's gone.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -457,7 +457,7 @@
  {
   "id": "0347c8",
   "jp": "ルーシアちゃーーーん！",
-  "en": "",
+  "en": "Lucia-chaaaaan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -467,7 +467,7 @@
  {
   "id": "0347b0",
   "jp": "あっ、ルーシアちゃん！",
-  "en": "",
+  "en": "Oh, Lucia-chan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -478,7 +478,7 @@
  {
   "id": "03477c",
   "jp": "ルーシアちゃん……。その…、シエルグリスのこと……",
-  "en": "",
+  "en": "Lucia-chan... Um... About Cielgris...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -488,7 +488,7 @@
  {
   "id": "03473c",
   "jp": "ルーシアちゃん…。気を落とさないで…きっと他にも方法があるよ！",
-  "en": "",
+  "en": "Lucia-chan... Don't lose heart... I'm sure there's some other way!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -498,7 +498,7 @@
  {
   "id": "034720",
   "jp": "…だから諦めちゃダメだよ！",
-  "en": "",
+  "en": "...So you can't give up!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -508,7 +508,7 @@
  {
   "id": "034700",
   "jp": "……ありがとう、お姉ちゃん…",
-  "en": "",
+  "en": "...Thank you, Big Sis...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -518,7 +518,7 @@
  {
   "id": "0346f0",
   "jp": "私…諦めない…",
-  "en": "",
+  "en": "I... won't give up...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -528,7 +528,7 @@
  {
   "id": "0346dc",
   "jp": "うん！そうだよ！",
-  "en": "",
+  "en": "Right! That's the spirit!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -538,7 +538,7 @@
  {
   "id": "0346a0",
   "jp": "……私にはワーズがいるから…[n]ありがとう…。バ…バイバイ！",
-  "en": "",
+  "en": "...Because I have Waz...[n]Thank you... B-Bye-bye!",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -548,7 +548,7 @@
  {
   "id": "03463c",
   "jp": "（…あぁ…こんな事になるなら、もっと[n]シエルグリスのこと、ちゃんと調べて[n]あげておけば良かった…）",
-  "en": "",
+  "en": "(...Oh... If I'd known it would come to this, I'd have made sure to look into Cielgris for her...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -558,7 +558,7 @@
  {
   "id": "03461c",
   "jp": "（…私、何やってるんだろ…）",
-  "en": "",
+  "en": "(...What am I even doing...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

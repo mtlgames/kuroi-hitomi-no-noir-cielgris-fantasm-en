@@ -2,7 +2,7 @@
  {
   "id": "11a738",
   "jp": "！！！",
-  "en": "",
+  "en": "!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "019f18",
   "jp": "（ルーシアちゃんじゃない！）",
-  "en": "",
+  "en": "(Why, it's Lucia-chan!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "019ef8",
   "jp": "ルーシアちゃん、どうしたの！？",
-  "en": "",
+  "en": "Lucia-chan, what happened!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "019e94",
   "jp": "……大きな…サーペントに…とっても強くて…私、何もできなくて…。[n]そしたらワーズが私をかばって…",
-  "en": "",
+  "en": "...A big... Serpent... It was so strong... I couldn't do anything...[n]And then Waz... He protected me...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "019e50",
   "jp": "…お姉ちゃん…私、どうしたらいいの？ねぇ…お願い…ワーズを助けて…",
-  "en": "",
+  "en": "...Big Sis... What should I do? Please... I'm begging you... Save Waz...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "019e34",
   "jp": "うん。とにかく村に運ぼう！",
-  "en": "",
+  "en": "Okay. Let's get him to the village first!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "019e20",
   "jp": "ドンドンドンッ！",
-  "en": "",
+  "en": "Bang, bang, bang!",
   "box": "dialogue",
   "slots": [
    "w:0f1a94"
@@ -71,7 +71,7 @@
  {
   "id": "019dfc",
   "jp": "ローゼッタさん！ローゼッタさん！",
-  "en": "",
+  "en": "Rosetta-san! Rosetta-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -81,7 +81,7 @@
  {
   "id": "019de0",
   "jp": "まぁノアさん！どうしたの？",
-  "en": "",
+  "en": "Oh my, Noir-san! What's the matter?",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -91,7 +91,7 @@
  {
   "id": "019db0",
   "jp": "ローゼッタさん、助けて欲しいの。実はこの子が…",
-  "en": "",
+  "en": "Rosetta-san, I need your help. You see, he's...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -101,7 +101,7 @@
  {
   "id": "019d70",
   "jp": "まぁまぁ大変、怪我してるのね。じゃあノアさん、奥に運んで下さる",
-  "en": "",
+  "en": "Oh my, oh my, how awful, he's hurt! Noir-san, would you carry him to the back for me?",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -111,7 +111,7 @@
  {
   "id": "019d1c",
   "jp": "えっと一応手当はしてみたけど…この傷もしかして大きなサーペントにやられたのかしら？",
-  "en": "",
+  "en": "Well, I've done what I can for him... But this wound... Could a big Serpent have done this?",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -121,7 +121,7 @@
  {
   "id": "019cd4",
   "jp": "そう…それは困ったわ。その魔物ってねベノムサーペントって呼ばれているの",
-  "en": "",
+  "en": "I see... Oh, that is bad. That monster is what they call the Venom Serpent, you know.",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -131,7 +131,7 @@
  {
   "id": "019c80",
   "jp": "とっても強い毒を持っていてね…。[n]村の人や旅人が、何人もその毒で亡くなってるわ…",
-  "en": "",
+  "en": "Its poison is terribly strong...[n]So many villagers and travelers have died from it...",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -141,7 +141,7 @@
  {
   "id": "019c68",
   "jp": "じ、じゃあ…ワーズは？",
-  "en": "",
+  "en": "Th-Then... what about Waz?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -151,7 +151,7 @@
  {
   "id": "019c48",
   "jp": "このまま放っておくと…危ないわ",
-  "en": "",
+  "en": "If we leave him like this... he's in danger.",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -161,7 +161,7 @@
  {
   "id": "019c24",
   "jp": "そ、そんな。何か手はないんですか？",
-  "en": "",
+  "en": "N-No... Isn't there anything we can do?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "019bc4",
   "jp": "そうねベノムサーペントの血が解毒剤になるけど…。他には強力な解毒の魔法か強力な解毒剤があれば…",
-  "en": "",
+  "en": "Well, the Venom Serpent's blood works as an antidote... Other than that, a powerful spell to neutralize the poison or a powerful antidote might...",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "019bb4",
   "jp": "それじゃあ…",
-  "en": "",
+  "en": "In that case...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "019b90",
   "jp": "私がそのベノムサーペントを倒します",
-  "en": "",
+  "en": "I'll defeat that Venom Serpent.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -203,7 +203,7 @@
  {
   "id": "019b4c",
   "jp": "大丈夫？もう何人もの冒険者さんが挑戦して倒せなかったくらい強いのよ",
-  "en": "",
+  "en": "Will you be all right? It's so strong that any number of adventurers have tried and failed to beat it.",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -213,7 +213,7 @@
  {
   "id": "019b08",
   "jp": "平気です。それに今倒さなければここの村の人が安心して暮らせないし…",
-  "en": "",
+  "en": "I'll be fine. Besides, if I don't defeat it now, the people of this village can't live in peace...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -223,7 +223,7 @@
  {
   "id": "019ac0",
   "jp": "確かにベノムサーペントがいなくなれば安心して暮らせるようになるけど…",
-  "en": "",
+  "en": "It's true, we could all live in peace if the Venom Serpent were gone, but...",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -233,7 +233,7 @@
  {
   "id": "019a7c",
   "jp": "そうと決まれば早速行かなきゃ！[n]…あまり時間をかけられそうにないし",
-  "en": "",
+  "en": "Then it's settled! I'd better get going![n]...I don't think we have much time.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -243,7 +243,7 @@
  {
   "id": "019a60",
   "jp": "……お姉ちゃん、私も行く！",
-  "en": "",
+  "en": "...Big Sis, I'm going too!",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -254,7 +254,7 @@
  {
   "id": "019a50",
   "jp": "…わかったわ",
-  "en": "",
+  "en": "...All right.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -264,7 +264,7 @@
  {
   "id": "019a18",
   "jp": "それじゃローゼッタさん、ワーズの事よろしくお願いします",
-  "en": "",
+  "en": "Rosetta-san, please take good care of Waz for us.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -274,7 +274,7 @@
  {
   "id": "0199e8",
   "jp": "それはいいけど…。二人ともあまり無理しないでね",
-  "en": "",
+  "en": "I don't mind that at all, but... Don't push yourselves too hard, you two.",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -284,7 +284,7 @@
  {
   "id": "0199c4",
   "jp": "はい。さぁ行こうルーシアちゃん！",
-  "en": "",
+  "en": "We won't. Come on, Lucia-chan, let's go!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -294,7 +294,7 @@
  {
   "id": "0199a0",
   "jp": "（この奥にベノムサーペントが…）",
-  "en": "",
+  "en": "(So the Venom Serpent is just ahead...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -305,7 +305,7 @@
  {
   "id": "019980",
   "jp": "い、行くよ！ルーシアちゃん！",
-  "en": "",
+  "en": "H-Here we go, Lucia-chan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -315,7 +315,7 @@
  {
   "id": "11a730",
   "jp": "うん！",
-  "en": "",
+  "en": "Yes!",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -326,7 +326,7 @@
  {
   "id": "01995c",
   "jp": "このエリクサーなら効くかもしれない",
-  "en": "",
+  "en": "This Elixir just might work.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -337,7 +337,7 @@
  {
   "id": "019950",
   "jp": "そ、そうね",
-  "en": "",
+  "en": "Y-Yes, it might.",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -348,7 +348,7 @@
  {
   "id": "01993c",
   "jp": "…ど、どうですか？",
-  "en": "",
+  "en": "...H-How is he?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -359,7 +359,7 @@
  {
   "id": "0198f4",
   "jp": "すごいわ！熱もさがっているし、傷口もふさがってる！これなら大丈夫だわ！",
-  "en": "",
+  "en": "That's amazing! His fever's down, and the wound has closed up, too! He'll be just fine now!",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -369,7 +369,7 @@
  {
   "id": "0198e8",
   "jp": "ワーズ！",
-  "en": "",
+  "en": "Waz!",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -380,7 +380,7 @@
  {
   "id": "0198a0",
   "jp": "後はゆっくり休んで体力の回復を待てばいいわ。よかったねルーシアちゃん！",
-  "en": "",
+  "en": "Now he just needs a good long rest to get his strength back. Isn't that wonderful, Lucia-chan?",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -390,7 +390,7 @@
  {
   "id": "01987c",
   "jp": "…う、うん。お姉ちゃんありがとう！",
-  "en": "",
+  "en": "...Y-Yes. Thank you, Big Sis!",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -401,7 +401,7 @@
  {
   "id": "019820",
   "jp": "ううん、いいのよ。お姉ちゃんは、[n]もうルーシアちゃんに悲しい思いをして欲しくなかったから…",
-  "en": "",
+  "en": "Oh, don't mention it. Your big sis just didn't want you to have to be sad anymore, Lucia-chan...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -412,7 +412,7 @@
  {
   "id": "019810",
   "jp": "お姉ちゃん！",
-  "en": "",
+  "en": "Big Sis!",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -423,7 +423,7 @@
  {
   "id": "0197dc",
   "jp": "もしかしたら魔法が効くかもしれない。試してみます！",
-  "en": "",
+  "en": "Maybe magic will work on him. I'll give it a try!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -434,7 +434,7 @@
  {
   "id": "0197c8",
   "jp": "それじゃいきます！",
-  "en": "",
+  "en": "Okay, here goes!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -445,7 +445,7 @@
  {
   "id": "019764",
   "jp": "『浄化の理、自由の天翼、天使の接吻。[n]　神の祝福はこの者を在るべき姿に！[n]　キュアーディジーズ！』",
-  "en": "",
+  "en": "\"Law of purity, heavenly wings of freedom, kiss of the angels. May the blessing of God restore this one to his rightful form! Cure Disease!\"",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -456,7 +456,7 @@
  {
   "id": "019750",
   "jp": "……だめ…みたいね",
-  "en": "",
+  "en": "...It doesn't seem... to have worked.",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -466,7 +466,7 @@
  {
   "id": "01971c",
   "jp": "やっぱり…私がそのベノムサーペントを倒してきます！",
-  "en": "",
+  "en": "I knew it... I'm going to go defeat that Venom Serpent!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -476,7 +476,7 @@
  {
   "id": "019700",
   "jp": "おじさん、助けて欲しいの",
-  "en": "",
+  "en": "Mister, I need your help.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -486,7 +486,7 @@
  {
   "id": "0196e8",
   "jp": "…どうした、お嬢さん？",
-  "en": "",
+  "en": "...What's wrong, miss?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -496,7 +496,7 @@
  {
   "id": "0196d8",
   "jp": "実はこの子が…",
-  "en": "",
+  "en": "You see, he's...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -506,7 +506,7 @@
  {
   "id": "01969c",
   "jp": "これは大変だ。ひどい怪我じゃないか。二階の部屋に運びなさい",
-  "en": "",
+  "en": "Good heavens. That's a terrible wound. Carry him up to a room on the second floor.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -516,7 +516,7 @@
  {
   "id": "019660",
   "jp": "一応手当はしたが…この傷もしかして[n]大きなサーペント…？",
-  "en": "",
+  "en": "I've done what I can for him... But this wound... Was it a big Serpent...?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -526,7 +526,7 @@
  {
   "id": "01963c",
   "jp": "そうか。それは困った事になったな",
-  "en": "",
+  "en": "I see. Now that is a problem.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -536,7 +536,7 @@
  {
   "id": "01961c",
   "jp": "どういうことですか？おじさん！",
-  "en": "",
+  "en": "What do you mean, mister?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -546,7 +546,7 @@
  {
   "id": "0195c4",
   "jp": "ああ、そのサーペントはベノムサーペントって呼ばれててこの辺りじゃ有名な[n]魔獣なんだよ",
-  "en": "",
+  "en": "Well, that Serpent is what they call the Venom Serpent. It's a notorious monster in these parts.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -556,7 +556,7 @@
  {
   "id": "019580",
   "jp": "とても強い毒を持っていてね。その猛毒で村人や旅人が何人も死んでる…",
-  "en": "",
+  "en": "Its poison is very strong, you see. That deadly stuff has killed any number of villagers and travelers...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -566,7 +566,7 @@
  {
   "id": "019550",
   "jp": "じ、じゃあ…ワーズは…助からないんですか！？",
-  "en": "",
+  "en": "Th-Then... Waz... isn't going to make it!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -576,7 +576,7 @@
  {
   "id": "019544",
   "jp": "残念だが…",
-  "en": "",
+  "en": "I'm sorry, but...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -586,7 +586,7 @@
  {
   "id": "0194f4",
   "jp": "そうだな…。[n]実は、ベノムサーペントの血は解毒剤でな、それがあれば、恐らくは…",
-  "en": "",
+  "en": "Let me think...[n]The fact is, the Venom Serpent's blood is an antidote. If we had some of that, then perhaps...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -596,7 +596,7 @@
  {
   "id": "0194e4",
   "jp": "それじゃあ……",
-  "en": "",
+  "en": "In that case...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -606,7 +606,7 @@
  {
   "id": "0194a8",
   "jp": "止めなさい。ヤツはお嬢さんの手に負えるような魔獣じゃない",
-  "en": "",
+  "en": "Don't. That's no monster for someone like you, miss.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -617,7 +617,7 @@
  {
   "id": "019454",
   "jp": "平気です。…それに今倒せばここの村の人が安心して暮らせるし…。そうでしょおじさん？",
-  "en": "",
+  "en": "I'll be fine. ...Besides, if I defeat it now, the people of this village can live in peace... Isn't that right, mister?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -627,7 +627,7 @@
  {
   "id": "01940c",
   "jp": "う、うむ。確かにベノムサーペントが[n]倒されれば旅人も村人も安心だが…",
-  "en": "",
+  "en": "W-Well, yes. It's true that villagers and travelers alike could rest easy if the Venom Serpent were defeated, but...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -637,7 +637,7 @@
  {
   "id": "0193c4",
   "jp": "でしょ！そうと決まれば早速行かなきゃあまり時間をかけられそうにないし…",
-  "en": "",
+  "en": "See? Then it's settled! I'd better get going. I don't think we have much time...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -647,7 +647,7 @@
  {
   "id": "01936c",
   "jp": "ううん。ルーシアちゃんはワーズのそばにいて。大丈夫、ちゃんと…戻ってくるから……ね？",
-  "en": "",
+  "en": "No, Lucia-chan. You stay by Waz's side. It's all right. I'll come back... I really will... Okay?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -657,7 +657,7 @@
  {
   "id": "019360",
   "jp": "……うん",
-  "en": "",
+  "en": "...Okay.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -668,7 +668,7 @@
  {
   "id": "019330",
   "jp": "それじゃルーシアちゃん、ワーズのことお願いね",
-  "en": "",
+  "en": "Take care of Waz for me, Lucia-chan.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -678,7 +678,7 @@
  {
   "id": "0192f0",
   "jp": "……うん。気をつけてね、お姉ちゃん。あいつとっても強いから…",
-  "en": "",
+  "en": "...Okay. Be careful, Big Sis. It's very strong...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -688,7 +688,7 @@
  {
   "id": "0192d0",
   "jp": "大丈夫。それじゃ行って来るね",
-  "en": "",
+  "en": "I'll be all right. See you soon.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -698,7 +698,7 @@
  {
   "id": "0192a8",
   "jp": "（ワーズ、ルーシアちゃん…待ってて！）",
-  "en": "",
+  "en": "(Waz, Lucia-chan... Wait for me!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -708,7 +708,7 @@
  {
   "id": "019284",
   "jp": "エリクサーか…考えたな、お嬢さん",
-  "en": "",
+  "en": "An Elixir, eh...? Good thinking, miss.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -718,7 +718,7 @@
  {
   "id": "019250",
   "jp": "もう大丈夫だ。熱もさがっているし、[n]傷も治ってる",
-  "en": "",
+  "en": "He's all right now. His fever's down, and the wound has healed, too.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -728,7 +728,7 @@
  {
   "id": "019208",
   "jp": "後はゆっくり休んで体力の回復を待てば大丈夫。よかったな小さいお嬢さん",
-  "en": "",
+  "en": "Now he just needs a good long rest to get his strength back, and he'll be fine. Isn't that good news, little miss?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -738,7 +738,7 @@
  {
   "id": "0191e4",
   "jp": "今はお嬢さんの力に頼ってみるか…",
-  "en": "",
+  "en": "For now, I suppose we'll have to rely on your power, miss...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -748,7 +748,7 @@
  {
   "id": "0191a8",
   "jp": "やっぱりダメだったな…。[n]お嬢さんでは力不足みたいだな…",
-  "en": "",
+  "en": "No good, just as I feared...[n]It seems you're not strong enough for this, miss...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -758,7 +758,7 @@
  {
   "id": "019174",
   "jp": "それじゃ…私がそのベノムサーペントを倒してきます！",
-  "en": "",
+  "en": "Then... I'm going to go defeat that Venom Serpent!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -768,7 +768,7 @@
  {
   "id": "01911c",
   "jp": "でも魔法も効かなかったし…。それに今倒さなければここの村の人が安心して[n]暮らせないし…",
-  "en": "",
+  "en": "But the magic didn't work, either... And if I don't defeat it now, the people of this village can't live in peace...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -778,7 +778,7 @@
  {
   "id": "0190f4",
   "jp": "ベノムサーペントの解毒剤を手に入れた",
-  "en": "",
+  "en": "Venom Serpent antidote acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f1d94",
@@ -788,7 +788,7 @@
  {
   "id": "0190e0",
   "jp": "ワーズ、待ってて…",
-  "en": "",
+  "en": "Hold on, Waz...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -799,7 +799,7 @@
  {
   "id": "0190bc",
   "jp": "ローゼッタさ～ん、今戻りました！",
-  "en": "",
+  "en": "Rosetta-saaan, we're back!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -809,7 +809,7 @@
  {
   "id": "019080",
   "jp": "まぁまぁ無事だったのね。[n]…で、解毒剤は手に入ったかしら？",
-  "en": "",
+  "en": "Oh my, you're both safe![n]...And did you manage to get the antidote?",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -819,7 +819,7 @@
  {
   "id": "019064",
   "jp": "はい！バッチリ！[n]ねっ！",
-  "en": "",
+  "en": "Yes! We sure did![n]Didn't we?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -829,7 +829,7 @@
  {
   "id": "01902c",
   "jp": "まぁそれはよかったわ。それじゃあ早速ワーズちゃんに…",
-  "en": "",
+  "en": "Oh my, that's wonderful. Let's give it to Waz-chan right away...",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -839,7 +839,7 @@
  {
   "id": "018ff4",
   "jp": "…これで大丈夫だと思うけど、[n]もう少し様子を見ましょう",
-  "en": "",
+  "en": "...I think that should do it, but let's keep an eye on him a little longer.",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -849,7 +849,7 @@
  {
   "id": "018fd8",
   "jp": "よかったね、ルーシアちゃん",
-  "en": "",
+  "en": "Isn't that great, Lucia-chan?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -860,7 +860,7 @@
  {
   "id": "018f88",
   "jp": "うん！[n]……あ、あの…お、お姉ちゃん…。[n]そ、それとおばさん……ありがとう…",
-  "en": "",
+  "en": "Yes![n]...Um... B-Big Sis...[n]A-And you too, ma'am... Thank you...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -870,7 +870,7 @@
  {
   "id": "018f64",
   "jp": "えっ、ああ…いいのよルーシアちゃん",
-  "en": "",
+  "en": "Huh? Oh... You're very welcome, Lucia-chan.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -881,7 +881,7 @@
  {
   "id": "018f30",
   "jp": "そうよ。困ったときはね、みんな助け[n]合うものなのよ",
-  "en": "",
+  "en": "That's right. When someone's in trouble, we all help each other.",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -891,7 +891,7 @@
  {
   "id": "018f24",
   "jp": "…う、うん",
-  "en": "",
+  "en": "...Y-Yes.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -902,7 +902,7 @@
  {
   "id": "018ee4",
   "jp": "だ、だめだ…強すぎるわ。[n]私じゃかなわない。とにかく戻ろう…",
-  "en": "",
+  "en": "I-It's no use... It's too strong.[n]I'm no match for it. I'd better get back...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -912,7 +912,7 @@
  {
   "id": "018e74",
   "jp": "（…どうしよう。倒せなかったなんて言え　ないよ。そうだ今から解毒剤を買いに！　…ううん、それじゃ間に合わない）",
-  "en": "",
+  "en": "(...What do I do? I can't tell them I couldn't beat it. I know, I'll go buy an antidote right now! ...No, there isn't time for that.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -923,7 +923,7 @@
  {
   "id": "018e00",
   "jp": "（どうしよう、どうしよう、どうしよう、　どうしよう、どうしよう、どうしよう、　どうしよう、どうしよう、どうしよう）",
-  "en": "",
+  "en": "(What do I do, what do I do, what do I do, what do I do, what do I do, what do I do, what do I do, what do I do, what do I do?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -934,7 +934,7 @@
  {
   "id": "018df4",
   "jp": "ドンッ！",
-  "en": "",
+  "en": "Thud!",
   "box": "dialogue",
   "slots": [
    "w:0f1e14",
@@ -944,7 +944,7 @@
  {
   "id": "018db8",
   "jp": "ど、どうしよう！…じゃなくて、あっとえっと、ごめんなさい！",
-  "en": "",
+  "en": "Wh-What do I do!? ...I mean, no, uh, um, I'm so sorry!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -954,7 +954,7 @@
  {
   "id": "018d80",
   "jp": "はははっ。ノアさん、そんなにあわててどうしたんですか？",
-  "en": "",
+  "en": "Ha ha ha. Noir-san, what has you in such a hurry?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -965,7 +965,7 @@
  {
   "id": "018d5c",
   "jp": "デ、デュランさん！？[n]……そうだ！",
-  "en": "",
+  "en": "D-Durand-san!?[n]...That's it!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -976,7 +976,7 @@
  {
   "id": "018d3c",
   "jp": "デュランさん、助けて下さい！",
-  "en": "",
+  "en": "Durand-san, please help me!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -987,7 +987,7 @@
  {
   "id": "11a724",
   "jp": "えっ？",
-  "en": "",
+  "en": "Pardon?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -998,7 +998,7 @@
  {
   "id": "018cd8",
   "jp": "…なるほど、そういうことですか…。[n]ベノムサーペントの解毒…。[n]う～ん難しいですがやってみましょう",
-  "en": "",
+  "en": "...I see, so that is what happened...[n]Neutralizing the Venom Serpent's poison...[n]Hmm, it will be difficult, but let us try.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -1009,7 +1009,7 @@
  {
   "id": "018cc4",
   "jp": "ほ、本当ですか！？",
-  "en": "",
+  "en": "R-Really!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1020,7 +1020,7 @@
  {
   "id": "018cac",
   "jp": "で、場所はどこですか？",
-  "en": "",
+  "en": "Now then, where is the patient?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -1031,7 +1031,7 @@
  {
   "id": "018c98",
   "jp": "ここ……ですか！？",
-  "en": "",
+  "en": "Here...!?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -1041,7 +1041,7 @@
  {
   "id": "018c88",
   "jp": "あ、あなた！？",
-  "en": "",
+  "en": "D-Dear!?",
   "box": "dialogue",
   "speaker": "ローゼッタ",
   "slots": [
@@ -1051,7 +1051,7 @@
  {
   "id": "018c40",
   "jp": "やぁ、ただいま。それより早く診ないとベノムサーペントの毒は厄介だから",
-  "en": "",
+  "en": "Hello, I'm home. But first, I had better take a look at him. Venom Serpent poison is nasty stuff.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -1061,7 +1061,7 @@
  {
   "id": "018bdc",
   "jp": "これで大丈夫だと思います。私の魔法が効いたというよりは、皆さんの気持ちが彼を助けたんだと思います",
-  "en": "",
+  "en": "I believe he will be all right now. It was not so much my magic that saved him, I think, as how much you all care for him.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -1072,7 +1072,7 @@
  {
   "id": "018bcc",
   "jp": "デュランさん！",
-  "en": "",
+  "en": "Durand-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1083,7 +1083,7 @@
  {
   "id": "018b88",
   "jp": "あとは体力の回復を待つだけです。[n]数日ゆっくりさせてあげて下さい",
-  "en": "",
+  "en": "All that remains is for him to regain his strength.[n]Please let him rest for a few days.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -1094,7 +1094,7 @@
  {
   "id": "018b64",
   "jp": "は、はい！よかったねルーシアちゃん",
-  "en": "",
+  "en": "W-We will! Isn't that great, Lucia-chan?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1105,7 +1105,7 @@
  {
   "id": "018b58",
   "jp": "う、うん！",
-  "en": "",
+  "en": "Y-Yes!",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -1116,7 +1116,7 @@
  {
   "id": "018b3c",
   "jp": "おじさ～ん、今戻りました！",
-  "en": "",
+  "en": "Misteeer, I'm back!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1126,7 +1126,7 @@
  {
   "id": "018af8",
   "jp": "おぉ、お嬢さん、無事だったのか。[n]…で、解毒剤は手に入ったかい？",
-  "en": "",
+  "en": "Ah, miss, you're safe![n]...So, did you manage to get the antidote?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -1136,7 +1136,7 @@
  {
   "id": "018ae4",
   "jp": "はい！バッチリ！",
-  "en": "",
+  "en": "Yes! I sure did!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1146,7 +1146,7 @@
  {
   "id": "018aac",
   "jp": "ふむ、それはよかった。それじゃあ早速飲ませてやりなさい",
-  "en": "",
+  "en": "Well now, that's good news. Go on and have him drink it right away.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -1156,7 +1156,7 @@
  {
   "id": "018a6c",
   "jp": "…これで大丈夫だと思うけど、もう少し様子を見たほうがいいだろう",
-  "en": "",
+  "en": "...I think that should do it, but we'd best keep an eye on him a little longer.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -1166,7 +1166,7 @@
  {
   "id": "018a1c",
   "jp": "うん！[n]……あ、あの…お、お姉ちゃん…。[n]そ、それとおじさん……ありがとう…",
-  "en": "",
+  "en": "Yes![n]...Um... B-Big Sis...[n]A-And you too, mister... Thank you...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -1176,7 +1176,7 @@
  {
   "id": "0189dc",
   "jp": "だ、だめだ…強すぎるわ。[n]　私じゃかなわない。とにかく戻ろう",
-  "en": "",
+  "en": "I-It's no use... It's too strong.[n]I'm no match for it. I'd better head back for now.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1186,7 +1186,7 @@
  {
   "id": "0189a0",
   "jp": "ど、どうしよう！…じゃなくて、あっとえっと、ごめんなさい",
-  "en": "",
+  "en": "Wh-What do I do!? ...I mean, no, uh, um, I'm so sorry!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

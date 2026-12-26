@@ -2,7 +2,7 @@
  {
   "id": "02a624",
   "jp": "まぁ、ノアさん！こんにちは！",
-  "en": "",
+  "en": "Why, Noir-san! Hello!",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02a5e0",
   "jp": "今日は何だかご機嫌みたいですけど、何かいい事でもあったんですか？",
-  "en": "",
+  "en": "You seem awfully happy today. Did something good happen?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02a5c0",
   "jp": "あら、ノアさん…でしたっけ？",
-  "en": "",
+  "en": "Oh, it's... Noir-san, wasn't it?",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02a588",
   "jp": "はい、前に何度かお手伝いをしに来ていた事がありますが…",
-  "en": "",
+  "en": "Yes, I came by to help you out a few times before...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02a534",
   "jp": "あ、そうそう。[n]あの時はとっても助かったわ！[n]でも、最近はあまり来てくれないのね",
-  "en": "",
+  "en": "Oh, that's right![n]You were such a big help back then![n]But you hardly ever come by these days.",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02a504",
   "jp": "す、すいません。何かと用事があるものですから…",
-  "en": "",
+  "en": "S-Sorry. There's always one thing or another I have to do...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02a4e0",
   "jp": "いいのよ。また暇になったらお願いね",
-  "en": "",
+  "en": "That's all right. Come and help again when you have some free time!",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02a49c",
   "jp": "ところで…何だかご機嫌みたいですけど何かいい事でもあったんですか？",
-  "en": "",
+  "en": "By the way... you seem awfully happy. Did something good happen?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02a46c",
   "jp": "ふふふ、やっぱりうれしいと顔に出ちゃうのかな？",
-  "en": "",
+  "en": "Hee hee hee, I guess it shows on my face when I'm happy, doesn't it?",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "02a45c",
   "jp": "実はね…私…",
-  "en": "",
+  "en": "You see... I'm...",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "02a43c",
   "jp": "来月結婚することになったの！",
-  "en": "",
+  "en": "I'm getting married next month!",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "02a3ec",
   "jp": "相手は私の幼なじみなんだけど…話が[n]まとまったら、急に実感が沸いて[n]きちゃって",
-  "en": "",
+  "en": "He's my childhood friend, you know... and once it was all settled, it suddenly started to feel real!",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "02a3d4",
   "jp": "それは楽しみですねぇ～",
-  "en": "",
+  "en": "Oh, you must be so excited!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "02a3a0",
   "jp": "メイラさんのウェディングドレス姿…[n]綺麗だろうなぁ",
-  "en": "",
+  "en": "Mayla-san in a wedding dress...[n]I bet you'll be beautiful!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "02a360",
   "jp": "…でもね、結婚式の時に着るドレス…[n]実は…用意できなかったの…",
-  "en": "",
+  "en": "...But you know, the dress for the ceremony...[n]Well... I couldn't get one...",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "02a334",
   "jp": "ほら、ウェディングドレスって高いじゃない？",
-  "en": "",
+  "en": "I mean, wedding dresses are so expensive, aren't they?",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "02a2f8",
   "jp": "本当はドレス欲しいけど…[n]まあ、贅沢は言ってられないわよね",
-  "en": "",
+  "en": "I would love to have one, really...[n]but oh well, I can't go asking for luxuries, can I?",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "02a2b4",
   "jp": "（ウェディングドレスか…。フィレイさんなら何とかしてくれるかな？）",
-  "en": "",
+  "en": "(A wedding dress, huh... I wonder if Filey-san could do something about it?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

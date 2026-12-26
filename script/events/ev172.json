@@ -2,7 +2,7 @@
  {
   "id": "03c550",
   "jp": "ノアさん！",
-  "en": "",
+  "en": "Noir-san!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03c534",
   "jp": "デュランさん、こんにちは",
-  "en": "",
+  "en": "Hello, Durand-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "03c4f4",
   "jp": "ノアさん、旅の方はどうなりましたか？順調に進んでいますか…？",
-  "en": "",
+  "en": "Noir-san, how goes your journey? Is it proceeding smoothly...?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03c4d0",
   "jp": "え…順調…といえば順調ですけど…",
-  "en": "",
+  "en": "Um... Smoothly... I guess you could say so...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "03c4b0",
   "jp": "大変言いにくいことなのですが…",
-  "en": "",
+  "en": "This is very difficult for me to say...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "03c458",
   "jp": "そろそろ旅を続けられてから３年になります…。もしかすると、もうディスティーンさんは…",
-  "en": "",
+  "en": "It will soon be three years since you began your journey... It may be that Destin-san is already...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "11ac28",
   "jp": "！！！",
-  "en": "",
+  "en": "!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "03c404",
   "jp": "…いえ、まだ決まったわけではありませんが、私も厳密に３年とは言えないものですから…",
-  "en": "",
+  "en": "...No, nothing is certain yet. I myself cannot say that it will be three years to the day...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "03c3f0",
   "jp": "…そう…ですか…",
-  "en": "",
+  "en": "...Oh... I see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "03c3b0",
   "jp": "ただ、出来るだけ早く魔神を倒さないと…既に時間は残りわずか…",
-  "en": "",
+  "en": "But unless the Demon God is defeated as soon as possible... There is very little time left...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "03c358",
   "jp": "いや、もう既に…今魔神と戦っているとしても、遅いくらいの時期である事は…確かなのです",
-  "en": "",
+  "en": "No... Even if you were fighting the Demon God at this very moment, it would already be late. That much... is certain.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "03c32c",
   "jp": "…分かりました。[n]もう時間は無いんですね…",
-  "en": "",
+  "en": "...I understand.[n]There's no time left, is there...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "11ac20",
   "jp": "…はい",
-  "en": "",
+  "en": "...No.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "03c314",
   "jp": "（ディスティーン…）",
-  "en": "",
+  "en": "(Destin...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

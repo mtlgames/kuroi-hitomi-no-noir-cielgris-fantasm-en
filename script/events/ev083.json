@@ -2,7 +2,7 @@
  {
   "id": "027518",
   "jp": "やっと来たか…魔神を封印する者よ…",
-  "en": "",
+  "en": "You have come at last... You who will seal the Demon God...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0274f4",
   "jp": "最近魔神の復活の気を感じたからな…",
-  "en": "",
+  "en": "Of late, I have felt the Demon God stirring once more...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0274d4",
   "jp": "我はラファール。風を操る風竜…",
-  "en": "",
+  "en": "I am Rafale. The wind dragon, who commands the wind...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0274a0",
   "jp": "この地に住み千年…。お前が来るのを[n]待っていた…",
-  "en": "",
+  "en": "I have lived here for a thousand years... waiting for you.",
   "box": "dialogue",
   "speaker": "風竜ラファール",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02747c",
   "jp": "今ここに我の力を引き継ぐがいい！",
-  "en": "",
+  "en": "Now, take up my power!",
   "box": "dialogue",
   "speaker": "風竜ラファール",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02745c",
   "jp": "封印魔法ハリケーンを手に入れた",
-  "en": "",
+  "en": "Sealed spell Hurricane acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f83fc",
@@ -62,7 +62,7 @@
  {
   "id": "027444",
   "jp": "ＩＮＴが１０あがった",
-  "en": "",
+  "en": "INT rose by 10.",
   "box": "dialogue",
   "slots": [
    "w:0f840c",
@@ -74,7 +74,7 @@
  {
   "id": "027428",
   "jp": "確かによい瞳をしている…",
-  "en": "",
+  "en": "Yes... I like that look in your eyes.",
   "box": "dialogue",
   "speaker": "風竜ラファール",
   "slots": [
@@ -85,7 +85,7 @@
  {
   "id": "027404",
   "jp": "お前なら魔神を倒せるかもしれぬな…",
-  "en": "",
+  "en": "You may yet be the one to defeat the Demon God...",
   "box": "dialogue",
   "speaker": "風竜ラファール",
   "slots": [
@@ -95,7 +95,7 @@
  {
   "id": "0273e0",
   "jp": "やっと来たか…魔神を封印した者よ…",
-  "en": "",
+  "en": "You have come at last... You who sealed the Demon God...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -105,7 +105,7 @@
  {
   "id": "027388",
   "jp": "我はラファール。風を操る風竜…[n]バザルトから話は聞いている。私もお前に祝福を授けよう",
-  "en": "",
+  "en": "I am Rafale. The wind dragon, who commands the wind... Basalte has told me of you. I too shall give you my blessing.",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -115,7 +115,7 @@
  {
   "id": "027364",
   "jp": "魔神を倒したこと、私からも感謝する",
-  "en": "",
+  "en": "You defeated the Demon God. For that, you have my thanks as well.",
   "box": "dialogue",
   "speaker": "風竜ラファール",
   "slots": [

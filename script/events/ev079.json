@@ -2,7 +2,7 @@
  {
   "id": "026450",
   "jp": "（ここがゴブリンのいる洞窟かぁ…）",
-  "en": "",
+  "en": "(So this is the cave with the goblins...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02641c",
   "jp": "おかしいなぁ、どこにもゴブリンなんていないじゃ…",
-  "en": "",
+  "en": "That's funny. I don't see a single goblin any--",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "026410",
   "jp": "キャー！！",
-  "en": "",
+  "en": "Eeeek!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "026404",
   "jp": "どっしーん",
-  "en": "",
+  "en": "CRAAASH!",
   "box": "dialogue",
   "slots": [
    "w:0f7c54"
@@ -41,7 +41,7 @@
  {
   "id": "0263f4",
   "jp": "あいたたた…",
-  "en": "",
+  "en": "Ow, ow, ow...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -51,7 +51,7 @@
  {
   "id": "0263d4",
   "jp": "お、落とし穴に落ちたみたい…",
-  "en": "",
+  "en": "I-I think I fell in a pit trap...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -61,7 +61,7 @@
  {
   "id": "0263c8",
   "jp": "ここは…",
-  "en": "",
+  "en": "Where am I...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -71,7 +71,7 @@
  {
   "id": "0263bc",
   "jp": "う、うそ！",
-  "en": "",
+  "en": "Y-You're kidding!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -81,7 +81,7 @@
  {
   "id": "0263a0",
   "jp": "ゴ、ゴブリンがこんなに！？",
-  "en": "",
+  "en": "Th-There are this many goblins!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -91,7 +91,7 @@
  {
   "id": "11a8e8",
   "jp": "ひぇ～",
-  "en": "",
+  "en": "Eeeep!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -101,7 +101,7 @@
  {
   "id": "026380",
   "jp": "ネ、ネーチャン、無事だったのか",
-  "en": "",
+  "en": "M-Miss! You're all right!",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -111,7 +111,7 @@
  {
   "id": "02636c",
   "jp": "お～じ～さ～ん！",
-  "en": "",
+  "en": "Miiisterrr!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -121,7 +121,7 @@
  {
   "id": "026334",
   "jp": "何が『ちょっと多い』ですかっ！[n]仕事は信頼関係ですよ！",
-  "en": "",
+  "en": "You call that \"a few more than usual\"!?[n]Business runs on trust, you know!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -131,7 +131,7 @@
  {
   "id": "026314",
   "jp": "わりぃ、この通り！許してくれ",
-  "en": "",
+  "en": "Sorry! I'm beggin' ya! Forgive me!",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -141,7 +141,7 @@
  {
   "id": "0262d4",
   "jp": "正直に言ったら誰も引き受けてくれなくてよぉ…。それでな、つい…",
-  "en": "",
+  "en": "Nobody would take the job when I told 'em the truth... So, well, I just kinda...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -151,7 +151,7 @@
  {
   "id": "0262ac",
   "jp": "「『つい…』じゃないですよ、もう！」",
-  "en": "",
+  "en": "Don't you \"just kinda\" me! Honestly!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -161,7 +161,7 @@
  {
   "id": "026278",
   "jp": "そ、そうだ、こいつは特別報酬だ。[n]とっといてくれ",
-  "en": "",
+  "en": "I-I know! Here, a special bonus.[n]Go on, take it.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -171,7 +171,7 @@
  {
   "id": "02625c",
   "jp": "銀貨５０００枚を手に入れた",
-  "en": "",
+  "en": "5000 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f7cc4"
@@ -180,7 +180,7 @@
  {
   "id": "026220",
   "jp": "今回はこっちの手落ちだから報酬は[n]出すよ。とっといてくれ",
-  "en": "",
+  "en": "This one was my fault, so I'll still pay ya.[n]Go on, take it.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -190,7 +190,7 @@
  {
   "id": "026204",
   "jp": "銀貨１０００枚を手に入れた",
-  "en": "",
+  "en": "1000 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f7cd4"
@@ -199,7 +199,7 @@
  {
   "id": "0261f0",
   "jp": "いやぁ、あはははっ",
-  "en": "",
+  "en": "Boy, oh boy... Ahahaha!",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -209,7 +209,7 @@
  {
   "id": "0261d0",
   "jp": "笑いごとじゃないですよ、もう！",
-  "en": "",
+  "en": "It's not funny! Honestly!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -219,7 +219,7 @@
  {
   "id": "0261c0",
   "jp": "うひゃ～っ！",
-  "en": "",
+  "en": "Eeyaaah!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -229,7 +229,7 @@
  {
   "id": "0261ac",
   "jp": "うひゃ～～～っ！",
-  "en": "",
+  "en": "Eeyaaaaah!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -239,7 +239,7 @@
  {
   "id": "026198",
   "jp": "うひゃ～～～～っ！",
-  "en": "",
+  "en": "Eeyaaaaaaah!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -249,7 +249,7 @@
  {
   "id": "026180",
   "jp": "うひゃ～～～～～っ！",
-  "en": "",
+  "en": "Eeyaaaaaaaaah!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "02fc1c",
   "jp": "ねぇ、トト。そういえばまだ海に行った事無かったね。[n]今から行ってみようか？",
-  "en": "",
+  "en": "Hey, Toto. You've never been to the sea, have you?[n]Want to go right now?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02fc10",
   "jp": "みゅー！",
-  "en": "",
+  "en": "Myuuu!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02fbf4",
   "jp": "よし！じゃあ行ってみよう！",
-  "en": "",
+  "en": "Okay! Then let's go!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02fbdc",
   "jp": "うわぁ～海だよ！トト！",
-  "en": "",
+  "en": "Wooow, it's the sea! Toto, look!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02fbcc",
   "jp": "みゅうみゅう！",
-  "en": "",
+  "en": "Myuu myuu!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02fb94",
   "jp": "（あれ？あそこにいるのは確か…漁師のバイテスさん…）",
-  "en": "",
+  "en": "(Huh? Isn't that... Baites-san, the fisherman...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02fb58",
   "jp": "およっ？ノアさんじゃねえか！[n]どうしたんだい、こんな所で",
-  "en": "",
+  "en": "Whoa, if it ain't Noir-san! What brings ya out here?",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02fb34",
   "jp": "ええ…ちょっと海が見たかったから…",
-  "en": "",
+  "en": "Oh... I just felt like looking at the sea for a bit...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02fafc",
   "jp": "海が見たいって？へぇ～そんなこと思う人もいるんだなぁ",
-  "en": "",
+  "en": "Lookin' at the sea? Huh! So there's folks who feel like doin' that, eh?",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "02faf0",
   "jp": "そうだ！",
-  "en": "",
+  "en": "Hey, I know!",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "02fab0",
   "jp": "今から漁に出る所なんだが、どうだい？ノアさんも一緒に行くかい？",
-  "en": "",
+  "en": "I'm just about to head out fishin'. How about it, Noir-san? Wanna come along?",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "02fa78",
   "jp": "今回はちょっと手こずりそうなんでな。手伝ってほしいんだ",
-  "en": "",
+  "en": "Looks like I'm in for a tough haul this time, see. I could use a hand.",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "02fa60",
   "jp": "（どうしようかな？）",
-  "en": "",
+  "en": "(What should I do?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "02fa3c",
   "jp": "じ、じゃあ連れていってもらおうかな",
-  "en": "",
+  "en": "W-Well, I'd like to come along, if you don't mind.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "02f9f4",
   "jp": "おう！じゃあよろしく頼むぜ。ちゃんと釣った魚の分は銀貨を支払うからさ",
-  "en": "",
+  "en": "All right! Glad to have ya aboard. I'll pay ya silver for the fish ya catch, fair and square.",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "02f9c4",
   "jp": "俺はいつもここにいるから、また今度手伝ってくれ",
-  "en": "",
+  "en": "I'm always around here, so come lend me a hand again sometime.",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "02f9b8",
   "jp": "じゃあな！",
-  "en": "",
+  "en": "See ya!",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "02f978",
   "jp": "そうか…。じゃあ俺はいつもここにいるから、また今度手伝ってくれ",
-  "en": "",
+  "en": "That so... Well, I'm always around here, so come lend me a hand some other time.",
   "box": "dialogue",
   "speaker": "バイテス",
   "slots": [
@@ -183,7 +183,7 @@
  {
   "id": "02fc68",
   "jp": "行かない",
-  "en": "",
+  "en": "Don't go",
   "box": "dialogue",
   "speaker": "チンピラＡ",
   "slots": [

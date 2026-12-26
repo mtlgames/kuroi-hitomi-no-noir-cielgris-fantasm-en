@@ -2,7 +2,7 @@
  {
   "id": "0286ac",
   "jp": "あらっいらっしゃい。お客様かしら？",
-  "en": "",
+  "en": "Oh, hello, come in! Are you a customer?",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "028668",
   "jp": "ごめんなさいね。今、お仕事いっぱいでもう引き受ける事ができないの…",
-  "en": "",
+  "en": "I'm so sorry. I'm just swamped with work right now, and I can't take on any more...",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "028650",
   "jp": "いえ、そうじゃなくて…",
-  "en": "",
+  "en": "Oh, no, that's not why I...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "028640",
   "jp": "えっ？違うの？",
-  "en": "",
+  "en": "Hm? It's not?",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02861c",
   "jp": "それじゃお手伝いに来てくれたのね？",
-  "en": "",
+  "en": "Oh, so you're here to help!",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0285f0",
   "jp": "ありがとう。ちょうど人手が欲しかったの～",
-  "en": "",
+  "en": "Thank you! I was just wishing I had another pair of hands!",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0285cc",
   "jp": "私の名前はメイラ。あなたの名前は？",
-  "en": "",
+  "en": "My name's Mayla. What's yours?",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "0285b8",
   "jp": "ノ、ノアですっ！",
-  "en": "",
+  "en": "N-Noir!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "028594",
   "jp": "それじゃノアさん、早速お願いねっ！",
-  "en": "",
+  "en": "Well then, Noir-san, let's get right to work!",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "028584",
   "jp": "えええっ！？",
-  "en": "",
+  "en": "Whaaat!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "028550",
   "jp": "ありがとう、ノアさん。助かったわ。[n]またお願いね",
-  "en": "",
+  "en": "Thank you, Noir-san. You were such a help![n]Come and do it again sometime!",
   "box": "dialogue",
   "speaker": "メイラ",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "025cd0",
   "jp": "あんた聞いたかい？沖で暴れていたイカの化け物…退治されたって話",
-  "en": "",
+  "en": "Did you hear, deary? That squid beast that was running wild offshore... They say someone's gotten rid of it.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -13,7 +13,7 @@
  {
   "id": "025cc4",
   "jp": "え、ええ…",
-  "en": "",
+  "en": "Y-Yes, I did...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -24,7 +24,7 @@
  {
   "id": "025c70",
   "jp": "なんでも、退治したのはえらく元気な娘だって話しだよ。まさかあんたじゃないだろうね？",
-  "en": "",
+  "en": "The story goes, it was some awfully lively girl who did it. That wouldn't be you, now, would it?",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -34,7 +34,7 @@
  {
   "id": "025c60",
   "jp": "ええ、違います",
-  "en": "",
+  "en": "No, it wasn't me.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -44,7 +44,7 @@
  {
   "id": "025c18",
   "jp": "だろうね。あんたにゃ悪いが、いまいちぱっとしないもんねぇ…あんたじゃ",
-  "en": "",
+  "en": "Thought not. No offense, but you're not exactly a dazzler, are you...? Not you, deary.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -54,7 +54,7 @@
  {
   "id": "025c0c",
   "jp": "は、はぁ…",
-  "en": "",
+  "en": "Um... I guess not...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -64,7 +64,7 @@
  {
   "id": "025bc4",
   "jp": "なんでも、退治したのは黒髪のかわいい娘だって、村に帰ってきた漁師が…",
-  "en": "",
+  "en": "The story goes, it was a pretty girl with black hair who did it. So says a fisherman who came back to the village...",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -74,7 +74,7 @@
  {
   "id": "025ba0",
   "jp": "ん？まさか黒髪って…あんたかい？",
-  "en": "",
+  "en": "Hm? Black hair...? Don't tell me that was you?",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -84,7 +84,7 @@
  {
   "id": "025b7c",
   "jp": "えっ！？ええ。多分そうだと思います",
-  "en": "",
+  "en": "Huh!? Oh, yes. I think it probably was.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -94,7 +94,7 @@
  {
   "id": "025b58",
   "jp": "へぇ～。人は見かけによらないねぇ",
-  "en": "",
+  "en": "Well, I never. You really can't judge folks by their looks.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -104,7 +104,7 @@
  {
   "id": "025b28",
   "jp": "まさか、あんたみたいな頼りない感じの子がねぇ…",
-  "en": "",
+  "en": "Who'd have thought it? A girl who looks as helpless as you...",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -114,7 +114,7 @@
  {
   "id": "025b04",
   "jp": "とにかく、あんたこの村の英雄だよ",
-  "en": "",
+  "en": "Anyhow, you're this village's hero, I tell you.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "025ad8",
   "jp": "これはあたしからの気持ちだよ。[n]とっときな",
-  "en": "",
+  "en": "Here's a little something from me. Go on, take it.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -134,7 +134,7 @@
  {
   "id": "025abc",
   "jp": "ハイポーションを手に入れた",
-  "en": "",
+  "en": "High Potion acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f79f4"

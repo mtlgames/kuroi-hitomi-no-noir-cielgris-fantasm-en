@@ -2,7 +2,7 @@
  {
   "id": "01b0f0",
   "jp": "あの～、ジーナさんの紹介で、来たん[n]ですけど…",
-  "en": "",
+  "en": "Um, excuse me. Gina-san told me to come see you...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01b0d4",
   "jp": "なに！？ジーナちゃんの！？",
-  "en": "",
+  "en": "What!? Gina-chan sent you!?",
   "box": "dialogue",
   "speaker": "ガル",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01b0c8",
   "jp": "え、ええ…",
-  "en": "",
+  "en": "Y-Yes...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01b084",
   "jp": "そうか～、ジーナちゃんの紹介と[n]あっちゃ～サービスしとかないとなぁ",
-  "en": "",
+  "en": "Well, how about that! If Gina-chan sent you, I'll just have to cut you a special deal!",
   "box": "dialogue",
   "speaker": "ガル",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01b060",
   "jp": "で、何を買ってってくれるんだい？",
-  "en": "",
+  "en": "So, what're you buying?",
   "box": "dialogue",
   "speaker": "ガル",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01b028",
   "jp": "えっと、そうじゃなくて聞きたいことがあるんですけど…",
-  "en": "",
+  "en": "Um, it's not that. There's actually something I wanted to ask you...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01afc8",
   "jp": "なんだ、そうならそうと言ってくれよ。俺はここで冒険者相手に商売してるからそっちの用かと思ったぜ",
-  "en": "",
+  "en": "Oh, is that all? You should've said so. I sell to adventurers here, so I figured you'd come to shop.",
   "box": "dialogue",
   "speaker": "ガル",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01afb8",
   "jp": "す、すいません",
-  "en": "",
+  "en": "S-Sorry...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "01af94",
   "jp": "それで聞きたいことってのはなんだ？",
-  "en": "",
+  "en": "So what is it you wanna know?",
   "box": "dialogue",
   "speaker": "ガル",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "01af50",
   "jp": "あっ、はい。実は『蒼き月の遺跡』っていう所を探してるんですけど…",
-  "en": "",
+  "en": "Oh, right. Well, I'm looking for a place called the \"Ruins of the Azure Moon\"...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "01af38",
   "jp": "「『蒼き月の遺跡』…」",
-  "en": "",
+  "en": "The \"Ruins of the Azure Moon\"...",
   "box": "dialogue",
   "speaker": "ガル",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "01aef8",
   "jp": "ああ、あの遺跡のことか。それならこの街のずっと西の方にあるぜ",
-  "en": "",
+  "en": "Oh, those ruins! They're way out west of town.",
   "box": "dialogue",
   "speaker": "ガル",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "01aee0",
   "jp": "歩いて５日位の所だ…",
-  "en": "",
+  "en": "About five days on foot...",
   "box": "dialogue",
   "speaker": "ガル",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "01aec4",
   "jp": "あんた遺跡に行く気かい？",
-  "en": "",
+  "en": "You're not thinking of going there, are you?",
   "box": "dialogue",
   "speaker": "ガル",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "01ae58",
   "jp": "だったら、気をつけな。あの遺跡、複雑で有名だからな。行ったっきり二度と[n]帰ってこないヤツがたくさんいるんだ",
-  "en": "",
+  "en": "If you are, watch yourself. Those ruins are famous for being a maze. Plenty of folks have gone in and never come back out.",
   "box": "dialogue",
   "speaker": "ガル",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "01ae18",
   "jp": "あはははっ…。そ、そうなんですか…。じ、じゃあ、気をつけますね",
-  "en": "",
+  "en": "Ahaha... I-Is that so... W-Well then, I'll be careful.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "11a760",
   "jp": "おう",
-  "en": "",
+  "en": "You do that!",
   "box": "dialogue",
   "speaker": "ガル",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "01adf4",
   "jp": "蒼き月の遺跡に行けるようになった",
-  "en": "",
+  "en": "You can now travel to the Ruins of the Azure Moon.",
   "box": "dialogue",
   "slots": [
    "w:0f2bc8"

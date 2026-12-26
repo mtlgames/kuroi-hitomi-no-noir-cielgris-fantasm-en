@@ -2,7 +2,7 @@
  {
   "id": "01b3dc",
   "jp": "お嬢さん、悪いけど少し休憩にしないかい？ちょっと荷物が重いもんでな…",
-  "en": "",
+  "en": "Sorry, miss, but would you mind if we took a little break? This load of mine is on the heavy side...",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01b3bc",
   "jp": "何が入ってるんですか、それ？",
-  "en": "",
+  "en": "What have you got in there?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01b374",
   "jp": "ん？ああ、武器だよ武器。こんな世の中だから武器が飛ぶように売れるんだよ",
-  "en": "",
+  "en": "Hm? Oh, weapons. Weapons, miss. The world being what it is, they're flying off the shelves.",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01b33c",
   "jp": "ちょっと前までは織物とかがよく売れたんだが…最近はねえ",
-  "en": "",
+  "en": "Not so long ago, it was cloth and the like that sold well... but these days, well...",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01b318",
   "jp": "やはり魔獣が多くなったせいだろうね",
-  "en": "",
+  "en": "It must be on account of all these monsters.",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [

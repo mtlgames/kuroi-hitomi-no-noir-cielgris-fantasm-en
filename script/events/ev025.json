@@ -2,7 +2,7 @@
  {
   "id": "017690",
   "jp": "（デュランさんだ！[n]…そういえば、魔法をもらったことを、まだ伝えてなかったなぁ…）",
-  "en": "",
+  "en": "(It's Durand-san![n]...Come to think of it, I still haven't told him that I got a spell...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "017670",
   "jp": "ああ、ノアさんじゃないですか",
-  "en": "",
+  "en": "Ah, if it isn't Noir-san.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "017644",
   "jp": "また１つ魔法を手に入れる事が出来ました！",
-  "en": "",
+  "en": "I managed to get another spell!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01760c",
   "jp": "なんだか、だんだん魔神に勝てるような気がしてきましたよ",
-  "en": "",
+  "en": "You know, I'm starting to feel like I might actually be able to beat the Demon God.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0175f4",
   "jp": "それはよかったですね！",
-  "en": "",
+  "en": "That is wonderful news!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0175d0",
   "jp": "こちらもうれしい知らせがありますよ",
-  "en": "",
+  "en": "I have some good news for you as well.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "017590",
   "jp": "紅き太陽の遺跡と白き星の塔という２つの場所に魔法があるそうです",
-  "en": "",
+  "en": "It seems there are spells in two places called the Ruins of the Crimson Sun and the Tower of the White Star.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01756c",
   "jp": "紅き太陽の遺跡と白き星の塔ですか…",
-  "en": "",
+  "en": "The Ruins of the Crimson Sun and the Tower of the White Star...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "017524",
   "jp": "ええ。[n]場所の方はまだわからないのですが[n]ノアさんも調べてみて下さい",
-  "en": "",
+  "en": "Yes. I do not know where they are yet, but please try looking into it yourself as well, Noir-san.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "017510",
   "jp": "はい、わかりました",
-  "en": "",
+  "en": "Okay, I will.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "0174d4",
   "jp": "そうだ。ノアさん、あれからも旅を続けられているのですよね？",
-  "en": "",
+  "en": "Oh, yes. Noir-san, you are still traveling, are you not?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "0174c4",
   "jp": "え？あ、はい",
-  "en": "",
+  "en": "Huh? Oh, yes.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "017464",
   "jp": "この前小耳に挟んだのですが、紅き[n]太陽の遺跡と白き星の塔という遺跡が[n]どこかにあるそうですよ",
-  "en": "",
+  "en": "I happened to hear the other day about two ancient sites, the Ruins of the Crimson Sun and the Tower of the White Star.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "01742c",
   "jp": "暇があったら、探して行ってみても良いかもしれませんね",
-  "en": "",
+  "en": "If you have some time to spare, it might be nice to go and look for them.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "017414",
   "jp": "ありがとうございます！",
-  "en": "",
+  "en": "Thank you very much!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

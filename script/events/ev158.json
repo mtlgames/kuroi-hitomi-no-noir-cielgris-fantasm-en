@@ -2,7 +2,7 @@
  {
   "id": "039af0",
   "jp": "（あっ、ジェノさんがいる…）",
-  "en": "",
+  "en": "(Oh, Geno-san's here...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "039ae0",
   "jp": "やぁ、ノアさん",
-  "en": "",
+  "en": "Ah, Noir-san.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "039ac8",
   "jp": "こんにちは、ジェノさん",
-  "en": "",
+  "en": "Hello, Geno-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "039a90",
   "jp": "そういえば、ノアさんはお一人で旅をしてるんですよね？",
-  "en": "",
+  "en": "Come to think of it, you travel all alone, don't you, Noir-san?",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "039a80",
   "jp": "はい。そうです",
-  "en": "",
+  "en": "Yes, that's right.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "039a74",
   "jp": "みゅ～…",
-  "en": "",
+  "en": "Myuuu...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "039a40",
   "jp": "あわわ。ち、違います。[n]こ、この子がいつも一緒です",
-  "en": "",
+  "en": "Oh! N-No, I don't![n]Th-This little guy is always with me!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "039a24",
   "jp": "（ゴメン、トト。つい…）",
-  "en": "",
+  "en": "(Sorry, Toto. It just slipped out...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "039a18",
   "jp": "みぃぃぃ～",
-  "en": "",
+  "en": "Miiiiii...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "0399dc",
   "jp": "はははっ。ノアさんには飛びリスさんのお友達もいるんですか",
-  "en": "",
+  "en": "Hahaha. So you have a flying squirrel for a friend as well, Noir-san?",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "0399a8",
   "jp": "私も動物が大好きで、よく詩を歌って[n]あげるんですよ",
-  "en": "",
+  "en": "I am very fond of animals myself. I often sing to them.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "039998",
   "jp": "動物にですか？",
-  "en": "",
+  "en": "You sing to animals?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "039984",
   "jp": "おかしいですか？",
-  "en": "",
+  "en": "Does that seem strange to you?",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "039954",
   "jp": "い、いえ。あまりそういう話を聞かないもので…",
-  "en": "",
+  "en": "N-No. It's just not something you hear very often...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "0398f0",
   "jp": "私は人間はもちろん、動物や…魔獣に[n]いたるまで全ての生き物に感動を与える最高の詩を創りたいんです！",
-  "en": "",
+  "en": "Not only people, but animals... even monsters. I want to create the finest song of all, one that will move every living thing!",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "0398d0",
   "jp": "…動物や…魔獣まで感動する詩…",
-  "en": "",
+  "en": "...A song that moves animals... and even monsters...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "0398a4",
   "jp": "それには私の納得のいく題材が必要なのです",
-  "en": "",
+  "en": "For that, I need a subject that truly satisfies me.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "039874",
   "jp": "今もその題材を探して旅をしてる訳なんですけど…",
-  "en": "",
+  "en": "And so I travel, even now, in search of that subject...",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "039864",
   "jp": "そうですか…",
-  "en": "",
+  "en": "I see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "039838",
   "jp": "実はもう題材が見え始めてきたんですけどね",
-  "en": "",
+  "en": "As a matter of fact, I have begun to catch sight of it.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "03982c",
   "jp": "えっ！？",
-  "en": "",
+  "en": "Really!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "03980c",
   "jp": "ある少女の物語を詠いたいと…",
-  "en": "",
+  "en": "I wish to sing the story of a certain girl...",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "0397fc",
   "jp": "ある…少女…？",
-  "en": "",
+  "en": "A certain... girl...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "0397d8",
   "jp": "ふふふ。さて、誰のことでしょうね？",
-  "en": "",
+  "en": "Heh heh. Now, who could that be, I wonder?",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "0397b4",
   "jp": "それでは…今日はこれで失礼しますね",
-  "en": "",
+  "en": "And with that... I shall take my leave for today.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "039790",
   "jp": "ニーケ村以来ですね、お会いするのは",
-  "en": "",
+  "en": "We haven't met since Nieke Village, have we?",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "039784",
   "jp": "そうですね",
-  "en": "",
+  "en": "No, I guess we haven't.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "039740",
   "jp": "しばらくお姿を見ていなかったので、何かあったのではと心配しましたよ",
-  "en": "",
+  "en": "I had not seen you for some time, so I was worried that something might have happened to you.",
   "box": "dialogue",
   "speaker": "ジェノ",
   "slots": [
@@ -282,7 +282,7 @@
  {
   "id": "039710",
   "jp": "そ、そうですか。お心遣い、ありがとうございます",
-  "en": "",
+  "en": "O-Oh, really? Thank you for thinking of me.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

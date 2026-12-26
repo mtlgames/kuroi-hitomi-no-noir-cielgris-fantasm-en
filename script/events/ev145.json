@@ -2,7 +2,7 @@
  {
   "id": "035d70",
   "jp": "（…あぁ…、なんか気まずいなぁ）",
-  "en": "",
+  "en": "(...Ohh... This is kind of awkward.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "035d28",
   "jp": "（最近は、少しは親しく話せるように[n]なったと思ってたんだけどなぁ…）",
-  "en": "",
+  "en": "(And here I thought we'd gotten a little friendlier lately...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "035ce8",
   "jp": "（セリエナさん、あまり喋らないし…。[n]何か話を振らないと…）",
-  "en": "",
+  "en": "(Celiena-san isn't saying much...[n]I've got to come up with something to talk about...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "035cd0",
   "jp": "あのう…セリエナさん",
-  "en": "",
+  "en": "Um... Celiena-san?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "035cc4",
   "jp": "何かしら？",
-  "en": "",
+  "en": "What is it?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "035c74",
   "jp": "セリエナさんの家ってあんなにお金持ちなのに、どうして冒険者になったんですか？",
-  "en": "",
+  "en": "Your family is so rich, Celiena-san. So why did you become an adventurer?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "035c3c",
   "jp": "どうして…って、あなたこそ、どうしてそんなこと聞くの？",
-  "en": "",
+  "en": "Why, you ask...? Why do you want to know?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "035c20",
   "jp": "…いえ、何となくですけど",
-  "en": "",
+  "en": "...Oh, no real reason.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "035bd8",
   "jp": "まあいいわ、少しだけ話してあげる。[n]憧れ半分、不安半分…ってとこかしら",
-  "en": "",
+  "en": "Oh, very well, I'll tell you just a little.[n]Half admiration, half worry... I suppose you could say.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "035b9c",
   "jp": "憧れ半分…、誰かに助けてもらったとかそういうことですか？",
-  "en": "",
+  "en": "Half admiration... Do you mean somebody saved you once, or something like that?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "035b90",
   "jp": "…違うわ",
-  "en": "",
+  "en": "...No.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "035b48",
   "jp": "不安半分ってのは…、私には冒険者に[n]ならないきっかけに思えるんですけど",
-  "en": "",
+  "en": "And the half worry part... To me, that sounds more like a reason not to become an adventurer...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "035b3c",
   "jp": "は、はい？",
-  "en": "",
+  "en": "Y-Yes?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "035ae8",
   "jp": "あなたって意外と…じゃなくて、本当に鈍いわね。いいわ、もうこの話は。[n]先を急ぐわよ",
-  "en": "",
+  "en": "You're surprisingly... no, you're truly dense, aren't you? Fine, enough about that.[n]Let's hurry along.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "035adc",
   "jp": "あ、はい",
-  "en": "",
+  "en": "Oh, okay.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "035aac",
   "jp": "（憧れ半分、不安半分…かぁ…[n]…何だろう？）",
-  "en": "",
+  "en": "(Half admiration, half worry... Hmm...[n]...What could it be?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

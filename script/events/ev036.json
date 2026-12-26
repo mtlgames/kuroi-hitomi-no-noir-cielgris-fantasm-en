@@ -2,7 +2,7 @@
  {
   "id": "01ab80",
   "jp": "よぉ、ちびちゃん。また会ったな",
-  "en": "",
+  "en": "Hey, squirt. We meet again.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01ab5c",
   "jp": "あ、ベルナールさん！こんにちは！",
-  "en": "",
+  "en": "Oh, Bernard-san! Hello!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01ab38",
   "jp": "よぉ、ちびちゃん。元気にしてたか？",
-  "en": "",
+  "en": "Hey, squirt. Been keeping well?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01aafc",
   "jp": "はい！おかげさまで。[n]遺跡の方もかなり色々探索しました！",
-  "en": "",
+  "en": "Yes, thanks to you! I've explored a whole lot of ruins, too!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01aad8",
   "jp": "へぇ、そうか…。そりゃすごいな…",
-  "en": "",
+  "en": "Huh, is that right... That's really something...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01aaa0",
   "jp": "ええ、まあ…。相変わらず怪我は絶えませんけど…はははっ",
-  "en": "",
+  "en": "Well, sort of... I still keep getting hurt all the time, though... Hahaha!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01aa50",
   "jp": "あっはははっ！冒険者の宿命だな。[n]でもな、ちびちゃん、あまり無理はするなよ！",
-  "en": "",
+  "en": "Ahahaha! That's an adventurer's lot. Still, squirt, don't push yourself too hard!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01aa1c",
   "jp": "そうだ、今日はちびちゃんに[n]いいこと教えてやるよ",
-  "en": "",
+  "en": "Hey, I've got something good to tell you today, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "01aa0c",
   "jp": "な、何ですか？",
-  "en": "",
+  "en": "Wh-What is it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "01a9d8",
   "jp": "なぁ、ちびちゃん。この街の南側って[n]どうなってる？",
-  "en": "",
+  "en": "Say, squirt. What's on the south side of this town?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "01a9a8",
   "jp": "どうって…大岩壁っていう、すご～い崖ですよね？",
-  "en": "",
+  "en": "What's there...? That huuuge cliff they call the Great Cliff, right?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "01a964",
   "jp": "ああ、そうだよ。で、その崖の下に街があるって言ったら…驚くだろ？",
-  "en": "",
+  "en": "Yeah, that's the one. Now, what if I told you there's a town at the bottom of it... Surprised?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "01a940",
   "jp": "ええっ！？そ、そうなんですか！？",
-  "en": "",
+  "en": "What!? R-Really!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "01a924",
   "jp": "ああ。それに海もあるんだ",
-  "en": "",
+  "en": "Yep. And there's a sea, too.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "01a908",
   "jp": "うみ…ってあの海ですか！？",
-  "en": "",
+  "en": "A sea... You mean, the sea!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "11a748",
   "jp": "ああ",
-  "en": "",
+  "en": "Yeah.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "01a8c0",
   "jp": "でもそんな場所…どうやって行くんですか？まさか崖を飛び降りるんじゃ…",
-  "en": "",
+  "en": "But how do you even get to a place like that...? Don't tell me you jump off the cliff...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "01a8a0",
   "jp": "はははっ。そんなわけないだろ",
-  "en": "",
+  "en": "Hahaha! 'Course not.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -182,9 +182,9 @@
  {
   "id": "01a870",
   "jp": "千年樹の大貫洞って呼ばれてる洞窟を[n]使うのさ",
-  "en": "",
+  "en": "You use a cave called the Great Tunnel of the Thousand-Year Tree.",
   "box": "dialogue",
-  "speaker": "ノア",
+  "speaker": "ベルナール",
   "slots": [
    "w:0f2930"
   ]
@@ -192,7 +192,7 @@
  {
   "id": "01a85c",
   "jp": "千年樹の…大貫洞？",
-  "en": "",
+  "en": "The Great Tunnel... of the Thousand-Year Tree?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "01a7f8",
   "jp": "ああ。千年樹ってのはこの街の北にある樹のことで、その根っこは大地を支えてるっていう位でっかいのさ",
-  "en": "",
+  "en": "Yeah. The Thousand-Year Tree's a tree north of town. It's so big, they say its roots hold up the earth itself.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "01a7d8",
   "jp": "ああ、それ聞いたことがあります",
-  "en": "",
+  "en": "Oh, I've heard of that.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "01a788",
   "jp": "そうか。でな、その根っこの隙間に昔の人が大岩壁の下まで通じてる洞窟を掘ったんだ",
-  "en": "",
+  "en": "Good. So, a long time ago, people dug a cave through the gaps in those roots, all the way down to the foot of the Great Cliff.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "01a73c",
   "jp": "それが千年樹の大貫洞さ。今でも、その洞窟は冒険者や商人なんかが使ってるんだ",
-  "en": "",
+  "en": "That's the Great Tunnel of the Thousand-Year Tree. Adventurers, merchants and the like still use it today.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "01a70c",
   "jp": "へぇ～。新しい街と海か～。[n]行ってみたいなぁ～",
-  "en": "",
+  "en": "Wow... A new town, and the sea... I'd love to go there...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "01a6d0",
   "jp": "だろ？じゃあ千年樹の大貫洞と新しい街の場所を教えてやるよ",
-  "en": "",
+  "en": "Right? Then I'll tell you where to find the Great Tunnel of the Thousand-Year Tree and the new town.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "01a6ac",
   "jp": "千年樹の大貫洞にいけるようになった",
-  "en": "",
+  "en": "You can now travel to the Great Tunnel of the Thousand-Year Tree.",
   "box": "dialogue",
   "slots": [
    "w:0f2970"

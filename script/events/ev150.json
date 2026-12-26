@@ -2,7 +2,7 @@
  {
   "id": "037234",
   "jp": "よう、ちびちゃん",
-  "en": "",
+  "en": "Hey there, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03721c",
   "jp": "あ、ベルナールさん！",
-  "en": "",
+  "en": "Oh, Bernard-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0371f8",
   "jp": "この間はありがとうございました！",
-  "en": "",
+  "en": "Thank you so much for the other day!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "037198",
   "jp": "この間って……ああ、もしかして、[n]バスター村の事か？どうだい、あれから少しは元気になったかい？",
-  "en": "",
+  "en": "The other day...? Ohh, you mean Bastor Village? So, how about it? Feeling any better since then?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "037150",
   "jp": "かなり前の話になっちゃいますけど…[n]この間はありがとうございました！",
-  "en": "",
+  "en": "I know it's been quite a while now, but...[n]thank you so much for what you did back then!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0370f0",
   "jp": "この間って……もしかして、バスター村に行った時の事か？…その様子だと、もう大丈夫みたいだな！",
-  "en": "",
+  "en": "Back then...? You mean when we went to Bastor Village? ...From the looks of you, I'd say you're all right now!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0370b4",
   "jp": "はい！ベルナールさんのお陰です。[n]本当に感謝しています！",
-  "en": "",
+  "en": "Yes! And it's all thanks to you, Bernard-san.[n]I'm really, truly grateful!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "037054",
   "jp": "お、おいおい！そんな大げさな。俺は[n]ちびちゃんが星空を見て元気出してくれたらって思っただけさ",
-  "en": "",
+  "en": "H-Hey, now! Don't make such a big deal of it. I just thought the stars might cheer you up, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "036ffc",
   "jp": "いえ、あのとき星を見ていなかったら私今でも一人で悲しみを背負っていたかもしれませんから",
-  "en": "",
+  "en": "No, I mean it. If I hadn't seen the stars that night, I might still be carrying all that sadness by myself.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "036fec",
   "jp": "…ちびちゃん…",
-  "en": "",
+  "en": "...Squirt...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "036fd4",
   "jp": "また少し強くなったな！",
-  "en": "",
+  "en": "You've gotten a little stronger again!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "11ab44",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

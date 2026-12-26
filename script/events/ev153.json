@@ -2,7 +2,7 @@
  {
   "id": "038388",
   "jp": "よう！ちびちゃん！！",
-  "en": "",
+  "en": "Hey there, squirt!!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "038370",
   "jp": "べ、ベルナールさん！",
-  "en": "",
+  "en": "B-Bernard-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "038358",
   "jp": "（び、びっくりした…）",
-  "en": "",
+  "en": "(Y-You scared me...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "038310",
   "jp": "相変わらず、のほほんと歩いてるのね。こんな近づかないと気がつかないの？",
-  "en": "",
+  "en": "Strolling along without a care in the world, as usual. Must we get this close before you notice us?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "038300",
   "jp": "セリエナさん！",
-  "en": "",
+  "en": "Celiena-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0382dc",
   "jp": "今日は二人してどうしたんですか？",
-  "en": "",
+  "en": "What brings the two of you here today?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0382b0",
   "jp": "いや、ちびちゃんに渡したいものが[n]あってな",
-  "en": "",
+  "en": "Well, there's something we want to give you, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "03829c",
   "jp": "渡したい…もの…？",
-  "en": "",
+  "en": "Give... me...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "11ab64",
   "jp": "ほら！",
-  "en": "",
+  "en": "Here!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "03828c",
   "jp": "こ…れは…？",
-  "en": "",
+  "en": "What... is this...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "038248",
   "jp": "ま、何だその、お守りって奴さ。中身は『月の瞳』という石で、意味は…",
-  "en": "",
+  "en": "Well, it's, you know, one of those lucky charms. The stone inside's called the Eye of the Moon, and it means...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "0381e8",
   "jp": "「『永久の想い』よね。エーファンの崖にしかない石で、取るの大変だったんだから。大切になさい」",
-  "en": "",
+  "en": "\"Everlasting devotion.\" It's only found on the cliffs of Ephan, and it was hard to get, I'll have you know. Take good care of it.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "0381d4",
   "jp": "こ、これを二人で？",
-  "en": "",
+  "en": "Y-You two got this together?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "0381bc",
   "jp": "でも、何で私なんかに…",
-  "en": "",
+  "en": "But why would you do this for someone like me...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "038168",
   "jp": "まあ、ちびちゃんには色々と世話になったからな。それに、これからもまだ色々大変だろ？",
-  "en": "",
+  "en": "Well, you've done a lot for us, squirt. And you've still got plenty of tough times ahead, right?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "038134",
   "jp": "ありがとう！！……私…[n]ずっと…大事にするから…",
-  "en": "",
+  "en": "Thank you!! ...I'll...[n]I'll treasure it... always...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "038114",
   "jp": "当然でしょ！大切にしなさいよ",
-  "en": "",
+  "en": "Well, naturally! You had better take good care of it.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "0380f8",
   "jp": "じゃ、ちびちゃん、またな",
-  "en": "",
+  "en": "See you around, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "0380dc",
   "jp": "（二人とも……ありがとう）",
-  "en": "",
+  "en": "(Thank you... both of you.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "0380c8",
   "jp": "月の瞳を手に入れた",
-  "en": "",
+  "en": "Eye of the Moon acquired!",
   "box": "dialogue",
   "slots": [
    "w:0ff16c"
@@ -201,7 +201,7 @@
  {
   "id": "11ab5c",
   "jp": "きゃ！",
-  "en": "",
+  "en": "Eek!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

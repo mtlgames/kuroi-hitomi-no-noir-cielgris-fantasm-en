@@ -52,6 +52,15 @@ def test_script_matches_dump(exe, script):
     assert strip(script) == strip(g.extract(exe))
 
 
+def test_speaker_fixes(exe):
+    """every line of SPOKEN_BY is in one message table, under another name in the original"""
+    right = g.speaker_fixes(exe)
+    assert sorted(g.u32(exe, o + 4) - g.BASE for o in right) == sorted(g.SPOKEN_BY)
+    names = {i: g.decode(exe[o:exe.index(0, o)]) for i, o in g.speaker_slots(exe)}
+    for o, who in right.items():
+        assert names[who] == g.SPOKEN_BY[g.u32(exe, o + 4) - g.BASE] != names[exe[o]]
+
+
 def test_roundtrip(exe, entries):
     for e in entries:
         o, raw = int(e["id"], 16), g.encode(e["jp"])

@@ -2,7 +2,7 @@
  {
   "id": "021c94",
   "jp": "ば、馬鹿なっ！[n]我が…我が…たかが人間ごときに…貴様ごときに！！",
-  "en": "",
+  "en": "I-Impossible![n]That I... That I... should fall to a mere human... to the likes of you!!",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "021c54",
   "jp": "認めんぞぉぉ！絶対に認めんぞぉぉ！！我が人間に負けるなどぉ！！",
-  "en": "",
+  "en": "I will not accept it! I will never accept it!! That I should lose to a human!!",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "021c34",
   "jp": "ぐおおおぉぉぉぉぉぉぉぉ！！！",
-  "en": "",
+  "en": "Graaaaaaaaaaaaargh!!!",
   "box": "dialogue",
   "speaker": "魔神",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "021c18",
   "jp": "…た、倒した…あの魔神を…",
-  "en": "",
+  "en": "...I-I beat him... I beat the Demon God...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "11a854",
   "jp": "！！！",
-  "en": "",
+  "en": "!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -60,7 +60,7 @@
  {
   "id": "021bc8",
   "jp": "そ、そうだ！ディスティーンは！？[n]確か、魔神を倒せば石化が解けるはずって…！",
-  "en": "",
+  "en": "Th-That's right! Destin!?[n]If the Demon God was defeated, the stone curse was supposed to break...!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -70,7 +70,7 @@
  {
   "id": "021bb0",
   "jp": "（急いで戻らなきゃ！）",
-  "en": "",
+  "en": "(I have to hurry back!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -80,7 +80,7 @@
  {
   "id": "021b9c",
   "jp": "ディスティーン！",
-  "en": "",
+  "en": "Destin!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -90,7 +90,7 @@
  {
   "id": "021b80",
   "jp": "よかった元に戻ったのね！？",
-  "en": "",
+  "en": "Oh, thank goodness! You're back to normal!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -100,7 +100,7 @@
  {
   "id": "021b4c",
   "jp": "ディスティーン！ディスティーン！[n]目を覚まして！",
-  "en": "",
+  "en": "Destin! Destin![n]Open your eyes!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -110,7 +110,7 @@
  {
   "id": "021b2c",
   "jp": "う、う～ん…。[n]…ノ、ノ…ア…",
-  "en": "",
+  "en": "U-Ugh...[n]...N-No...ir...",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -120,7 +120,7 @@
  {
   "id": "021b00",
   "jp": "ディスティーン！[n]…良かった、助かったのね",
-  "en": "",
+  "en": "Destin![n]...Thank goodness. You're alive...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -130,7 +130,7 @@
  {
   "id": "021af0",
   "jp": "…ノ、ノア？",
-  "en": "",
+  "en": "...N-Noir?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -140,7 +140,7 @@
  {
   "id": "021ad8",
   "jp": "ノア！に、逃げろ！！！",
-  "en": "",
+  "en": "Noir! R-Run!!!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -150,7 +150,7 @@
  {
   "id": "021a98",
   "jp": "落ち着いてディスティーン。[n]…もう…もう大丈夫…大丈夫だから…",
-  "en": "",
+  "en": "Calm down, Destin.[n]...It's okay now... It's all okay... It's over...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -160,7 +160,7 @@
  {
   "id": "021a80",
   "jp": "ノ、ノア！？一体何が…",
-  "en": "",
+  "en": "N-Noir!? What in the world happened...?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -170,7 +170,7 @@
  {
   "id": "021a38",
   "jp": "ううん、何でもないの…とりあえずここを出て、シャムール村に帰りましょう",
-  "en": "",
+  "en": "No, it's nothing... Let's just get out of here, and go home to Chamour Village.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -180,7 +180,7 @@
  {
   "id": "021a14",
   "jp": "…そっか、そんなことがあったんだ…",
-  "en": "",
+  "en": "...Wow. So that's what happened...",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -190,7 +190,7 @@
  {
   "id": "0219d8",
   "jp": "うん。この旅で色々な人と出会って、[n]沢山の事を教わったわ",
-  "en": "",
+  "en": "Uh-huh. I met all kinds of people on this journey,[n]and they taught me so much.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -200,7 +200,7 @@
  {
   "id": "11a84c",
   "jp": "…ノア",
-  "en": "",
+  "en": "...Noir.",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -210,7 +210,7 @@
  {
   "id": "0219c4",
   "jp": "何？ディスティーン",
-  "en": "",
+  "en": "What is it, Destin?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -220,7 +220,7 @@
  {
   "id": "0219a4",
   "jp": "ノアはこれからどうするつもり？",
-  "en": "",
+  "en": "What are you going to do now, Noir?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -230,7 +230,7 @@
  {
   "id": "021998",
   "jp": "どうって…",
-  "en": "",
+  "en": "What am I going to do...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -240,7 +240,7 @@
  {
   "id": "021988",
   "jp": "えっと…あの…",
-  "en": "",
+  "en": "Um... well...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -251,7 +251,7 @@
  {
   "id": "021974",
   "jp": "どうしたの、ノア？",
-  "en": "",
+  "en": "What's wrong, Noir?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "11a844",
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -275,7 +275,7 @@
  {
   "id": "021960",
   "jp": "も、もう二度と…",
-  "en": "",
+  "en": "I-I never want to...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -285,7 +285,7 @@
  {
   "id": "021950",
   "jp": "もう二度と？",
-  "en": "",
+  "en": "Never again?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -295,7 +295,7 @@
  {
   "id": "021938",
   "jp": "デ、ディスティーンと…",
-  "en": "",
+  "en": "D-Destin, I don't want us to...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -305,7 +305,7 @@
  {
   "id": "11a83c",
   "jp": "僕と？",
-  "en": "",
+  "en": "Us...?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -315,7 +315,7 @@
  {
   "id": "021914",
   "jp": "ディスティーンと離れたくないの！",
-  "en": "",
+  "en": "I don't ever want to be apart from you again, Destin!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -325,7 +325,7 @@
  {
   "id": "021904",
   "jp": "ノ、ノア！？",
-  "en": "",
+  "en": "N-Noir!?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -335,7 +335,7 @@
  {
   "id": "0218ec",
   "jp": "お願い…ディスティーン",
-  "en": "",
+  "en": "Please... Destin...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -345,7 +345,7 @@
  {
   "id": "0218dc",
   "jp": "私と…私と…",
-  "en": "",
+  "en": "You and me... Could we...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -355,7 +355,7 @@
  {
   "id": "021874",
   "jp": "私、もう少しだけ…旅を続けようと思うの。ディスティーンを助ける為の旅だったんだけど…途中で色々学んで…",
-  "en": "",
+  "en": "I think I'm going to... keep traveling a little longer. I set out to save you, Destin... but I learned so much along the way...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -365,7 +365,7 @@
  {
   "id": "021868",
   "jp": "そう…か",
-  "en": "",
+  "en": "Oh... I see.",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -375,7 +375,7 @@
  {
   "id": "02182c",
   "jp": "…じゃあ僕も旅に出るよ。[n]ノアにふさわしい男になるために…",
-  "en": "",
+  "en": "...Then I'll go on a journey, too.[n]So I can become a man who's worthy of you, Noir...",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -385,7 +385,7 @@
  {
   "id": "021820",
   "jp": "えっ！？",
-  "en": "",
+  "en": "Huh!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -395,7 +395,7 @@
  {
   "id": "0217dc",
   "jp": "そしていつか…いつか僕がノアにふさわしい男になったら、その時は…",
-  "en": "",
+  "en": "And someday... someday, when I've become a man who's worthy of you, Noir, then...",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -405,7 +405,7 @@
  {
   "id": "0217c8",
   "jp": "…その時は……？",
-  "en": "",
+  "en": "...Then...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -415,7 +415,7 @@
  {
   "id": "021784",
   "jp": "その時はシャムール村に戻って一緒に暮らそう。あの頃と同じように…",
-  "en": "",
+  "en": "Then let's go back to Chamour Village, and live there together. Just like we used to...",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -425,7 +425,7 @@
  {
   "id": "021770",
   "jp": "ディスティーン…",
-  "en": "",
+  "en": "Destin...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -435,7 +435,7 @@
  {
   "id": "02175c",
   "jp": "息をしてない！？",
-  "en": "",
+  "en": "He's not breathing!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -445,7 +445,7 @@
  {
   "id": "021704",
   "jp": "なんで？どうして！？魔神は倒したはずなのに…なんでディスティーンが……どうしてなの！？",
-  "en": "",
+  "en": "Why? Why!? I defeated the Demon God... So why is Destin... Why!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -455,7 +455,7 @@
  {
   "id": "0216ec",
   "jp": "…遅すぎたのです…ノア",
-  "en": "",
+  "en": "...It was too late... Noir.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -465,7 +465,7 @@
  {
   "id": "0216d0",
   "jp": "そ、そんな！そんなのって…",
-  "en": "",
+  "en": "N-No! It can't be...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -475,7 +475,7 @@
  {
   "id": "11a834",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -504,7 +504,7 @@
  {
   "id": "02168c",
   "jp": "ニル様、何か…何かディスティーンを[n]助ける方法は無いんですか！？",
-  "en": "",
+  "en": "Nil-sama, isn't there something... anything I can do to save Destin!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -514,7 +514,7 @@
  {
   "id": "11a830",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -526,7 +526,7 @@
  {
   "id": "021668",
   "jp": "……全くないわけではありません…",
-  "en": "",
+  "en": "...It is not entirely impossible...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -536,7 +536,7 @@
  {
   "id": "021610",
   "jp": "あるんですか！？一体どうすればいいんです！？私に…私に出来ることなら[n]何だってします！",
-  "en": "",
+  "en": "There's a way!? What do I have to do!? If it's something I can do... I'll do anything!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -546,7 +546,7 @@
  {
   "id": "0215bc",
   "jp": "……彼の…ディスティーンの空になった生命力を満たすことが出来れば彼は蘇るのですが…",
-  "en": "",
+  "en": "If we could restore his... restore the life force Destin has lost, he would come back to life...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -556,7 +556,7 @@
  {
   "id": "0215a8",
   "jp": "生命力を…満たす？",
-  "en": "",
+  "en": "Restore... his life force?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -566,7 +566,7 @@
  {
   "id": "021550",
   "jp": "そう…。生命力を満たすということは誰か別の者の生命力を分け与えるということ…つまり…",
-  "en": "",
+  "en": "Yes... To restore it, someone else must share their own life force with him... In other words...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -576,7 +576,7 @@
  {
   "id": "021518",
   "jp": "……それは、つまり…私の命と引き替えなら……ってこと…",
-  "en": "",
+  "en": "...In other words... if I trade my own life for his...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -586,7 +586,7 @@
  {
   "id": "0214bc",
   "jp": "…ニ、ニル様、私の命を使ってくださいそれで…それでディスティーンを助けてあげて下さいっ！",
-  "en": "",
+  "en": "...N-Nil-sama, please use my life. Use it... and please, save Destin!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -596,7 +596,7 @@
  {
   "id": "021498",
   "jp": "…しかしノア、それではあなたが…",
-  "en": "",
+  "en": "...But Noir, then you would...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -606,7 +606,7 @@
  {
   "id": "021430",
   "jp": "構いません！私はディスティーンを助けるためにここまで来たんです！ここで助けられなかったら…私は一体…",
-  "en": "",
+  "en": "I don't care! I came all this way to save Destin! If I can't save him now... then what have I...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -616,7 +616,7 @@
  {
   "id": "0213f4",
   "jp": "ノア…。しかしあなたはそれで…それで本当に良いのですか？",
-  "en": "",
+  "en": "Noir... But is that... is that truly what you want?",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -626,7 +626,7 @@
  {
   "id": "0213a0",
   "jp": "…はい。元々ディスティーンに助けてもらった命です。……もう、ためらいはありません",
-  "en": "",
+  "en": "...Yes. It was Destin who saved this life of mine in the first place. ...I won't hesitate anymore.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -636,7 +636,7 @@
  {
   "id": "021364",
   "jp": "……それに私はディスティーンさえ無事でいてさえくれれば…",
-  "en": "",
+  "en": "...And besides, as long as Destin is safe... that's all I...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -646,7 +646,7 @@
  {
   "id": "02131c",
   "jp": "そうですか…。[n]わかりました。あなたがそう望むのなら仕方ありません…",
-  "en": "",
+  "en": "I see...[n]Very well. If that is what you wish, then there is nothing more I can say...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -656,7 +656,7 @@
  {
   "id": "021308",
   "jp": "…こ、ここは一体…",
-  "en": "",
+  "en": "...Wh-Where am I...?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -666,7 +666,7 @@
  {
   "id": "0212ec",
   "jp": "そ、そうだ！？ノ、ノアッ！",
-  "en": "",
+  "en": "Th-That's right! N-Noir!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -676,7 +676,7 @@
  {
   "id": "11a828",
   "jp": "！？",
-  "en": "",
+  "en": "!?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -687,7 +687,7 @@
  {
   "id": "0212b0",
   "jp": "ノア！どうしたんだ？ケガでもしたのかしっかりしろ！ノア！！",
-  "en": "",
+  "en": "Noir! What's wrong? Are you hurt? Hang in there! Noir!!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -697,7 +697,7 @@
  {
   "id": "021260",
   "jp": "……ノア？どうしたんだよ！？[n]目を開けてくれよ！一体どうしたっていうんだよ！？",
-  "en": "",
+  "en": "Noir? What's wrong!?[n]Please, open your eyes! What happened to you!?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -707,7 +707,7 @@
  {
   "id": "02123c",
   "jp": "目覚めたようですね…ディスティーン",
-  "en": "",
+  "en": "You are awake, I see... Destin.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -717,7 +717,7 @@
  {
   "id": "021218",
   "jp": "あんた誰だ！ノアに一体何をした！",
-  "en": "",
+  "en": "Who are you!? What did you do to Noir!?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -727,7 +727,7 @@
  {
   "id": "0211c4",
   "jp": "…私は大地の女神ニル…。ノアの願いで石化の呪いをかけられたあなたを生き返らせました",
-  "en": "",
+  "en": "I am Nil, goddess of the earth... A curse turned you to stone. At Noir's request, I brought you back to life.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -737,7 +737,7 @@
  {
   "id": "02118c",
   "jp": "…ノアは自分の命と引き替えに、あなたを救ったのです…",
-  "en": "",
+  "en": "...Noir saved you, in exchange for her own life...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -747,7 +747,7 @@
  {
   "id": "021158",
   "jp": "う、嘘だろ…？ノア！起きろ！起きてくれよ！ノア！",
-  "en": "",
+  "en": "Y-You're lying, right...? Noir! Wake up! Please, wake up! Noir!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -757,7 +757,7 @@
  {
   "id": "021108",
   "jp": "！？……息をしていない。[n]そんな…ノア！ノア！！[n]な、なんて事をしたんだっ！！",
-  "en": "",
+  "en": "!? ...She's not breathing.[n]No... Noir! Noir!![n]Wh-What have you done!!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -767,7 +767,7 @@
  {
   "id": "0210e8",
   "jp": "ノアーーーーーーーーーー！！！",
-  "en": "",
+  "en": "Noiiiiiiiiiir!!!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -777,7 +777,7 @@
  {
   "id": "0210c8",
   "jp": "そうだ！この甦生の秘宝なら…",
-  "en": "",
+  "en": "That's it! If I use the Relic of Revival...!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -787,7 +787,7 @@
  {
   "id": "0210ac",
   "jp": "動いてる！心臓が動いてる！",
-  "en": "",
+  "en": "It's beating! His heart is beating!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -797,7 +797,7 @@
  {
   "id": "02108c",
   "jp": "ディスティーンが生き返った！",
-  "en": "",
+  "en": "Destin's come back to life!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -807,7 +807,7 @@
  {
   "id": "02105c",
   "jp": "ディスティーン！ディスティーン！[n]目を覚まして",
-  "en": "",
+  "en": "Destin! Destin![n]Open your eyes!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -817,7 +817,7 @@
  {
   "id": "021048",
   "jp": "……………………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -827,7 +827,7 @@
  {
   "id": "021030",
   "jp": "ディスティーン…！？",
-  "en": "",
+  "en": "Destin...!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -837,7 +837,7 @@
  {
   "id": "020ff0",
   "jp": "ど、どうしたの、ディスティーン？[n]ねぇ、お願い目を覚まして！",
-  "en": "",
+  "en": "Wh-What's wrong, Destin?[n]Come on, please, open your eyes!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -847,7 +847,7 @@
  {
   "id": "020f9c",
   "jp": "ノア…。甦生の秘宝は…万能というわけではないのです。…魂は呼び戻せても心までは…",
-  "en": "",
+  "en": "Noir... The Relic of Revival... is not all-powerful. ...It can call back his soul, but not his mind...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -857,7 +857,7 @@
  {
   "id": "020f8c",
   "jp": "そ、そんな…",
-  "en": "",
+  "en": "N-No...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -867,7 +867,7 @@
  {
   "id": "020f60",
   "jp": "それじゃあ私は何で…何のためにここまで…！",
-  "en": "",
+  "en": "Then why did I... What did I come all this way for...!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -877,7 +877,7 @@
  {
   "id": "020f28",
   "jp": "ディスティーン！ディスティーーーン！目を覚ましてよ！！",
-  "en": "",
+  "en": "Destin! Destiiiiin! Open your eyes!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -887,7 +887,7 @@
  {
   "id": "020f1c",
   "jp": "お帰り…",
-  "en": "",
+  "en": "Welcome home...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -897,7 +897,7 @@
  {
   "id": "020f0c",
   "jp": "…お父さん…",
-  "en": "",
+  "en": "...Dad...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -907,7 +907,7 @@
  {
   "id": "020ecc",
   "jp": "今までよく頑張ったね、ノア。[n]疲れただろう、しばらくゆっくり…",
-  "en": "",
+  "en": "You've worked so hard all this time, Noir.[n]You must be tired. Why don't you rest here for a while...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -917,7 +917,7 @@
  {
   "id": "020eb0",
   "jp": "…お父さん！[n]…わ、私…",
-  "en": "",
+  "en": "...Dad![n]...I... I...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -927,7 +927,7 @@
  {
   "id": "020e90",
   "jp": "……なんだい？言ってみなさい",
-  "en": "",
+  "en": "...What is it? Go on, tell me.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -937,7 +937,7 @@
  {
   "id": "020e30",
   "jp": "…私、また旅に出たいの…[n]ううん、遠くへ行く訳じゃなくて、今までと同じように…旅を続けたい！",
-  "en": "",
+  "en": "...I want to go traveling again...[n]No, I don't mean somewhere far away. I want to keep traveling... just like I have been!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -947,7 +947,7 @@
  {
   "id": "020e24",
   "jp": "…ノア…",
-  "en": "",
+  "en": "...Noir...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -958,7 +958,7 @@
  {
   "id": "020e14",
   "jp": "…頑張りなさい",
-  "en": "",
+  "en": "...Go and do your best.",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -968,7 +968,7 @@
  {
   "id": "020e00",
   "jp": "…お、お父さん！！",
-  "en": "",
+  "en": "...D-Dad!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -978,7 +978,7 @@
  {
   "id": "020d9c",
   "jp": "そう言うだろう事は薄々感じでいたよ。ノア…色々学んできなさい。父さん、[n]もう心配していないから…",
-  "en": "",
+  "en": "I had a feeling you'd say that. Noir... go out and learn all you can. Your old dad[n]isn't worried anymore...",
   "box": "dialogue",
   "speaker": "バロン",
   "slots": [
@@ -988,7 +988,7 @@
  {
   "id": "020d8c",
   "jp": "…ありがとう！",
-  "en": "",
+  "en": "...Thank you!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -998,7 +998,7 @@
  {
   "id": "020d70",
   "jp": "…私…頑張ってくるから！",
-  "en": "",
+  "en": "...I'll... I'll do my best!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1008,9 +1008,9 @@
  {
   "id": "020d50",
   "jp": "みやげ話、楽しみにしているよ…",
-  "en": "",
+  "en": "I'll be looking forward to your stories...",
   "box": "dialogue",
-  "speaker": "ノア",
+  "speaker": "バロン",
   "slots": [
    "w:0f5970"
   ]
@@ -1018,7 +1018,7 @@
  {
   "id": "020d34",
   "jp": "お父さん…行ってきます！",
-  "en": "",
+  "en": "Dad... I'm off!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

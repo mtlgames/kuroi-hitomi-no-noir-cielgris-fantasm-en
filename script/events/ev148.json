@@ -2,7 +2,7 @@
  {
   "id": "036b00",
   "jp": "（あ、飛びリスの子供！トトそっくり！）",
-  "en": "",
+  "en": "(Oh, a baby flying squirrel! It looks just like Toto!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "036ae8",
   "jp": "（…ほら、おいで…）",
-  "en": "",
+  "en": "(...Here, come here...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "036a8c",
   "jp": "（あ、行っちゃった…。[n]おかしいなぁ…前はこういうの、得意だと思っていたんだけどなぁ…）",
-  "en": "",
+  "en": "(Oh, it ran away...[n]That's strange... I thought I used to be good at this sort of thing...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "036a38",
   "jp": "（そういえば、この前セリエナさんと会ったときも、子供が泣き止んでくれなかった…）",
-  "en": "",
+  "en": "(Come to think of it, when I ran into Celiena-san the other day, I couldn't get that child to stop crying, either...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "036a10",
   "jp": "（何か…ちょっと複雑な気持ちだなぁ…）",
-  "en": "",
+  "en": "(I don't know... I'm not sure how to feel about that...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0369f8",
   "jp": "おーい、ちびちゃん！",
-  "en": "",
+  "en": "Heeey, squirt!",
   "box": "dialogue",
   "speaker": "男の声",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0369d4",
   "jp": "……あ、ベルナールさん。こんにちは",
-  "en": "",
+  "en": "...Oh, Bernard-san. Hello.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "036968",
   "jp": "おいおい、ずいぶんと鈍い反応だな。[n]外を歩いているときは、もっと神経を[n]張りつめていないとダメじゃないか",
-  "en": "",
+  "en": "Whoa, now, that was some slow reaction. When you're out walking in the open, you've gotta stay sharper than that.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "03693c",
   "jp": "はい。でも今日はちょっと…[n]色々あって…",
-  "en": "",
+  "en": "Yes, I know. It's just that today...[n]well, a lot's happened...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "0368d4",
   "jp": "ふぅ。ま、そういうときもあるけどな。でも、一人前の冒険者たるもの、どんな事があっても平常心でいないとな",
-  "en": "",
+  "en": "*Sigh* Well, we all have days like that. But a full-fledged adventurer's gotta keep a level head, no matter what happens.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "036898",
   "jp": "まだまだ一人前になるには、時間がかかりそうだな、ちびちゃん",
-  "en": "",
+  "en": "Looks like you've still got a ways to go before you're a full-fledged adventurer, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "036888",
   "jp": "がんばれよ！",
-  "en": "",
+  "en": "Hang in there!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "036870",
   "jp": "あ、ベルナール…さん…",
-  "en": "",
+  "en": "Oh, Bernard... -san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "036854",
   "jp": "（まだ全然ダメ…かぁ…）",
-  "en": "",
+  "en": "(I'm still no good at all... huh...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "036824",
   "jp": "（もう時間も無いのに…。[n]ディスティーン…）",
-  "en": "",
+  "en": "(And there's hardly any time left...[n]Destin...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "0329b0",
   "jp": "ノアさん！[n]良かった、早いうちに見つかって…[n]大変な事を言い忘れていました！",
-  "en": "",
+  "en": "Noir-san![n]Thank goodness I found you so soon...[n]I forgot to tell you something terribly important!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03294c",
   "jp": "ノアさん！よかった…はぁ、はぁ…[n]ぶ、無事だったみたいですね！[n]ふぅ…。いや～、…探しましたよ！",
-  "en": "",
+  "en": "Noir-san! Thank goodness... *pant*, *pant*...[n]Y-You seem to be all right![n]Phew... Oh, I have been looking everywhere for you!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "032920",
   "jp": "ど、どうしたんですか？[n]そんな慌てて！？",
-  "en": "",
+  "en": "Wh-What's the matter?[n]Why are you in such a hurry!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0328f0",
   "jp": "実は先日教えた大地の神殿のことなんですけど…",
-  "en": "",
+  "en": "Well, it's about the Earth Temple I told you of the other day...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "032888",
   "jp": "あそこは魔獣の巣窟と化していて、[n]冒険慣れしていないノアさんに教える[n]ような場所ではなかったんですよ…",
-  "en": "",
+  "en": "The place has become a den of monsters. I should never have sent you there, Noir-san, when you are so new to adventuring...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "032878",
   "jp": "…デュランさん",
-  "en": "",
+  "en": "...Durand-san.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "032864",
   "jp": "はい、何でしょう？",
-  "en": "",
+  "en": "Yes, what is it?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "032844",
   "jp": "もう、行って来たんですけど…",
-  "en": "",
+  "en": "I've, um, already been there...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "11aa9c",
   "jp": "えっ！",
-  "en": "",
+  "en": "What!?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "032824",
   "jp": "何とか戻ってこれたんですけどね",
-  "en": "",
+  "en": "I did make it back somehow, though.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "0327bc",
   "jp": "私もあの時急いでいたとはいえ、[n]一番重要なことを言い忘れていて、大変申し訳ありませんでした、ノアさん",
-  "en": "",
+  "en": "I was in a hurry that day, but even so, I left out the most important thing of all. I am terribly sorry, Noir-san.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "032788",
   "jp": "ダンジョンでは、外に比べ強い魔獣が[n]潜んでいます",
-  "en": "",
+  "en": "The monsters that lurk in dungeons are stronger than those outside.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "03272c",
   "jp": "回復薬や脱出用のロープなどきちんと[n]準備さえして行けば、さほど難しい事は無いはずですが…",
-  "en": "",
+  "en": "Still, as long as you go well prepared, with healing medicine, a rope for escaping, and so on, it should not be all that difficult...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "11aa94",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -148,7 +148,7 @@
  {
   "id": "0326f4",
   "jp": "そうなんですか…。まだ神殿には行ってないんですけど…",
-  "en": "",
+  "en": "Oh, really...? I haven't actually been to the temple yet...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -158,7 +158,7 @@
  {
   "id": "0326d4",
   "jp": "そうですか…。それはよかった",
-  "en": "",
+  "en": "You haven't...? Oh, that is a relief.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -168,7 +168,7 @@
  {
   "id": "03269c",
   "jp": "実はダンジョンでは外に比べ強い魔獣が潜んでいまして…",
-  "en": "",
+  "en": "You see, the monsters that lurk in dungeons are stronger than those outside...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -178,7 +178,7 @@
  {
   "id": "032688",
   "jp": "はい。わかりました",
-  "en": "",
+  "en": "Okay. I'll be careful.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -188,7 +188,7 @@
  {
   "id": "032a00",
   "jp": "まだ行ってませんよ",
-  "en": "",
+  "en": "I haven't gone yet.",
   "box": "dialogue",
   "speaker": "ミッシェル",
   "slots": [

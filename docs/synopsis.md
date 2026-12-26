@@ -124,7 +124,7 @@ scripts: events/ev050.json events/ev051.json events/ev052.json events/ev163.json
 
 - Optional jobs, light comedy.
 - Cel: the barkeeper wants soil that burns; it is "a little" smelly. Noir digs, fights, reeks. Folken the smith uses it to cast a cannon that can "shoot to the stars" (01ceec; **literally true in ev110**). ev163: she forgot, or came too late. ev053: he forges her a sword she cannot use.
-- ev078-ev079: "slightly many" goblins turn out to be a pit full of them. Noir throws the barkeeper's own lecture on trust back at him. ev080: Bernard fell for the same job; she keeps quiet.
+- ev078-ev079: "a few more than usual" goblins turn out to be a pit full of them. Noir throws the barkeeper's own lecture on trust back at him. ev080: Bernard fell for the same job; she keeps quiet.
 - Hilhira: Noir signs on with Jean, and Mylene sends her to Ephan for a dress (ev049, ev103).
 - ev098: little Aile splashes mud on her; Aile's mother is the very dressmaker, Filey, who also remakes Noir's clothes. ev166: delivery on time / crumpled / ruined by a dungeon trip.
 - ev090: Mayla mistakes Noir for hired help. ev099-ev101: Mayla marries but has no dress; Filey sews one from curtains, for free. Noir thinks of Destin. ev003: the barkeeper mourns his idol's wedding.
@@ -225,15 +225,10 @@ scripts: events/ev171.json events/ev172.json events/ev070.json events/ev069.json
 
 ## Open questions
 
-Speaker labels that look wrong (check in the game before relying on them):
+Speaker labels: ten lines the original shows under the wrong name are corrected in the script and in the game
+(`SPOKEN_BY` in `tools/gametext.py`, D19). Still doubtful:
 
-- 01a870 (ev036) labeled Noir: Bernard explains the tunnel.
-- 01ba98, 01b9fc (ev047), 02288c, 0227d8 (ev067) labeled Coppe: Noir protesting. Probably 01bb14 too.
-- 01d690 (ev055) labeled barkeeper: Noir's thought.
-- 020d50 (ev064) labeled Noir: Baron, "I'll look forward to your stories."
-- 02c954 (ev106) labeled Waille: Noir repeating "back to the sea...".
-- 02e95c (ev111) labeled Noir: Caren telling her dream.
-- 032134 (ev128) labeled Noir: Bernard, "That's a shame."
+- 01bb14 (ev047) labeled Coppe: could be Noir protesting.
 - Menu choices or replies with a stray label: 014b14, 015afc, 01d20c, 01f234, 02d508, 02e51c, 02fc68, 032a00.
 
 Damaged or inconsistent text:

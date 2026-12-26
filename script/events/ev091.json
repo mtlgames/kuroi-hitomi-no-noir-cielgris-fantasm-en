@@ -2,7 +2,7 @@
  {
   "id": "11a94c",
   "jp": "（…）",
-  "en": "",
+  "en": "(...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "028840",
   "jp": "（……）",
-  "en": "",
+  "en": "(...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -23,7 +23,7 @@
  {
   "id": "028824",
   "jp": "（な、何か視線を感じる…）",
-  "en": "",
+  "en": "(I-I feel like someone's staring at me...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -34,7 +34,7 @@
  {
   "id": "028814",
   "jp": "（あの人だ…）",
-  "en": "",
+  "en": "(It's her...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -44,7 +44,7 @@
  {
   "id": "028800",
   "jp": "あ、あの～、何か…",
-  "en": "",
+  "en": "U-Um, can I help you...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -54,7 +54,7 @@
  {
   "id": "0287e8",
   "jp": "あんた…冒険者だろ？",
-  "en": "",
+  "en": "You... You're an adventurer, right?",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -64,7 +64,7 @@
  {
   "id": "0287cc",
   "jp": "え？ええ。そうですけど…",
-  "en": "",
+  "en": "Huh? Oh, yes. I am, but...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -74,7 +74,7 @@
  {
   "id": "0287b4",
   "jp": "うん。いい目をしてる…",
-  "en": "",
+  "en": "Yeah. I like that look in your eyes...",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -84,7 +84,7 @@
  {
   "id": "028780",
   "jp": "どうだ私と組まないか？私の仕事を手伝って欲しいんだ",
-  "en": "",
+  "en": "How about it? Want to team up? I could use a hand with a job.",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -94,7 +94,7 @@
  {
   "id": "028758",
   "jp": "えっ！？そんな…[n]急に言われましても…",
-  "en": "",
+  "en": "What!? But...[n]this is so sudden...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -104,7 +104,7 @@
  {
   "id": "02873c",
   "jp": "『おい、いたぞ！奴だ！』",
-  "en": "",
+  "en": "\"Hey, over there! That's her!\"",
   "box": "dialogue",
   "speaker": "男の声",
   "slots": [
@@ -114,7 +114,7 @@
  {
   "id": "028710",
   "jp": "ちっ！こんな所まで追っかけてきやがったか…",
-  "en": "",
+  "en": "Tch! They chased me all the way here...?",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "0286ec",
   "jp": "悪い続きはまた今度、縁があったらな",
-  "en": "",
+  "en": "Sorry. We'll finish this next time, if we're meant to meet again.",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -134,7 +134,7 @@
  {
   "id": "11a944",
   "jp": "じゃ！",
-  "en": "",
+  "en": "Later!",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -144,7 +144,7 @@
  {
   "id": "0286d0",
   "jp": "（な、何だったんだろう…）",
-  "en": "",
+  "en": "(Wh-What was that all about...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

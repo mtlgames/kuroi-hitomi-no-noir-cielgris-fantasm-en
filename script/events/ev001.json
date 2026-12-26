@@ -2,7 +2,7 @@
  {
   "id": "00f1f8",
   "jp": "よいしょ…っと",
-  "en": "",
+  "en": "Heave... ho!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "00f1b4",
   "jp": "ふぅ…いいお天気～！[n]あ～あ、水くみよりも…水遊びがしたいなぁ…",
-  "en": "",
+  "en": "Phew... What a beautiful day![n]Ahh, forget drawing water... I'd rather go play in it...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "00f198",
   "jp": "さてと、お昼の用意をして…",
-  "en": "",
+  "en": "Now then, better get lunch ready...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "00f18c",
   "jp": "ノ～ア～！",
-  "en": "",
+  "en": "Nooooir!",
   "box": "dialogue",
   "speaker": "男の子の声",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "11a5d0",
   "jp": "きゃ！",
-  "en": "",
+  "en": "Eek!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "00f150",
   "jp": "も、もう～おどかさないでよ。[n]ディスティーンのいじわる！",
-  "en": "",
+  "en": "G-Geez, don't scare me like that![n]You're so mean, Destin!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "00f100",
   "jp": "あはは！ごめんごめん。[n]…ところでノア、あしたコリンの滝に[n]遊びに行かない？",
-  "en": "",
+  "en": "Ahaha! Sorry, sorry.[n]Say, Noir, want to go play at Colline Falls tomorrow?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "00f0ec",
   "jp": "えっ！？あ、うん",
-  "en": "",
+  "en": "Huh!? Oh, uh-huh.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "00f0c4",
   "jp": "（独り言…聞こえちゃったのかなぁ…）",
-  "en": "",
+  "en": "(I was talking to myself... Did he hear all that...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "00f0b0",
   "jp": "あした迎えに行くよ",
-  "en": "",
+  "en": "I'll come get you tomorrow!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "00f09c",
   "jp": "じゃあね～ノア～！",
-  "en": "",
+  "en": "See you, Noir!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "11a5c8",
   "jp": "ふぅ～",
-  "en": "",
+  "en": "Whew...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "00f080",
   "jp": "う～ん、風が気持ちいい…",
-  "en": "",
+  "en": "Mmm, that breeze feels nice...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "00f068",
   "jp": "ノア～！早くおいでよ～",
-  "en": "",
+  "en": "Noir! Hurry up, come on!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "00f058",
   "jp": "えっ！あ、うん",
-  "en": "",
+  "en": "Huh!? Oh, coming!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "00f02c",
   "jp": "よぉし！さ～て泳ぐぞ～。[n]ノアも泳ぐだろ？",
-  "en": "",
+  "en": "All right! Time to swim![n]You're swimming too, right, Noir?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "00f014",
   "jp": "えっ！？えっと…あの…",
-  "en": "",
+  "en": "Huh!? Um... well...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "00efd4",
   "jp": "（お、泳ぐつもり無かったから着替え…[n]持ってきてないよぉ～）",
-  "en": "",
+  "en": "(I-I wasn't planning on swimming...[n]I didn't bring anything to change into!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -183,7 +183,7 @@
  {
   "id": "00efc0",
   "jp": "どうしたのノア？",
-  "en": "",
+  "en": "What's wrong, Noir?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -194,7 +194,7 @@
  {
   "id": "00efac",
   "jp": "ええ、ああ…うん",
-  "en": "",
+  "en": "Oh, uh... it's nothing...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -204,7 +204,7 @@
  {
   "id": "11a5c0",
   "jp": "…ん？",
-  "en": "",
+  "en": "...Hm?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -215,7 +215,7 @@
  {
   "id": "00ef98",
   "jp": "何かしら…あれ…？",
-  "en": "",
+  "en": "I wonder what that is... over there...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -225,7 +225,7 @@
  {
   "id": "00ef84",
   "jp": "…え？あれって？",
-  "en": "",
+  "en": "Huh? What's what?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -235,7 +235,7 @@
  {
   "id": "00ef44",
   "jp": "……ああ、本当だ。何だろうあの洞窟。今まであんなの無かったのに",
-  "en": "",
+  "en": "Oh, you're right. What's that cave doing there? There's never been one here before.",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -245,7 +245,7 @@
  {
   "id": "00ef20",
   "jp": "そうだ！ちょっと入ってみようよノア",
-  "en": "",
+  "en": "I know! Let's go in and take a look, Noir!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -255,7 +255,7 @@
  {
   "id": "11a5b8",
   "jp": "でも…",
-  "en": "",
+  "en": "But...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -265,7 +265,7 @@
  {
   "id": "00ef10",
   "jp": "大丈夫だよ！",
-  "en": "",
+  "en": "It's fine!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -275,7 +275,7 @@
  {
   "id": "00eee0",
   "jp": "ね、ねえ。やっぱり戻ろうよ～[n]ディスティーン…",
-  "en": "",
+  "en": "H-Hey, let's just go back, okay?[n]Destin...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -285,7 +285,7 @@
  {
   "id": "00eed0",
   "jp": "大丈夫だって",
-  "en": "",
+  "en": "I'm telling you, it's fine.",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -295,7 +295,7 @@
  {
   "id": "00eeb4",
   "jp": "（何か嫌な予感がする…）",
-  "en": "",
+  "en": "(I've got a bad feeling about this...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -305,7 +305,7 @@
  {
   "id": "00eea4",
   "jp": "ノア、早く！",
-  "en": "",
+  "en": "Noir, hurry up!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -315,7 +315,7 @@
  {
   "id": "00ee98",
   "jp": "う、うん…",
-  "en": "",
+  "en": "O-Okay...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -325,7 +325,7 @@
  {
   "id": "00ee60",
   "jp": "ほらっ、ディスティーン。もう行き止まりだよ。だから…",
-  "en": "",
+  "en": "See, Destin? It's a dead end. So let's...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -335,7 +335,7 @@
  {
   "id": "00ee3c",
   "jp": "この床…何か描いてある。何だろう…",
-  "en": "",
+  "en": "There's something drawn on this floor... I wonder what it is...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -345,7 +345,7 @@
  {
   "id": "11a5b0",
   "jp": "！？",
-  "en": "",
+  "en": "!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -357,7 +357,7 @@
  {
   "id": "00ee24",
   "jp": "ディスティーン…今の…",
-  "en": "",
+  "en": "Destin... just now, was that...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -367,7 +367,7 @@
  {
   "id": "00edf0",
   "jp": "わからない…。[n]それよりノア、そこから離れるんだ",
-  "en": "",
+  "en": "I don't know...[n]Never mind that, Noir. Get away from there!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -377,7 +377,7 @@
  {
   "id": "00eddc",
   "jp": "な、なに！？きゃ！",
-  "en": "",
+  "en": "Wh-What's happening!? Eek!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -387,7 +387,7 @@
  {
   "id": "00edcc",
   "jp": "ゴゴゴゴゴッ！",
-  "en": "",
+  "en": "RUMMMMMBLE!",
   "box": "dialogue",
   "slots": [
    "w:0edbd4"
@@ -396,7 +396,7 @@
  {
   "id": "00edb0",
   "jp": "お、おさまったみた…い！？",
-  "en": "",
+  "en": "I-I think it's stopp-- huh!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -406,7 +406,7 @@
  {
   "id": "00eda4",
   "jp": "……あっ！",
-  "en": "",
+  "en": "...Ah!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -416,7 +416,7 @@
  {
   "id": "00ed8c",
   "jp": "……１０００年ぶりか…",
-  "en": "",
+  "en": "...Has it been a thousand years...?",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -426,7 +426,7 @@
  {
   "id": "00ed78",
   "jp": "……ほぅ…人間…",
-  "en": "",
+  "en": "...Oh? Humans...",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -436,7 +436,7 @@
  {
   "id": "00ed68",
   "jp": "！？！？！？",
-  "en": "",
+  "en": "!?!?!?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -446,7 +446,7 @@
  {
   "id": "00ed58",
   "jp": "……人の子よ…",
-  "en": "",
+  "en": "...Child of man...",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -456,7 +456,7 @@
  {
   "id": "00ed34",
   "jp": "…我を封印から解いた事、感謝する…",
-  "en": "",
+  "en": "...You have freed me from my seal. For that, I thank you...",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -466,7 +466,7 @@
  {
   "id": "00ed1c",
   "jp": "…褒美に…我が直々に…",
-  "en": "",
+  "en": "...As your reward... I shall grant you, by my own hand...",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -476,7 +476,7 @@
  {
   "id": "00ed08",
   "jp": "…死をくれてやる…",
-  "en": "",
+  "en": "...death...",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -486,7 +486,7 @@
  {
   "id": "00ece4",
   "jp": "ノアー！逃げろーー！！でやぁぁぁ！",
-  "en": "",
+  "en": "Noir! Run!! Yaaaaah!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -496,7 +496,7 @@
  {
   "id": "00ecd8",
   "jp": "フンッ！",
-  "en": "",
+  "en": "Hmph!",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -506,7 +506,7 @@
  {
   "id": "00eccc",
   "jp": "はっ！？",
-  "en": "",
+  "en": "Wha--!?",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -516,7 +516,7 @@
  {
   "id": "00ecc0",
   "jp": "か、体が…",
-  "en": "",
+  "en": "M-My body...",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -526,7 +526,7 @@
  {
   "id": "00eca4",
   "jp": "ディ、ディスティーーーン！",
-  "en": "",
+  "en": "D-Destiiiiin!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -536,7 +536,7 @@
  {
   "id": "00ec90",
   "jp": "いやぁーーー！！！",
-  "en": "",
+  "en": "Nooooooo!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -546,7 +546,7 @@
  {
   "id": "00ec7c",
   "jp": "…ふん、まぁいい",
-  "en": "",
+  "en": "...Hmph. No matter.",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -556,7 +556,7 @@
  {
   "id": "00ec48",
   "jp": "人の子よ…おまえは生かしておいてやるふはははははっ",
-  "en": "",
+  "en": "Child of man... I will let you live. Hahahaha!",
   "box": "dialogue",
   "speaker": "？？？",
   "slots": [
@@ -566,7 +566,7 @@
  {
   "id": "00ec30",
   "jp": "……ディス…ティーン…",
-  "en": "",
+  "en": "...Des... tin...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -576,7 +576,7 @@
  {
   "id": "11a5ac",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "slots": [
    "w:0edc7c",
@@ -592,7 +592,7 @@
  {
   "id": "00ec1c",
   "jp": "………ア…ノア…",
-  "en": "",
+  "en": "...oir... Noir...",
   "box": "dialogue",
   "speaker": "女の声",
   "slots": [
@@ -602,7 +602,7 @@
  {
   "id": "00ec04",
   "jp": "………ノア…ここよ…",
-  "en": "",
+  "en": "...Noir... I am here...",
   "box": "dialogue",
   "speaker": "女の声",
   "slots": [
@@ -612,7 +612,7 @@
  {
   "id": "00ebf8",
   "jp": "だ、誰！？",
-  "en": "",
+  "en": "Wh-Who's there!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -622,7 +622,7 @@
  {
   "id": "00ebe0",
   "jp": "私は…大地の女神ニル…",
-  "en": "",
+  "en": "I am... Nil, goddess of the earth...",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -632,7 +632,7 @@
  {
   "id": "00ebcc",
   "jp": "大地の…女神…様？",
-  "en": "",
+  "en": "The goddess... of the earth...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -642,7 +642,7 @@
  {
   "id": "00ebac",
   "jp": "じゃあディスティーンを助けて！",
-  "en": "",
+  "en": "Then please, save Destin!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -652,7 +652,7 @@
  {
   "id": "00eb74",
   "jp": "ごめんなさいノア。私に彼を助ける力は無いわ…。ただ…",
-  "en": "",
+  "en": "I'm sorry, Noir. I don't have the power to save him... Only...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -662,7 +662,7 @@
  {
   "id": "11a5a4",
   "jp": "ただ？",
-  "en": "",
+  "en": "Only...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -672,7 +672,7 @@
  {
   "id": "00eb2c",
   "jp": "教える事はできるわ。あの者は魔神。遙か昔、私と私の姉たちで封印した者",
-  "en": "",
+  "en": "I can at least tell you what I know. That was the Demon God. Long, long ago, my sisters and I sealed him away.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -682,7 +682,7 @@
  {
   "id": "00eb20",
   "jp": "魔…神？",
-  "en": "",
+  "en": "The Demon... God?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -692,7 +692,7 @@
  {
   "id": "00eac8",
   "jp": "そうです。しかし時が経ち封印の力が[n]弱まったのでしょう。[n]魔神は復活してしまいました…",
-  "en": "",
+  "en": "Yes. But time has passed, and the seal must have weakened.[n]The Demon God has awakened once more...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -702,7 +702,7 @@
  {
   "id": "00ea74",
   "jp": "だから、魔神を倒せれば…もう一度封印できれば彼を助ける事ができるかもしれません…",
-  "en": "",
+  "en": "So if you could defeat the Demon God... if he could be sealed once again, it might be possible to save your friend...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -712,7 +712,7 @@
  {
   "id": "00ea64",
   "jp": "本当ですかっ！",
-  "en": "",
+  "en": "Do you mean it!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -722,7 +722,7 @@
  {
   "id": "00ea50",
   "jp": "約束はできません…",
-  "en": "",
+  "en": "I can make no promises...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -732,7 +732,7 @@
  {
   "id": "00e9f4",
   "jp": "ですが、このまま魔神を放っておけば[n]彼だけでなく、沢山の人たちが命を[n]落とす事になります…",
-  "en": "",
+  "en": "But if the Demon God is left to do as he likes, your friend will not be the only one. A great many people will lose their lives...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -742,7 +742,7 @@
  {
   "id": "00e9d0",
   "jp": "…わかりました。私やってみます！",
-  "en": "",
+  "en": "...I understand. I'll do it!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -752,7 +752,7 @@
  {
   "id": "00e9b0",
   "jp": "大変な…大変な旅になりますよ",
-  "en": "",
+  "en": "It will be a hard... a very hard journey.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -762,7 +762,7 @@
  {
   "id": "00e99c",
   "jp": "覚悟はできています",
-  "en": "",
+  "en": "I'm ready for it.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -772,7 +772,7 @@
  {
   "id": "00e950",
   "jp": "…そう。あなたは強い子ね。[n]わかりました。[n]私にできる精一杯の事ですが…",
-  "en": "",
+  "en": "...I see. You're a strong girl.[n]Very well.[n]This is all I can do for you, but...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -782,7 +782,7 @@
  {
   "id": "00e908",
   "jp": "今あなたに魔法の力を授けました。しかし、今の力では到底魔神は倒せません",
-  "en": "",
+  "en": "I have just given you the power of magic. But as you are now, you could never hope to defeat the Demon God.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -792,7 +792,7 @@
  {
   "id": "00e8c8",
   "jp": "後はあなた自身が努力し成長して魔神を倒す力を手に入れて下さい",
-  "en": "",
+  "en": "The rest is up to you. Work hard, grow, and gain the strength to defeat the Demon God.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -802,7 +802,7 @@
  {
   "id": "11a59c",
   "jp": "はい！",
-  "en": "",
+  "en": "I will!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -818,7 +818,7 @@
  {
   "id": "00e88c",
   "jp": "私はいつでもあなたを見守っています。挫けずに頑張って下さい",
-  "en": "",
+  "en": "I am always watching over you. Don't lose heart, Noir. Keep going.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -828,7 +828,7 @@
  {
   "id": "00e880",
   "jp": "ニル様…",
-  "en": "",
+  "en": "Nil-sama...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -838,7 +838,7 @@
  {
   "id": "00e86c",
   "jp": "……ディスティーン",
-  "en": "",
+  "en": "...Destin.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -848,7 +848,7 @@
  {
   "id": "00e860",
   "jp": "…絶対に…",
-  "en": "",
+  "en": "...No matter what...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -858,7 +858,7 @@
  {
   "id": "00e84c",
   "jp": "…絶対に助けるから",
-  "en": "",
+  "en": "...No matter what, I'm going to save you.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

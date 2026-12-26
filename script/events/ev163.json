@@ -2,7 +2,7 @@
  {
   "id": "03ac30",
   "jp": "おっ？ネーチャン、頼んでおいたものは持ってきたかい？",
-  "en": "",
+  "en": "Oh? Hey, miss, did ya bring me what I asked for?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03ac10",
   "jp": "…え？頼んでおいたもの…って…",
-  "en": "",
+  "en": "...Huh? What you... asked for...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "03abc4",
   "jp": "おいおいおいネーチャン！[n]そりゃ無いぜ！[n]『燃える土』だよ！『燃える土』！",
-  "en": "",
+  "en": "Whoa, whoa, whoa, miss![n]You're killin' me here![n]The \"burning soil\"! The \"burning soil\"!",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03ab94",
   "jp": "ああっ！！…す…すいません…[n]忘れてました…",
-  "en": "",
+  "en": "Aah!! ...I-I'm so sorry...[n]I forgot...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "03ab4c",
   "jp": "かーっ！忘れてた！？やれやれ…フォルケンさんになんて言ったらいいか…",
-  "en": "",
+  "en": "Argh! You forgot!? Oh, brother... What am I gonna tell Folken-san...?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "03ab38",
   "jp": "本当にすいません…",
-  "en": "",
+  "en": "I really am sorry...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "03ab04",
   "jp": "ネーチャン、商売は信頼関係だぜ！[n]今後気をつけな",
-  "en": "",
+  "en": "Listen, miss. Business runs on trust![n]Don't let it happen again.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -73,7 +73,7 @@
  {
   "id": "03aae8",
   "jp": "はい。以後気をつけます…",
-  "en": "",
+  "en": "Yes, sir. I'll be more careful from now on...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -84,7 +84,7 @@
  {
   "id": "03aaa4",
   "jp": "おっ！ネーチャン。[n]…そうだ、この前の『燃える土』の件なんだがな…",
-  "en": "",
+  "en": "Oh! Hey, miss.[n]...Right, about that \"burning soil\" job from a while back...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -94,7 +94,7 @@
  {
   "id": "03aa84",
   "jp": "あ、はい！持ってきました！！",
-  "en": "",
+  "en": "Oh, yes! I've brought it!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -104,7 +104,7 @@
  {
   "id": "03aa68",
   "jp": "あれ、もういらないからさ",
-  "en": "",
+  "en": "Yeah, uh, we don't need it anymore.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -114,7 +114,7 @@
  {
   "id": "03aa4c",
   "jp": "ええっ！！そ、そんなぁ…",
-  "en": "",
+  "en": "What!? B-But that's not fair...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "03aa0c",
   "jp": "そんなぁ…って言われてもねえ…[n]もう期日とっくに過ぎてるしなぁ",
-  "en": "",
+  "en": "\"Not fair,\" she says...[n]You're way past the deadline, ya know.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -134,7 +134,7 @@
  {
   "id": "03a9f8",
   "jp": "そ、そういえば…",
-  "en": "",
+  "en": "N-Now that you mention it...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

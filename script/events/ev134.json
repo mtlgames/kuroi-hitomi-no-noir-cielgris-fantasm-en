@@ -2,7 +2,7 @@
  {
   "id": "0332fc",
   "jp": "あ、デュランさん！",
-  "en": "",
+  "en": "Oh, Durand-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0332cc",
   "jp": "ああ、ノアさん。偶然ですね、仕事か何かですか？",
-  "en": "",
+  "en": "Ah, Noir-san. What a coincidence. Are you here on a job?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "033260",
   "jp": "ええ、魔神を倒す為の魔法を集めるといっても、生活する為のお金がないと…。デュランさんはどうしたんですか？",
-  "en": "",
+  "en": "Yes. I'm collecting spells to defeat the Demon God, but I still need money to live on... What about you, Durand-san?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03320c",
   "jp": "私は魔神退治のための情報集めです。[n]とにかく色々なところを歩き情報を探さないと……",
-  "en": "",
+  "en": "I am gathering information for the fight against the Demon God. I must travel far and wide to learn what I can...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0331bc",
   "jp": "おお…神官様じゃ…。ありがたや、ありがたや。どうかこのジジめに神々の祝福を…",
-  "en": "",
+  "en": "Ohh... It's a priest... Bless you, bless you. Please, grant this old codger the blessing of the gods...",
   "box": "dialogue",
   "speaker": "おじいさん",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "033168",
   "jp": "おじいさん、元気でいてくださいね。[n]いつか外に魔獣のいない平和なときが来ますから…",
-  "en": "",
+  "en": "Please stay well, sir. Someday a peaceful time will come, when there are no monsters outside...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "033148",
   "jp": "おお、ありがたや、ありがたや…",
-  "en": "",
+  "en": "Ohh, bless you, bless you...",
   "box": "dialogue",
   "speaker": "おじいさん",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "0330ec",
   "jp": "（う～ん、神官さんってこんなにみんな[n]　から信頼されてる仕事だったんだ[n]　…知らなかった）",
-  "en": "",
+  "en": "(Hmm, I never knew priests were so trusted by everyone...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

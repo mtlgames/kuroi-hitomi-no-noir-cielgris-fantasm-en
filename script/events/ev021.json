@@ -2,7 +2,7 @@
  {
   "id": "016170",
   "jp": "（デュランさんだ！）",
-  "en": "",
+  "en": "(It's Durand-san!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -13,7 +13,7 @@
  {
   "id": "016160",
   "jp": "デュランさん！",
-  "en": "",
+  "en": "Durand-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -24,7 +24,7 @@
  {
   "id": "01613c",
   "jp": "ん？…あぁ、ノアさん。こんにちは…",
-  "en": "",
+  "en": "Hm? ...Ah, Noir-san. Hello...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -34,7 +34,7 @@
  {
   "id": "016130",
   "jp": "はいっ！",
-  "en": "",
+  "en": "Here you go!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -44,7 +44,7 @@
  {
   "id": "016104",
   "jp": "あっ！[n]『虹色の円盤』ど、どこでこれを…",
-  "en": "",
+  "en": "Ah![n]The \"Rainbow Disc\"! Wh-Where did you find this...?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -54,7 +54,7 @@
  {
   "id": "0160e0",
   "jp": "ヒルヒラの自由市場で見つけたんです",
-  "en": "",
+  "en": "I found it at the Free Market in Hilhira.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -64,7 +64,7 @@
  {
   "id": "016098",
   "jp": "そうだったんですか…。[n]ノアさん本当にありがとう！これは私の気持ちです",
-  "en": "",
+  "en": "So that is where it was...[n]Noir-san, thank you so very much! Please accept this as a token of my gratitude.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -74,7 +74,7 @@
  {
   "id": "01607c",
   "jp": "銀貨７０００枚を手に入れた",
-  "en": "",
+  "en": "7000 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f0960"
@@ -83,7 +83,7 @@
  {
   "id": "01605c",
   "jp": "よかったですね…デュランさん…",
-  "en": "",
+  "en": "I'm so happy for you, Durand-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "016028",
   "jp": "デュランさん！[n]『虹色の円盤』見つかりましたよ！",
-  "en": "",
+  "en": "Durand-san![n]I found your \"Rainbow Disc\"!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "01601c",
   "jp": "えっ！？",
-  "en": "",
+  "en": "What!?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "015ff8",
   "jp": "ヒルヒラの自由市場にあったんです！",
-  "en": "",
+  "en": "It was at the Free Market in Hilhira!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "015fc0",
   "jp": "自由市場ですか…とにかくノアさん、[n]本当にありがとう！",
-  "en": "",
+  "en": "The Free Market...? In any case, Noir-san, thank you so very much!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "015f9c",
   "jp": "これから自由市場に行ってみます！",
-  "en": "",
+  "en": "I shall go to the Free Market right away!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "015f6c",
   "jp": "…ああ、これでまた、妻や子供の姿が[n]見られる…",
-  "en": "",
+  "en": "...Ah, now I can see my wife and child again...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "11a6d0",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -166,7 +166,7 @@
  {
   "id": "015f4c",
   "jp": "…ノアさん？どうかしましたか？",
-  "en": "",
+  "en": "...Noir-san? Is something the matter?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -176,7 +176,7 @@
  {
   "id": "015f04",
   "jp": "…デュランさん…。家にはもう長いこと帰っていないんじゃないんですか？",
-  "en": "",
+  "en": "...Durand-san... You haven't been home in a very long time, have you?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -186,7 +186,7 @@
  {
   "id": "015e98",
   "jp": "え？ええ…。ですが、仕方有りません。神に仕える身としては、これしきの事で寂しがってなどいられませんから…",
-  "en": "",
+  "en": "Pardon? No, I suppose not... But there is no way around it. As a servant of the gods, I can hardly let a little homesickness get the better of me...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -196,7 +196,7 @@
  {
   "id": "015e68",
   "jp": "でも…それじゃ…[n]ミッシェルちゃんが可哀想…",
-  "en": "",
+  "en": "But... then...[n]I feel so sorry for Michelle-chan...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -206,7 +206,7 @@
  {
   "id": "015e58",
   "jp": "ノア…さん？",
-  "en": "",
+  "en": "Noir...-san?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -216,7 +216,7 @@
  {
   "id": "015e10",
   "jp": "私、お母さんがいないんです。まだ私が小さかった頃に病気で死んじゃって…",
-  "en": "",
+  "en": "I don't have a mother. She got sick and died back when I was little...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -226,7 +226,7 @@
  {
   "id": "015dc0",
   "jp": "…子供って、両親にそばにいて欲しいんです。だからたまには家に帰ってあげて下さい",
-  "en": "",
+  "en": "...Children want their parents to be there with them. So please, go home to her once in a while.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -236,7 +236,7 @@
  {
   "id": "015db0",
   "jp": "……ノアさん",
-  "en": "",
+  "en": "...Noir-san.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -246,7 +246,7 @@
  {
   "id": "015da4",
   "jp": "そうですね",
-  "en": "",
+  "en": "You are right.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -256,7 +256,7 @@
  {
   "id": "015d7c",
   "jp": "ご、ごめんなさい。[n]生意気な事言って…",
-  "en": "",
+  "en": "I-I'm sorry.[n]It's not my place to say that...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -266,7 +266,7 @@
  {
   "id": "015d34",
   "jp": "でも！…でも…これだけは、どうしても言いたかったんです…[n]ごめんなさい",
-  "en": "",
+  "en": "But! ...But... it was the one thing I just had to tell you...[n]I'm sorry.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -276,7 +276,7 @@
  {
   "id": "015cf4",
   "jp": "ノアさん…。いや私こそ大切な事を[n]思い出させて貰ったみたいです",
-  "en": "",
+  "en": "Noir-san... No, it is I who should thank you. You seem to have reminded me of something important.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -286,7 +286,7 @@
  {
   "id": "015cc0",
   "jp": "そうだ！これから二人に会いに行ったらどうですか？",
-  "en": "",
+  "en": "I know! Why don't you go and see them right now?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -296,7 +296,7 @@
  {
   "id": "015ca8",
   "jp": "こ、これからですか？",
-  "en": "",
+  "en": "R-Right now?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -306,7 +306,7 @@
  {
   "id": "015c98",
   "jp": "はい！これから",
-  "en": "",
+  "en": "Yes! Right now!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -316,7 +316,7 @@
  {
   "id": "015c88",
   "jp": "そ、そうですね",
-  "en": "",
+  "en": "Y-Yes, why not?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -326,7 +326,7 @@
  {
   "id": "015c2c",
   "jp": "ノアさん。本当にありがとう。[n]『虹色の円盤』のことも、大切な事を思い出させてくれたことも…",
-  "en": "",
+  "en": "Noir-san, thank you so much. For the \"Rainbow Disc\", and for reminding me of something so important...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -336,7 +336,7 @@
  {
   "id": "015bf8",
   "jp": "いいんですよ。それより早く二人に会いに行って下さい",
-  "en": "",
+  "en": "You're welcome! Now hurry up and go see them.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -346,7 +346,7 @@
  {
   "id": "015bdc",
   "jp": "はい！それでは失礼します",
-  "en": "",
+  "en": "I will! If you'll excuse me, then!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -356,7 +356,7 @@
  {
   "id": "015bcc",
   "jp": "（家族…か…）",
-  "en": "",
+  "en": "(Family... huh...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -366,7 +366,7 @@
  {
   "id": "015bb0",
   "jp": "あっ、それからノアさん！",
-  "en": "",
+  "en": "Oh, and one more thing, Noir-san!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -376,7 +376,7 @@
  {
   "id": "015ba4",
   "jp": "は、はい",
-  "en": "",
+  "en": "Y-Yes?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -386,7 +386,7 @@
  {
   "id": "015b44",
   "jp": "私の家はバスター村にありますから、[n]よろしかったら旅の途中にでも寄ってみて下さい。大歓迎ですよ",
-  "en": "",
+  "en": "My home is in the village of Bastor. If you like, do drop by in the course of your travels. You will be most welcome!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -396,7 +396,7 @@
  {
   "id": "015b28",
   "jp": "（私も…たまには帰ろ…）",
-  "en": "",
+  "en": "(Maybe I should go home once in a while, too...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

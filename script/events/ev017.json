@@ -2,7 +2,7 @@
  {
   "id": "014ef8",
   "jp": "（…大変！女の子が魔獣に襲われている！　助けなきゃ！）",
-  "en": "",
+  "en": "(...Oh no! A monster's attacking a little girl! I have to help her!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "014eb0",
   "jp": "（……って、あれ？なんか様子が変…。[n]　どうみても魔獣がやられてるわ）",
-  "en": "",
+  "en": "(...Wait, huh? Something's not right here... Any way you look at it, it's the monster that's getting beaten up.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "014e78",
   "jp": "（あっ…倒しちゃった。[n]　…とりあえず行ってみよう）",
-  "en": "",
+  "en": "(Oh... She beat it.[n]...I guess I'll go over there, anyway.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "014e58",
   "jp": "ね、ねぇ…大丈夫？怪我はない？",
-  "en": "",
+  "en": "H-Hey... Are you all right? You're not hurt, are you?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "014e48",
   "jp": "……大丈夫…",
-  "en": "",
+  "en": "...I'm all right...",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "014e2c",
   "jp": "あっ！？あなた、この前の…",
-  "en": "",
+  "en": "Oh!? You're the girl from the other day...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "014df0",
   "jp": "魔法が使えるなんてすごいのね。[n]ねぇ、名前はなんていうの？",
-  "en": "",
+  "en": "You can use magic? That's amazing.[n]Say, what's your name?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "014dc4",
   "jp": "えっと、お姉ちゃんはね、ノアっていうんだよ",
-  "en": "",
+  "en": "Um, my name's Noir.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "014db4",
   "jp": "……ルーシア…",
-  "en": "",
+  "en": "...Lucia...",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "014d94",
   "jp": "ルーシアちゃんか、いい名前だね",
-  "en": "",
+  "en": "Lucia-chan, huh? That's a pretty name.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "014d64",
   "jp": "その子は？ワンちゃんの名前はなんて[n]いうの？",
-  "en": "",
+  "en": "And who's this? What's your doggy's name?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "014d54",
   "jp": "……ワーズ…",
-  "en": "",
+  "en": "...Waz...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "014d30",
   "jp": "……ワーズ…犬じゃない…狼…だもん",
-  "en": "",
+  "en": "...Waz... isn't a dog... He's a wolf... He is...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "014cec",
   "jp": "ふうん、ワーズっていうんだ」[n]（お、狼！？か、咬まれないかな？）",
-  "en": "",
+  "en": "Oh, so his name is Waz.[n](W-Wolf!? H-He's not going to bite me, is he?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "014ccc",
   "jp": "……大丈夫…ワーズ、いい子…",
-  "en": "",
+  "en": "...It's all right... Waz is good...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "014c6c",
   "jp": "そ、そう。あっ、ルーシアちゃんはこの先の街まで行くんでしょ？危ないから[n]私と一緒に行こうか？",
-  "en": "",
+  "en": "I-I see. Oh, you're headed for the next town, aren't you, Lucia-chan? It's dangerous, so why don't I come with you?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "014c48",
   "jp": "……いい。…ワーズがいるから大丈夫",
-  "en": "",
+  "en": "...No. ...I have Waz. I'm all right.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "014c10",
   "jp": "そんなこと言わないで…ね？[n]お姉ちゃんと一緒に行こう",
-  "en": "",
+  "en": "Oh, don't say that... Okay?[n]Come with me.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "014c04",
   "jp": "……うん…",
-  "en": "",
+  "en": "...Okay...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "014bbc",
   "jp": "…ふうん、そうなんだ。ルーシアちゃんとワーズ、二人だけで旅してるんだ",
-  "en": "",
+  "en": "...Oh, I see. So you and Waz are traveling all by yourselves, Lucia-chan.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "014b78",
   "jp": "…そっか、お姉ちゃんもねお母さんが[n]いないんだ。病気で死んじゃった",
-  "en": "",
+  "en": "...I see. I don't have a mom either, you know. She got sick and died.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "014b30",
   "jp": "それにね、お姉ちゃんにもいつも一緒にいるお友達がいるんだよ……ほらっ",
-  "en": "",
+  "en": "And you know what? Your big sis has a friend who's always with her, too... See?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

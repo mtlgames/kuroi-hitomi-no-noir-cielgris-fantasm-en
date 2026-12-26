@@ -2,7 +2,7 @@
  {
   "id": "024be8",
   "jp": "（…ディスティーン…）",
-  "en": "",
+  "en": "(...Destin...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "024bc8",
   "jp": "（結界を…通り抜けられた！）",
-  "en": "",
+  "en": "(I got through... the barrier!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "024ba4",
   "jp": "（何か…見えない壁があるみたい…）",
-  "en": "",
+  "en": "(It's like there's... a wall I can't see...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "024b84",
   "jp": "（デュランさんの作った結界…）",
-  "en": "",
+  "en": "(The barrier Durand-san made...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "024b48",
   "jp": "（まだ私には通れない…。[n]もっと…もっと強くならなきゃ）",
-  "en": "",
+  "en": "(I can't get through it yet...[n]I have to get stronger... much stronger.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "03b53c",
   "jp": "あら、ノアさん。そういえば、前に頼んだ服は持ってきてくれまして？",
-  "en": "",
+  "en": "Oh, Noir-san. That reminds me, have you brought me the dress I asked you for?",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "03b52c",
   "jp": "はい、ここに",
-  "en": "",
+  "en": "Yes, it's right here.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "03b510",
   "jp": "ありがとう。[n]これはお礼よ",
-  "en": "",
+  "en": "Thank you.[n]This is for your trouble.",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03b4f4",
   "jp": "銀貨１０００枚を手に入れた",
-  "en": "",
+  "en": "1000 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:1005e0"
@@ -41,7 +41,7 @@
  {
   "id": "03b4c0",
   "jp": "…こんなにたくさん…[n]あ、ありがとうございます！",
-  "en": "",
+  "en": "...This much...?[n]Th-Thank you very much!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -51,7 +51,7 @@
  {
   "id": "03b480",
   "jp": "いいのよ、私が頼んだんですから。[n]また何かあったらお願いするわ",
-  "en": "",
+  "en": "Not at all, I was the one who asked.[n]If anything else comes up, I'll be sure to call on you.",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [
@@ -61,7 +61,7 @@
  {
   "id": "11ac00",
   "jp": "はい！",
-  "en": "",
+  "en": "Okay!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -71,7 +71,7 @@
  {
   "id": "03b428",
   "jp": "あら、ノアさん。[n]…そういえば、以前服を取ってきて欲しいと頼んだような気がしますけど…",
-  "en": "",
+  "en": "Oh, Noir-san.[n]...Now, I do seem to recall asking you to fetch me a dress, some time ago...",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "03b3c4",
   "jp": "え！？あ！す、すいません！[n]ずっと前に取ってきていたんですが、すっかり忘れていて…。はい、これです",
-  "en": "",
+  "en": "Huh!? Oh! I-I'm sorry![n]I picked it up ages ago, and then it completely slipped my mind... Here, this is it.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "03b370",
   "jp": "あらあら、こんなにしわになっちゃって服を運ぶときには気をつけていただきたいですわ",
-  "en": "",
+  "en": "My, my, just look at all these wrinkles. I would so appreciate it if you took care when carrying clothes.",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "03b360",
   "jp": "…すいません…",
-  "en": "",
+  "en": "...I'm sorry...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -114,7 +114,7 @@
  {
   "id": "03b30c",
   "jp": "ま、一応期限は設けていませんから、依頼料は払うけど、今後は気をつけてちょうだいね",
-  "en": "",
+  "en": "Well, I didn't set a deadline, after all, so I shall pay you your fee. But do take more care in future, won't you?",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [
@@ -124,7 +124,7 @@
  {
   "id": "03b2f0",
   "jp": "はい…以後気をつけます…",
-  "en": "",
+  "en": "Yes, ma'am... I'll be more careful from now on...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -134,7 +134,7 @@
  {
   "id": "03b2d4",
   "jp": "銀貨３００枚を手に入れた",
-  "en": "",
+  "en": "300 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:100630"
@@ -143,7 +143,7 @@
  {
   "id": "03b278",
   "jp": "まあ！！何これ！しわだらけの汚れだらけじゃない！…あなた！服持って何処に行ってらしたの！？",
-  "en": "",
+  "en": "Good heavens!! What is this!? It's all wrinkles and filth! ...You! Where in the world did you go with my dress!?",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "03b220",
   "jp": "ちょ、ちょっと帰りついでに、遺跡の[n]探険を…と思って…あははっ…[n]…す、すいません！",
-  "en": "",
+  "en": "W-Well, it was on my way back, so I thought I'd just... explore some ruins... Ahaha...[n]...I-I'm so sorry!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "03b1d0",
   "jp": "…ふぅ…服みたいな繊細なものをあなたに頼んだのが、そもそもの間違いだったようね",
-  "en": "",
+  "en": "...*Sigh*... I suppose the mistake was mine, for trusting you with something as delicate as a dress.",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "036800",
   "jp": "（はっ！な、何？この人達は……）",
-  "en": "",
+  "en": "(Ah! Wh-What? Who are these people...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0367c8",
   "jp": "よう、こんな酒場に姉ちゃんが来る[n]なんて珍しいなぁ！",
-  "en": "",
+  "en": "Hey there! Ain't every day we get a girlie like you in a joint like this!",
   "box": "dialogue",
   "speaker": "チンピラＡ",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0367a8",
   "jp": "丁度いいや、俺達と飲もうぜ！",
-  "en": "",
+  "en": "Perfect timin'! C'mon, have a drink with us!",
   "box": "dialogue",
   "speaker": "チンピラＢ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03679c",
   "jp": "な、何！？",
-  "en": "",
+  "en": "Wh-What!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "036764",
   "jp": "まあまあ、いいじゃねえかよ！[n]減るもんじゃねえしさぁ！",
-  "en": "",
+  "en": "Aw, c'mon, what's the harm!?[n]It ain't gonna cost ya nothin'!",
   "box": "dialogue",
   "speaker": "チンピラＡ",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "036744",
   "jp": "やめてください！！やめないと…",
-  "en": "",
+  "en": "Please stop it!! If you don't...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "036718",
   "jp": "やめないと？やめないとどうするって？え？",
-  "en": "",
+  "en": "If we don't? If we don't, you're gonna do what? Huh?",
   "box": "dialogue",
   "speaker": "チンピラＡ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "0366f4",
   "jp": "やめないと、痛い目に遭いますよ！",
-  "en": "",
+  "en": "If you don't, you're going to get hurt!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0366b8",
   "jp": "ほ～う、遭わせてもらおうじゃないか。へっへ～、楽しみだぜ！",
-  "en": "",
+  "en": "Ohhh? Then go on and hurt us. Heh heh, I can't wait!",
   "box": "dialogue",
   "speaker": "チンピラＢ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "11ab34",
   "jp": "ドンッ",
-  "en": "",
+  "en": "Thud!",
   "box": "dialogue",
   "slots": [
    "w:0fe7c0"
@@ -101,7 +101,7 @@
  {
   "id": "0366ac",
   "jp": "きゃっ！！",
-  "en": "",
+  "en": "Eek!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -111,7 +111,7 @@
  {
   "id": "0366a0",
   "jp": "がぶっ！",
-  "en": "",
+  "en": "Chomp!",
   "box": "dialogue",
   "slots": [
    "w:0fe7d0"
@@ -120,7 +120,7 @@
  {
   "id": "036690",
   "jp": "痛って～っ！！",
-  "en": "",
+  "en": "YEOWCH!!",
   "box": "dialogue",
   "speaker": "チンピラＢ",
   "slots": [
@@ -130,7 +130,7 @@
  {
   "id": "036684",
   "jp": "ふーっ！",
-  "en": "",
+  "en": "Fshh!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -140,7 +140,7 @@
  {
   "id": "036674",
   "jp": "この野郎！！",
-  "en": "",
+  "en": "Why, you little...!!",
   "box": "dialogue",
   "speaker": "チンピラＡ",
   "slots": [
@@ -150,7 +150,7 @@
  {
   "id": "036658",
   "jp": "いい加減に、して～っ！！",
-  "en": "",
+  "en": "That's... ENOUGH!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -160,7 +160,7 @@
  {
   "id": "03664c",
   "jp": "バシッ！！",
-  "en": "",
+  "en": "Smack!!",
   "box": "dialogue",
   "slots": [
    "w:0fe800"
@@ -169,7 +169,7 @@
  {
   "id": "03662c",
   "jp": "ちくしょー、覚えてやがれ！！",
-  "en": "",
+  "en": "Damn it! You haven't seen the last of us!",
   "box": "dialogue",
   "speaker": "チンピラＡ",
   "slots": [
@@ -179,7 +179,7 @@
  {
   "id": "03660c",
   "jp": "………ふぅ…。ありがとう、トト",
-  "en": "",
+  "en": "...Whew... Thank you, Toto.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -189,7 +189,7 @@
  {
   "id": "0365e8",
   "jp": "すばらしいお手並みだったわよ、ノア",
-  "en": "",
+  "en": "That was splendid work, Noir.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -199,7 +199,7 @@
  {
   "id": "0365bc",
   "jp": "セ、セリエナさん！[n]見ていたんですか！？",
-  "en": "",
+  "en": "C-Celiena-san![n]Were you watching!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -209,7 +209,7 @@
  {
   "id": "03656c",
   "jp": "まさか女手一人で２人のゴロツキを追い払うなんてね。なかなか出来る事じゃないわ",
-  "en": "",
+  "en": "Imagine that. One girl driving off two ruffians all by herself! Not many could do that.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -219,7 +219,7 @@
  {
   "id": "036550",
   "jp": "あ、ありがとうございます",
-  "en": "",
+  "en": "Th-Thank you very much.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -229,7 +229,7 @@
  {
   "id": "036508",
   "jp": "最近の、男に泣きついてご機嫌取ってるような女じゃあんな事出来ないもの",
-  "en": "",
+  "en": "The sort of woman you see these days, who goes crying to men and playing up to them, could never do that.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -239,7 +239,7 @@
  {
   "id": "0364e8",
   "jp": "私、そういう女は大嫌いなの！",
-  "en": "",
+  "en": "I can't stand women like that!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -249,7 +249,7 @@
  {
   "id": "036488",
   "jp": "だから、あなたがそういう女じゃないってわかって安心したわ。最初に会った時とはだいぶ変わったわね",
-  "en": "",
+  "en": "So I'm relieved to know that you aren't one of them. You've changed quite a bit since we first met.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -259,7 +259,7 @@
  {
   "id": "036458",
   "jp": "これからは…少しはましに話せるようになるかもね",
-  "en": "",
+  "en": "Perhaps from now on... you and I can have a halfway decent conversation.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -269,7 +269,7 @@
  {
   "id": "036448",
   "jp": "セリエナさん…",
-  "en": "",
+  "en": "Celiena-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "027344",
   "jp": "誰だ…。我が眠りを覚ますのは…",
-  "en": "",
+  "en": "Who is it... Who wakes me from my slumber...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02732c",
   "jp": "えっと…あっ、あの…",
-  "en": "",
+  "en": "Um... I, uh...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02730c",
   "jp": "ん？…お前の中にあるその力…",
-  "en": "",
+  "en": "Hm? ...That power inside you...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0272ec",
   "jp": "かすかだがニルの気配がする…",
-  "en": "",
+  "en": "It is faint, but I sense Nil in it...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0272b0",
   "jp": "我が名はバザルト…。遙か昔大地の女神ニルの体であった者…",
-  "en": "",
+  "en": "I am Basalte... Long, long ago, I was the body of Nil, goddess of the earth...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0272a4",
   "jp": "えっ！？",
-  "en": "",
+  "en": "What!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -68,7 +68,7 @@
  {
   "id": "027260",
   "jp": "なるほど。千年前、黒髪のあの女の言っていた事は本当だったようだ…",
-  "en": "",
+  "en": "I see. So what that black-haired woman said a thousand years ago was true...",
   "box": "dialogue",
   "speaker": "地竜バザルト",
   "slots": [
@@ -78,7 +78,7 @@
  {
   "id": "027228",
   "jp": "さぁ人間よ。我が問いに答えよ。魔神を倒す力が欲しいか？",
-  "en": "",
+  "en": "Now, human. Answer my question. Do you want the power to defeat the Demon God?",
   "box": "dialogue",
   "speaker": "地竜バザルト",
   "slots": [
@@ -88,7 +88,7 @@
  {
   "id": "11a918",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "02721c",
   "jp": "……はい",
-  "en": "",
+  "en": "...Yes.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "0271e8",
   "jp": "ならば受け取るがよい。大地を揺るがすこの魔法を…",
-  "en": "",
+  "en": "Then take it. Take this spell that shakes the very earth...",
   "box": "dialogue",
   "speaker": "地竜バザルト",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "0271c4",
   "jp": "封印魔法アースクエイクを手に入れた",
-  "en": "",
+  "en": "Sealed spell Earthquake acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f8128",
@@ -132,7 +132,7 @@
  {
   "id": "0271ac",
   "jp": "最大ＭＰが１０あがった",
-  "en": "",
+  "en": "Maximum MP rose by 10.",
   "box": "dialogue",
   "slots": [
    "w:0f8130",
@@ -144,7 +144,7 @@
  {
   "id": "027198",
   "jp": "ＩＮＴが５あがった",
-  "en": "",
+  "en": "INT rose by 5.",
   "box": "dialogue",
   "slots": [
    "w:0f8138",
@@ -154,7 +154,7 @@
  {
   "id": "027174",
   "jp": "これが黒髪の聖女が使っていた魔法…",
-  "en": "",
+  "en": "So this is the magic the Black-Haired Saint used...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -164,7 +164,7 @@
  {
   "id": "027140",
   "jp": "すごい…。体の底から魔法力がわき出してくる感じ…",
-  "en": "",
+  "en": "It's incredible... I can feel magic power welling up from deep inside me...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -174,7 +174,7 @@
  {
   "id": "027108",
   "jp": "どうやら魔法を手に入れることができた　ようね、ノア…",
-  "en": "",
+  "en": "It seems you were able to obtain the spell, Noir...",
   "box": "dialogue",
   "speaker": "女の声",
   "slots": [
@@ -184,7 +184,7 @@
  {
   "id": "0270fc",
   "jp": "ニル様！",
-  "en": "",
+  "en": "Nil-sama!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -195,7 +195,7 @@
  {
   "id": "0270c0",
   "jp": "バザルト…久しぶりね。[n]長い間よくがんばってくれましたね",
-  "en": "",
+  "en": "Basalte... It's been a long time.[n]You have done so well, all these years.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -205,7 +205,7 @@
  {
   "id": "0270a4",
   "jp": "ふんっ。我は何もしておらぬ",
-  "en": "",
+  "en": "Hmph. I did nothing.",
   "box": "dialogue",
   "speaker": "地竜バザルト",
   "slots": [
@@ -215,7 +215,7 @@
  {
   "id": "027080",
   "jp": "ふふふ…。相変わらずね、バザルト…",
-  "en": "",
+  "en": "Heehee... You haven't changed a bit, Basalte...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -225,7 +225,7 @@
  {
   "id": "027070",
   "jp": "そして…ノア…",
-  "en": "",
+  "en": "And Noir...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -235,7 +235,7 @@
  {
   "id": "11a910",
   "jp": "はい…",
-  "en": "",
+  "en": "Yes...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -246,7 +246,7 @@
  {
   "id": "027040",
   "jp": "まずは一つ目の魔法を手に入れたこと…おめでとう",
-  "en": "",
+  "en": "You have obtained the first of the spells... Congratulations.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -256,7 +256,7 @@
  {
   "id": "027020",
   "jp": "…あ、ありがとうございます…",
-  "en": "",
+  "en": "...Th-Thank you...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -266,7 +266,7 @@
  {
   "id": "027004",
   "jp": "どうしたのですか…ノア？",
-  "en": "",
+  "en": "What's the matter... Noir?",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -276,7 +276,7 @@
  {
   "id": "026fb0",
   "jp": "確かにこの魔法はすごいと思います。[n]でも本当にこれで魔神に勝てるのか…[n]不安です…",
-  "en": "",
+  "en": "I do think this spell is amazing.[n]But can I really beat the Demon God with it...?[n]I'm worried...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -286,7 +286,7 @@
  {
   "id": "026f54",
   "jp": "あなたの気持ちはわかります…。確かにこれをすれば必ず魔神を倒せるという[n]確証はありません",
-  "en": "",
+  "en": "I understand how you feel... It's true. I can't promise you that this will defeat the Demon God.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -296,7 +296,7 @@
  {
   "id": "026f24",
   "jp": "ですが少しでも魔神に勝てるように努力しましょう",
-  "en": "",
+  "en": "But let us do all we can to bring you even a little closer to defeating the Demon God.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -306,7 +306,7 @@
  {
   "id": "026eec",
   "jp": "その意味でも残りの６つの魔法を早く[n]手に入れて下さい",
-  "en": "",
+  "en": "For that reason, too, please find the other six spells as soon as you can.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -316,7 +316,7 @@
  {
   "id": "026ed4",
   "jp": "どういう…ことですか？",
-  "en": "",
+  "en": "What... do you mean?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -326,7 +326,7 @@
  {
   "id": "026e94",
   "jp": "黒髪の聖女の残した魔法はそれ自体も[n]かなりの力を持つ魔法です",
-  "en": "",
+  "en": "Every spell the Black-Haired Saint left behind holds considerable power in its own right.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -336,7 +336,7 @@
  {
   "id": "026e40",
   "jp": "そして、残りの６つの中には、大地の魔法よりも遙かに強力なものが多数存在するのです",
-  "en": "",
+  "en": "And among the remaining six, there are many that are far more powerful than the spell of the earth.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -346,7 +346,7 @@
  {
   "id": "11a908",
   "jp": "！！",
-  "en": "",
+  "en": "!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -356,7 +356,7 @@
  {
   "id": "026de4",
   "jp": "それらの魔法は、それぞれ１つたりとも交わらないよう、完全に別々の場所へ分割管理されています",
-  "en": "",
+  "en": "Those spells are kept divided, each in a place entirely its own, so that no two of them can ever come together.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -366,7 +366,7 @@
  {
   "id": "026d88",
   "jp": "なぜなら、封印魔法のような強大な魔法を１カ所に集めることは、あらゆる意味で危険だからです",
-  "en": "",
+  "en": "That is because gathering magic as mighty as the sealed spells in one place would be dangerous, in every sense of the word.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -376,7 +376,7 @@
  {
   "id": "026d24",
   "jp": "千年前、魔神大戦で黒髪の聖女が魔神を封印したときに、後世の事を考えてこのような処置をしたのでしょう",
-  "en": "",
+  "en": "When the Black-Haired Saint sealed the Demon God in the Demon God War a thousand years ago, she must have done this with the future in mind.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -386,7 +386,7 @@
  {
   "id": "026cd0",
   "jp": "多分、精神体となった私たち女神がこの世界に干渉できない事を知ってのことでしょう…",
-  "en": "",
+  "en": "She must have known that we goddesses, now beings of spirit, would be unable to intervene in this world...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -396,7 +396,7 @@
  {
   "id": "026c7c",
   "jp": "私がしっかりしていれば…[n]私に力があれば…あなたや…あの黒髪の聖女にこんな迷惑は…",
-  "en": "",
+  "en": "If only I had been stronger...[n]If only I had the power... then you, and the Black-Haired Saint, would never have had to bear this...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -406,7 +406,7 @@
  {
   "id": "026c70",
   "jp": "ニル様…",
-  "en": "",
+  "en": "Nil-sama...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -416,7 +416,7 @@
  {
   "id": "026c3c",
   "jp": "ごめんなさいノア…。本当に辛いのは[n]あなたなのに…",
-  "en": "",
+  "en": "I'm sorry, Noir... You are the one who is truly suffering, and yet I...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -426,7 +426,7 @@
  {
   "id": "026be0",
   "jp": "そのくらいにしておけ…ニル…。お前はよくやった。あの魔神大戦で荒れ果てた大地を甦らせるため",
-  "en": "",
+  "en": "Enough of that... Nil... You did well. To restore the land laid waste by the Demon God War...",
   "box": "dialogue",
   "speaker": "地竜バザルト",
   "slots": [
@@ -436,7 +436,7 @@
  {
   "id": "026ba8",
   "jp": "お前が犠牲になったことは間違っていな　かったのだから",
-  "en": "",
+  "en": "you sacrificed yourself, and you were not wrong to do it.",
   "box": "dialogue",
   "speaker": "地竜バザルト",
   "slots": [
@@ -446,7 +446,7 @@
  {
   "id": "026b90",
   "jp": "ありがとう、バザルト",
-  "en": "",
+  "en": "Thank you, Basalte.",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -456,7 +456,7 @@
  {
   "id": "026b3c",
   "jp": "そうですニル様。ニル様が戦ってくれたお陰で今の私たちが生きていられるん[n]ですから！",
-  "en": "",
+  "en": "He's right, Nil-sama. It's because you fought for us that we're all alive today!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -466,7 +466,7 @@
  {
   "id": "026b28",
   "jp": "ありがとうノア…",
-  "en": "",
+  "en": "Thank you, Noir...",
   "box": "dialogue",
   "speaker": "大地の女神ニル",
   "slots": [
@@ -476,7 +476,7 @@
  {
   "id": "026b10",
   "jp": "人間…ノアと言ったか…",
-  "en": "",
+  "en": "Human... Noir, was it...",
   "box": "dialogue",
   "speaker": "地竜バザルト",
   "slots": [
@@ -486,7 +486,7 @@
  {
   "id": "026aec",
   "jp": "その魔法を持って魔神と戦うがよい",
-  "en": "",
+  "en": "Take that spell, and fight the Demon God.",
   "box": "dialogue",
   "speaker": "地竜バザルト",
   "slots": [
@@ -496,7 +496,7 @@
  {
   "id": "026ae0",
   "jp": "は、はい",
-  "en": "",
+  "en": "Y-Yes!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -507,7 +507,7 @@
  {
   "id": "026a98",
   "jp": "なるほど。確かに魔神を倒したというだけあって、かなりの力を持っておる…",
-  "en": "",
+  "en": "I see. You did defeat the Demon God, and it shows. You hold considerable power...",
   "box": "dialogue",
   "speaker": "地竜バザルト",
   "slots": [
@@ -517,7 +517,7 @@
  {
   "id": "026a6c",
   "jp": "魔神を倒したお前に、我から祝福を与えよう…",
-  "en": "",
+  "en": "You defeated the Demon God. I shall grant you my blessing...",
   "box": "dialogue",
   "speaker": "地竜バザルト",
   "slots": [
@@ -527,7 +527,7 @@
  {
   "id": "026a28",
   "jp": "ひとつ聞く。なぜお前は旅をする？[n]既に旅を続ける必要は無いはず…",
-  "en": "",
+  "en": "One question. Why do you travel?[n]You no longer have any need to continue your journey...",
   "box": "dialogue",
   "speaker": "地竜バザルト",
   "slots": [
@@ -537,7 +537,7 @@
  {
   "id": "0269f0",
   "jp": "…私は…、自分の道を見つけるために、旅を続けています…",
-  "en": "",
+  "en": "...I'm... I'm still traveling so that I can find my own path...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -547,7 +547,7 @@
  {
   "id": "0269bc",
   "jp": "そうか…わかった。[n]ならば、これを持っていくがよい",
-  "en": "",
+  "en": "I see... Very well.[n]Then take this with you.",
   "box": "dialogue",
   "speaker": "地竜バザルト",
   "slots": [
@@ -557,7 +557,7 @@
  {
   "id": "026998",
   "jp": "…用が済んだら早々に立ち去るがいい",
-  "en": "",
+  "en": "...If your business is done, be gone.",
   "box": "dialogue",
   "speaker": "地竜バザルト",
   "slots": [

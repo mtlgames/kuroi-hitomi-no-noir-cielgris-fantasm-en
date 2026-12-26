@@ -2,7 +2,7 @@
  {
   "id": "030484",
   "jp": "（あれ？）",
-  "en": "",
+  "en": "(Huh?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "030438",
   "jp": "（…あそこにいるのはベルナールさん。[n]酒場のおじさんと何話してるんだろう）",
-  "en": "",
+  "en": "(...That's Bernard-san over there. I wonder what he's talking to the barkeeper about.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0303e4",
   "jp": "そりゃないよ…本当は何かあるんだろ？ほら、例えば巨大遺跡が近くに見つかったとか…",
-  "en": "",
+  "en": "Aw, come on... You've got to have something, right? Like, say, somebody found some gigantic ruins nearby...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0303a0",
   "jp": "いや～、あんたが望んでいるようなものはひとつもないね。配達なら…",
-  "en": "",
+  "en": "Sorry, pal, I ain't got a single thing like what you're after. Now, if it's deliveries you want...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "030384",
   "jp": "…それなら…遠慮しとくよ…",
-  "en": "",
+  "en": "...In that case... I'll pass...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "030364",
   "jp": "ふぅ…って、あれ？ちびちゃん",
-  "en": "",
+  "en": "Whew... Oh, hey. Squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "030344",
   "jp": "今、仕事の依頼…無いんですか？",
-  "en": "",
+  "en": "Aren't there any jobs right now...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "0302d8",
   "jp": "いや、ちびちゃんがこなせる仕事なら[n]いくらでもあるさ。ただ…１０年近く冒険者やってると配達にも飽きてきてさ",
-  "en": "",
+  "en": "Nah, there's plenty you could handle, squirt. It's just... after nearly ten years as an adventurer, deliveries get old.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0302bc",
   "jp": "じゃ、またな。ちびちゃん",
-  "en": "",
+  "en": "Well, see you around, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "030278",
   "jp": "（う～ん、高度な悩みだなぁ…。[n]私は…あと何年かかるんだろう…）",
-  "en": "",
+  "en": "(Hmm, now that's an advanced problem... I wonder how many years it'll take me to get there...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

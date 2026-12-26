@@ -2,7 +2,7 @@
  {
   "id": "019fd0",
   "jp": "（あれ？ルーシアちゃんだ）",
-  "en": "",
+  "en": "(Huh? It's Lucia-chan.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "019fb8",
   "jp": "……あっ、お姉ちゃん",
-  "en": "",
+  "en": "...Oh, Big Sis.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "019f94",
   "jp": "ど～したの？なんか熱心に見てるけど",
-  "en": "",
+  "en": "What's up? You sure are staring hard at something.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "019f54",
   "jp": "…えっ！？うん。な、なんでもないよ。…じ、じゃあね、お姉ちゃん",
-  "en": "",
+  "en": "...Huh!? Oh. I-It's nothing. ...B-Bye, Big Sis.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "019f38",
   "jp": "（…どうしたんだろ？？）",
-  "en": "",
+  "en": "(...I wonder what's wrong with her...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

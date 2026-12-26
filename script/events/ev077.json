@@ -2,7 +2,7 @@
  {
   "id": "025f0c",
   "jp": "（う～ん、いいお天気～。蝶も飛んで…）",
-  "en": "",
+  "en": "(Mmm, what a lovely day. There's even a butterfly...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "025ef8",
   "jp": "（ん！？あの蝶…）",
-  "en": "",
+  "en": "(Huh!? That butterfly...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "11a8d8",
   "jp": "あっ！",
-  "en": "",
+  "en": "Ah!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "025ee0",
   "jp": "（ち、蝶じゃない！）",
-  "en": "",
+  "en": "(Th-That's no butterfly!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "025eb0",
   "jp": "（もしかして…羽妖精？[n]　本当にいたんだ…）",
-  "en": "",
+  "en": "(Could it be... a winged fairy?[n]They really do exist...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "025e78",
   "jp": "…なに？なんか用？さっきから私のことじろじろ見てるけど",
-  "en": "",
+  "en": "...What? You want something? You've been staring at me this whole time.",
   "box": "dialogue",
   "speaker": "羽妖精",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "025e60",
   "jp": "（し、しゃべった！）",
-  "en": "",
+  "en": "(I-It talked!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "025df4",
   "jp": "ご、ごめんなさい。気を悪くしたなら、謝るわ。ただ、あなたみたいな…その…妖精さんを初めて見たものだから…",
-  "en": "",
+  "en": "I'm so sorry. If I upset you, I apologize. It's just, I've never seen a... um... a fairy like you before...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "025dd4",
   "jp": "別に謝ってもらわなくてもいいわ",
-  "en": "",
+  "en": "You don't have to apologize or anything.",
   "box": "dialogue",
   "speaker": "羽妖精",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "025dc4",
   "jp": "えっと、その…",
-  "en": "",
+  "en": "Well, um...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "025da0",
   "jp": "ああ！その帽子すご～く素敵ですね",
-  "en": "",
+  "en": "Oh! That hat of yours is sooo pretty!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "025d88",
   "jp": "ふん、下手なお世辞ね",
-  "en": "",
+  "en": "Hmph. You're terrible at flattery.",
   "box": "dialogue",
   "speaker": "羽妖精",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "025d5c",
   "jp": "まぁ、いいわ。そんなに気に入ったならあげる",
-  "en": "",
+  "en": "Eh, whatever. If you like it that much, it's yours.",
   "box": "dialogue",
   "speaker": "羽妖精",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "025d38",
   "jp": "あげるからどこか行って。[n]…はい",
-  "en": "",
+  "en": "Take it and go away.[n]...Here.",
   "box": "dialogue",
   "speaker": "羽妖精",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "025d28",
   "jp": "えっ、ああっ…",
-  "en": "",
+  "en": "Huh? Oh, but...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "025d10",
   "jp": "妖精の帽子を手に入れた",
-  "en": "",
+  "en": "Fairy Hat acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f7b04"

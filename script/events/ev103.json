@@ -2,7 +2,7 @@
  {
   "id": "02b234",
   "jp": "あら、ノアさん。丁度良かった。[n]ちょっとお使いを頼まれてくれないかしら",
-  "en": "",
+  "en": "Oh, Noir-san. What perfect timing.[n]I wonder if you might run a little errand for me?",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02b220",
   "jp": "お使い…ですか？",
-  "en": "",
+  "en": "An... errand?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02b1cc",
   "jp": "そう。実は先日、エーファンの腕のいい仕立屋に、新しいドレスを仕立てて[n]もらったの",
-  "en": "",
+  "en": "Yes. You see, the other day I ordered a new dress from a very skilled dressmaker in Ephan.",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02b174",
   "jp": "もうそろそろ出来てる頃だから、取りに行って欲しいの。どう？引き受けていただけるかしら？",
-  "en": "",
+  "en": "It should be ready any time now, so I'd like you to go and fetch it. Well? Would you be so kind?",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02b154",
   "jp": "いいですよ。取りに行ってきます",
-  "en": "",
+  "en": "Sure. I'll go and get it for you.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02b110",
   "jp": "あら、そう。じゃあお願いね。エーファンのフィレイっていう仕立屋よ",
-  "en": "",
+  "en": "Oh, you will? Then do see to it, won't you? The dressmaker's name is Filey, in Ephan.",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "11a9c0",
   "jp": "はい",
-  "en": "",
+  "en": "Okay.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02b0d8",
   "jp": "すいません、ミレーヌさん。ちょっと[n]都合が悪いので…",
-  "en": "",
+  "en": "I'm sorry, Mylene-san. It's just not a very good time for me...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02b0b4",
   "jp": "そう。それじゃ、しょうがないわね",
-  "en": "",
+  "en": "I see. Well, I suppose there's nothing to be done.",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "02b06c",
   "jp": "まぁ、初めからあなたの事期待してるわけじゃなかったから、別にいいのよ",
-  "en": "",
+  "en": "Oh, it's quite all right. It's not as though I expected much of you in the first place.",
   "box": "dialogue",
   "speaker": "ミレーヌ",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "02b27c",
   "jp": "引き受けない",
-  "en": "",
+  "en": "Turn it down",
   "box": "dialogue",
   "slots": [
    "w:0fa274"

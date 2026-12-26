@@ -2,7 +2,7 @@
  {
   "id": "02d4f0",
   "jp": "こんにちはアイルちゃん",
-  "en": "",
+  "en": "Hello, Aile-chan.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "02d4c4",
   "jp": "あ、泥だらけのお姉ちゃんだ！こんにちは！",
-  "en": "",
+  "en": "Oh, it's the muddy Big Sis! Hello!",
   "box": "dialogue",
   "speaker": "アイル",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "02d488",
   "jp": "（ど、泥だらけって…[n]あ、あなたが泥をかけたんでしょうに）",
-  "en": "",
+  "en": "(M-Muddy...?[n]Y-You're the one who got mud all over me!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "02d470",
   "jp": "え？お姉ちゃん…誰？",
-  "en": "",
+  "en": "Huh? Big Sis... who are you?",
   "box": "dialogue",
   "speaker": "アイル",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02d438",
   "jp": "（が～ん！…そ、そうか、しばらく会ってなかったし…）",
-  "en": "",
+  "en": "(Ouch! ...W-Well, I guess it has been a while...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "02d3f0",
   "jp": "ほ、ほら、ずーっと前に、アイルちゃんのお母さんに服を作ってもらった…",
-  "en": "",
+  "en": "Y-You know, a looong time ago, your mom made some clothes for me, Aile-chan...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "02d3bc",
   "jp": "あ～っ！思い出したっ！[n]泥だらけのお姉ちゃんだ～！",
-  "en": "",
+  "en": "Ohhh! I remember now![n]You're the muddy Big Sis!",
   "box": "dialogue",
   "speaker": "アイル",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02d3a0",
   "jp": "あははっ、そ、そうそう！",
-  "en": "",
+  "en": "Ahaha, that's right!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02d368",
   "jp": "（あ、あなたが泥をかけたんでしょうに……ま、いっか…）",
-  "en": "",
+  "en": "(Y-You're the one who got mud all over me! ...Oh, well...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "02d320",
   "jp": "ねぇお姉ちゃん、雪って見たことある？…アイルね雪って見たことがないの",
-  "en": "",
+  "en": "Hey, Big Sis, have you ever seen snow? ...Aile's never, ever seen snow.",
   "box": "dialogue",
   "speaker": "アイル",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "02d2bc",
   "jp": "雪？ううん、お姉ちゃんも見たことなぁもっと、も～っと北のほうに行けば[n]雪が見られるっていうけど…",
-  "en": "",
+  "en": "Snow? No, I haven't, either... They say you can see it if you go way, waaay up north, though...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "02d270",
   "jp": "お姉ちゃん見たことないのかぁ…。[n]アイル…一度でいいから見てみたい[n]なぁ…",
-  "en": "",
+  "en": "So you haven't seen it, either, Big Sis...[n]Aile wants to see it... even just one time...",
   "box": "dialogue",
   "speaker": "アイル",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "02d264",
   "jp": "雪…ねぇ",
-  "en": "",
+  "en": "Snow... hmm.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "02d23c",
   "jp": "（魔法を組み合わせれば出来るかなぁ？）",
-  "en": "",
+  "en": "(I wonder if I could make some by combining spells...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "02d218",
   "jp": "うん！お姉ちゃんにいい考えがある！",
-  "en": "",
+  "en": "Okay! Your big sis has a great idea!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "02d1d8",
   "jp": "もしかしたらアイルちゃんに雪を見せてあげられるかもしれないよ",
-  "en": "",
+  "en": "I might just be able to show you some snow, Aile-chan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "02d1cc",
   "jp": "ホント！？",
-  "en": "",
+  "en": "Really!?",
   "box": "dialogue",
   "speaker": "アイル",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "02d1a8",
   "jp": "うん。お姉ちゃんの魔法を使えば…",
-  "en": "",
+  "en": "Yep. If I use my magic...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "02d194",
   "jp": "早速やってみよう！",
-  "en": "",
+  "en": "Let's try it right now!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "02d164",
   "jp": "うわぁ～きれい！！これが雪…白くって冷たい！",
-  "en": "",
+  "en": "Wooow, it's so pretty!! So this is snow... It's all white and cold!",
   "box": "dialogue",
   "speaker": "アイル",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "11aa0c",
   "jp": "本当…",
-  "en": "",
+  "en": "It really is...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "02d148",
   "jp": "お姉ちゃん、ありがとう！",
-  "en": "",
+  "en": "Thank you, Big Sis!",
   "box": "dialogue",
   "speaker": "アイル",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "02d134",
   "jp": "ううん、いいのよ",
-  "en": "",
+  "en": "Aw, you're welcome.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "02d0fc",
   "jp": "（いくら何でも雪を降らせるなんて…。[n]私には無理だわ）",
-  "en": "",
+  "en": "(Making it snow, though? That's asking a bit much...[n]There's no way I can do that.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "02d508",
   "jp": "やっぱり無理",
-  "en": "",
+  "en": "No, I can't do it",
   "box": "dialogue",
   "speaker": "セイルーン",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "031664",
   "jp": "ねえ、トト。ちょっと疲れちゃったね。ひと休みしようか？",
-  "en": "",
+  "en": "Hey, Toto. I'm a little worn out. Want to take a break?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "031650",
   "jp": "みぅみぅみぅ！！",
-  "en": "",
+  "en": "Myu myu myu!!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "03163c",
   "jp": "ふふ。じゃ、行こう",
-  "en": "",
+  "en": "Hehe. Okay, let's go.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "031620",
   "jp": "ふぅ、相変わらず賑やかね…",
-  "en": "",
+  "en": "Phew, it's as lively as ever in here...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0315f0",
   "jp": "よお！ちびちゃんじゃないか。[n]よく逢うなぁ！",
-  "en": "",
+  "en": "Hey! If it isn't the squirt. We sure run into each other a lot!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "031588",
   "jp": "あ、ベルナールさん。本当によく逢いますね！この分だと、知り合う前も何度かすれ違っていたかもしれませんね",
-  "en": "",
+  "en": "Oh, Bernard-san. We really do! Come to think of it, we might've passed each other a few times before we even met.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "031544",
   "jp": "そうかもな。[n]ところで、これから暇かい？暇なら一緒に飯でもどうだ？",
-  "en": "",
+  "en": "Could be. By the way, you free after this? If you are, how about we grab a bite together?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "031528",
   "jp": "よお！ちびちゃんじゃないか",
-  "en": "",
+  "en": "Hey! If it isn't the squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -83,7 +83,7 @@
  {
   "id": "031504",
   "jp": "あ、ベルナールさん。こんにちは！",
-  "en": "",
+  "en": "Oh, Bernard-san. Hello!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -94,7 +94,7 @@
  {
   "id": "0314f0",
   "jp": "最近はどうだい？",
-  "en": "",
+  "en": "How've you been lately?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -105,7 +105,7 @@
  {
   "id": "0314a8",
   "jp": "ここのところ、酒場の依頼ばかり受けていて…。実は殆ど進展はないんです…",
-  "en": "",
+  "en": "I've been doing nothing but tavern jobs lately... To be honest, I've hardly made any progress...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -115,7 +115,7 @@
  {
   "id": "031450",
   "jp": "そうか。ま、依頼をこなす事は冒険者への第一歩だから、ゆっくり確実にやっていけばいいさ",
-  "en": "",
+  "en": "I see. Well, doing jobs is the first step to being an adventurer, so just take it slow and steady.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -125,7 +125,7 @@
  {
   "id": "11aa74",
   "jp": "はい",
-  "en": "",
+  "en": "Okay.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -135,7 +135,7 @@
  {
   "id": "031418",
   "jp": "ところで、これから暇かい？暇なら一緒に飯でもどうだ？",
-  "en": "",
+  "en": "By the way, you free after this? If you are, how about we grab a bite together?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -146,7 +146,7 @@
  {
   "id": "0313c8",
   "jp": "はい！実は、あれから遺跡に行けるようになったんですよ！[n]今、探索中なんです！",
-  "en": "",
+  "en": "Great! Actually, I'm able to go to some ruins now! I'm in the middle of exploring them!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -156,7 +156,7 @@
  {
   "id": "031398",
   "jp": "そうか～。ちびちゃん、確実に成長しているな！",
-  "en": "",
+  "en": "No kidding. You're really coming along, squirt!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -166,7 +166,7 @@
  {
   "id": "11aa6c",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -176,7 +176,7 @@
  {
   "id": "031368",
   "jp": "よお！ちびちゃんじゃないか。[n]久しぶりだなぁ！",
-  "en": "",
+  "en": "Hey! If it isn't the squirt. Been a while!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -186,7 +186,7 @@
  {
   "id": "031334",
   "jp": "あ、ベ、ベルナールさん。[n]本当にお久しぶりです！",
-  "en": "",
+  "en": "Oh, B-Bernard-san. It really has been a long time!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -196,7 +196,7 @@
  {
   "id": "0312f4",
   "jp": "なあ、どうだ、せっかく久しぶりに逢ったんだし、飯でもどうだ？",
-  "en": "",
+  "en": "So, what do you say? We haven't seen each other in ages. How about a bite to eat?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -206,7 +206,7 @@
  {
   "id": "0312d0",
   "jp": "はい、ぜひご一緒させてください！",
-  "en": "",
+  "en": "Yes, I'd love to join you!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -216,7 +216,7 @@
  {
   "id": "031274",
   "jp": "と、ところでベルナールさん。突然なんですけど…セリエナさんってどういう人なんでしょうか？",
-  "en": "",
+  "en": "U-Um, Bernard-san? I know this is sudden, but... what kind of person is Celiena-san?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -226,7 +226,7 @@
  {
   "id": "03120c",
   "jp": "そりゃまた突然だな…。そうだな～、[n]一言で言えば『気は強いが、面倒見は[n]良いお姉さん』って感じかな？",
-  "en": "",
+  "en": "That is sudden... Let's see. In a nutshell, I'd say she's \"a strong-willed big sister type who takes good care of people.\"",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -236,7 +236,7 @@
  {
   "id": "0311fc",
   "jp": "そうですか…",
-  "en": "",
+  "en": "I see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -246,7 +246,7 @@
  {
   "id": "0311c8",
   "jp": "ん？どうかしたのか？[n]セリエナと何かあったのか？",
-  "en": "",
+  "en": "Hm? What's up? Something happen with Celiena?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -256,7 +256,7 @@
  {
   "id": "0311a0",
   "jp": "え！？[n]い、いえ、別にそういう訳じゃ…",
-  "en": "",
+  "en": "Huh!? N-No, it's nothing like that...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -266,7 +266,7 @@
  {
   "id": "031170",
   "jp": "そうか…？[n]何かあったら遠慮なく言ってくれよ",
-  "en": "",
+  "en": "You sure...? If anything's wrong, don't be shy about telling me.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -276,7 +276,7 @@
  {
   "id": "031154",
   "jp": "はい、ありがとうございます",
-  "en": "",
+  "en": "I won't. Thank you.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -286,7 +286,7 @@
  {
   "id": "11aa68",
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -296,7 +296,7 @@
  {
   "id": "03110c",
   "jp": "…それはそうと、前々から気になってたんだけど、そのちび助はペットかい？",
-  "en": "",
+  "en": "...Anyway, I've been wondering for a while now. Is that pipsqueak there your pet?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -306,7 +306,7 @@
  {
   "id": "0310fc",
   "jp": "え？…ちび助？",
-  "en": "",
+  "en": "Huh? ...Pipsqueak?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -316,7 +316,7 @@
  {
   "id": "0310e8",
   "jp": "みぅみぅ……みぅ！",
-  "en": "",
+  "en": "Myu myu... Myu!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -326,7 +326,7 @@
  {
   "id": "0310a8",
   "jp": "あ、あの…ベルナールさん。この子にはトトって名前があるんです",
-  "en": "",
+  "en": "U-Um... Bernard-san. He has a name. It's Toto.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -336,7 +336,7 @@
  {
   "id": "031084",
   "jp": "あぁ、それは済まなかったな、ちび助",
-  "en": "",
+  "en": "Oh, my apologies, pipsqueak.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -346,7 +346,7 @@
  {
   "id": "031078",
   "jp": "みぅぅ～…",
-  "en": "",
+  "en": "Myuuu...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -356,7 +356,7 @@
  {
   "id": "031020",
   "jp": "今日はありがとうございました！[n]よろしければまた、お暇なときにでもお話聞かせてください",
-  "en": "",
+  "en": "Thank you so much for today! If you don't mind, I'd love to hear more of your stories when you have the time.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -366,7 +366,7 @@
  {
   "id": "031010",
   "jp": "ああ、いいとも",
-  "en": "",
+  "en": "Sure, anytime.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -376,7 +376,7 @@
  {
   "id": "030fe8",
   "jp": "あら！[n]楽しそうにお話ししていること！",
-  "en": "",
+  "en": "Well! Aren't we having a lovely little chat!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -386,7 +386,7 @@
  {
   "id": "030fd8",
   "jp": "セ、セリエナ！",
-  "en": "",
+  "en": "C-Celiena!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -396,7 +396,7 @@
  {
   "id": "030f9c",
   "jp": "あら、私には構わなくて結構よ。[n]それじゃ、失礼するわね！",
-  "en": "",
+  "en": "Oh, don't trouble yourselves on my account. Well, if you'll excuse me!",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -406,7 +406,7 @@
  {
   "id": "030f80",
   "jp": "ふぅ…。困った奴だな……",
-  "en": "",
+  "en": "Whew... What am I gonna do with her...?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -416,7 +416,7 @@
  {
   "id": "030f44",
   "jp": "（ま、まずいなぁ…またセリエナさん、[n]誤解してるよぉ…）",
-  "en": "",
+  "en": "(Th-This is bad... Celiena-san's got the wrong idea again...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -426,7 +426,7 @@
  {
   "id": "030f04",
   "jp": "（あぁ…しばらくは会うとまずそうだし…会わないと良いなぁ…）",
-  "en": "",
+  "en": "(Ugh... It'd be awkward to run into her for a while... I really hope I don't...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "0155d4",
   "jp": "あ、デュランさん、こんにちは！",
-  "en": "",
+  "en": "Oh, Durand-san! Hello!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0155a0",
   "jp": "これはノアさん。[n]こんな所で会うなんて奇遇ですね",
-  "en": "",
+  "en": "Why, Noir-san.[n]What a coincidence, meeting you in a place like this.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01554c",
   "jp": "ところで、前から思っていたんですが、デュランさんって普段何をやってるん[n]ですか？",
-  "en": "",
+  "en": "By the way, Durand-san, there's something I've been wondering for a while. What do you usually do?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0154e0",
   "jp": "普段、ですか…。私は普段はこうして[n]世界を巡業し、その地で布教をしたり[n]貧しい人を助けたりしていますが…",
-  "en": "",
+  "en": "Ordinarily, you mean...? Ordinarily I travel the world like this, spreading the faith in each land and helping the poor...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "015488",
   "jp": "今回のように、女神ニル様の勅命が降りたときには、終わりのない旅を続けることもあります…",
-  "en": "",
+  "en": "But when the goddess Nil-sama issues a command, as she has this time, I may find myself on a journey without end...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "015474",
   "jp": "そ、そうですか…",
-  "en": "",
+  "en": "O-Oh, I see...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "015438",
   "jp": "（さ、さすがに神官さんというだけあって堅そうな人だなぁ…）",
-  "en": "",
+  "en": "(W-Well, he IS a priest, after all. He sure seems like the stiff and serious type...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01542c",
   "jp": "ノアさん！",
-  "en": "",
+  "en": "Noir-san!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "015408",
   "jp": "あ、デュランさん、お久しぶりです",
-  "en": "",
+  "en": "Oh, Durand-san! It's been a while.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "0153c4",
   "jp": "ここしばらくご無沙汰でしたが、最近はどこかへ行かれていたのですか？",
-  "en": "",
+  "en": "I have not seen you for some time. Have you been away somewhere of late?",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "015398",
   "jp": "え？ええ。ずっと遺跡の探索をしていました",
-  "en": "",
+  "en": "Huh? Oh, yes. I've been exploring ruins this whole time.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "015364",
   "jp": "え？ええ、酒場の配達やら何やらで[n]忙しくて…ははっ",
-  "en": "",
+  "en": "Huh? Oh, yes. I've been so busy, what with deliveries for the tavern and one thing and another... Haha.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "015338",
   "jp": "なるほど、それじゃお会いしないわけですね",
-  "en": "",
+  "en": "I see. Then it is no wonder that our paths have not crossed.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "015328",
   "jp": "そうですね…",
-  "en": "",
+  "en": "No, I guess not...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "0152f8",
   "jp": "（う～ん、会話が続かない…[n]何か話さないと…）",
-  "en": "",
+  "en": "(Hmm, this conversation's going nowhere...[n]I've got to say something...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "0152b8",
   "jp": "えっと、あの…デュランさんってご家族はいらっしゃるんですか？",
-  "en": "",
+  "en": "Um, well... Do you have a family, Durand-san?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "015290",
   "jp": "（はっ！まずいこと聞いちゃったかな？）",
-  "en": "",
+  "en": "(Oh no! Was that something I shouldn't have asked?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "015270",
   "jp": "いや～、よく聞いてくれました",
-  "en": "",
+  "en": "Oh, I'm so glad you asked!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "11a6b8",
   "jp": "は！？",
-  "en": "",
+  "en": "Huh!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "015228",
   "jp": "実は妻と娘がいましてね、私にとってこの世でもっとも大切な宝なんですよ",
-  "en": "",
+  "en": "The truth is, I have a wife and a daughter! To me, they are the most precious treasures in all the world!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "015204",
   "jp": "（なんだか急に様子が変わった！？）",
-  "en": "",
+  "en": "(He's suddenly like a whole different person!?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "0151b8",
   "jp": "それでですね、娘のミッシェルがですね　誰に似たのかとっても可愛いんですよ",
-  "en": "",
+  "en": "And you see, my daughter, Michelle, well, I can't imagine who she takes after, but she is just so adorable!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "01519c",
   "jp": "は、はあ。そうなんですか～",
-  "en": "",
+  "en": "Oh, um, is that so...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "01517c",
   "jp": "（この変わり様はいったい？）",
-  "en": "",
+  "en": "(What in the world came over him?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "01514c",
   "jp": "妻はローゼッタっていうんですが…[n]あっそうだ！",
-  "en": "",
+  "en": "My wife's name is Rosetta, and she...[n]Ah, that's right!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "015140",
   "jp": "ごそごそ",
-  "en": "",
+  "en": "*Rummage, rummage*",
   "box": "dialogue",
   "slots": [
    "w:0f053c"
@@ -261,7 +261,7 @@
  {
   "id": "015124",
   "jp": "これこれ。これなんですよ！",
-  "en": "",
+  "en": "Here it is, here it is! This is it!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -271,7 +271,7 @@
  {
   "id": "01510c",
   "jp": "な、何ですか…その箱？",
-  "en": "",
+  "en": "Wh-What is that...? A box?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -281,7 +281,7 @@
  {
   "id": "0150c4",
   "jp": "これはですね、魔法のアイテムでして…見た風景を記憶する事が出来るんです",
-  "en": "",
+  "en": "This, you see, is a magic item! It can remember everything it sees...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -291,7 +291,7 @@
  {
   "id": "0150b4",
   "jp": "こんな風に…",
-  "en": "",
+  "en": "Like so...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -301,7 +301,7 @@
  {
   "id": "015094",
   "jp": "わぁ～！奥さんと娘さんですか？",
-  "en": "",
+  "en": "Oh, wow! Is that your wife and daughter?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -311,7 +311,7 @@
  {
   "id": "015050",
   "jp": "奥さんとっても素敵な方ですね。[n]それにミッシェルちゃんもかわいい！",
-  "en": "",
+  "en": "Your wife is lovely, Durand-san.[n]And Michelle-chan is so cute!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -321,7 +321,7 @@
  {
   "id": "015040",
   "jp": "そうでしょう！",
-  "en": "",
+  "en": "Isn't she, though!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -331,7 +331,7 @@
  {
   "id": "015008",
   "jp": "…この二人は私にとって、とても大切な人なのですが……",
-  "en": "",
+  "en": "...These two mean the world to me, and yet...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -341,7 +341,7 @@
  {
   "id": "014fd4",
   "jp": "今は旅の最中ですから、なかなか会いに行けなくて…",
-  "en": "",
+  "en": "I am in the middle of a journey now, so I can seldom go to see them...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -351,7 +351,7 @@
  {
   "id": "014fc0",
   "jp": "そうなんですか…",
-  "en": "",
+  "en": "Oh... That must be hard...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -361,7 +361,7 @@
  {
   "id": "014f7c",
   "jp": "だからこの『虹色の円盤』は、今の私にとって唯一の心の支えなんです",
-  "en": "",
+  "en": "And so this \"Rainbow Disc\" is the one thing that keeps my spirits up these days.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -371,7 +371,7 @@
  {
   "id": "014f48",
   "jp": "すいませんね。こんな長話につき合わせてしまって…",
-  "en": "",
+  "en": "I must apologize for making you listen to such a long story...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -381,7 +381,7 @@
  {
   "id": "014f30",
   "jp": "い、いえ。いいんです",
-  "en": "",
+  "en": "N-No, I didn't mind at all.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

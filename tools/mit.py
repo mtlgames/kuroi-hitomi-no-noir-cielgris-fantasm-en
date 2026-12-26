@@ -43,8 +43,26 @@ def decompress(data, off=0):
     return bytes(out)
 
 
-def compress(raw):
-    """A block that decompress() turns back into raw: cheapest parse over literals, runs and the longest matches."""
+def same(raw, i, p, most):
+    """How many bytes from i on equal those from p on, up to most. (Halving on slices: long runs are common.)"""
+    if raw[i:i + most] == raw[p:p + most]:
+        return most
+    low, high = 0, most  # low bytes are equal, high are not
+    while high - low > 1:
+        k = (low + high) // 2
+        if raw[i:i + k] == raw[p:p + k]:
+            low = k
+        else:
+            high = k
+    return low
+
+
+def compress(raw, size=None):
+    """A block that decompress() turns back into raw: cheapest parse over literals, runs and the longest matches.
+
+    size: fill the block to exactly that many bytes, if it is shorter. The game decodes every byte the header counts
+    and looks for the next block of a chain right behind it, so a block can be neither padded with zeros (they would
+    be drawn, past the end of the buffer) nor end early."""
     count = [0] * 256
     for b in raw:
         count[b] += 1
@@ -58,22 +76,23 @@ def compress(raw):
             d = i - p
             for table, lo, hi, most in ((near, 4, 259, 259), (far, 5, 65540, 260)):
                 if lo <= d <= hi and (table[i] is None or table[i][0] < most):
-                    k = 4
-                    while k < most and i + k < n and raw[i + k] == raw[p + k]:
-                        k += 1
+                    k = same(raw, i, p, min(most, n - i))
                     if table[i] is None or k > table[i][0]:
                         table[i] = (k, d)
         spots.append(i)
+    repeat = {}  # period: for each position, how many bytes equal the one a period later
+    for k in (1, 2, 3, 4):
+        r = repeat[k] = [0] * (n + 1)
+        for i in range(n - k - 1, -1, -1):
+            r[i] = r[i + 1] + 1 if raw[i] == raw[i + k] else 0
     cost, step = [0] * (n + 1), [None] * n
     for i in range(n - 1, -1, -1):
         lit = 2 if raw[i] in codes else 1
         best = (cost[i + 1] + lit, 1, (bytes([codes[0]]) if lit == 2 else b"") + raw[i:i + 1])
         for k, base in ((1, 4), (2, 3), (3, 2), (4, 2)):
-            pattern = raw[i:i + k]
-            times = 1
-            while times < base + 255 and raw[i + k * times:i + k * (times + 1)] == pattern and len(pattern) == k:
-                times += 1
+            times = min(base + 255, 1 + repeat[k][i] // k)
             if times >= base:
+                pattern = raw[i:i + k]
                 c = cost[i + k * times] + k + 2
                 if c < best[0]:
                     best = (c, k * times, bytes([codes[k]]) + pattern + bytes([times - base]))
@@ -88,11 +107,32 @@ def compress(raw):
                 if cost[i + k] + 4 < best[0]:
                     best = (cost[i + k] + 4, k, bytes([codes[6], d - 5 & 255, d - 5 >> 8, k - 5]))
         cost[i], step[i] = best[0], best[1:]
-    out, i = bytearray(), 0
+    parts, i = [], 0
     while i < n:
-        out += step[i][1]
+        parts.append(step[i][1])
         i += step[i][0]
-    return MAGIC + struct.pack("<II", 19 + len(out), n) + codes + bytes(out)
+    if size is not None:
+        gap = size - 19 - sum(map(len, parts))
+        plain, i, k = sum(len(p) == 1 for p in parts), 0, 0
+        while gap > plain and k < len(parts):  # runs and matches become literals until the rest can be escapes
+            length = step[i][0]
+            literal = [bytes([codes[0], b]) if b in codes else bytes([b]) for b in raw[i:i + length]]
+            more = sum(map(len, literal)) - len(parts[k])
+            i += length
+            if 0 < more <= gap and len(parts[k]) > 2:
+                parts[k:k + 1] = literal
+                gap -= more
+                plain += sum(len(p) == 1 for p in literal)
+                k += len(literal)
+            else:
+                k += 1
+        for k, p in enumerate(parts):
+            if gap > 0 and len(p) == 1:
+                parts[k] = codes[:1] + p
+                gap -= 1
+        assert gap <= 0, f"no way to fill {gap} more bytes"
+    out = b"".join(parts)
+    return MAGIC + struct.pack("<II", 19 + len(out), n) + codes + out
 
 
 def blocks(data):

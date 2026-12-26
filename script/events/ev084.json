@@ -2,7 +2,7 @@
  {
   "id": "0277b8",
   "jp": "…誰だ…財宝目当ての愚かな人間か？",
-  "en": "",
+  "en": "...Who is there...? Another foolish human, come for treasure?",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -13,7 +13,7 @@
  {
   "id": "027778",
   "jp": "ち、違います。私は魔神を封印する力を手に入れるために来ました！",
-  "en": "",
+  "en": "N-No! I came to gain the power to seal the Demon God!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -23,7 +23,7 @@
  {
   "id": "027758",
   "jp": "本気で言っているのか…人間よ",
-  "en": "",
+  "en": "Do you truly mean that... human?",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -33,7 +33,7 @@
  {
   "id": "11a91c",
   "jp": "はい！",
-  "en": "",
+  "en": "I do!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -43,7 +43,7 @@
  {
   "id": "0276fc",
   "jp": "…お前の決意試させてもらった。お前が黒髪の聖女の言っていた者だと、すぐにわかったのだがな…",
-  "en": "",
+  "en": "...I have tested your resolve. Though I knew at once that you were the one the Black-Haired Saint spoke of...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -53,7 +53,7 @@
  {
   "id": "0276cc",
   "jp": "我が名はフルーヴ。水を操り水と共に[n]生きる者…",
-  "en": "",
+  "en": "I am Fleuve. I command the waters and live as one with them...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -63,7 +63,7 @@
  {
   "id": "027698",
   "jp": "黒髪の聖女から預かった魔法の力…受け取るがいい！",
-  "en": "",
+  "en": "The magic entrusted to me by the Black-Haired Saint... Receive it!",
   "box": "dialogue",
   "speaker": "水竜フルーヴ",
   "slots": [
@@ -73,7 +73,7 @@
  {
   "id": "027674",
   "jp": "封印魔法キュアーレインを手に入れた",
-  "en": "",
+  "en": "Sealed spell Cure Rain acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f8558",
@@ -83,7 +83,7 @@
  {
   "id": "02765c",
   "jp": "最大ＭＰが１５あがった",
-  "en": "",
+  "en": "Maximum MP rose by 15.",
   "box": "dialogue",
   "slots": [
    "w:0f8560",
@@ -93,7 +93,7 @@
  {
   "id": "027648",
   "jp": "ＩＮＴが８あがった",
-  "en": "",
+  "en": "INT rose by 8.",
   "box": "dialogue",
   "slots": [
    "w:0f8568",
@@ -103,7 +103,7 @@
  {
   "id": "027608",
   "jp": "黒髪の聖女の残した魔法は非常に強力な物だ…。使い方を誤るな…",
-  "en": "",
+  "en": "The magic the Black-Haired Saint left behind is immensely powerful... Do not misuse it...",
   "box": "dialogue",
   "speaker": "水竜フルーヴ",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "0275cc",
   "jp": "ち、違います。私は自分の力を試す為に旅をしている者です！",
-  "en": "",
+  "en": "N-No! I'm traveling to test my own strength!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "0275a8",
   "jp": "…もしやお前は…魔神を倒した者か…",
-  "en": "",
+  "en": "...Can it be... that you are the one who defeated the Demon God...?",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "02756c",
   "jp": "…そうか…ならばお前にこれを授ける。黒髪の聖女の魔法だ…",
-  "en": "",
+  "en": "...I see... Then I bestow this upon you. It is the magic of the Black-Haired Saint...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "02753c",
   "jp": "この魔法は非常に強力な物だ…。使い方を誤るな…",
-  "en": "",
+  "en": "This magic is immensely powerful... Do not misuse it...",
   "box": "dialogue",
   "speaker": "巨大な竜",
   "slots": [

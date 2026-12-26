@@ -2,7 +2,7 @@
  {
   "id": "01b2e8",
   "jp": "…しかし、このところ本当に魔獣が増えて来たねぇ",
-  "en": "",
+  "en": "...I must say, there really are more and more monsters lately, aren't there?",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01b2d8",
   "jp": "そ、そうですね",
-  "en": "",
+  "en": "Y-Yes, there are.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01b2a8",
   "jp": "おかげで護衛を雇わないと商売も出来やしないよ",
-  "en": "",
+  "en": "Can't do any trade these days without hiring a guard.",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01b27c",
   "jp": "何か悪いことの前ぶれでなきゃ良いんだがね…",
-  "en": "",
+  "en": "I only hope it isn't a sign of something bad to come...",
   "box": "dialogue",
   "speaker": "商人",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "11a768",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

@@ -2,7 +2,7 @@
  {
   "id": "01d8f0",
   "jp": "（ここが問題の廃屋かぁ…）",
-  "en": "",
+  "en": "(So this is the abandoned house they're worried about...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01d8d4",
   "jp": "（とにかく入ってみよう…）",
-  "en": "",
+  "en": "(Well, I won't learn anything out here. In I go...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01d8b0",
   "jp": "おじゃましま～す。誰かいませんか～",
-  "en": "",
+  "en": "Hellooo? Pardon meee! Is anybody home?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "11a7e4",
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -47,7 +47,7 @@
  {
   "id": "01d87c",
   "jp": "（誰もいないみたい…。[n]　とにかく調べてみよう）",
-  "en": "",
+  "en": "(Looks like nobody's here...[n]I'll have a look around.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -57,7 +57,7 @@
  {
   "id": "01d854",
   "jp": "（確かに誰か出入りしてるみたいね…）",
-  "en": "",
+  "en": "(Somebody's been coming and going, that's for sure...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -67,7 +67,7 @@
  {
   "id": "01d840",
   "jp": "ん？何だろ…これ？",
-  "en": "",
+  "en": "Hm? What's this...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -77,7 +77,7 @@
  {
   "id": "01d820",
   "jp": "こくおうあんさつけいかくしょ…",
-  "en": "",
+  "en": "Plan to... As... sas... si... nate... the King...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -87,7 +87,7 @@
  {
   "id": "01d80c",
   "jp": "国王暗殺計画書！？",
-  "en": "",
+  "en": "The Plan to Assassinate the King!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -97,7 +97,7 @@
  {
   "id": "01d7d0",
   "jp": "（ど、どうしよう。とんでもないモノを[n]　見つけちゃった）",
-  "en": "",
+  "en": "(Wh-What do I do? I've found something really, really awful!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -107,7 +107,7 @@
  {
   "id": "01d7b4",
   "jp": "（と、とにかく戻ろう…）",
-  "en": "",
+  "en": "(A-Anyway, I'd better get back...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -117,7 +117,7 @@
  {
   "id": "01d780",
   "jp": "おっ、お嬢ちゃん。頼んでおいた仕事はどうなった？",
-  "en": "",
+  "en": "Oh, there you are, young lady. How'd that job I gave you turn out?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -127,7 +127,7 @@
  {
   "id": "01d770",
   "jp": "そ、それが…",
-  "en": "",
+  "en": "W-Well, about that...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -137,7 +137,7 @@
  {
   "id": "01d760",
   "jp": "なるほどな…",
-  "en": "",
+  "en": "So that's how it is...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -147,7 +147,7 @@
  {
   "id": "01d730",
   "jp": "と、ところでお嬢ちゃん。は、話があるんだが…",
-  "en": "",
+  "en": "S-Say, young lady. There's, uh, something I'd like to talk to you about...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -157,7 +157,7 @@
  {
   "id": "01d724",
   "jp": "は、はい",
-  "en": "",
+  "en": "Um, yes?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -171,7 +171,7 @@
  {
   "id": "01d6b8",
   "jp": "んんっ。あ～、その計画書を譲ってもらえないか？もちろんタダとはいわん…。そうだな銀貨２０００枚でどうだ？",
-  "en": "",
+  "en": "Ahem. Weeell, could you see your way to letting me have that plan? Not for free, of course... Let's say, oh, 2000 silver?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -181,9 +181,9 @@
  {
   "id": "01d690",
   "jp": "（銀貨２０００枚…どうしようかな？）",
-  "en": "",
+  "en": "(2000 silver... What should I do?)",
   "box": "dialogue",
-  "speaker": "酒場の主人",
+  "speaker": "ノア",
   "slots": [
    "w:0f3d2c"
   ]
@@ -191,7 +191,7 @@
  {
   "id": "01d62c",
   "jp": "そうか！譲ってくれるか！[n]いや～ありがとう。それじゃ依頼の報酬と銀貨２０００枚だ。受け取ってくれ",
-  "en": "",
+  "en": "You will? You'll let me have it? Well, well, thank you! Here's your pay for the job, plus the 2000 silver. It's all yours.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -201,7 +201,7 @@
  {
   "id": "01d610",
   "jp": "銀貨２５００枚を手に入れた",
-  "en": "",
+  "en": "2500 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f3d3c"
@@ -210,7 +210,7 @@
  {
   "id": "01d5d4",
   "jp": "そうか…。[n]じゃあ、お嬢ちゃんにいい事を教えて[n]あげよう",
-  "en": "",
+  "en": "I see...[n]Then let me tell you something worth knowing, young lady.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -220,7 +220,7 @@
  {
   "id": "01d5a0",
   "jp": "それを王宮に持って行けば褒美が貰えるかもしれないよ",
-  "en": "",
+  "en": "Take that to the palace, and they just might give you a reward for it.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -230,7 +230,7 @@
  {
   "id": "01d574",
   "jp": "まぁ多分の話だけどな…それじゃ依頼の報酬だ",
-  "en": "",
+  "en": "Only might, mind you... Anyway, here's your pay for the job.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -240,7 +240,7 @@
  {
   "id": "01d558",
   "jp": "銀貨５００枚を手に入れた",
-  "en": "",
+  "en": "500 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f3d5c"
@@ -249,7 +249,7 @@
  {
   "id": "01d53c",
   "jp": "国王暗殺計画書を手に入れた",
-  "en": "",
+  "en": "Plan to Assassinate the King acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f3d64"
@@ -258,7 +258,7 @@
  {
   "id": "01d524",
   "jp": "国王暗殺計画書を渡した",
-  "en": "",
+  "en": "You handed over the Plan to Assassinate the King.",
   "box": "dialogue",
   "slots": [
    "w:0f3d6c"
@@ -267,7 +267,7 @@
  {
   "id": "01d90c",
   "jp": "譲らない",
-  "en": "",
+  "en": "Keep it",
   "box": "dialogue",
   "slots": [
    "w:0f3d74"

@@ -2,7 +2,7 @@
  {
   "id": "01fbec",
   "jp": "おおっ、お嬢ちゃん。そうだ、覚えてるかい？前にお嬢ちゃんに譲ってもらった王様の暗殺計画書がな…",
-  "en": "",
+  "en": "Oh, it's you, young lady! Say, remember that plan to assassinate the king you let me have a while back?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01fbd8",
   "jp": "あ、暗殺計画書が？",
-  "en": "",
+  "en": "Wh-What about it?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01fbc0",
   "jp": "王宮に持っていったら…",
-  "en": "",
+  "en": "Well, I took it to the palace, and...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01fba8",
   "jp": "も、持っていったら？",
-  "en": "",
+  "en": "A-And?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "01fb74",
   "jp": "褒美として、なんと銀貨１００００枚も貰ったんだよ",
-  "en": "",
+  "en": "They gave me a reward. A whole 10000 silver, would you believe it?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "01fb5c",
   "jp": "い、１００００枚！？",
-  "en": "",
+  "en": "T-Ten thousand!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "01fb38",
   "jp": "だって、あれ…銀貨２０００枚で…",
-  "en": "",
+  "en": "But you... you only paid me 2000 silver for it...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01fb04",
   "jp": "おっと、お嬢ちゃん商売ってのは[n]そういうモンだよ",
-  "en": "",
+  "en": "Now, now, young lady. That's business for you.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "01faf4",
   "jp": "そ、そんなぁ～",
-  "en": "",
+  "en": "Oh, come ooon!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "01fadc",
   "jp": "ま、恨みっこなしだよ",
-  "en": "",
+  "en": "Well, no hard feelings, eh?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [

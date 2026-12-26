@@ -2,7 +2,7 @@
  {
   "id": "010fb8",
   "jp": "さて、とりあえず行くとしたら…[n]工業都市セルかな",
-  "en": "",
+  "en": "Now then, where to first...[n]I'd say Cel, the city of industry.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "010fa4",
   "jp": "工業都市…セル？",
-  "en": "",
+  "en": "The city of industry... Cel?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "010f40",
   "jp": "そう、セル。ここからずっと街道を南下していくと、崖と２本の川に挟まれた所に町がある。そこがセルだ",
-  "en": "",
+  "en": "Yep, Cel. Follow the highway south from here, all the way down, and there's a town between a cliff and two rivers. That's Cel.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "010f18",
   "jp": "崖の方…ですか…[n]何だか遠そうですね…",
-  "en": "",
+  "en": "All the way to the cliffs...?[n]That sounds awfully far...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "010eb0",
   "jp": "ま、ざっと８日って所だな。遠いと思うかもしれないけど、冒険しているとそのうち、そうは思わなくなってくる",
-  "en": "",
+  "en": "Eh, call it eight days or so. Might seem far to you now, but keep adventuring and one day it won't.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "010e98",
   "jp": "よし、それじゃ行くぞ",
-  "en": "",
+  "en": "All right, let's get going.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "010e88",
   "jp": "…と、その前に",
-  "en": "",
+  "en": "...Oh, but before that.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "010e7c",
   "jp": "その前に？",
-  "en": "",
+  "en": "Before that?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "010e5c",
   "jp": "ちびちゃんの名前…まだだったな",
-  "en": "",
+  "en": "Never did get your name, squirt...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "010e1c",
   "jp": "あ、そういえば…[n]私、ノアっていいます。よろしくお願いします！",
-  "en": "",
+  "en": "Oh, now that you mention it...[n]I'm Noir. It's very nice to meet you!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "010e00",
   "jp": "覚えておくよ、ちびちゃん",
-  "en": "",
+  "en": "I'll remember it, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [

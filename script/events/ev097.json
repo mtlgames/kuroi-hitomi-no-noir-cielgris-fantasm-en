@@ -2,7 +2,7 @@
  {
   "id": "029c24",
   "jp": "（あれ…雨…）",
-  "en": "",
+  "en": "(Huh...? Rain...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "029c08",
   "jp": "（少し雨宿りでもしよう…）",
-  "en": "",
+  "en": "(I'll take shelter for a little while...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "029bf8",
   "jp": "………トト…",
-  "en": "",
+  "en": "...Toto...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -33,7 +33,7 @@
  {
   "id": "11a9a0",
   "jp": "みぅ？",
-  "en": "",
+  "en": "Mew?",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -45,7 +45,7 @@
  {
   "id": "029bc0",
   "jp": "私、本当にディスティーンを助けることが出来るのかなぁ…",
-  "en": "",
+  "en": "Can I really save Destin, I wonder...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -55,7 +55,7 @@
  {
   "id": "029bb4",
   "jp": "みぅみぅ！",
-  "en": "",
+  "en": "Mew mew!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -65,7 +65,7 @@
  {
   "id": "029b6c",
   "jp": "…まだやらなきゃいけないことも沢山あるし、時間はどんどん過ぎて行くし…",
-  "en": "",
+  "en": "...There's still so much I have to do, and time just keeps slipping away...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -75,7 +75,7 @@
  {
   "id": "11a998",
   "jp": "みぅ～",
-  "en": "",
+  "en": "Meeew...",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -85,7 +85,7 @@
  {
   "id": "029b28",
   "jp": "……ごめん、雨の日にこんな話したら、より一層湿っぽくなっちゃうね…",
-  "en": "",
+  "en": "...Sorry. It's gloomy enough with the rain, and here I am making it even gloomier...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -95,7 +95,7 @@
  {
   "id": "029b08",
   "jp": "（何か…眠くなって来ちゃった）",
-  "en": "",
+  "en": "(I'm getting... kind of sleepy...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -105,7 +105,7 @@
  {
   "id": "029af0",
   "jp": "ほら～、ノア遅いよ～",
-  "en": "",
+  "en": "Come ooon, Noir, you're so slow!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -115,7 +115,7 @@
  {
   "id": "029ac4",
   "jp": "まって～！待ってよ！[n]ディスティーン！！",
-  "en": "",
+  "en": "Waaait! Wait for me![n]Destin!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -125,7 +125,7 @@
  {
   "id": "029a98",
   "jp": "しょうがないなぁ～。[n]ノアは遅いんだよ～",
-  "en": "",
+  "en": "Oh, all right. You're such a slowpoke, Noir!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -135,7 +135,7 @@
  {
   "id": "029a7c",
   "jp": "はぁ…はぁ…待ってよぉ～",
-  "en": "",
+  "en": "Hahh... hahh... Wait uuup!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -145,7 +145,7 @@
  {
   "id": "029a6c",
   "jp": "早く早く～！",
-  "en": "",
+  "en": "Hurry, hurryyy!",
   "box": "dialogue",
   "speaker": "ディスティーン",
   "slots": [
@@ -155,7 +155,7 @@
  {
   "id": "029a34",
   "jp": "……はっ！[n]ディスティーン！[n]そっちは行っちゃダメ！",
-  "en": "",
+  "en": "...Ah![n]Destin![n]You can't go that way!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -165,7 +165,7 @@
  {
   "id": "0299f8",
   "jp": "ダメだってば！ディスティーン！！[n]そっちは、そっちは…！",
-  "en": "",
+  "en": "I said don't! Destin!![n]That way is... That's where...!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -175,7 +175,7 @@
  {
   "id": "0299d8",
   "jp": "いやぁぁぁぁぁぁぁぁ！！！！",
-  "en": "",
+  "en": "Nooooooooooooo!!!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -185,7 +185,7 @@
  {
   "id": "0299c4",
   "jp": "ディスティーン！！",
-  "en": "",
+  "en": "Destin!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -195,7 +195,7 @@
  {
   "id": "0299a8",
   "jp": "……ゆ、夢かぁ…[n]ふぅ…",
-  "en": "",
+  "en": "...A-A dream...[n]Phew...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -205,7 +205,7 @@
  {
   "id": "029990",
   "jp": "…ディスティーン……",
-  "en": "",
+  "en": "...Destin...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -215,7 +215,7 @@
  {
   "id": "029968",
   "jp": "（あれ？いつの間にか、雨…やんでる…）",
-  "en": "",
+  "en": "(Huh? The rain... It stopped while I was asleep...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -225,7 +225,7 @@
  {
   "id": "029940",
   "jp": "あ！あれは！[n]ほら、トト！見て見て！！",
-  "en": "",
+  "en": "Ah! Is that...!?[n]Toto, look! Look!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -236,7 +236,7 @@
  {
   "id": "029930",
   "jp": "…綺麗な虹！",
-  "en": "",
+  "en": "...What a beautiful rainbow!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -247,7 +247,7 @@
  {
   "id": "02991c",
   "jp": "みぅみぅみぅ！！",
-  "en": "",
+  "en": "Mew mew mew!!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -258,7 +258,7 @@
  {
   "id": "11a990",
   "jp": "みぅ！",
-  "en": "",
+  "en": "Mew!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -268,7 +268,7 @@
  {
   "id": "0298c0",
   "jp": "…うん……そうだよね！[n]落ち込んでいても仕方ないし…[n]これからきっと、いい事も有るよね！",
-  "en": "",
+  "en": "...Yeah... You're right![n]It's no use moping around...[n]I'm sure there are good things ahead of us, too!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -278,7 +278,7 @@
  {
   "id": "0298b4",
   "jp": "みぅ～！",
-  "en": "",
+  "en": "Meeew!",
   "box": "dialogue",
   "speaker": "トト",
   "slots": [
@@ -288,7 +288,7 @@
  {
   "id": "02985c",
   "jp": "（決めた！すぐには良くはならなくても、今出来ることから、ひとつずつ解決していこう！）",
-  "en": "",
+  "en": "(That settles it! Even if things don't get better right away, I'll do what I can now and solve this one step at a time!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -298,7 +298,7 @@
  {
   "id": "029828",
   "jp": "（…ディスティーン、待ってて…[n]必ず…助ける…）",
-  "en": "",
+  "en": "(...Destin, wait for me...[n]I will... save you...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -308,7 +308,7 @@
  {
   "id": "02980c",
   "jp": "（あ、雨やんだみたい…）",
-  "en": "",
+  "en": "(Oh, I think the rain stopped...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -318,7 +318,7 @@
  {
   "id": "0297ec",
   "jp": "よ～し！今日も頑張るぞ～！！",
-  "en": "",
+  "en": "All riiight! Let's give it everything we've got today, too!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

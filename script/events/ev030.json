@@ -2,7 +2,7 @@
  {
   "id": "0187f4",
   "jp": "（ここがニーケ村かぁ…）",
-  "en": "",
+  "en": "(So this is Nieke Village...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0187e8",
   "jp": "ノアさん！",
-  "en": "",
+  "en": "Noir-san!",
   "box": "dialogue",
   "speaker": "男の声",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "11a71c",
   "jp": "！？",
-  "en": "",
+  "en": "!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0187c4",
   "jp": "よかった。ノアさんに追いつきました",
-  "en": "",
+  "en": "Thank goodness. I managed to catch up with you, Noir-san.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0187a0",
   "jp": "どうしたんですか？そんなにあわてて",
-  "en": "",
+  "en": "What's wrong? You look like you ran all the way here.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "018758",
   "jp": "ええ、ノアさんがニーケ村に向かったと聞いたもので、追いかけてきたんです",
-  "en": "",
+  "en": "Yes, well, I heard that you had set out for Nieke Village, Noir-san, so I came after you.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "018714",
   "jp": "実はこの島のどこかに黒髪の聖女が残した魔法が封印されてるようです",
-  "en": "",
+  "en": "It appears that one of the spells left by the Black-Haired Saint is sealed somewhere on this island.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "018704",
   "jp": "どこかって…",
-  "en": "",
+  "en": "Somewhere? Where, exactly...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0186cc",
   "jp": "そこまではわかりません。[n]酒場で情報を集めてみましょう",
-  "en": "",
+  "en": "That much I do not know, I'm afraid.[n]Let us see what we can learn at the tavern.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "11a714",
   "jp": "はい",
-  "en": "",
+  "en": "Okay.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "0186bc",
   "jp": "いらっしゃい",
-  "en": "",
+  "en": "Come in, come in.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "018688",
   "jp": "ん～みかけない顔だね、あんた。この島は初めてかい？",
-  "en": "",
+  "en": "Hmm, now there's a face I don't know. First time on the island, deary?",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "01867c",
   "jp": "は、はい",
-  "en": "",
+  "en": "Y-Yes.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -137,7 +137,7 @@
  {
   "id": "01865c",
   "jp": "私はこの店の女将のワイユだよ",
-  "en": "",
+  "en": "I'm Waille. I run this place.",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -147,7 +147,7 @@
  {
   "id": "018628",
   "jp": "あ、あの…この島に古代遺跡なんて…[n]ありませんか？",
-  "en": "",
+  "en": "U-Um... are there any ancient ruins on this island, by any chance?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -157,7 +157,7 @@
  {
   "id": "01860c",
   "jp": "古代遺跡？古代遺跡ねぇ…",
-  "en": "",
+  "en": "Ancient ruins? Ancient ruins, you say...",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -167,7 +167,7 @@
  {
   "id": "0185c8",
   "jp": "この島にそれらしいのっていったら…[n]島の反対側にある水の神殿かね…",
-  "en": "",
+  "en": "The only thing like that on this island... would be the Water Temple, I suppose, over on the far side...",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -177,7 +177,7 @@
  {
   "id": "0185b0",
   "jp": "それですよ、ノアさん！",
-  "en": "",
+  "en": "That must be it, Noir-san!",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -187,7 +187,7 @@
  {
   "id": "018594",
   "jp": "そうですね、デュランさん！",
-  "en": "",
+  "en": "It has to be, Durand-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -197,7 +197,7 @@
  {
   "id": "018568",
   "jp": "なんだい、あんた達あんな所に行くの[n]かい？",
-  "en": "",
+  "en": "What's this? Don't tell me you two mean to go to a place like that?",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -207,7 +207,7 @@
  {
   "id": "11a70c",
   "jp": "はい！",
-  "en": "",
+  "en": "We do!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -217,7 +217,7 @@
  {
   "id": "018544",
   "jp": "はぁ～、珍しい人がいたモンだねぇ",
-  "en": "",
+  "en": "Well, I never. It takes all kinds, I tell you.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -227,7 +227,7 @@
  {
   "id": "018518",
   "jp": "どうも冒険者ってヤツは…[n]わからないねぇ…",
-  "en": "",
+  "en": "Adventurers... I'll never understand the lot of you...",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -238,7 +238,7 @@
  {
   "id": "0184f8",
   "jp": "水の神殿に行けるようになった",
-  "en": "",
+  "en": "You can now travel to the Water Temple.",
   "box": "dialogue",
   "slots": [
    "w:0f182c",
@@ -248,7 +248,7 @@
  {
   "id": "0184cc",
   "jp": "はいはい、どいとくれ！水くみの邪魔だよ！",
-  "en": "",
+  "en": "All right, all right, out of the way! I've got water to draw here!",
   "box": "dialogue",
   "speaker": "女の声",
   "slots": [
@@ -258,7 +258,7 @@
  {
   "id": "0184b4",
   "jp": "あ！す、すいません…",
-  "en": "",
+  "en": "Oh! S-Sorry...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -268,7 +268,7 @@
  {
   "id": "018478",
   "jp": "おや？見かけない顔だね？[n]…もしかして、また冒険者かい？",
-  "en": "",
+  "en": "Hm? Now there's a face I don't know.[n]...Don't tell me. Another adventurer?",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -278,7 +278,7 @@
  {
   "id": "01845c",
   "jp": "あ、はい。ノアっていいます",
-  "en": "",
+  "en": "Oh, yes. My name is Noir.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -288,7 +288,7 @@
  {
   "id": "01842c",
   "jp": "あたしゃ、そこの酒場で女将やってる[n]ワイユだよ",
-  "en": "",
+  "en": "I'm Waille, deary. I run the tavern over there.",
   "box": "dialogue",
   "speaker": "女の人",
   "slots": [
@@ -298,7 +298,7 @@
  {
   "id": "0183f4",
   "jp": "ところで、また…って、冒険者さん、良く来るんですか？",
-  "en": "",
+  "en": "Um, you said \"another\"... Do a lot of adventurers come here?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -308,7 +308,7 @@
  {
   "id": "0183ac",
   "jp": "ああ、水の神殿目当てにね。全く、私にはタダのガレキにしか見えないがねぇ",
-  "en": "",
+  "en": "Oh, they do, all after that Water Temple. Looks like a plain old heap of rubble to me, I tell you.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -318,7 +318,7 @@
  {
   "id": "01837c",
   "jp": "水の神殿…[n]そ、それって、何処に有るんですか！",
-  "en": "",
+  "en": "The Water Temple...[n]Wh-Where is that!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -328,7 +328,7 @@
  {
   "id": "018328",
   "jp": "なんだ、お前さん、知ってて来たんじゃないのかい？[n]水の神殿は、島の反対側にあるさね",
-  "en": "",
+  "en": "What, you mean you came here without knowing?[n]The Water Temple's on the far side of the island, deary.",
   "box": "dialogue",
   "speaker": "ワイユ",
   "slots": [
@@ -338,7 +338,7 @@
  {
   "id": "0182fc",
   "jp": "島の反対側…[n]あ、ありがとうございました！",
-  "en": "",
+  "en": "The far side of the island...[n]Th-Thank you so much!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

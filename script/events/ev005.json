@@ -2,7 +2,7 @@
  {
   "id": "011330",
   "jp": "冒険者はひとつの街に留まらない。[n]街から街へと移動するんだ",
-  "en": "",
+  "en": "Adventurers don't stay put in one town.[n]We keep moving, one town to the next.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01130c",
   "jp": "街と街の間では敵と出会うこともある",
-  "en": "",
+  "en": "And between towns, sometimes you run into enemies.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0112d0",
   "jp": "そうなったときは自分の身を守るために敵と戦わなきゃいけない",
-  "en": "",
+  "en": "When that happens, you've got to fight them to protect yourself.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "11a618",
   "jp": "はい",
-  "en": "",
+  "en": "Right.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -45,7 +45,7 @@
  {
   "id": "0112c0",
   "jp": "で、そういう…",
-  "en": "",
+  "en": "So, when you're in that kind of...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -55,7 +55,7 @@
  {
   "id": "011288",
   "jp": "おっと、こんな話をしてたからかな？[n]敵さんのお出ましだ",
-  "en": "",
+  "en": "Whoops, was it all this talk that did it?[n]Looks like we've got company.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -65,7 +65,7 @@
  {
   "id": "011258",
   "jp": "まぁ、ちょうどいい、ちびちゃんの力…見てやるよ",
-  "en": "",
+  "en": "Well, good timing. Let's see what you can do, squirt.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -75,7 +75,7 @@
  {
   "id": "01124c",
   "jp": "いくぞ！",
-  "en": "",
+  "en": "Here we go!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -85,7 +85,7 @@
  {
   "id": "011218",
   "jp": "なんだ、もしかしてちびちゃん召喚魔法が使えるのか？",
-  "en": "",
+  "en": "Well, what do you know. Can you use summoning magic, squirt?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -95,7 +95,7 @@
  {
   "id": "0111f4",
   "jp": "はい。よくわからないんですけど…",
-  "en": "",
+  "en": "Yes. I don't really understand how it works, though...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -105,7 +105,7 @@
  {
   "id": "0111d0",
   "jp": "そうか、じゃあ魔法の素質はあるんだ",
-  "en": "",
+  "en": "Huh. So you've got a gift for magic, then.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -115,7 +115,7 @@
  {
   "id": "011194",
   "jp": "それじゃこれをやるよ。俺にはあんまり必要じゃないからな…",
-  "en": "",
+  "en": "In that case, take these. I don't have much use for them myself...",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -125,7 +125,7 @@
  {
   "id": "011174",
   "jp": "ファイアーボールを手に入れた",
-  "en": "",
+  "en": "Fireball acquired!",
   "box": "dialogue",
   "slots": [
    "w:0eee0c"
@@ -134,7 +134,7 @@
  {
   "id": "011154",
   "jp": "ヒールウォーターを手に入れた",
-  "en": "",
+  "en": "Heal Water acquired!",
   "box": "dialogue",
   "slots": [
    "w:0eee14"
@@ -143,7 +143,7 @@
  {
   "id": "01113c",
   "jp": "アメーバを手に入れた",
-  "en": "",
+  "en": "Amoeba acquired!",
   "box": "dialogue",
   "slots": [
    "w:0eee1c"
@@ -152,7 +152,7 @@
  {
   "id": "011124",
   "jp": "ゴブリンを手に入れた",
-  "en": "",
+  "en": "Goblin acquired!",
   "box": "dialogue",
   "slots": [
    "w:0eee24"
@@ -161,7 +161,7 @@
  {
   "id": "01110c",
   "jp": "余り物だから気にするな",
-  "en": "",
+  "en": "They're just leftovers, so don't worry about it.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -171,7 +171,7 @@
  {
   "id": "0110f0",
   "jp": "あ、ありがとうございます",
-  "en": "",
+  "en": "Th-Thank you very much!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -181,7 +181,7 @@
  {
   "id": "011090",
   "jp": "いいって。それより召喚獣は戦闘中に[n]呼び出す事もできるが初めっから[n]呼んでおく事も出来るんだ",
-  "en": "",
+  "en": "It's nothing. Anyway, you can call up a summoned monster in the middle of a fight, but you can also have it out right from the start.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -191,7 +191,7 @@
  {
   "id": "01106c",
   "jp": "慣れないウチはそっちの方がいいな",
-  "en": "",
+  "en": "Till you get used to it, you're better off doing it that way.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -201,7 +201,7 @@
  {
   "id": "011034",
   "jp": "そうか、魔法が使えるなら、あまり心配する事ないかな？",
-  "en": "",
+  "en": "Huh, so you can use magic. Guess I don't need to worry about you too much, then.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -211,7 +211,7 @@
  {
   "id": "011028",
   "jp": "は、はぁ",
-  "en": "",
+  "en": "Oh, um... if you say so...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -221,7 +221,7 @@
  {
   "id": "011008",
   "jp": "じゃ、ちびちゃん、先を急ぐぞ",
-  "en": "",
+  "en": "Come on, squirt, let's keep moving.",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -231,7 +231,7 @@
  {
   "id": "010fec",
   "jp": "魔獣に名前をつけてください",
-  "en": "",
+  "en": "Please give the monster a name.",
   "box": "dialogue",
   "slots": [
    "w:0eee6c"

@@ -2,7 +2,7 @@
  {
   "id": "022a34",
   "jp": "ノ～ア～！！",
-  "en": "",
+  "en": "Nooooir!!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "022a24",
   "jp": "コ…コペさん…",
-  "en": "",
+  "en": "C... Coppe-san...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0229d0",
   "jp": "ボク、また頑張って、すっごい強く[n]なったんだよ！[n]だから、また手合わせやろうよ！",
-  "en": "",
+  "en": "I've been training hard again, and I got super strong! So let's have another match!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "0229b0",
   "jp": "や…やっぱり…[n]どうしよう…",
-  "en": "",
+  "en": "I... I knew it...[n]What should I do...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "02299c",
   "jp": "い、いいですよ！",
-  "en": "",
+  "en": "A-All right, let's do it!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "022988",
   "jp": "そうこなくっちゃ！",
-  "en": "",
+  "en": "Now you're talking!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "022978",
   "jp": "いっくよ～！",
-  "en": "",
+  "en": "Here I cooome!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "02295c",
   "jp": "や、やっぱり私、今回は…",
-  "en": "",
+  "en": "I-I think I'll have to pass this time...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "02291c",
   "jp": "そっかぁ～…[n]ノアにも都合があるもんね。[n]じゃ、また今度ね！",
-  "en": "",
+  "en": "Awww...[n]Well, I guess you've got stuff to do too, Noir.[n]Next time, then!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "022910",
   "jp": "…ふぅ…",
-  "en": "",
+  "en": "...Phew...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "0228b0",
   "jp": "うわぁ～、さっすがノア！強いなぁ！[n]今回は負けちゃったけど、次回は[n]負けないからね！じゃあね！",
-  "en": "",
+  "en": "Wooow, that's Noir for you! You're so strong! You got me this time, but next time I'm not gonna lose! See ya!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -112,9 +112,9 @@
  {
   "id": "02288c",
   "jp": "ちょ、ちょっと！！[n]…次回って…",
-  "en": "",
+  "en": "W-Wait a minute!![n]...Next time...?",
   "box": "dialogue",
-  "speaker": "コペ",
+  "speaker": "ノア",
   "slots": [
    "w:0f6238"
   ]
@@ -122,7 +122,7 @@
  {
   "id": "022870",
   "jp": "銀貨１０００枚を手に入れた",
-  "en": "",
+  "en": "1000 silver acquired!",
   "box": "dialogue",
   "slots": [
    "w:0f6240"
@@ -131,7 +131,7 @@
  {
   "id": "022808",
   "jp": "あっはははは！勝った勝った～[n]やっぱりノアとやると手応えがあって[n]面白いや！またやろうね。じゃあね！",
-  "en": "",
+  "en": "Ahahahaha! I won, I won! Fighting you is a real challenge, Noir! That was so much fun! Let's do it again! See ya!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -141,9 +141,9 @@
  {
   "id": "0227d8",
   "jp": "ちょ、ちょっと！！[n]…またって…何回やる気…？",
-  "en": "",
+  "en": "W-Wait a minute!![n]...Again...? How many times are we going to do this...?",
   "box": "dialogue",
-  "speaker": "コペ",
+  "speaker": "ノア",
   "slots": [
    "w:0f6250"
   ]
@@ -151,7 +151,7 @@
  {
   "id": "0227c0",
   "jp": "銀貨１０００枚を失った",
-  "en": "",
+  "en": "Lost 1000 silver.",
   "box": "dialogue",
   "slots": [
    "w:0f6258"
@@ -160,7 +160,7 @@
  {
   "id": "022a44",
   "jp": "遠慮します…",
-  "en": "",
+  "en": "No, thank you...",
   "box": "dialogue",
   "slots": [
    "w:0f6260"

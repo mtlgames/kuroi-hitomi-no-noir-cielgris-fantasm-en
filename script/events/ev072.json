@@ -2,7 +2,7 @@
  {
   "id": "025140",
   "jp": "ノア～！",
-  "en": "",
+  "en": "Heeey, Noir!",
   "box": "dialogue",
   "speaker": "女の子の声",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "11a89c",
   "jp": "！？",
-  "en": "",
+  "en": "!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -23,7 +23,7 @@
  {
   "id": "11a894",
   "jp": "ノア！",
-  "en": "",
+  "en": "Noir!",
   "box": "dialogue",
   "speaker": "女の子",
   "slots": [
@@ -33,7 +33,7 @@
  {
   "id": "025110",
   "jp": "あなた…ああ、闘技場の…えっと……[n]コペさん！",
-  "en": "",
+  "en": "You're... oh, from the arena... um...[n]Coppe-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -43,7 +43,7 @@
  {
   "id": "0250ec",
   "jp": "ボクの名前覚えていてくれてたんだぁ",
-  "en": "",
+  "en": "You remembered my name!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -53,7 +53,7 @@
  {
   "id": "0250c8",
   "jp": "それより、どうしたんですか今日は？",
-  "en": "",
+  "en": "More importantly, what brings you here today?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -63,7 +63,7 @@
  {
   "id": "025080",
   "jp": "ん？ああ、魔獣の退治に来たんだ～。[n]ボク、魔獣退治専門の冒険者なんだ",
-  "en": "",
+  "en": "Hm? Oh, I came to take out some monsters! I'm an adventurer, and monster hunting's my specialty!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -73,7 +73,7 @@
  {
   "id": "025070",
   "jp": "退治専門！？",
-  "en": "",
+  "en": "Your specialty!?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -83,7 +83,7 @@
  {
   "id": "02504c",
   "jp": "うん！だってそれが修行にもなるしね",
-  "en": "",
+  "en": "Yep! 'Cause it's good training, too!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -93,7 +93,7 @@
  {
   "id": "025040",
   "jp": "修行って…",
-  "en": "",
+  "en": "Training...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -103,7 +103,7 @@
  {
   "id": "024fe0",
   "jp": "あれ？ノアに話していなかった？[n]ボクの家、武術道場なんだ。父さんは[n]武道家。母さんは魔術師でね",
-  "en": "",
+  "en": "Huh? Didn't I tell you, Noir? My family runs a martial arts dojo. Dad's a martial artist, and Mom's a sorceress!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -113,7 +113,7 @@
  {
   "id": "024fac",
   "jp": "ボクが道場を継ぐ。だからその為の修行の旅ってわけ～",
-  "en": "",
+  "en": "And I'm gonna take over the dojo. So I'm on a journey to train for it!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -123,7 +123,7 @@
  {
   "id": "024f94",
   "jp": "へぇ、大変なんですね…",
-  "en": "",
+  "en": "Wow, that sounds like a lot of work...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -133,7 +133,7 @@
  {
   "id": "024f28",
   "jp": "それほどでもないよ。ボク戦ってる時が一番楽しいんだ。もしかしたら道場の[n]師範より冒険者の方がむいてるのかも",
-  "en": "",
+  "en": "Nah, not really! Fighting's the most fun I ever have. Maybe I'm cut out to be an adventurer more than a dojo master!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -143,7 +143,7 @@
  {
   "id": "024ef8",
   "jp": "…すごいなあ。私なんか、いまだに自信がなくて…",
-  "en": "",
+  "en": "...That's amazing. I still don't have any confidence in myself...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -153,7 +153,7 @@
  {
   "id": "024e9c",
   "jp": "あれだけ強いひとのセリフじゃないよ！闘技場で戦ったあと、２、３日体が[n]痛かったんだから…",
-  "en": "",
+  "en": "You can't say that when you're that strong! After our arena fight, I was sore for two or three days...",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -163,7 +163,7 @@
  {
   "id": "024e84",
   "jp": "ご、ごめんなさいっ！",
-  "en": "",
+  "en": "I-I'm so sorry!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -173,7 +173,7 @@
  {
   "id": "024e3c",
   "jp": "いいさ、ライバルは手強いほうがボクもやりがいあるしね！さぁ仕事仕事ぉ！",
-  "en": "",
+  "en": "It's fine! The tougher my rival is, the more fun it is for me! Okay, time to work, work, work!",
   "box": "dialogue",
   "speaker": "コペ",
   "slots": [
@@ -183,7 +183,7 @@
  {
   "id": "024e1c",
   "jp": "（コペさん、はりきってるなあ）",
-  "en": "",
+  "en": "(Coppe-san's really fired up...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

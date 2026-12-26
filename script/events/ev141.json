@@ -2,7 +2,7 @@
  {
   "id": "0345e8",
   "jp": "……う～ん、これ以上は詳しい事は[n]わからないねぇ…",
-  "en": "",
+  "en": "...Hmm, I'm afraid I don't know any more about it than that...",
   "box": "dialogue",
   "speaker": "酒場の主人",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0345d4",
   "jp": "そう…ですか……",
-  "en": "",
+  "en": "I... see...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "0345ac",
   "jp": "（ルーシアちゃんだ…。どうしたのかな）",
-  "en": "",
+  "en": "(It's Lucia-chan... I wonder what's going on.)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "03458c",
   "jp": "ルーシアちゃん、こんにちは！",
-  "en": "",
+  "en": "Hello, Lucia-chan!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "03456c",
   "jp": "…あ、お姉ちゃん…こんにちは",
-  "en": "",
+  "en": "...Oh, Big Sis... Hello.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "034534",
   "jp": "ワーズ、もうすっかり元気になった[n]みたいね！良かった…",
-  "en": "",
+  "en": "Waz looks like he's all better now![n]I'm so glad...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "034510",
   "jp": "お姉ちゃん…この前は、ありがとう…",
-  "en": "",
+  "en": "Big Sis... Thanks for helping Waz the other day...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "0344dc",
   "jp": "ううん、いいのよ。[n]ところで、今何を話していたの？",
-  "en": "",
+  "en": "Oh, you're very welcome.[n]By the way, what were you talking about just now?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "0344c8",
   "jp": "…な、何でもないの",
-  "en": "",
+  "en": "...I-It's nothing.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "0344ac",
   "jp": "お姉ちゃんに言えないこと？",
-  "en": "",
+  "en": "Is it something you can't tell your big sis?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "034478",
   "jp": "そんなことないけど…。きっと笑うと[n]思うから……",
-  "en": "",
+  "en": "It isn't that... But I think you'll laugh...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "034428",
   "jp": "そんなことないわよ…だってルーシアちゃん真剣な顔してたじゃない？笑うわけないよ",
-  "en": "",
+  "en": "I won't... You had such a serious look on your face, Lucia-chan. I'd never laugh at that.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "0343f8",
   "jp": "……お姉ちゃん、シエルグリスって…[n]知ってる？",
-  "en": "",
+  "en": "...Big Sis, do you know about...[n]Cielgris?",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "0343c8",
   "jp": "え…、創造神の？この世界を創ったっていう……",
-  "en": "",
+  "en": "Huh...? You mean the god of creation? The one they say made this world...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "11aad0",
   "jp": "うん",
-  "en": "",
+  "en": "Yes.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "03435c",
   "jp": "…小さい頃、物語を聞かされた事があるの。『この世界は偉大なる創造主シエルグリスの手によって創られた』って",
-  "en": "",
+  "en": "...When I was little, someone told me a story. \"This world was made by the hand of the great creator, Cielgris.\"",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "034328",
   "jp": "……私、そのシエルグリスに会うために旅をしているの",
-  "en": "",
+  "en": "...I'm traveling so that I can meet Cielgris.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "03430c",
   "jp": "え！？…それってどういう…",
-  "en": "",
+  "en": "What!? ...What do you mean...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "0342b4",
   "jp": "シエルグリスは神話の世界の生き物じゃないの。今もこの世界のどこかにいて生きているの……",
-  "en": "",
+  "en": "Cielgris isn't just a creature from the myths. He's somewhere in this world, even now. He's alive...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "03429c",
   "jp": "そ、そんなまさか……",
-  "en": "",
+  "en": "Th-That can't be...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "034280",
   "jp": "そ、それに、生き物って…？",
-  "en": "",
+  "en": "A-And what do you mean, a creature...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "034250",
   "jp": "シエルグリスは人じゃなくて竜なの。[n]白い竜…",
-  "en": "",
+  "en": "Cielgris isn't a person. He's a dragon.[n]A white dragon...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "03420c",
   "jp": "白い…竜？白い竜…。何だっけ…えと…知っているよ、私。ええと……",
-  "en": "",
+  "en": "A white... dragon? A white dragon... What was it...? Um... I know this. I do. Let me think...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "0341dc",
   "jp": "……私はシエルグリスに会って、お願いしたいの",
-  "en": "",
+  "en": "...I want to meet Cielgris and ask him for something.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "0341ac",
   "jp": "……お母さんとお父さんを生き返らせてほしいって",
-  "en": "",
+  "en": "...I want him to bring my mom and dad back to life.",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "11aac8",
   "jp": "！！",
-  "en": "",
+  "en": "!!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "034168",
   "jp": "……でも誰も知らないって…。やっぱりシエルグリスはいないのかな……",
-  "en": "",
+  "en": "...But everyone says they don't know... Maybe there is no Cielgris after all...",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "034154",
   "jp": "いるよ！きっと…！",
-  "en": "",
+  "en": "There is! I'm sure of it...!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -282,7 +282,7 @@
  {
   "id": "034130",
   "jp": "…うん。いるよね。きっといるよね！",
-  "en": "",
+  "en": "...Yes. There is. There has to be!",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -292,7 +292,7 @@
  {
   "id": "0340f0",
   "jp": "そうだ！お姉ちゃんも、シエルグリスのこと、色々調べてあげるよ！",
-  "en": "",
+  "en": "I know! I'll help, too. I'll find out all I can about Cielgris for you!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -302,7 +302,7 @@
  {
   "id": "0340c0",
   "jp": "本当！？…本当に？[n]…お姉ちゃん、ありがとう！",
-  "en": "",
+  "en": "Really!? ...Do you mean it?[n]...Thank you, Big Sis!",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -312,7 +312,7 @@
  {
   "id": "0340ac",
   "jp": "行こう、ワーズ！",
-  "en": "",
+  "en": "Let's go, Waz!",
   "box": "dialogue",
   "speaker": "ルーシア",
   "slots": [
@@ -322,7 +322,7 @@
  {
   "id": "034098",
   "jp": "（白い竜…かぁ…）",
-  "en": "",
+  "en": "(A white dragon, huh...?)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

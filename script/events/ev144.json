@@ -2,7 +2,7 @@
  {
   "id": "035a70",
   "jp": "んー今日はいい天気…",
-  "en": "",
+  "en": "Mmm, what nice weather today...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "035a3c",
   "jp": "こんな日は１日中お昼寝したいけど…[n]今は急がなきゃ",
-  "en": "",
+  "en": "On a day like this, I'd love to nap from morning till night...[n]but right now I've got to hurry.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "035a20",
   "jp": "あれ？あそこにいるのは…",
-  "en": "",
+  "en": "Huh? Is that who I think it is over there...?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "035a0c",
   "jp": "…セリエナさん？",
-  "en": "",
+  "en": "...Celiena-san?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "0359f4",
   "jp": "ちょっと行ってみよう！",
-  "en": "",
+  "en": "I'll go and see!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "0359d0",
   "jp": "（あ、やっぱりセリエナさんだ！）",
-  "en": "",
+  "en": "(Oh, it is Celiena-san!)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "0359c0",
   "jp": "こんにちは！",
-  "en": "",
+  "en": "Hello!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "0359a0",
   "jp": "あら、誰かと思えばノアじゃない",
-  "en": "",
+  "en": "Well, look who it is. Noir.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "035974",
   "jp": "先日は美味しいパイ、ごちそうさまでした！",
-  "en": "",
+  "en": "Thank you so much for the delicious pie the other day!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "035918",
   "jp": "いいのよ、そんなことは。[n]ところであなた、相変わらず野暮ったいお仕事でもしてるのかしら？",
-  "en": "",
+  "en": "Oh, think nothing of it.[n]By the way, are you still doing those unfashionable little jobs of yours?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "0358c0",
   "jp": "お久しぶりです！[n]あ、だいぶ前の話ですけど、先日は美味しいパイ、ごちそうさまでした！",
-  "en": "",
+  "en": "It's been a long time![n]Oh, I know this was ages ago, but thank you so much for the delicious pie!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "03585c",
   "jp": "え？…ああ！いいのよ、そんなことは。ところであなた、相変わらず野暮ったいお仕事でもしてるのかしら？",
-  "en": "",
+  "en": "Hm? ...Oh! Think nothing of it. By the way, are you still doing those unfashionable little jobs of yours?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "0357f8",
   "jp": "野暮ったい…かどうかわかりませんが、　自分に出来る事から、だんだんとやっていこうって決めました！",
-  "en": "",
+  "en": "I don't know if they're unfashionable... but I've decided to start with what I can do, and work my way up from there!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "0357b4",
   "jp": "そう、ま、頑張りなさいね。ところで、あなたこれからどこへ行くの？",
-  "en": "",
+  "en": "I see. Well, keep at it. By the way, where are you off to now?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "035780",
   "jp": "ついでだから途中まで一緒に行ってあげてもいいわよ",
-  "en": "",
+  "en": "I'm going that way myself, so I wouldn't mind keeping you company for part of the way.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -152,7 +152,7 @@
  {
   "id": "035760",
   "jp": "ほ、本当ですか？助かりますっ！",
-  "en": "",
+  "en": "R-Really? That'd be such a help!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -162,7 +162,7 @@
  {
   "id": "035740",
   "jp": "…別にあなたの為じゃないわよ",
-  "en": "",
+  "en": "...It's not as if I'm doing it for you.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -172,7 +172,7 @@
  {
   "id": "035708",
   "jp": "ま、護衛の仕事をしてもらうって思ってくれても構わないわ",
-  "en": "",
+  "en": "Well, you're welcome to think of it as a job. You can be my bodyguard.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -182,7 +182,7 @@
  {
   "id": "0356ac",
   "jp": "は、はぁ…。でも、セリエナさんは、[n]護衛されるというよりは、護衛する方[n]だと思いますけど…",
-  "en": "",
+  "en": "O-Oh... But Celiena-san, I think you'd be the one doing the guarding, not the one being guarded...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -192,7 +192,7 @@
  {
   "id": "035670",
   "jp": "だから、例えよ、例え！[n]つき合ってくれるの？くれないの？",
-  "en": "",
+  "en": "It's a figure of speech! A figure of speech![n]Now, are you coming with me or aren't you?",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -202,7 +202,7 @@
  {
   "id": "03564c",
   "jp": "あ、はい、やらせていただきます！",
-  "en": "",
+  "en": "Oh, yes, I'd be glad to!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -212,7 +212,7 @@
  {
   "id": "035630",
   "jp": "そ。じゃ、しっかり守ってね",
-  "en": "",
+  "en": "Good. Then do keep me safe.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -222,7 +222,7 @@
  {
   "id": "11ab24",
   "jp": "はい！",
-  "en": "",
+  "en": "I will!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -232,7 +232,7 @@
  {
   "id": "0355f0",
   "jp": "すいません、今回はちょっと…あの…、色々とあるものですから…",
-  "en": "",
+  "en": "I'm sorry, this time I can't really... Um... I've just got a lot going on...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -242,7 +242,7 @@
  {
   "id": "0355dc",
   "jp": "あらそう、残念ね",
-  "en": "",
+  "en": "Oh, is that so? What a pity.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -252,7 +252,7 @@
  {
   "id": "0355d0",
   "jp": "まあいいわ",
-  "en": "",
+  "en": "Well, no matter.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -262,7 +262,7 @@
  {
   "id": "0355ac",
   "jp": "それじゃ、商談不成立ということで",
-  "en": "",
+  "en": "Then I suppose we have no deal.",
   "box": "dialogue",
   "speaker": "セリエナ",
   "slots": [
@@ -272,7 +272,7 @@
  {
   "id": "11ab1c",
   "jp": "あ…",
-  "en": "",
+  "en": "Oh...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -282,7 +282,7 @@
  {
   "id": "035598",
   "jp": "（行っちゃった…）",
-  "en": "",
+  "en": "(She's gone...)",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -292,7 +292,7 @@
  {
   "id": "035a88",
   "jp": "すいません、ちょっと…",
-  "en": "",
+  "en": "I'm sorry, I can't right now...",
   "box": "dialogue",
   "slots": [
    "w:0fe31c"

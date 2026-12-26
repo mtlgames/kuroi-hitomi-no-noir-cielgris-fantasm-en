@@ -2,7 +2,7 @@
  {
   "id": "01b1ac",
   "jp": "そうそう、知ってる？この街の沖に[n]ニーケっていう村があるのよ",
-  "en": "",
+  "en": "Oh, get this! Did you know there's a village called Nieke off the coast here?",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "01b190",
   "jp": "へぇ、海の向こうですか？",
-  "en": "",
+  "en": "Wow, you mean across the sea?",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "01b14c",
   "jp": "そうよ～。でも何もない村だけどね～[n]今度仕事があったら頼むわねぇ",
-  "en": "",
+  "en": "That's right! Not that there's a thing to do there...[n]Next time I've got a job, I'm counting on you, okay?",
   "box": "dialogue",
   "speaker": "ジーナ",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "01b140",
   "jp": "は、はい",
-  "en": "",
+  "en": "Um, sure.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -44,7 +44,7 @@
  {
   "id": "01b120",
   "jp": "ニーケ村に行けるようになった",
-  "en": "",
+  "en": "You can now travel to Nieke Village.",
   "box": "dialogue",
   "slots": [
    "w:0f2c7c"

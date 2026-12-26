@@ -2,7 +2,7 @@
  {
   "id": "0180e0",
   "jp": "ノアさん…",
-  "en": "",
+  "en": "Noir-san...",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -12,7 +12,7 @@
  {
   "id": "0180cc",
   "jp": "あっ、デュランさん",
-  "en": "",
+  "en": "Oh, Durand-san!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -22,7 +22,7 @@
  {
   "id": "018098",
   "jp": "ノアさん…とうとう最後の魔法の在処がわかりました",
-  "en": "",
+  "en": "Noir-san... at long last, I have learned where the final spell lies.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -32,7 +32,7 @@
  {
   "id": "11a704",
   "jp": "最後…",
-  "en": "",
+  "en": "The final one...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -42,7 +42,7 @@
  {
   "id": "018064",
   "jp": "最後の魔法は蒼き月の遺跡という場所にあるようです",
-  "en": "",
+  "en": "It appears to be in a place called the Ruins of the Azure Moon.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -52,7 +52,7 @@
  {
   "id": "018040",
   "jp": "場所はアルディナの近くだそうです",
-  "en": "",
+  "en": "I am told it is not far from Aldina.",
   "box": "dialogue",
   "speaker": "デュラン",
   "slots": [
@@ -62,7 +62,7 @@
  {
   "id": "018030",
   "jp": "アルディナ…",
-  "en": "",
+  "en": "Aldina...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -72,7 +72,7 @@
  {
   "id": "01800c",
   "jp": "わかりました。早速行ってみます！",
-  "en": "",
+  "en": "Got it. I'll head there right away!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -82,7 +82,7 @@
  {
   "id": "017ffc",
   "jp": "ちびちゃん！",
-  "en": "",
+  "en": "Hey, squirt!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -92,7 +92,7 @@
  {
   "id": "017fcc",
   "jp": "わっ！ベ、ベルナールさん！[n]びっくりした～…",
-  "en": "",
+  "en": "Wah! B-Bernard-san![n]You scared me half to death...",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -102,7 +102,7 @@
  {
   "id": "017f6c",
   "jp": "ははっ、驚かしちまったみたいだな。[n]ところで、蒼き月の遺跡ってのを見つけたんだが知ってたかい？",
-  "en": "",
+  "en": "Haha, guess I made you jump.[n]Say, I came across a place called the Ruins of the Azure Moon. Ever heard of it?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -112,7 +112,7 @@
  {
   "id": "017f50",
   "jp": "…いえ、知りませんでした",
-  "en": "",
+  "en": "...No, I hadn't.",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -122,7 +122,7 @@
  {
   "id": "017f18",
   "jp": "アルディナの近くの崖に有るから、行ってみたらどうだ？",
-  "en": "",
+  "en": "It's in the cliffs near Aldina. Why not go check it out?",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
@@ -132,7 +132,7 @@
  {
   "id": "017ee4",
   "jp": "そうですね！[n]貴重な情報、ありがとうございます！",
-  "en": "",
+  "en": "Good idea![n]Thank you for such a valuable tip!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -142,7 +142,7 @@
  {
   "id": "017ed4",
   "jp": "いいって事よ！",
-  "en": "",
+  "en": "Don't mention it!",
   "box": "dialogue",
   "speaker": "ベルナール",
   "slots": [
