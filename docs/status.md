@@ -4,9 +4,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator: not started (phases 0-7 are done). `tools/build.py` makes the English build from
   `script/*.json` and redraws the graphics; `--identity` must keep passing: never edit `work/disc/tree/`.
-- **Check (phase 7):** `python -X utf8 tools/check.py` = `batches.py lint` + tests. `tests/test_rom.py` builds its own
-  files and fails on a write outside the logged EXE writes, the small font's block and the redrawn images
-  (`tools/romdiff.py`, copied from the skill). `docs/polish.md` is fully ticked.
+- **Check (phase 7):** `python -X utf8 tools/check.py` = `batches.py lint` + tests + `tools/fit.py`. It fails on an EXE
+  write or changed byte outside ranges derived from the original (`tests/exe_ranges.py`: a new hook or table goes there),
+  on code that still jumps into a hook (`engine.hook_entries`), on Japanese the built EXE can still show
+  (`tools/leftover.py`, exceptions in `tbl/jp_known.tsv`), on a redrawn image that does not decode to its drawing, and on
+  a run-time joined message over its buffer or box (`tools/joins.py`: a new `part` string goes into a join there).
+  `docs/polish.md` is fully ticked. The phase 7 review's five Important findings are fixed (2026-12-26). Its Minor 2
+  is left open: Durand's warning 03c358 (`script/events/ev172.json`) sounds certain of "might be too late"; a reword
+  means that chapter's story review again.
 - **Translation (phase 6):** 6,127 of 6,153 strings are English; the rest are digits, name-entry grid rows and strings the
   engine writes itself. Every batch (b001-b035, and b036-b042 for names, items, spells and menus) was reviewed by codex
   and its Critical and Important findings fixed or ruled on (D17); all 18 chapters passed the story review: 13 of events

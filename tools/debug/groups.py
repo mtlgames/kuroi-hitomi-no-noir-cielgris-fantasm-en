@@ -37,6 +37,8 @@ MINUS = 0x11AC78  # with the ten digits: the minigames' number routine (8009bca0
 CALLS = {"800738d8": "message", "800760d8": "part", "80073c88": "message", "80097374": "label",
          "8007611c": "message", "80073b78": "message", "800a79dc": "message",
          "800c16d8": "message"}  # a compare with a line's first character
+# pieces the decompiled code shows no call for: a register is set in one branch and appended after it (8007a2ec)
+APPENDED = {0x006358, 0x006364}
 # a string in two places: the first of these that is one of them
 NARROW = ["part", "item", "config", "config_value", "message"]
 
@@ -69,6 +71,8 @@ def main():
             out[o] = "save"
         elif o == MINUS:
             out[o] = "digit"
+        elif o in APPENDED:
+            out[o] = "part"
         elif any(s.startswith("load") for s in e["slots"]):
             out[o] = "part"  # the minigames' result lines, put together byte by byte
         else:

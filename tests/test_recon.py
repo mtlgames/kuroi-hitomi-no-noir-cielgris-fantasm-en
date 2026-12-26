@@ -8,11 +8,17 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
+import build  # noqa: E402
 import mit  # noqa: E402
 
 TREE = ROOT / "work/disc/tree"
 BASE = 0x8000F800
-pytestmark = pytest.mark.skipif(not TREE.exists(), reason="disc not unpacked (run tools/build.py)")
+pytestmark = pytest.mark.skipif(not build.CUE.exists(), reason="no dump in rom/")
+
+
+@pytest.fixture(scope="module", autouse=True)
+def unpacked():
+    build.unpack()
 
 
 @pytest.fixture(scope="module")

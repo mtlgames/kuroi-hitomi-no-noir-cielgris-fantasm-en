@@ -378,6 +378,57 @@ def grid_table():
                              for i, r in enumerate(GRID))}
 
 
+def target(a, w):
+    """Where the MIPS branch or jump w at address a goes; None for any other instruction (jr/jalr included: their
+    target is in a register)."""
+    op, rs, rt = w >> 26, w >> 21 & 31, w >> 16 & 31
+    if op in (2, 3):
+        return (a + 4) & 0xF0000000 | (w & 0x3FFFFFF) << 2
+    if op in (4, 5, 6, 7) or (op == 1 and rt in (0, 1, 16, 17)) or (op in (16, 17, 18) and rs == 8):
+        return a + 4 + ((w & 0xFFFF) - (w << 1 & 0x10000)) * 4
+    return None
+
+
+# the original code a hook's jump leaves behind: nothing may enter it, so its own branches back into the hook never run.
+# 80096130-80096327: the priced list's per-sprite loop, skipped by the `j 80096328` at 80096128 (80096320 branches back)
+DEAD = [(0x80096130, 0x80096328)]
+
+
+def hook_entries(exe, hooks, regions, redirected, dead=DEAD):
+    """Branches and jumps of the original code that still land where it was replaced. exe: the original bytes; hooks:
+    addresses of the replaced instructions; regions: [(start, end)] rewritten whole; redirected: addresses of the calls
+    the engine repoints. A hook may only be entered at its first instruction, a region only by a repointed call, dead
+    code not at all. Sources inside what was replaced or is dead no longer run."""
+    spans = []
+    for a in sorted(hooks):
+        if spans and a == spans[-1][1]:
+            spans[-1][1] = a + 4
+        else:
+            spans.append([a, a + 4])
+    gone = [*regions, *dead]
+
+    def inside(a, ranges):
+        return any(lo <= a < hi for lo, hi in ranges)
+    errors = []
+    for o in range(*CODE, 4):
+        a = o + BASE
+        if inside(a, gone):
+            continue
+        to = target(a, struct.unpack_from("<I", exe, o)[0])
+        if to is None or a in redirected:
+            continue
+        for lo, hi in spans:
+            if lo < to < hi and not lo <= a < hi:
+                errors.append(f"{a:08x} enters the hook {lo:08x}-{hi:08x} at {to:08x}")
+        if inside(to, gone):
+            errors.append(f"{a:08x} enters replaced code at {to:08x}")
+    for o in range(0, len(exe) - 3, 4):  # a jump table or function pointer into code that is gone
+        to = struct.unpack_from("<I", exe, o)[0]
+        if inside(to, dead) and not inside(o + BASE, gone):
+            errors.append(f"the word at {o + BASE:08x} points into dead code at {to:08x}")
+    return errors
+
+
 def install(exe, put, symbols):
     """Write the engine and its hooks. exe: the original bytes; put(offset, bytes, why): the build's one write
     function; symbols: table addresses. Returns the engine's symbol addresses."""
@@ -386,9 +437,12 @@ def install(exe, put, symbols):
     def word(a):
         return struct.unpack_from("<I", exe, a - BASE)[0]
 
+    hooks, redirected = [], set()
+
     def patch(a, old, new, why):
         assert word(a) == old, f"{why}: {word(a):08x} at {a:08x}, expected {old:08x}"
         put(a - BASE, struct.pack("<I", new), why)
+        hooks.append(a)
 
     for addr, blob in code:
         put(addr - BASE, blob, "engine code")
@@ -404,6 +458,7 @@ def install(exe, put, symbols):
         assert w not in dead, f"{a:08x} still calls {dead[w]:08x}"
         if w in calls:
             put(o, struct.pack("<I", calls[w]), "engine call")
+            redirected.add(a)
             last = a if w == jal(0x800634A8) else last
         elif w == jal(0x800640CC) and last and a - last < 0xA0:
             put(o, struct.pack("<I", jal(names["s_place"])), "name position")
@@ -438,6 +493,8 @@ def install(exe, put, symbols):
             patch(a, w, w + 1, "load list date")
     # monster names are padded to 16 bytes: with 1-byte blanks
     patch(0x8004E89C, 0x24034081, 0x24032020, "monster name padding")
+    bad = hook_entries(exe, hooks, inside, redirected)
+    assert not bad, "code still jumps into what the engine replaced:\n" + "\n".join(bad[:20])
     return names
 
 

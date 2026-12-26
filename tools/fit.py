@@ -64,6 +64,7 @@ def problems(english, encoded, original, font):
 def main():
     import gametext
     import insert
+    import joins
     entries = {int(e["id"], 16): e for es in gametext.read_script().values() for e in es}
     group = groups()
     missing = sorted(set(entries) - set(group))
@@ -77,8 +78,10 @@ def main():
                         str(ROOT / "docs/boxes.tsv"), "--root", str(ROOT)], stdin=subprocess.DEVNULL)
     english = {o: insert.to_engine(e["en"]) for o, e in entries.items() if e["en"]}
     words = insert.dictionary()
+    font = engine.Font()
     bad += problems(english, {o: words.encode(t) for o, t in english.items()},
-                    {o: gametext.encode(e["jp"]) for o, e in entries.items()}, engine.Font())
+                    {o: gametext.encode(e["jp"]) for o, e in entries.items()}, font)
+    bad += joins.problems(english, words, font, gametext.EXE.read_bytes())
     print(*bad, f"fit: {len(bad)} problems, {len(english)} of {len(entries)} strings in English", sep="\n")
     return 1 if bad or r.returncode else 0
 

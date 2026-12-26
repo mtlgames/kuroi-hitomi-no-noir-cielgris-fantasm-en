@@ -13,6 +13,7 @@ import engine  # noqa: E402
 import fit  # noqa: E402
 import gametext  # noqa: E402
 import gfx  # noqa: E402
+import joins  # noqa: E402
 import mit  # noqa: E402
 
 BASE = gametext.BASE
@@ -88,7 +89,8 @@ class Pool:
 
 
 # one byte each in every build: LIST_DATE, then pieces of messages ("part") longer than the Japanese they replace
-NEEDED = ["Year ", " silver", "Found ", "Take a letter to ", "This is: ","Victory points", "Handkerchiefs "]
+NEEDED = ["Year ", " silver", "Found ", "Take a letter to ", "This is: ","Victory points", "Handkerchiefs ",
+          '." Yes, indeed!']
 EMPTY = "[]"  # script/ English of a piece that must draw nothing
 
 
@@ -224,6 +226,8 @@ def build(mode="en", lines=(), name="noir_en"):
         words, english = dictionary(), {o: to_engine(e["en"]) for o, e in entries.items() if e["en"]}
     bad = fit.problems(english, {o: words.encode(t) for o, t in english.items()},
                        {o: jp for o, (jp, _) in original.items()}, font)
+    if mode == "en":  # the marker's "[id] ..." lines are no real joins
+        bad += joins.problems(english, words, font, exe)
     assert not bad, "text does not fit (tools/fit.py):\n" + "\n".join(bad[:20])
     for o, text in dict(lines).items():
         assert o in entries, f"--line: no string {o:06x}"
