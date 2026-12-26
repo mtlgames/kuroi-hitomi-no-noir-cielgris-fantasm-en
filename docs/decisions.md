@@ -17,3 +17,7 @@ D1-D7 are the owner's standing answers from the harness prompt. "Agent" marks a 
 | D7 | 2026-12-26 | Publishing | - | Never run `gh release create` or change the repo's visibility; stop at a built, verified release zip |
 | D8 | 2026-12-26 | Abbreviations | engine work first (default), abbreviate | Agent: engine work first, the skill's default |
 | D9 | 2026-12-26 | Black boot in PCSX-Redux (`docs/re/boot.md`) | fix in emulator runs only, or carry the fix in the patch | Agent: emulator runs only, so the patch changes no loader code. Revisit at release: carrying it would let players on PCSX-Redux boot the game |
+| D10 | 2026-12-26 | Text engine | fixed-width letters, sprite per letter, compose lines into the old glyph cache | Agent: compose. Proportional text with word wrap in the same video memory; each game buffer keeps its size (`docs/re/font.md`) |
+| D11 | 2026-12-26 | Brackets 「」 the game draws around dialogue | keep, turn into quotes, drop | Agent: drop. The box and name plate already show who speaks |
+| D12 | 2026-12-26 | Save title and load list | keep the Japanese date order, English | Agent: "Noir: File 1  Year 1, 07/26 ..." on the card, "Year 1, 07/26 / Time: 00:00" in the list; the lengths are fixed by code |
+| D13 | 2026-12-26 | Label over a monster that can be caught | "Get", a longer word with moved sprites | Agent: "Get", since the code places exactly 3 letters |

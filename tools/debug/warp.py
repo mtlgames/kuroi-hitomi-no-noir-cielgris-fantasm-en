@@ -77,6 +77,10 @@ def main(argv):
     if not Path(rom).exists() and Path(rom) == ROOT / "build/noir_en.cue":
         if subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/build.py")], cwd=ROOT).returncode:
             return 1
+    # where this build moved each string (tools/build.py writes it), for the string viewer and the scene proofs
+    moved = Path(rom).with_suffix(".strings.lua").absolute()
+    if moved.exists():
+        args = [*args, "--var", f"MAP='{moved.as_posix()}'"]
     if cmd == "regen":
         stress_saves(rom)
         run = [str(Path(SCRIPTS) / "scene_states.py"), "regen", str(ROOT / "tools/debug/scenes.tsv"), "--rom", rom,

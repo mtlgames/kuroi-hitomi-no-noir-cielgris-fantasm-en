@@ -10,13 +10,23 @@ sound only (`compression.md`, `graphics.md`). Re-checked by `tests/test_recon.py
 - `↓` (81 AB) is the line break. Dialogue has 1-3 lines, up to about 18 full-width characters each.
 - No printf codes and no inline control bytes. The one exception seen is a leading 0x01 byte on `お姉さん` at 0x594b
   (the speaker-name list around 0x594c), meaning unknown.
-- The engine draws the `「」` around dialogue itself (seen on screen; they are not in the strings). **guess**
-
-**guess:**
-- Some strings longer than a line have no `↓` (up to ~50 characters on one "line"), so at least one window wraps by
-  character count. Find the drawing routine before choosing English line widths (phase 5).
-- Messages are also built from parts at run time (strcat 0x800760d8 and number-to-text 0x8007617c, caller around
+- The engine drew the `「」` around dialogue itself (they are not in the strings), and wrapped at 19 characters.
+- Messages are also built from parts at run time (append 0x800760d8, number-to-text 0x8007617c, callers around
   0x80075500, e.g. `…を見つけました`). English word order will need care there.
+
+## Inserting English (`tools/insert.py`)
+
+- The whole script (0x5840-0x3d204) is one pool: the build repacks it in English and redirects every `w:` and `li:`
+  slot. `build/NAME.writes.txt` logs every byte changed, `build/NAME.strings.lua` maps old string addresses to new.
+- `tbl/groups.tsv` says which box draws each string, `docs/boxes.tsv` what fits there; `tools/fit.py` is the gate and
+  the build runs it too. Group `part` = pieces copied into fixed buffers: no more bytes than the Japanese.
+- Kept as they are (text to the extractor, data to the code): the ten full-width digits behind the table 0x80110480
+  and the minus sign 0x11ac78, which 8009bca0 copies 2 bytes at a time for the minigame results; and the title buffer
+  0x0b93c8, overwritten before each save.
+- Memory card title: put together at 80051df0 from full-width pieces (`CARD_TITLE`); the load list (800942e4) cuts the
+  date and time out of it by position, so its pieces have fixed lengths (`LIST_LINES`). Read the comments in
+  `insert.py` before changing one.
+- `CAPTURE` ("Get") must stay 3 letters: its position is set for 3 sprites.
 
 ## Pointers
 
@@ -31,7 +41,7 @@ say): the command's low byte is the speaker id, an index into the name pointers 
 The short strings (0x119cac) sit among variables in the small-data area (`$gp` = 0x801294a4, set at file 0x9a7dc);
 no string address is built from `$gp`. 214 strings have no pointer word: code reaches them by `lui` + `addiu`. The two
 closing brackets 」 ） at 0x119f44/8 are not drawn from there: code at 0x43938 compares characters with them
-(**guess**: the line-end or bracket handling, to check in phase 5).
+(the old line-end handling; the new engine does not use it).
 
 ## Extraction (`tools/gametext.py dump` -> `script/`, `tests/test_text.py`)
 
@@ -65,8 +75,8 @@ The name-entry screen means the English build needs a Latin grid there.
 
 - **verified** (pointer test): a string can move anywhere in loaded RAM, so the two script ranges above (about 230 KB
   with padding) can be repacked as one pool. 1-byte English would fit about twice the characters of the Japanese.
-- **guess:** the font table and character list (0xb994c-0xc28d2, about 37 KB) become free once an English font
-  replaces them.
+- The Japanese font and character list (0xb994c-0xc28d2) stay: kept Japanese strings are drawn with them. The marker
+  build fills every box and uses 134 of the pool's 247 KB, so the room is not needed.
 - **guess:** more room by growing the EXE past BSS. The entry code at 0x800a9f5c zeroes 0x8012a4d8-0x80159c58 and the
   heap starts after that; the EXE image ends at 0x8012a800. Appended data would need the heap start moved up.
 - Not free: the large zero run 0x0c28d2-0x0e40a8 has 327 references (run-time buffers).

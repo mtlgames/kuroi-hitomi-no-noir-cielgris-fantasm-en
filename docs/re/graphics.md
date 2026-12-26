@@ -18,7 +18,7 @@ Survey of every TIM on the disc: `python -X utf8 tools/tim.py` (915 images, 709 
 | SYSTEM.DAT_073000_00000 | full staff roll | ending credits | to redraw in English (D3); check names zoomed |
 | MAP2.DAT_027488_00000 | 17 place names, ここでいい？ / はい / いいえ | world map labels and confirm box | to redraw |
 | SYSTEM.DAT_024000_00000 | small labels on the map picture | world map | check in game |
-| SYSTEM.DAT_010200_00000 | small labels, maybe kana | HUD glyph sheet | check with other palettes |
+| SYSTEM.DAT_010200_00000 | 年目, 月, 日, 銀貨, 枚 (seen in game) | HUD glyph sheet: the date and money panel in every town | to redraw; check the sheet with other palettes for more |
 | EV.DAT_63e000, EV.DAT_660000 | two full screens of narration | bad-ending cards | to redraw |
 | MEV.DAT_051000, MEV.DAT_05a000 | small label and bag lettering | event pictures | check zoomed |
 | MEV.DAT_0b4000, MEV.DAT_0c6000 | フラッシュバック1 / 3 | placeholder-looking cards | check whether shown |

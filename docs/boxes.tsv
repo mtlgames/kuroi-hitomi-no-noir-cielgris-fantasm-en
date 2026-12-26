@@ -1,0 +1,22 @@
+# group	wrap	line_max	shot	lines	note (tools/fit.py; widths in px, measured on the marker build)
+message	px	266	work/qa/shots/box_message.png	3	dialogue box; the engine wraps at 266 px; a third line stops at 256 (page cursor)
+part	px	266	work/qa/shots/box_part.png	3	piece of a message put together by code: never more bytes than the Japanese
+speaker	px	150	work/qa/shots/box_speaker.png	1	name plate, grows with the name
+menu	px	180	work/qa/shots/box_menu.png	1	choice list, grows with its widest entry; the status panel starts at x 222
+item	px	132	work/qa/shots/box_item.png	1	item name in priced lists; the price follows the widest name
+effect	px	200	work/qa/shots/box_effect.png	1	green label over the dialogue box in item lists
+spell_info	px	228	work/qa/shots/box_spell_info.png	1	two labels at x 80 in the magic shop, info line in battle
+label	px	120	work/qa/shots/box_label.png	1	floating label of the beast shop
+request	px	110	work/qa/shots/box_request.png	1	request list; the map starts at x 197
+config	px	112	work/qa/shots/box_config.png	1	left column of the settings
+config_value	px	48	work/qa/shots/box_config.png	1	right column of the settings
+save	px	128	work/qa/shots/box_save.png	1	the two lines of a save slot; 20 bytes
+narration	px	266	work/qa/shots/box_narration.png	12	full-screen text over a picture, stored line breaks, each line centred
+monster	px	72	work/qa/shots/box_monster.png	1	small font, 9 sprites, 16 bytes; also the default name in the party
+spell	px	72	work/qa/shots/box_spell.png	1	small font, 9 sprites
+command	px	42	work/qa/shots/box_command.png	1	small font, battle menu
+popup	px	80	work/qa/shots/box_popup.png	1	small font, letters flying apart over a unit
+capture	px	24	work/qa/shots/box_capture.png	1	small font, exactly 3 letters over a monster that can be caught
+digit	px	24	work/qa/shots/box_part.png	1	full-width digits and minus the minigames count with; kept, drawn with the plain digits
+grid	px	130	work/qa/shots/box_grid.png	1	name entry: 13 columns of 10 px, tools/engine/engine.py GRID
+card	px	266	work/qa/shots/box_save.png	1	memory card title, full-width, fixed lengths; its date and time show in the save slot

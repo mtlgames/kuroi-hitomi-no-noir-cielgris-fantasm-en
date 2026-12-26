@@ -34,7 +34,7 @@ S.worldmap = { keys = "w300 down*3 circle circle*14 w900", gap = 300, exec = 0x8
 -- one; the town menu and its shops
 local CARDS = { [0] = 0x8001d58c, [1] = 0x8001d4dc, [3] = 0x8001d354, [4] = 0x8001d29c, [5] = 0x8001d1cc,
                 [6] = 0x8001d124, [7] = 0x8001d088 }
-local MENU_KEYS = "w800 circle w500"  -- dismisses the card; 1, 5, 6 and 7 have no arrival scene
+local MENU_KEYS = "w1300 circle w500"  -- dismisses the card once a full one is typed; 1, 5, 6, 7 have no arrival scene
 for t, card in pairs(CARDS) do
   S["card" .. t] = { town = t, keys = "w800", read = { card } }
   S["tavern" .. t] = { town = t, talk = true, read = TAVERN }
@@ -64,8 +64,40 @@ end
 -- battle: the arena event's last battle
 S.battle = { call = 0x80099628, a0 = 71, keys = "circle*3 w300", gap = 300, exec = 0x8005bce8 }
 
+-- the same battle with every enemy hurt, as in a dungeon (no arena flag): the "can be caught" label blinks over them
+-- while no unit acts, so only until the menu opens (frame 6080)
+S.capture = { call = 0x80099628, a0 = 71, keys = "circle*3 w900", gap = 300, exec = 0x8005bce8, tick = function(ram)
+  ram.byte(0x8012976a, 0)
+  for i = 0, 5 do
+    local unit = ram.word(0x80131150 + 4 * i)
+    if unit > 0x80000000 and ram.byte(unit) ~= 0 then
+      local stats = ram.word(unit + 4)
+      if stats > 0x80000000 then ram.byte(stats + 0x14, 1); ram.byte(stats + 0x15, 0) end
+    end
+  end
+end }
+
+-- the academy's list of beasts that can be made, at level 99 (nothing hidden)
+S.fusion = { call = 0x8007c580, keys = "w400 down w100", exec = 0x8007c580, tick = function(ram)
+  ram.byte(0x8012b4af, 99)
+end }
+
+-- the first round of that battle, with a spell: names and results fly apart over the units
+S.popup = { call = 0x80099628, a0 = 71, keys = "circle*3 w1500 down circle w200 circle*3 w2500", gap = 300,
+            exec = 0x80063848 }
+
+-- the save list once a game is saved in the first slot
+S.saved = { keys = "w300 triangle down*4 circle w300 circle w300 circle w300 circle w300 circle w900", exec = 0x800942e4 }
+
+-- the dish washing game's result: a message the game puts together
+S.result = { call = 0x8009b3c4, keys = "w300 circle w700 circle w200 circle w200 circle w3300 circle w200",
+             exec = 0x8009c60c }
+
 -- the ending: narration and credits roll (event 68)
 S.credits = { call = 0x80099628, a0 = 68, keys = "w5900", exec = 0x800a9524 }
+
+-- the four full-screen narrations over a picture (event op 0x80071ac0 plays them)
+for i = 0, 3 do S["narration" .. i] = { call = 0x80097920, a0 = i, keys = "w1900", exec = 0x80097920 } end
 
 -- minigames: the arcade menu and each of its six games (instructions first)
 S.minigames = { call = 0x8009b3c4, keys = "w800", exec = 0x8009b3c4 }

@@ -17,5 +17,6 @@ any byte that is not one of the codes is a literal.
 | c5 | d n | copy n+4 bytes from d+4 back |
 | c6 | lo hi n | copy n+5 bytes from (lo + hi*256)+5 back |
 
-A compressor is not written yet: needed to re-import redrawn graphics (phases 6-7). Block sizes matter, since blocks
+`mit.compress()` writes blocks the game reads (the small font in `SYSTEM.DAT` is one; roundtrip in
+`tests/test_engine.py`). Block sizes matter, since blocks
 in a container start on fixed boundaries (**guess**: sector or 0x400 steps; measure before growing one).

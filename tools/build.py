@@ -2,9 +2,10 @@
 
     python -X utf8 tools/build.py               # the English build
     python -X utf8 tools/build.py --identity    # no edits: build/identity.bin must equal the dump, else exit 1
+    python -X utf8 tools/build.py --marker      # build/marker.bin: every string shows its id (tools/marker.py)
 
-Checks the dump against rom.sha1, unpacks it to work/disc/ when missing (dumpsxiso), then packs with mkpsxiso.
-There are no edits yet, so both builds hold the original data."""
+Checks the dump against rom.sha1, unpacks it to work/disc/ when missing (dumpsxiso), makes the edited files
+(tools/insert.py: text, engine, name font), then packs with mkpsxiso."""
 import argparse
 import subprocess
 import sys
@@ -84,13 +85,42 @@ def same_as_dump(image):
     return True
 
 
+def edited_layout(files, name):
+    """layout.xml with the edited files taken from work/disc/<name>/ instead of the dump's tree."""
+    folder = DISC / name
+    folder.mkdir(exist_ok=True)
+    out = []
+    left = dict(files)
+    for line in (DISC / "layout.xml").read_text(encoding="utf-8").splitlines(keepends=True):
+        for f in files:
+            if f'<file name="{f}"' in line:
+                (folder / f).write_bytes(left.pop(f))
+                line = line.replace(f'<file name="{f}"', f'<file name="{f}" source="{name}/{f}"')
+        out.append(line)
+    assert not left, f"not in layout.xml: {list(left)}"
+    path = DISC / f"layout_{name}.xml"
+    path.write_text("".join(out), encoding="utf-8")
+    return path
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--identity", action="store_true")
+    ap.add_argument("--marker", action="store_true")
+    ap.add_argument("--line", action="append", default=[], metavar="ID=TEXT", help="replace one string (test builds)")
+    ap.add_argument("--name", help="output name in build/ (default noir_en, marker or identity)")
     a = ap.parse_args()
     check_rom.check()
     unpack()
-    image = pack(DISC / "layout.xml", "identity" if a.identity else "noir_en")
+    name = a.name or ("identity" if a.identity else "marker" if a.marker else "noir_en")
+    if a.line and name == "noir_en":
+        sys.exit("--line makes a test build: give it a --name")
+    layout = DISC / "layout.xml"
+    if not a.identity:
+        import insert
+        lines = {int(k, 16): v for k, v in (x.split("=", 1) for x in a.line)}
+        layout = edited_layout(insert.build("marker" if a.marker else "en", lines, name)[0], name)
+    image = pack(layout, name)
     if a.identity and not same_as_dump(image):
         sys.exit("identity build differs from the dump")
     print(f"built {image.relative_to(ROOT).as_posix()}" + (" (identical to the dump)" if a.identity else ""))

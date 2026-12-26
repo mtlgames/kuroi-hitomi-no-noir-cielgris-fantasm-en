@@ -40,6 +40,11 @@ not that the picture is right: look at the shots (`work/states/<scene>.png`) aft
 
 `warp.py view <string addresses>` is the string viewer: it puts those strings into the opening event's lines.
 
+On a build with moved text the scenes still name the original's string addresses: `warp.py` passes the build's
+`strings.lua` along as `MAP`. `--var TRACE=N` logs, from frame N, where a frozen game stands (pc, return addresses) and
+the text cache. `tools/debug/shots.py` runs several scenes at once and lays out a sheet; with `--boxes` it takes the
+measured shots `docs/boxes.tsv` names. `tools/debug/torture.py` shows the engine's hard cases.
+
 ## Saves (verified: edited cards load, `warp.py regen`)
 
 The save is the card's first data block: from +0x200 a u32 1, then the state struct (RAM 0x8012a640) as in memory,
@@ -47,5 +52,4 @@ with no checksum. `tools/debug/save.py` edits money, town, member names and HP (
 mapped yet). `regen` has the game write a base card in the home village (`work/saves/village.mcd`, once), rebuilds
 `work/saves/stress_*.mcd` from it and checks that each loads through つづきから.
 
-Not covered yet: the monster-rename screen (0x8007bb24, needs a monster in the party), game over, the save/load
-screens with a written card, long item lists and stress saves (no save editor yet). Add them as phases 5-8 need them.
+Not covered yet: the monster-rename screen (0x8007bb24, needs a monster in the party), game over, long item lists. Add them as phases 5-8 need them.

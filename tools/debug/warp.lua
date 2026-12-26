@@ -23,7 +23,15 @@ local mem32 = function() return ffi.cast("uint32_t*", PCSX.getMemPtr()) end
 local function u32(a) return tonumber(mem32()[(a % 0x200000) / 4]) end
 local function put(a, v) mem32()[(a % 0x200000) / 4] = v end
 local function jal(a) return 0x0c000000 + (a % 0x10000000) / 4 end
-local function is_string(p) return (p >= 0x80015040 and p < 0x8004ce00) or (p >= 0x801298ac and p < 0x8012a4ce) end
+-- MAP='<build>.strings.lua' (warp.py passes it): where a translated build moved each string; addresses given to this
+-- script are always the original game's
+local moved, is_moved = MAP and dofile(MAP) or {}, {}
+for _, to in pairs(moved) do is_moved[to] = true end
+local function now_at(a) return moved[a] or a end
+local function is_string(p)
+  if MAP then return is_moved[p] or false end
+  return (p >= 0x80015040 and p < 0x8004ce00) or (p >= 0x801298ac and p < 0x8012a4ce)
+end
 
 local function scene()
   if not SCENE or SCENE == "" then return nil end
@@ -89,7 +97,7 @@ end
 local warped = s.title and true or false
 -- the New Game prompt comes before main()'s call, so its read proof cannot wait for the warp
 if s.stop_at_prompt then
-  for _, a in ipairs(s.read) do L.on_read(a, a + 3, ok) end
+  for _, a in ipairs(s.read) do L.on_read(now_at(a), now_at(a) + 3, ok) end
 end
 if s.exec then L.on_exec(s.exec, function() if warped then ok() end end) end
 
@@ -109,13 +117,51 @@ L.on_exec(CALL1, function()
     L.log(string.format("messages %08x, %d lines", lo, (hi - lo) / 8))
     for i, addr in ipairs(SCENE == "view" and SHOW or {}) do
       if lo + 8 * i > hi then break end
-      put(lo + 8 * i - 4, addr)
+      put(lo + 8 * i - 4, now_at(addr))
       L.log(string.format("view line %d = %08x", i, addr))
     end
     L.on_read(lo, hi - 1, ok)
   end
-  for _, a in ipairs(s.read or {}) do L.on_read(a, a + 3, ok) end
+  for _, a in ipairs(s.read or {}) do L.on_read(now_at(a), now_at(a) + 3, ok) end
 end)
+
+-- TRACE=N: a frozen game's registers and the code addresses on its stack, for 6 frames from frame N
+if TRACE then
+  L.on_frame(function(f)
+    if f < TRACE or f >= TRACE + 6 then return end
+    local r = PCSX.getRegisters()
+    local n = r.GPR.n
+    local calls = {}
+    for i = 0, 127 do
+      local w = u32(tonumber(n.sp) + 4 * i)
+      if w >= 0x8004ca00 and w < 0x800c5000 and #calls < 14 then calls[#calls + 1] = string.format("%08x", w) end
+    end
+    L.log(string.format("TRACE pc %08x ra %08x a0 %08x a1 %08x v0 %08x sp %08x: %s", tonumber(r.pc), tonumber(n.ra),
+                        tonumber(n.a0), tonumber(n.a1), tonumber(n.v0), tonumber(n.sp), table.concat(calls, " ")))
+    if f > TRACE then return end
+    -- the text engine's tables (tools/engine/text.c): each string's slot with its chain of cells
+    local half = ffi.cast("uint16_t*", PCSX.getMemPtr())
+    local function u16(a) return tonumber(half[(a % 0x200000) / 2]) end
+    for i = 0, 35 do
+      local s = 0x8012e070 + 12 * i
+      local cells, c = {}, bit.band(u16(s + 10), 0x1ff)
+      while c ~= 0x1ff and #cells < 70 do cells[#cells + 1] = c; c = bit.band(u16(0x8012de30 + 2 * c), 0x1ff) end
+      if u32(s) ~= 0 then
+        L.log(string.format("SLOT %d str %08x stamp %d: %s", i, u32(s), u32(s + 4), table.concat(cells, " ")))
+      end
+    end
+  end)
+end
+
+-- a scene's own memory edits, every frame after the warp: tick(ram), ram.word(a), ram.byte(a[, new value])
+if s.tick then
+  local ram = { word = u32, byte = function(a, v)
+    local p = PCSX.getMemPtr()
+    if v then p[a % 0x200000] = v end
+    return tonumber(p[a % 0x200000])
+  end }
+  L.on_frame(function() if warped then s.tick(ram) end end)
+end
 
 if not s.title then
   -- New Game is the title menu's first entry, then "use the vibration function?" (yes is preselected)

@@ -4,6 +4,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root; once per clone: `git config core.hooksPath tools/hooks`)
 - Build:    `python -X utf8 tools/build.py`  -> build/noir_en.bin/.cue (checks the dump against `rom.sha1`, unpacks to `work/disc/` if missing; `--identity` = no edits, must equal the dump)
+- Marker:   `python -X utf8 tools/build.py --marker`  -> build/marker.cue (every string shows its id; `--line ID=TEXT` sets one). Tour: `python -X utf8 tools/debug/warp.py regen --rom build/marker.cue --out work/qa/marker --jobs 10` (~30 min)
+- Width gate: `python -X utf8 tools/fit.py`  (docs/boxes.tsv; `--marker` rebuilds the marker ROM and retakes each box's shot first, ~1 min)
 - Extract:  `python -X utf8 tools/gametext.py dump`  -> `script/*.json` (keeps the English already there)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/run_emu.py build/noir_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
@@ -14,7 +16,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Paths
 - Original disc: `rom/` .cue + 2 .bin tracks (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked: `work/disc/tree/` + `layout.xml`. Main EXE: `SLPS_014.50`.
 - Emulator: this repo's own PCSX-Redux QA fork in `tools/pcsx/` (qa-3, https://github.com/mtlgames/pcsx-redux/releases/tag/qa-3; `python tools/skill.py fetch_emu.py pcsx`). BIOS: `tools/bios/scph5500.bin`. Both gitignored.
-- Other tools (gitignored, same fetch command): `tools/mkpsxiso/` v2.30, `tools/armips/` v0.11.0, `tools/xdelta3/` v3.1.0.
+- Other tools (gitignored, same fetch command): `tools/mkpsxiso/` v2.30, `tools/armips/` v0.11.0, `tools/xdelta3/` v3.1.0. Compiler for the text engine (`tools/engine/`): `python -m pip install --target tools/zig ziglang==0.15.1`.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
 - Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
