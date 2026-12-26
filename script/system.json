@@ -228,7 +228,7 @@
  {
   "id": "005e08",
   "jp": "で売られている",
-  "en": " sells the []",
+  "en": ": buy the []",
   "box": "system",
   "slots": [
    "li:066240/066248"
@@ -237,7 +237,7 @@
  {
   "id": "005e18",
   "jp": "をミレーヌさんに届ける仕事だよ",
-  "en": " that Mylene-san wants. Buy it and bring it to her.",
+  "en": " that Mylene-san wants and bring it to her.",
   "box": "system",
   "slots": [
    "li:066278/066280"
@@ -1396,7 +1396,7 @@
  {
   "id": "006960",
   "jp": "がほしいんですの。確か",
-  "en": " would be lovely. I believe []",
+  "en": " would be lovely. It's sold in []",
   "box": "system",
   "slots": [
    "li:06e204/06e20c"
@@ -1405,7 +1405,7 @@
  {
   "id": "006978",
   "jp": "で売っているらしいんですが…」",
-  "en": " has it for sale, though...",
+  "en": ", I believe...",
   "box": "system",
   "slots": [
    "li:06e23c/06e244"

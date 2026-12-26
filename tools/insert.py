@@ -277,6 +277,16 @@ def build(mode="en", lines=(), name="noir_en"):
     (out / f"{name}.strings.lua").write_text("-- original address = address in this build (tools/debug/warp.lua)\nreturn {\n"
                                              + "".join(f"[{o + BASE:#x}]={a + BASE:#x},\n"
                                                        for o, a in stats["moved"].items()) + "}\n", encoding="ascii")
+    (out / f"{name}.symbols.lua").write_text("-- the engine's routines in this build (tools/debug/tour.lua)\nreturn {\n"
+                                             + "".join(f"{k}={v:#x},\n" for k, v in sorted(symbols.items())
+                                                       if k.isidentifier()) + "}\n", encoding="ascii")
+    if mode == "en":  # for the QA gate (tools/phase8.py): where each string is, and what it says
+        (out / "strings.tsv").write_text("".join(f"{o:06x}\t{a + BASE:x}\n" for o, a in stats["moved"].items()
+                                                 if o in entries), encoding="ascii")
+        rows = [(f"{o:06x}", e["jp"], e["en"]) for o, e in sorted(entries.items())]
+        group = dict(r.split("\t") for r in (ROOT / "tbl/groups.tsv").read_text(encoding="utf-8").splitlines()[1:])
+        (out / "text.tsv").write_text("id\tgroup\tjp\ten\n" + "".join(
+            f"{i}\t{group[i]}\t{jp}\t{en}\n" for i, jp, en in rows), encoding="utf-8")
     print(f"text: {len(english)} of {len(entries)} strings in English, {stats['room'] - stats['left']} of {stats['room']} "
           f"bytes used, {len(small.pairs)} letter pairs in the small font")
     return {"SLPS_014.50": bytes(w.new), **files}, {**at, **symbols}

@@ -24,7 +24,7 @@ HOOKS = {
 }
 # the tables that place the pieces of a redrawn sheet (docs/re/graphics.md): (RAM address, bytes)
 GRAPHICS = [(0x800F6AD8, 20 * 12), (0x800F7268, 4), (0x800F807C, 9 * 2), (0x800F8090, 9 * 4), (0x801107A8, 51 * 6),
-            *((a, 2) for a in (0x8007F8AC, 0x8007F8CC, 0x8007F8EC, 0x8007F90C, 0x8007F918, 0x8007F92C))]
+            (0x80129D5C, 2 * 4), *((a, 2) for a in (0x80096F6C, 0x8007F8AC, 0x8007F8CC, 0x8007F8EC, 0x8007F90C, 0x8007F918, 0x8007F92C))]
 
 
 def allowed(exe):

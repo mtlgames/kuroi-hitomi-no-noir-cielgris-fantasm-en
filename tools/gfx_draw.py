@@ -136,6 +136,9 @@ def panel(t):
     for at, x in ((0x8007F8AC, 38), (0x8007F8CC, 46), (0x8007F8EC, 55), (0x8007F90C, 69), (0x8007F92C, 78),
                   (0x8007F918, 36)):  # year, month, day, money: `addiu reg, reg, x`
         out[at - BASE] = struct.pack("<H", x)
+    # the price panel (inn, training; 80096cdc, 96 px wide) has its own table, 銀貨 and 枚, and six digits from x 26
+    out[0x80129D5C - BASE] = bytes(silver + none)
+    out[0x80096F6C - BASE] = struct.pack("<H", 38)
     out[0x800F7268 - BASE] = bytes((102, 0xD0, 24, 11))  # world map: 日
     return out
 
@@ -170,8 +173,9 @@ def world_map(t):
         t.px[grow(k) > 0] = 15
         t.px[k > 0] = 1
     for i, name in enumerate(PLACES):
-        x, y = struct.unpack_from("<2h", exe, PLACE_TABLE + i * 12)
+        x, y, _, _, original = struct.unpack_from("<5h", exe, PLACE_TABLE + i * 12)
         u, v, w = at[name]
+        x += (original - w) // 2  # the same middle as the original's label
         out[PLACE_TABLE + i * 12] = struct.pack("<6h", max(2, min(x, MAP_RIGHT - w)), y, u, v, w, ROW)
     # the box: ここでいい？ / はい / いいえ. The cursor points at the left of the answers.
     t.px[210:220, 9:63] = 15
@@ -219,14 +223,14 @@ def staff_roll(t):
         t.px[ink > 0.06] = nearest(mix((0, 0, 0), (255, 255, 255), ink), pal)[ink > 0.06]
         at[name] = (*spot, w)
     a = tight(lettering("gust", TITLE, 20, track=2))  # small letters are this font's plain capitals
-    k = place(a, t.px.shape, 98 + 66 + 9 - a.shape[1] // 2, 226)
+    k = place(a, t.px.shape, 178 - a.shape[1] // 2, 226)  # u 116 lands on x 98 of the screen, so 178 is its middle
     t.px[k > 0.06] = nearest(mix((0, 0, 0), (222, 222, 222), k), pal)[k > 0.06]
     out = {}
     for i, name in enumerate(STAFF):
         if name:
             y, x, _, _, _ = struct.unpack_from("<H4B", exe, STAFF_TABLE + i * 6)
             u, v, w = at[name]
-            if i == 47:
+            if i in (46, 47):
                 x = 160 - w // 2
             out[STAFF_TABLE + i * 6] = struct.pack("<H4B", y, x, u, v, w)
     return out

@@ -16,7 +16,9 @@ local SHOW_BG, FADE_IN = 0x8005e97c, 0x80052728
 local EVENTS, COUNT = 0x800fc55c, 173  -- 16 bytes each: setup, script, messages, extra
 local LOCATIONS = 0x800f782c        -- 0x18 bytes each, byte 0x14 = background id
 local LOCATION = 0x8012a644         -- u16 current map; bits 17-23 the town index
-local TITLE_FRAMES = 4400
+-- AT_TITLE=1: the run starts from a state of this same build at the title menu (tools/tour.py makes it), not from boot
+local TITLE_FRAMES = AT_TITLE and 30 or 4400
+local BOOTED = AT_TITLE and 5 or 400
 
 local ffi = require("ffi")
 local mem32 = function() return ffi.cast("uint32_t*", PCSX.getMemPtr()) end
@@ -81,7 +83,7 @@ end
 
 local installed, seen = false, false
 L.on_frame(function(f)
-  if installed or f <= 400 or u32(CALL1) ~= jal(RUN_EVENT) then return end
+  if installed or f <= BOOTED or u32(CALL1) ~= jal(RUN_EVENT) then return end
   installed = true
   if s.call then write_stub(); put(CALL1, jal(STUB)) else put(CALL1, 0) end
   put(CALL2, 0)

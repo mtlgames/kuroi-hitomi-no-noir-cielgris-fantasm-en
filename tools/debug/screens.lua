@@ -8,6 +8,10 @@ local S = {}
 S.title = { title = true, keys = "w4400", exec = 0x800a6e48 }
 S.vibration = { stop_at_prompt = true, keys = "w300", read = { 0x8004c9bc } }
 
+-- the viewer of tools/debug/tour.lua, which writes the program at 0x8000f100: lines in the dialogue box, choice lists
+S.lines = { call = 0x8000f100, exec = 0x800738d8 }
+S.lists = { call = 0x8000f100, exec = 0x80095844 }
+
 -- home village and the pause menu (triangle)
 local VILLAGE = { 0x80016da8 }  -- どこに行こうかな？
 S.village = { keys = "w700", read = VILLAGE }

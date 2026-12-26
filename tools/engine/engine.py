@@ -42,6 +42,7 @@ GAME = {"LoadImage": 0x800BDA00, "DrawSync": 0x800BD754, "AddPrim": 0x800C05C8, 
 REPLACED = {0x80052870: "t_register", 0x80052A74: "t_layout", 0x80053004: "t_reset", 0x8005306C: "t_unregister",
             0x800530A4: "t_draw", 0x80053268: "t_reveal", 0x800534A4: "t_columns", 0x80097A98: "n_open",
             0x80097DE8: "n_draw", 0x800634A8: "s_text", 0x800760D8: "t_append", 0x800740D4: "e_draw",
+            0x8007611C: "t_append",  # the game's: up to the first full-width blank, two bytes at a time
             0x80074480: "e_run"}
 CODE = (0x3D204, 0xB5E00)
 

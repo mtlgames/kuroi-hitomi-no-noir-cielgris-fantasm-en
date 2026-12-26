@@ -12,6 +12,8 @@ toured (`docs/status.md`); `tests/test_engine.py` runs the new code in a CPU emu
   and each character one sprite, moved by a fixed pitch. The routines, all replaced by `tools/engine/text.c`:
   register 80052870, layout 80052a74, reset 80053004, unregister 8005306c, draw 800530a4, reveal (typewriter) 80053268,
   width in columns 800534a4, narration 80097a98 / 80097de8, append 800760d8, name entry 80074480 / 800740d4.
+- A second append, 8007611c, copies two bytes at a time up to a full-width blank and is used for names in padded buffers
+  (a party member, the days left at home). It ran past one-byte English text; its callers now go to `t_append` too.
 - The game calls layout with NULL for a box without text (town 4's arrival scene). The new code must return 0 there.
 
 ## The game's small font (battle names, spells, popups)

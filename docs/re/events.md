@@ -45,6 +45,29 @@ On a build with moved text the scenes still name the original's string addresses
 the text cache. `tools/debug/shots.py` runs several scenes at once and lays out a sheet; with `--boxes` it takes the
 measured shots `docs/boxes.tsv` names. `tools/debug/torture.py` shows the engine's hard cases.
 
+## QA tour (`tools/tour.py`)
+
+Plays every event to its end on both builds (`tools/debug/tour.lua` presses the buttons, once per entry of a choice
+list), puts the lines no event showed into the viewer, and runs the screens. `tools/tour_calls.py` holds the states no
+event sets up: `tools/debug/calls.lua` lets the game call its own routines with the arguments and memory given there.
+The most useful ones, all verified by a shot:
+
+| Address | What |
+|---|---|
+| 0x800738d8 (speaker, text), 0x80073c24 (tick), 0x80073ba4 | say a line, wait for the button, close the box |
+| 0x80095844 (list, n) | choice list |
+| 0x80097374 (slot, text, x, y), 0x8009754c (slot) | small label, and off |
+| 0x800599cc (record, 1, 100) | battle: 6 pairs monster, level (ff ff = none), +0xc silver, +0xe item (4e = none), +0xf appraised, +0x11 background: must be 0 |
+| 0x8004e480 (place, id, level, 0) | new party monster; the party is 64 x 44 bytes at 0x8012a9ae, name at +2 |
+| 0x8008e288 (1), 0x8004eba0 | pause menu; "throw an item away" |
+| 0x8007a3e0, 0x8007959c, 0x8007ade0, 0x8007ca80, 0x8007dcf0, 0x8007de6c | item shop, magic shop, academy, arena desk, manor, market stand |
+| 0x8006e240, 0x800718e0, 0x800525dc (8006f020, -1, 0), 0x8006f9cc | the world map at the place in 0x8012a644; places open by flags 0x17-0x2b |
+| 0x800a9524 (12 or 13) | the two bad endings |
+| 0x80098abc (0-4) | arena banner |
+
+Memory: bag 0x8012a846 (50 pairs item, appraised), spells 0x8012b864 (a bit each), requests 0x8012b86c (32 x 14 bytes),
+silver by 0x80050874 (n), story flags 0x8012a668 (a bit each), hero 0x8012b4ae.
+
 ## Saves (verified: edited cards load, `warp.py regen`)
 
 The save is the card's first data block: from +0x200 a u32 1, then the state struct (RAM 0x8012a640) as in memory,
@@ -52,4 +75,4 @@ with no checksum. `tools/debug/save.py` edits money, town, member names and HP (
 mapped yet). `regen` has the game write a base card in the home village (`work/saves/village.mcd`, once), rebuilds
 `work/saves/stress_*.mcd` from it and checks that each loads through つづきから.
 
-Not covered yet: the monster-rename screen (0x8007bb24, needs a monster in the party), game over, long item lists. Add them as phases 5-8 need them.
+There is no game-over screen: a lost battle costs a day (scene `battle_lost`), and the bad endings are 0x800a9524.

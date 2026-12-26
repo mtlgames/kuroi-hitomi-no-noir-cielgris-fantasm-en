@@ -38,6 +38,22 @@ while a row says "to redraw" or an image named "redrawn" has no function.
 D4: the Japanese logo stays because the game has no official English version. "Cielgris Fantasm" is in Latin letters in
 the logo already.
 
+## Where each redrawn image shows, and the ones that never do
+
+`python -X utf8 tools/tour.py run SCENE` shows each (`work/qa/tour/en/SCENE/p0/`): title menu `title` (from boot), pen
+sign `minigame0`-`minigame5`, date panel every screen with it, map labels `map0`-`map19`, "Go here?" `gohere`,
+bad-ending cards `badend0`, `badend1`, credits `staffroll`. The sheets `title/g*` put them together, zoomed.
+
+Redrawn, but the game never puts them on screen, so there is no shot (verified: all 27 call sites of the resource loader
+80082084 were listed, with the table entries each can ask for; no scene of the tour loads them either):
+
+| Image | Why |
+|---|---|
+| SYSTEM.DAT_029800, _02ad84 (award screen) | entry 2 of the table 0x800f8a1c has no loader |
+| SYSTEM.DAT_05a800 (card minigame) | entry 7, same; so are 1 (the parchment map), 6, 11, 12 and 15 (the logo on black) |
+| SYSTEM.DAT_030000: 勝利ポイント only | the banners (80098abc) use the rows at v = 0-239; nothing draws the row at 240 |
+| MEV.DAT_0b4000, _0c6000 (flashback cards) | no event run to its end loads them |
+
 ## Tables that place the pieces of a sheet (EXE)
 
 | Address | Layout | Used for |
@@ -45,6 +61,7 @@ the logo already.
 | 0x800f6ad8 | 20 rows of 6 s16: x, y on the map, u, v, w, h | world map labels (rows 15-18 are the same place) |
 | 0x800f7168 | rows of u, v, w, h (u8), tpage, clut (u16) | world map panels; row 32 is 日 after the days of a trip |
 | 0x800f807c, 0x800f8090 | 9 x, y (u8); 9 u, v, w, h (u8) | labels of the date and money panel (8007fd60); its digits are placed by `addiu`s in 8007f800 |
+| 0x80129d5c, 0x80129d64 | 2 u, v, w, h (u8); 2 x, y (u8) | 銀貨 and 枚 of the price panel (inn, training; 80096cdc, 80096f34); its digits start at the `addiu` 80096f6c |
 | 0x801107a8 | 51 rows: y (u16), x, u, v, w (u8), all 14 high | staff roll (800a99cc); "Fin" is drawn from fixed u, v 0x50, 0xb0 |
 
 `SYSTEM.DAT_012998_00000` is a kana + Latin bitmap font used by some screens (not the EXE font).

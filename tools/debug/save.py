@@ -9,6 +9,8 @@ BASE is a card the game wrote (`warp.py regen` makes work/saves/village.mcd). Bo
 Layout (verified by loading edited saves): the save is the first block after the directory. From +0x200: u32 1, then
 the game's state struct (RAM 0x8012a640) as it is in memory. No checksum over it."""
 import argparse
+import functools
+import operator
 import struct
 import sys
 
@@ -37,6 +39,7 @@ def main(argv=None):
     ap.add_argument("base")
     ap.add_argument("out", nargs="?")
     ap.add_argument("--show", action="store_true")
+    ap.add_argument("--full", action="store_true", help="other games' saves in every free block")
     ap.add_argument("--money", type=int)
     ap.add_argument("--town", type=int)
     ap.add_argument("--name", action="append", default=[], type=pair)
@@ -60,6 +63,16 @@ def main(argv=None):
     for slot, value in a.hp:
         for offset in (0x12, 0x16):  # HP and its maximum
             struct.pack_into("<H", card, member(slot) + offset, int(value))
+    if a.full:
+        for block in range(1, 15):  # directory entry `block`, as a one-block save of another game
+            entry = 0x80 * (block + 1)
+            if card[entry] == 0x51 or card[entry] in (0x52, 0x53):
+                continue
+            frame = struct.pack("<IIH", 0x51, BLOCK, 0xFFFF) + f"BISLPS-00000FULL{block:02d}".encode()
+            frame = frame.ljust(0x7F, b"\0")
+            card[entry:entry + 0x80] = frame + bytes([functools.reduce(operator.xor, frame)])
+            data = BLOCK * (block + 1)
+            card[data:data + 4] = b"SC\x11\x01"
     if a.show:
         money, = struct.unpack_from("<I", card, MONEY)
         print(f"money {money}, location {struct.unpack_from('<I', card, LOCATION)[0]:08x}")

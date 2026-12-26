@@ -1,0 +1,20 @@
+11ac50	digit, copied by value by the minigames' own number routine (table 0x801004a4), so its address is never drawn; the numbers are on the minigame shots
+11ac54	digit, same as 11ac50
+11ac58	digit, same as 11ac50
+11ac5c	digit, same as 11ac50
+11ac60	digit, same as 11ac50
+11ac64	digit, same as 11ac50
+11ac68	digit, same as 11ac50
+11ac6c	digit, same as 11ac50
+11ac70	digit, same as 11ac50
+11ac74	digit, same as 11ac50
+11ac78	minus sign, same as 11ac50 (copied by the code at 08c4e8)
+119f44	closing bracket the code only compares and copies (043938, 043b00); the English drops dialogue brackets (D11)
+119f48	closing bracket the code only compares and copies (043948, 043b10)
+11a1b0	opening bracket the code only copies (064258)
+0b93c8	title of the save on the memory card: shown by the console's card manager, not by the game
+00d810	copied by value into the save list's buffer (084be8); its text is on the shot of scene saved
+00d828	copied by value into the save list's buffer; its text is on the shot of scene saved
+00d840	copied by value into the save list's buffer; its text is on the shot of scene saved
+00d858	blank line, copied by value into the save list's buffer
+00d870	copied by value into the save list's buffer (084e80); its text is on the shot of scene fullcard

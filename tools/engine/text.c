@@ -460,7 +460,7 @@ SECTION(".text.f") KEEP void s_spread(int at, int n, int centre) {
 __asm__(".section .text.b,\"ax\",@progbits\n.set noreorder\n.globl s_spread_stub\ns_spread_stub:\n"
         "move $a0, $s5\nmove $a1, $a2\njal s_spread\nmove $a2, $fp\nj 0x800639EC\nnop\n.set reorder\n.text\n");
 
-/* 800760d8: append a string, return its end. The names of monsters are kept padded to 16 bytes: no blanks after them
+/* 800760d8 and 8007611c: append a string, return its end. The names of monsters are kept padded to 16 bytes: no blanks after them
    in a sentence. */
 SECTION(".text.e.2") KEEP u8 *t_append(u8 *to, const u8 *from) {
   int padded = (u32)from >= 0x8012A800;

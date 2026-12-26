@@ -2,8 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started (phases 0-7 are done). `tools/build.py` makes the English build from
+- **Phase:** 9. Release: not started (phases 0-8 are done). `tools/build.py` makes the English build from
   `script/*.json` and redraws the graphics; `--identity` must keep passing: never edit `work/disc/tree/`.
+- **Check (phase 8):** `python -X utf8 tools/phase8.py` = smoke + `tour.py check` + `textcover.py` + `inkbox.py` on the
+  centred cards + `qa_gate.py check`. It reads the last tour in `work/qa/` (not in the repo) and fails when that is older
+  than the build. After a change to text, engine or graphics: build, `tools/tour.py run`, `check`, `sheets`, `phase8.py init`, `phase8.py again`, the skill's
+  `vqa.py codex work/qa/chunks/recheck*.txt --verdicts work/qa/verdicts --brief docs/visual-qa-brief.md --glossary
+  glossary.md`, `phase8.py`. A sheet whose pixels did not change keeps its verdict, so only a few come back.
+- **What phase 8 covered:** every event played to its end on both builds, 8,000 lines compared pixel by pixel with the
+  script, 6,133 of 6,153 strings seen on screen (`docs/text_unshown.tsv` says why the other 20 are not), about 770
+  sheets judged by codex, screens and lists twice. Screens no event sets up are forced by calling the game's own routines
+  (`tools/tour_calls.py`, `docs/re/events.md` "QA tour"). It does not cover: anything only a real playthrough reaches
+  (phase 9's agent playtest), the four redrawn images the game never loads (`docs/re/graphics.md`).
 - **Check (phase 7):** `python -X utf8 tools/check.py` = `batches.py lint` + tests + `tools/fit.py`. It fails on an EXE
   write or changed byte outside ranges derived from the original (`tests/exe_ranges.py`: a new hook or table goes there),
   on code that still jumps into a hook (`engine.hook_entries`), on Japanese the built EXE can still show
@@ -30,17 +40,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Width gate:** `tbl/groups.tsv` (box of each string), `docs/boxes.tsv` (what fits, with a shot), `tools/fit.py`; the
   build refuses a line that does not fit. Keep the third line of a message to 256 px: a fox sits at its end. Group
   `part` strings are glued together at run time and may use no more bytes than the Japanese.
-- **Run in the emulator on the English build:** all 76 screen scenes of `scenes.tsv` (no crash, one thumbnail each looked
-  at, not a visual QA) and a few of the 172 events. **Not yet seen in the game:** Noir's "(...Only N days left...)" at home and Mylene's errand line (both joined from pieces, reworded last), the award screen, the card minigame's plate, the map's "Go here?" box, "Victory points", the second
-  bad-ending card, nine of the ten corrected name plates (only 032134 was), and the lines reworded in phase 7 (the
-  shop's quoted item name 00634c/006358/006364 is joined from pieces: look at it).
-- **Next:** phase 8: the full tour on the English build (`warp.py regen --rom build/noir_en.cue`; the events were never
-  toured on it), `qa_gate.py` manifest and visual-QA verdicts. To look at the map itself use `worldmap_en`: English has
-  fewer pages before it, so a long `worldmap` run walks back into the village.
+- **Next:** phase 9 (skill `references/pipeline.md` Release): `tools/release.py` from the skill's `assets/release.py`,
+  README with the base ROM hashes, 4 page screenshots, agent playtesters through every chapter
+  (`references/emulator-qa.md` Agent playtest), findings in `docs/bugs.md`. Never publish: the run ends at a verified zip.
+- **Not a bug:** "(...Only N days left..." (006d9c/006da8) never says "1 days": 8007f2f8 shows it only from 2 days up.
 - **Unsettled:** Namama Nut (003628, 003694): note says 30 MP, effect says 40 MP, in Japanese too; the real number was
   not found in the code. Using one in the game would settle it.
-- **Later:** `DUNDAT.DAT` not surveyed for graphics text; nobody has listened to the opening movie for speech. Debug tool
-  gaps: monster rename (it shares the name-entry code, not seen in game yet), game over, long item lists.
+- **Later:** `DUNDAT.DAT` not surveyed for graphics text; nobody has listened to the opening movie for speech.
 - **Open bugs:** none known. The original game needs `tools/lua/seekfix.lua` to boot in PCSX-Redux.
 - **Not checked:** keyboard input in the emulator's window (unattended session), and real hardware or other emulators.
 - **Waiting on the user** (nothing here stops the work):
