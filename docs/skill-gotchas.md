@@ -27,3 +27,4 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/pipeline.md` §Marker: a second append routine that copies two bytes at a time until a full-width blank passes the marker build (its ids are short); it only fails on a name in a padded buffer followed by one-byte text.
 - `scripts/vqa.py` waits for a whole chunk before it writes a verdict file; watch `work/qa/vqa_raw/` for progress.
 - PCSX-Redux Lua: key presses queued by two loops run one after the other, so a walk through a list and a separate "wait, then press" cannot overlap. Put both in one list of keys.
+- `assets/release.py`: mkpsxiso writes one .bin for all tracks, the dump of a CD-audio game is one per track. Cut Track 1 out as `finalize` (here `release.py --cut-track1`) and let `tour()`'s manifest record check accept the toured image as well as BUILT.

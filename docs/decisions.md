@@ -30,3 +30,6 @@ D1-D7 are the owner's standing answers from the harness prompt. "Agent" marks a 
 | D20 | 2026-12-27 | Money on the price panel (inn, academy) | "2160er" (a counter), "Silver 2160" | Agent: "Silver 2160", no counter after the number, as on the date panel |
 | D21 | 2026-12-27 | Place of drawn labels | keep the Japanese left edge, centre | Agent: map labels on the middle of the Japanese label; the centred lines of the credits on the middle of the screen |
 | D22 | 2026-12-27 | Visual-QA remarks that are not bugs | - | Agent: listed in `docs/visual-qa-brief.md` with the reason. Among them: the cursor hand touches the first letter, name plates are left-aligned, "XXX" and pieces of joined messages in the viewer scenes, "IN" on the chicken pen |
+| D23 | 2026-12-27 | What the patch applies to | both tracks joined, or Track 1 only | Agent: Track 1 of the two-track dump; players keep their .cue and Track 2 |
+| D24 | 2026-12-27 | D9 at release: carry the black-boot fix in the patch? | carry it, or leave the loader alone | Agent: leave it (D9 stands). Only PCSX-Redux is known to need it; the README says so |
+| D25 | 2026-12-27 | Load list of a save made on the Japanese game keeps 年目/月/日 | hook the load list, or document it | Agent: document. It lasts until the next save, and the engine's code spaces are nearly full |

@@ -4931,7 +4931,7 @@
  {
   "id": "00501c",
   "jp": "【重要アイテム：思い出の品】[n]武闘大会Ａランク優勝の証！[n]随分苦労したものね…",
-  "en": "<Key Item: Keepsake>[n]Proof that I won the A Rank arena tournament! I sure went through a lot for it...",
+  "en": "<Key Item: Keepsake>[n]Proof that I won the Rank A arena tournament! I sure went through a lot for it...",
   "box": "data",
   "slots": [
    "w:0b9278"
@@ -4949,7 +4949,7 @@
  {
   "id": "0050a4",
   "jp": "レベルアップしたよ！",
-  "en": "I leveled up!",
+  "en": "Yay, a level up!",
   "box": "data",
   "slots": [
    "li:040378/040380"

@@ -131,7 +131,14 @@ def scenes(text):
         HOLD=hold[:-1] + ',[0x80129764]="0500"}')
     add("battle_lost", 6000, [(BATTLE, RECORD, 1, 100, {RECORD: fight([(5, 9), (9, 9)]), HERO_HP: b"\x01\0"})])
     names = columns(text)
-    words = [o for o in text.entry if text.group[o] in ("popup", "spell")]
+    # a monster in the party has its own command menu, the only place with "Recall" (it sends the monster back)
+    slime = gametext.u32(text.exe, joins.MONSTERS - BASE + 44) - BASE
+    if slime in names["monster"]:
+        # no auto-player: summon it (third command), then leave its menu open
+        add("monster_turn", 3000, [(NEW_MONSTER, PARTY + 44, 1, 30),
+                                   (BATTLE, RECORD, 1, 100, {RECORD: fight([(5, 1), (9, 1)])})], HOLD=hold, AUTO=0,
+            WALK="{at=900,n=1,wait=200,key='down down circle circle circle'}")
+    words =[o for o in text.entry if text.group[o] in ("popup", "spell")]
     for i in range(0, len(words), 42):
         some = ",".join(f"{o + BASE:#x}" for o in words[i:i + 42])
         add(f"popups{i // 42}", 2600, [(BATTLE, RECORD, 1, 100, {RECORD: fight([(5, 1), (9, 1), (5, 1)])})],

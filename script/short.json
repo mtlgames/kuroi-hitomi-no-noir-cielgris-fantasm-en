@@ -817,7 +817,7 @@
  {
   "id": "119f94",
   "jp": "もどる",
-  "en": "Back",
+  "en": "Recall",
   "box": "short",
   "slots": [
    "w:0e40c8"
@@ -1749,7 +1749,7 @@
  {
   "id": "11a4d4",
   "jp": "ビッグ",
-  "en": "Big",
+  "en": "Loud",
   "box": "short",
   "slots": [
    "w:0eb9c0"
@@ -1767,7 +1767,7 @@
  {
   "id": "11a4e4",
   "jp": "まえ",
-  "en": "Front",
+  "en": "Start",
   "box": "short",
   "slots": [
    "w:0eb9dc"
@@ -1776,7 +1776,7 @@
  {
   "id": "11a4ec",
   "jp": "うしろ",
-  "en": "Back",
+  "en": "End",
   "box": "short",
   "slots": [
    "w:0eb9d8"
@@ -1803,7 +1803,7 @@
  {
   "id": "11a504",
   "jp": "どばっ",
-  "en": "Splash",
+  "en": "Instant",
   "box": "short",
   "slots": [
    "w:0eb9e8"

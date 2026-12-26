@@ -13,13 +13,23 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue and story | Translated |
+| Menus, items, spells, monsters, system messages | Translated |
+| Graphics with text (title menu, banners, cards, maps) | Translated; the game's logo stays Japanese |
+| Name entry | Latin letters |
+| Staff roll | Translated |
+| Songs and other audio | Unchanged |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Tested in PCSX-Redux only, by automated runs and agent playtesters; no full playthrough by a person, no real hardware.
+The patch is for Track 1 of the Redump-style two-track dump; the hashes are below and the patching steps are in the
+release zip.
+
+Known issues: see [Issues](../../issues). The Namama Nut's two descriptions disagree (30 or 40 MP), as in Japanese.
+
+| Base file | Size | CRC32 | SHA-1 |
+|---|---|---|---|
+| Track 1 (patched) | 259,291,536 | `15BB9063` | `8a9d61e09be29dca9ebccde29c287142c7d9c479` |
+| Track 2 (unchanged) | 46,078,032 | `5BE2B293` | `454076c1b48bb4e9f2cb630f5cd5cfd613a3bdbc` |
 
 ## What's here
 
