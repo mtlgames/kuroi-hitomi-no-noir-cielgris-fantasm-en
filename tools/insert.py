@@ -212,6 +212,22 @@ def small_names(entries, exe):
     return out
 
 
+def script_english(entries):
+    """{offset: the English of script/ in the engine's plain form}"""
+    return {o: to_engine(e["en"]) for o, e in entries.items() if e["en"]}
+
+
+def encode_all(words, english):
+    """{offset: the game's bytes, NUL not included}"""
+    return {o: full_width(t) if o in CARD_TITLE else words.encode(t, plain=o == LIST_TIME) for o, t in english.items()}
+
+
+def expected(entries):
+    """{offset: the bytes every reference to the string must reach in the English build, NUL not included}"""
+    english = {**CARD_TITLE, **LIST_LINES, **CAPTURE, **script_english(entries)}
+    return {**{o: gametext.encode(e["jp"]) for o, e in entries.items()}, **encode_all(dictionary(), english)}
+
+
 def build(mode="en", lines=(), name="noir_en"):
     exe = (TREE / "SLPS_014.50").read_bytes()
     entries = {int(e["id"], 16): e for es in gametext.read_script().values() for e in es}
@@ -223,7 +239,7 @@ def build(mode="en", lines=(), name="noir_en"):
         import marker
         words, english = marker.make(entries, names, fixed, font)
     else:
-        words, english = dictionary(), {o: to_engine(e["en"]) for o, e in entries.items() if e["en"]}
+        words, english = dictionary(), script_english(entries)
     bad = fit.problems(english, {o: words.encode(t) for o, t in english.items()},
                        {o: jp for o, (jp, _) in original.items()}, font)
     if mode == "en":  # the marker's "[id] ..." lines are no real joins
@@ -233,7 +249,7 @@ def build(mode="en", lines=(), name="noir_en"):
         assert o in entries, f"--line: no string {o:06x}"
         english[o] = to_engine(text)
     english = {**fixed, **english}
-    encoded = {o: full_width(t) if o in CARD_TITLE else words.encode(t, plain=o == LIST_TIME) for o, t in english.items()}
+    encoded = encode_all(words, english)
     for o in CARD_TITLE:
         assert len(encoded[o]) == len(original[o][0]), f"{o:06x}: the card title needs {len(original[o][0]) // 2} letters"
     assert (len(encoded[LIST_DATE]), len(encoded[LIST_TIME])) == (1, 6), "the load list's lines moved: see LIST_LINES"

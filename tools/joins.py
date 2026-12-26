@@ -81,18 +81,18 @@ JOINS = [  # (name, buffer bytes, "message" or "label", pieces)
      [alt([date(0x005C88, 0x11A21C, 0x11A250), alt([0x005CA8], [0x005CEC], [0x005D5C])], [0x005D24], [0x005DA4])]),
     ("buying request 80075a34", STACK, "message", [date(*DATE), "town", 0x005E08, "item", 0x005E18]),
     ("work requests 80075a9c", STACK, "message", [alt([0x005E38], [0x005E60], [0x005E80], [0x005E9C], [0x005E54])]),
-    # the minigames copy their pieces by value (8008d520...), with full-width digits
-    ("button mashing 8008d520", STACK, "message",
+    # the minigames copy their pieces by value (8009cd20...), with full-width digits
+    ("button mashing 8009cd20", STACK, "message",
      [0x03CE54, COUNT, 0x03CE60, reward(0x03CE6C, 0x03CE7C, 0x03CE90)]),
-    ("order taking 8008ed48", STACK, "message",
+    ("order taking 8009e548", STACK, "message",
      [0x03CEA8, COUNT, 0x03CEB8, COUNT, 0x11AC80, 0x11AC84, reward(0x03CEC8, 0x03CED8, 0x03CEEC)]),
-    ("chickens 800904bc", STACK, "message", [0x03CF24, COUNT, 0x11AC88, reward(0x03CF3C, 0x03CF4C, 0x03CF60)]),
-    ("vegetables 80092914", STACK, "message",
+    ("chickens 8009fcbc", STACK, "message", [0x03CF24, COUNT, 0x11AC88, reward(0x03CF3C, 0x03CF4C, 0x03CF60)]),
+    ("vegetables 800a2114", STACK, "message",
      [0x03CF8C, COUNT, 0x03CF98, COUNT, 0x03CFA8, COUNT, 0x11AC90, reward(0x03CFB8, 0x03CFC8, 0x03CFDC)]),
-    ("laundry 8009426c", STACK, "message",
+    ("laundry 800a3a6c", STACK, "message",
      [0x03CFF4, COUNT, 0x03D000, COUNT, 0x03D00C, COUNT, 0x03D01C, COUNT, 0x11AC98,
       reward(0x03D028, 0x03D038, 0x03D04C)]),
-    ("fishing 800967d4", STACK, "message",
+    ("fishing 800a5fd4", STACK, "message",
      [0x03D064, COUNT, 0x11ACAC, COUNT, 0x03D078, COUNT, 0x11ACB4, COUNT, 0x03D088,
       reward(0x03D094, 0x03D0A4, 0x03D0B8)]),
 ]
@@ -145,6 +145,7 @@ def names(exe, english):
 def problems(english, words, font, exe):
     """english: {offset: text, "\\n" for a line break}; words: the build's dictionary."""
     out, values = [], names(exe, english)
+    digit = max("0123456789", key=font.px)  # the engine draws the game's full-width digits proportionally
     size = {}  # text -> (bytes as the game appends it)
 
     def length(text):
@@ -159,7 +160,7 @@ def problems(english, words, font, exe):
                 if isinstance(p, int):
                     slots.append([(english.get(p, ""), length(english.get(p, "")))])
                 elif isinstance(p, tuple):  # a number: full-width digits from the game, 2 bytes each
-                    slots.append([("8" * p[1], 2 * p[1])])
+                    slots.append([(digit * p[1], 2 * p[1])])
                 else:
                     slots.append([(t, length(t)) for t in values[p]])
             total = sum(max(n for _, n in s) for s in slots) + 1

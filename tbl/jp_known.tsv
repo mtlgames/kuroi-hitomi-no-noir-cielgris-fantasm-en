@@ -1,19 +1,19 @@
-# offset	reason (tools/leftover.py: Japanese kept in the built EXE, never shown)
-0b93c8	memory card title buffer: 80051ec0 writes the title from its first byte before every save
-0e7bf0	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7c19	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7c2d	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7c42	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7c6b	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7c7f	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7c94	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7cbd	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7ce6	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7cfa	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7d0f	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7d38	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7d4c	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7d61	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7d81	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7d62	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
-0e7d64	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+# offset	readers	reason (tools/leftover.py: Japanese kept in the built EXE, never shown; readers: the only references that may reach it)
+0b93c8	0b9900,0426b8	memory card title buffer: 80051ec0 writes the title from its first byte before every save
+0e7bf0	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7c19	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7c2d	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7c42	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7c6b	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7c7f	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7c94	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7cbd	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7ce6	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7cfa	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7d0f	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7d38	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7d4c	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7d61	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7d81	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7d62	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them
+0e7d64	064738	old name grid: only 80073f38 reads it, into sprites that e_draw (800740d4) rewrites from engine.GRID every frame before adding them

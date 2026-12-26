@@ -36,6 +36,22 @@ def test_joins_fit(game):
     assert joins.problems(english, insert.dictionary(), engine.Font(), exe) == []
 
 
+def test_numbers_measure_the_widest_digit(game, monkeypatch):
+    """a label that fits with "888" after it and is one px too wide with "444" fails"""
+    exe, english = game
+    font = engine.Font()
+    wide = max(font.px(d) for d in "0123456789")
+    assert wide > font.px("8")
+    over = "i"
+    while font.px(over) + 3 * wide <= joins.LABEL:
+        over += "i"
+    assert font.px(over) + 3 * font.px("8") <= joins.LABEL, "pick a head that only the widest digit pushes over"
+    monkeypatch.setattr(joins, "JOINS", [("edge", joins.STACK, "label", [0x11A3D8, joins.num(3)])])
+    words = insert.dictionary()
+    assert joins.problems({**english, 0x11A3D8: over[:-1]}, words, font, exe) == []
+    assert joins.problems({**english, 0x11A3D8: over}, words, font, exe)
+
+
 def test_a_longer_piece_fails(game):
     exe, english = game
     words, font = insert.dictionary(), engine.Font()

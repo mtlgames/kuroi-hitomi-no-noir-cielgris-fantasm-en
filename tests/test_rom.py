@@ -118,6 +118,46 @@ def test_leftover_scan_sees_japanese(files, tmp_path):
         assert failed and text in out
 
 
+def test_every_reference_reaches_its_english(files):
+    """each live pointer word and address built in code of the English EXE, and the grid's indexed records"""
+    new = files[EXE]
+    entries = {int(e["id"], 16): e for es in gametext.read_script().values() for e in es}
+    refs = leftover.references(new, entries.values())
+    assert len(refs) > 6000
+    assert leftover.wrong_targets(new, refs, insert.expected(entries)) == []
+
+
+@pytest.mark.parametrize("target", [gametext.GRID, gametext.RANGES["save"][0], gametext.GRID + 3, 0x300000, -16,
+                                    "another line"])
+def test_a_redirected_dialogue_pointer_fails(files, tmp_path, target):
+    """Durand's line 03c358 sent into the name grid, the save title (Japanese there is excused only for their own
+    readers), out of the file, or to other English"""
+    entries = {e["id"]: e for es in gametext.read_script().values() for e in es}
+    slot = int(entries["03c358"]["slots"][0].removeprefix("w:"), 16)
+    new = bytearray(files[EXE])
+    if target == "another line":
+        target = gametext.u32(new, int(entries["119cac"]["slots"][0].removeprefix("w:"), 16)) - gametext.BASE
+    struct.pack_into("<I", new, slot, target + gametext.BASE)
+    exe = tmp_path / EXE
+    exe.write_bytes(new)
+    failed, out = leftover.scan(exe, tmp_path)
+    assert failed and f"0x{slot:06X} -> " in out, out
+    if target in (gametext.GRID, gametext.RANGES["save"][0], gametext.GRID + 3):
+        assert "not one of its readers" in out
+
+
+def test_a_redirected_address_in_code_fails(files):
+    """the same for an address a lui/addiu pair builds"""
+    entries = {int(e["id"], 16): e for es in gametext.read_script().values() for e in es}
+    new = bytearray(files[EXE])
+    refs = leftover.references(new, entries.values())
+    o, slot = next((o, int(s.split("/")[1], 16)) for o, e in entries.items() for s in e["slots"]
+                   if s.startswith("li:") and any(r[:2] == (o, int(s.split("/")[1], 16)) for r in refs))
+    new[slot] ^= 4
+    bad = leftover.wrong_targets(new, leftover.references(new, entries.values()), insert.expected(entries))
+    assert any(x.startswith(f"0x{slot:06X} ") and x.endswith(f"{o:06x}") for x in bad), bad
+
+
 def test_data_files(files, redrawn):
     names = list(gfx_draw.IMAGES)
     assert {gfx.parse(n)[0] for n in names} | {"SYSTEM.DAT"} == set(files) - {EXE}
