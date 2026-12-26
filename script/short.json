@@ -2,7 +2,7 @@
  {
   "id": "119cac",
   "jp": "ウルフ",
-  "en": "",
+  "en": "Wolf",
   "box": "short",
   "slots": [
    "w:0b5f88"
@@ -11,7 +11,7 @@
  {
   "id": "119cb4",
   "jp": "ロック",
-  "en": "",
+  "en": "Roc",
   "box": "short",
   "slots": [
    "w:0b6114"
@@ -20,7 +20,7 @@
  {
   "id": "119cbc",
   "jp": "クラブ",
-  "en": "",
+  "en": "Crab",
   "box": "short",
   "slots": [
    "w:0b62a0"
@@ -29,7 +29,7 @@
  {
   "id": "119cc4",
   "jp": "レイス",
-  "en": "",
+  "en": "Wraith",
   "box": "short",
   "slots": [
    "w:0b63d4"
@@ -38,7 +38,7 @@
  {
   "id": "119ccc",
   "jp": "リッチ",
-  "en": "",
+  "en": "Lich",
   "box": "short",
   "slots": [
    "w:0b642c"
@@ -47,7 +47,7 @@
  {
   "id": "119cd4",
   "jp": "ゾンビ",
-  "en": "",
+  "en": "Zombie",
   "box": "short",
   "slots": [
    "w:0b6718"
@@ -56,7 +56,7 @@
  {
   "id": "119cdc",
   "jp": "グール",
-  "en": "",
+  "en": "Ghoul",
   "box": "short",
   "slots": [
    "w:0b6744"
@@ -65,7 +65,7 @@
  {
   "id": "119ce4",
   "jp": "ヒドラ",
-  "en": "",
+  "en": "Hydra",
   "box": "short",
   "slots": [
    "w:0b6ab4"
@@ -74,7 +74,7 @@
  {
   "id": "119cf0",
   "jp": "ノア",
-  "en": "",
+  "en": "Noir",
   "box": "short",
   "slots": [
    "w:0b6f2c"
@@ -83,7 +83,7 @@
  {
   "id": "119cf8",
   "jp": "コペ",
-  "en": "",
+  "en": "Coppe",
   "box": "short",
   "slots": [
    "w:0b7008"
@@ -92,7 +92,7 @@
  {
   "id": "119d00",
   "jp": "ジェノ",
-  "en": "",
+  "en": "Geno",
   "box": "short",
   "slots": [
    "w:0b7034"
@@ -101,7 +101,7 @@
  {
   "id": "119d08",
   "jp": "ワーズ",
-  "en": "",
+  "en": "Waz",
   "box": "short",
   "slots": [
    "w:0b7060"
@@ -110,7 +110,7 @@
  {
   "id": "119d10",
   "jp": "アルト",
-  "en": "",
+  "en": "Alto",
   "box": "short",
   "slots": [
    "w:0b7218"
@@ -119,7 +119,7 @@
  {
   "id": "119d18",
   "jp": "エフィ",
-  "en": "",
+  "en": "Effie",
   "box": "short",
   "slots": [
    "w:0b7244"
@@ -128,7 +128,7 @@
  {
   "id": "119d20",
   "jp": "ラクロ",
-  "en": "",
+  "en": "Laclos",
   "box": "short",
   "slots": [
    "w:0b729c"
@@ -137,7 +137,7 @@
  {
   "id": "119d28",
   "jp": "マルテ",
-  "en": "",
+  "en": "Malte",
   "box": "short",
   "slots": [
    "w:0b72f4"
@@ -146,7 +146,7 @@
  {
   "id": "119d30",
   "jp": "シーフ",
-  "en": "",
+  "en": "Thief",
   "box": "short",
   "slots": [
    "w:0b7320"
@@ -155,7 +155,7 @@
  {
   "id": "119d38",
   "jp": "ヴァン",
-  "en": "",
+  "en": "Van",
   "box": "short",
   "slots": [
    "w:0b7480"
@@ -164,7 +164,7 @@
  {
   "id": "119d40",
   "jp": "クール",
-  "en": "",
+  "en": "Cool",
   "box": "short",
   "slots": [
    "w:0b7504"
@@ -173,7 +173,7 @@
  {
   "id": "119d48",
   "jp": "キッズ",
-  "en": "",
+  "en": "Kids",
   "box": "short",
   "slots": [
    "w:0b7530"
@@ -182,7 +182,7 @@
  {
   "id": "119d50",
   "jp": "まじん",
-  "en": "",
+  "en": "Demon God",
   "box": "short",
   "slots": [
    "w:0b75b4"
@@ -191,7 +191,7 @@
  {
   "id": "119d58",
   "jp": "いか",
-  "en": "",
+  "en": "Squid",
   "box": "short",
   "slots": [
    "w:0b75e0"
@@ -200,7 +200,7 @@
  {
   "id": "119d60",
   "jp": "ベノム",
-  "en": "",
+  "en": "Venom",
   "box": "short",
   "slots": [
    "w:0b7d8c"
@@ -209,7 +209,7 @@
  {
   "id": "119d68",
   "jp": "リドル",
-  "en": "",
+  "en": "Riddle",
   "box": "short",
   "slots": [
    "w:0b7c54"
@@ -218,7 +218,7 @@
  {
   "id": "119d70",
   "jp": "メルト",
-  "en": "",
+  "en": "Melt",
   "box": "short",
   "slots": [
    "w:0b7c3c"
@@ -227,7 +227,7 @@
  {
   "id": "119d78",
   "jp": "メテオ",
-  "en": "",
+  "en": "Meteor",
   "box": "short",
   "slots": [
    "w:0b7b34"
@@ -236,7 +236,7 @@
  {
   "id": "119d80",
   "jp": "デス",
-  "en": "",
+  "en": "Death",
   "box": "short",
   "slots": [
    "w:0b7b1c"
@@ -245,7 +245,7 @@
  {
   "id": "119d88",
   "jp": "カース",
-  "en": "",
+  "en": "Curse",
   "box": "short",
   "slots": [
    "w:0b7a14"
@@ -254,7 +254,7 @@
  {
   "id": "119d90",
   "jp": "スネア",
-  "en": "",
+  "en": "Snare",
   "box": "short",
   "slots": [
    "w:0b77bc"
@@ -263,7 +263,7 @@
  {
   "id": "119d98",
   "jp": "ミスト",
-  "en": "",
+  "en": "Mist",
   "box": "short",
   "slots": [
    "w:0b7714"
@@ -272,7 +272,7 @@
  {
   "id": "119da0",
   "jp": "なし",
-  "en": "",
+  "en": "None",
   "box": "short",
   "slots": [
    "w:0b7e8c"
@@ -281,7 +281,7 @@
  {
   "id": "119da8",
   "jp": "きる",
-  "en": "",
+  "en": "Slash",
   "box": "short",
   "slots": [
    "w:0b7e4c"
@@ -290,7 +290,7 @@
  {
   "id": "119db0",
   "jp": "たたく",
-  "en": "",
+  "en": "Bash",
   "box": "short",
   "slots": [
    "w:0b7e3c"
@@ -299,7 +299,7 @@
  {
   "id": "119db8",
   "jp": "なぐる",
-  "en": "",
+  "en": "Punch",
   "box": "short",
   "slots": [
    "w:0b7e34"
@@ -308,7 +308,7 @@
  {
   "id": "119dc0",
   "jp": "どく",
-  "en": "",
+  "en": "Poison",
   "box": "short",
   "slots": [
    "w:0b8074"
@@ -317,7 +317,7 @@
  {
   "id": "119dc8",
   "jp": "ねむり",
-  "en": "",
+  "en": "Sleep",
   "box": "short",
   "slots": [
    "w:0b8054"
@@ -326,7 +326,7 @@
  {
   "id": "119dd0",
   "jp": "パン",
-  "en": "",
+  "en": "Bread",
   "box": "short",
   "slots": [
    "w:0b8b64"
@@ -335,7 +335,7 @@
  {
   "id": "119dd8",
   "jp": "パン？",
-  "en": "",
+  "en": "Bread?",
   "box": "short",
   "slots": [
    "w:0b8b74",
@@ -345,7 +345,7 @@
  {
   "id": "119de0",
   "jp": "ほし肉",
-  "en": "",
+  "en": "Dried Meat",
   "box": "short",
   "slots": [
    "w:0b8b7c"
@@ -354,7 +354,7 @@
  {
   "id": "119de8",
   "jp": "肉？",
-  "en": "",
+  "en": "Meat?",
   "box": "short",
   "slots": [
    "w:0b8b8c",
@@ -364,7 +364,7 @@
  {
   "id": "119df0",
   "jp": "小瓶？",
-  "en": "",
+  "en": "Vial?",
   "box": "short",
   "slots": [
    "w:0b8bbc",
@@ -382,7 +382,7 @@
  {
   "id": "119df8",
   "jp": "ＨＰ１",
-  "en": "",
+  "en": "1 HP Left",
   "box": "short",
   "slots": [
    "w:0b8c68"
@@ -391,7 +391,7 @@
  {
   "id": "119e00",
   "jp": "土？",
-  "en": "",
+  "en": "Dirt?",
   "box": "short",
   "slots": [
    "w:0b8d24"
@@ -400,7 +400,7 @@
  {
   "id": "119e08",
   "jp": "雷石",
-  "en": "",
+  "en": "Thunderstone",
   "box": "short",
   "slots": [
    "w:0b8d2c"
@@ -409,7 +409,7 @@
  {
   "id": "119e10",
   "jp": "石？",
-  "en": "",
+  "en": "Stone?",
   "box": "short",
   "slots": [
    "w:0b8d3c",
@@ -439,7 +439,7 @@
  {
   "id": "119e18",
   "jp": "火？",
-  "en": "",
+  "en": "Fire?",
   "box": "short",
   "slots": [
    "w:0b8d84"
@@ -448,7 +448,7 @@
  {
   "id": "119e20",
   "jp": "剣？",
-  "en": "",
+  "en": "Sword?",
   "box": "short",
   "slots": [
    "w:0b8db4",
@@ -458,7 +458,7 @@
  {
   "id": "119e28",
   "jp": "杖？",
-  "en": "",
+  "en": "Staff?",
   "box": "short",
   "slots": [
    "w:0b8dcc"
@@ -467,7 +467,7 @@
  {
   "id": "119e30",
   "jp": "冠？",
-  "en": "",
+  "en": "Crown?",
   "box": "short",
   "slots": [
    "w:0b8de4"
@@ -476,7 +476,7 @@
  {
   "id": "119e38",
   "jp": "竜牙",
-  "en": "",
+  "en": "Dragon Fang",
   "box": "short",
   "slots": [
    "w:0b8dec"
@@ -485,7 +485,7 @@
  {
   "id": "119e40",
   "jp": "歯？",
-  "en": "",
+  "en": "Tooth?",
   "box": "short",
   "slots": [
    "w:0b8dfc"
@@ -494,7 +494,7 @@
  {
   "id": "119e48",
   "jp": "魔鋼",
-  "en": "",
+  "en": "Magic Steel",
   "box": "short",
   "slots": [
    "w:0b8e04"
@@ -503,7 +503,7 @@
  {
   "id": "119e50",
   "jp": "壺？",
-  "en": "",
+  "en": "Urn?",
   "box": "short",
   "slots": [
    "w:0b8e2c"
@@ -512,7 +512,7 @@
  {
   "id": "119e58",
   "jp": "宝石",
-  "en": "",
+  "en": "Gem",
   "box": "short",
   "slots": [
    "w:0b8e48",
@@ -532,7 +532,7 @@
  {
   "id": "119e60",
   "jp": "パール",
-  "en": "",
+  "en": "Pearl",
   "box": "short",
   "slots": [
    "w:0b8eac"
@@ -541,7 +541,7 @@
  {
   "id": "119e68",
   "jp": "ルビー",
-  "en": "",
+  "en": "Ruby",
   "box": "short",
   "slots": [
    "w:0b8ec4"
@@ -550,7 +550,7 @@
  {
   "id": "119e70",
   "jp": "偽宝石",
-  "en": "",
+  "en": "Fake gem",
   "box": "short",
   "slots": [
    "w:0b8f68"
@@ -559,7 +559,7 @@
  {
   "id": "119e78",
   "jp": "？",
-  "en": "",
+  "en": "?",
   "box": "short",
   "slots": [
    "w:0b8ff8",
@@ -595,7 +595,7 @@
  {
   "id": "119e7c",
   "jp": "腕輪？",
-  "en": "",
+  "en": "Bracelet?",
   "box": "short",
   "slots": [
    "w:0b900c"
@@ -604,7 +604,7 @@
  {
   "id": "119e84",
   "jp": "飾り？",
-  "en": "",
+  "en": "Ornament?",
   "box": "short",
   "slots": [
    "w:0b9024",
@@ -615,7 +615,7 @@
  {
   "id": "119e8c",
   "jp": "眼鏡？",
-  "en": "",
+  "en": "Glasses?",
   "box": "short",
   "slots": [
    "w:0b903c"
@@ -624,7 +624,7 @@
  {
   "id": "119e94",
   "jp": "花？",
-  "en": "",
+  "en": "Flower?",
   "box": "short",
   "slots": [
    "w:0b9084"
@@ -633,7 +633,7 @@
  {
   "id": "119e9c",
   "jp": "本？",
-  "en": "",
+  "en": "Book?",
   "box": "short",
   "slots": [
    "w:0b909c"
@@ -642,7 +642,7 @@
  {
   "id": "119ea4",
   "jp": "貝殻？",
-  "en": "",
+  "en": "Seashell?",
   "box": "short",
   "slots": [
    "w:0b90e4"
@@ -651,7 +651,7 @@
  {
   "id": "119eac",
   "jp": "指輪？",
-  "en": "",
+  "en": "Ring?",
   "box": "short",
   "slots": [
    "w:0b90fc",
@@ -661,7 +661,7 @@
  {
   "id": "119eb4",
   "jp": "月の雫",
-  "en": "",
+  "en": "Moondrop",
   "box": "short",
   "slots": [
    "w:0b9104"
@@ -670,7 +670,7 @@
  {
   "id": "119ebc",
   "jp": "石像？",
-  "en": "",
+  "en": "Statue?",
   "box": "short",
   "slots": [
    "w:0b912c"
@@ -679,7 +679,7 @@
  {
   "id": "119ec4",
   "jp": "紙？",
-  "en": "",
+  "en": "Paper?",
   "box": "short",
   "slots": [
    "w:0b91a4",
@@ -689,7 +689,7 @@
  {
   "id": "119ecc",
   "jp": "解毒剤",
-  "en": "",
+  "en": "Antidote",
   "box": "short",
   "slots": [
    "w:0b91ac"
@@ -698,7 +698,7 @@
  {
   "id": "119ed4",
   "jp": "円盤？",
-  "en": "",
+  "en": "Disc?",
   "box": "short",
   "slots": [
    "w:0b91d4"
@@ -707,7 +707,7 @@
  {
   "id": "119edc",
   "jp": "粉？？",
-  "en": "",
+  "en": "Powder??",
   "box": "short",
   "slots": [
    "w:0b9204"
@@ -716,7 +716,7 @@
  {
   "id": "119ee4",
   "jp": "月の瞳",
-  "en": "",
+  "en": "Eye of the Moon",
   "box": "short",
   "slots": [
    "w:0b9224"
@@ -725,7 +725,7 @@
  {
   "id": "119ef0",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "box": "short",
   "slots": [
    "li:03f4f8/03f4fc"
@@ -808,7 +808,7 @@
  {
   "id": "119f70",
   "jp": "銀貨",
-  "en": "",
+  "en": "Got []",
   "box": "short",
   "slots": [
    "li:04aa34/04aa3c"
@@ -817,7 +817,7 @@
  {
   "id": "119f94",
   "jp": "もどる",
-  "en": "",
+  "en": "Back",
   "box": "short",
   "slots": [
    "w:0e40c8"
@@ -826,7 +826,7 @@
  {
   "id": "119f9c",
   "jp": "にげる",
-  "en": "",
+  "en": "Run",
   "box": "short",
   "slots": [
    "w:0e40c4"
@@ -835,7 +835,7 @@
  {
   "id": "119fa4",
   "jp": "まほう",
-  "en": "",
+  "en": "Magic",
   "box": "short",
   "slots": [
    "w:0e40b8"
@@ -844,7 +844,7 @@
  {
   "id": "11a038",
   "jp": "ゲット",
-  "en": "",
+  "en": "Get",
   "box": "short",
   "slots": [
    "li:0523f0/0523f8"
@@ -853,7 +853,7 @@
  {
   "id": "11a058",
   "jp": "ひんし",
-  "en": "",
+  "en": "Near Death",
   "box": "short",
   "slots": [
    "li:057cf4/057d00"
@@ -862,7 +862,7 @@
  {
   "id": "11a060",
   "jp": "ゲット",
-  "en": "",
+  "en": "Got It!",
   "box": "short",
   "slots": [
    "li:058094/0580cc"
@@ -871,7 +871,7 @@
  {
   "id": "11a068",
   "jp": "ミス",
-  "en": "",
+  "en": "Miss",
   "box": "short",
   "slots": [
    "li:05812c/058154"
@@ -880,7 +880,7 @@
  {
   "id": "11a088",
   "jp": "『",
-  "en": "",
+  "en": "Found []",
   "box": "short",
   "slots": [
    "li:05dc54/05dc5c"
@@ -889,7 +889,7 @@
  {
   "id": "11a08c",
   "jp": "銀貨",
-  "en": "",
+  "en": "[]",
   "box": "short",
   "slots": [
    "li:05dcc0/05dcc8"
@@ -898,7 +898,7 @@
  {
   "id": "11a094",
   "jp": "枚",
-  "en": "",
+  "en": " silver",
   "box": "short",
   "slots": [
    "li:05dcdc/05dce4"
@@ -907,7 +907,7 @@
  {
   "id": "11a1ac",
   "jp": "「",
-  "en": "",
+  "en": "[]",
   "box": "short",
   "slots": [
    "li:06423c/064244"
@@ -916,7 +916,7 @@
  {
   "id": "11a1b0",
   "jp": "（",
-  "en": "",
+  "en": "(",
   "box": "short",
   "slots": [
    "li:064258/064260"
@@ -925,7 +925,7 @@
  {
   "id": "11a1b4",
   "jp": "『",
-  "en": "",
+  "en": "[]",
   "box": "short",
   "slots": [
    "li:064270/064278"
@@ -934,7 +934,7 @@
  {
   "id": "11a1b8",
   "jp": "」",
-  "en": "",
+  "en": "[]",
   "box": "short",
   "slots": [
    "li:0642b4/0642b8"
@@ -943,7 +943,7 @@
  {
   "id": "11a1c4",
   "jp": "調理",
-  "en": "",
+  "en": "Cooking",
   "box": "short",
   "slots": [
    "w:0e7dd4"
@@ -952,7 +952,7 @@
  {
   "id": "11a1cc",
   "jp": "下働き",
-  "en": "",
+  "en": "Kitchen help",
   "box": "short",
   "slots": [
    "w:0e7dd0"
@@ -961,7 +961,7 @@
  {
   "id": "11a1d4",
   "jp": "皿洗い",
-  "en": "",
+  "en": "Dishwashing",
   "box": "short",
   "slots": [
    "w:0e7dc8"
@@ -970,7 +970,7 @@
  {
   "id": "11a1dc",
   "jp": "買い物",
-  "en": "",
+  "en": "Shopping",
   "box": "short",
   "slots": [
    "w:0e7dc4"
@@ -979,7 +979,7 @@
  {
   "id": "11a1e4",
   "jp": "調査",
-  "en": "",
+  "en": "Investigation",
   "box": "short",
   "slots": [
    "w:0e7dc0"
@@ -988,7 +988,7 @@
  {
   "id": "11a1ec",
   "jp": "用心棒",
-  "en": "",
+  "en": "Bouncer",
   "box": "short",
   "slots": [
    "w:0e7dbc"
@@ -997,7 +997,7 @@
  {
   "id": "11a1f4",
   "jp": "特殊",
-  "en": "",
+  "en": "Special",
   "box": "short",
   "slots": [
    "w:0e7db8"
@@ -1006,7 +1006,7 @@
  {
   "id": "11a1fc",
   "jp": "退治",
-  "en": "",
+  "en": "Extermination",
   "box": "short",
   "slots": [
    "w:0e7db4"
@@ -1015,7 +1015,7 @@
  {
   "id": "11a204",
   "jp": "護衛",
-  "en": "",
+  "en": "Escort",
   "box": "short",
   "slots": [
    "w:0e7db0"
@@ -1024,7 +1024,7 @@
  {
   "id": "11a20c",
   "jp": "配達",
-  "en": "",
+  "en": "Delivery",
   "box": "short",
   "slots": [
    "w:0e7dac"
@@ -1033,7 +1033,7 @@
  {
   "id": "11a214",
   "jp": "お墓",
-  "en": "",
+  "en": "Graveyard",
   "box": "short",
   "slots": [
    "w:0e7e40",
@@ -1044,7 +1044,7 @@
  {
   "id": "11a21c",
   "jp": "月",
-  "en": "",
+  "en": "/",
   "box": "short",
   "slots": [
    "li:065d7c/065d84",
@@ -1057,7 +1057,7 @@
  {
   "id": "11a220",
   "jp": "日）",
-  "en": "",
+  "en": "): []",
   "box": "short",
   "slots": [
    "li:065d98/065da0",
@@ -1068,7 +1068,7 @@
  {
   "id": "11a228",
   "jp": "手紙を",
-  "en": "",
+  "en": "Take a letter to []",
   "box": "short",
   "slots": [
    "li:065dd8/065de0"
@@ -1077,7 +1077,7 @@
  {
   "id": "11a230",
   "jp": "商人を",
-  "en": "",
+  "en": "Escort a merchant to []",
   "box": "short",
   "slots": [
    "li:065f10/065f18"
@@ -1086,7 +1086,7 @@
  {
   "id": "11a238",
   "jp": "旅人を",
-  "en": "",
+  "en": "Escort a traveler to []",
   "box": "short",
   "slots": [
    "li:065f20/065f28"
@@ -1095,7 +1095,7 @@
  {
   "id": "11a240",
   "jp": "貴族を",
-  "en": "",
+  "en": "Escort a noble to []",
   "box": "short",
   "slots": [
    "li:065f30/065f38"
@@ -1104,7 +1104,7 @@
  {
   "id": "11a248",
   "jp": "子供を",
-  "en": "",
+  "en": "Escort a child to []",
   "box": "short",
   "slots": [
    "li:065f40/065f44"
@@ -1113,7 +1113,7 @@
  {
   "id": "11a250",
   "jp": "日）に",
-  "en": "",
+  "en": "): []",
   "box": "short",
   "slots": [
    "li:065ff0/065ff8",
@@ -1123,7 +1123,7 @@
  {
   "id": "11a258",
   "jp": "の",
-  "en": "",
+  "en": ", []",
   "box": "short",
   "slots": [
    "li:066054/06605c",
@@ -1133,7 +1133,7 @@
  {
   "id": "11a25c",
   "jp": "浜辺",
-  "en": "",
+  "en": "Beach",
   "box": "short",
   "slots": [
    "w:0e8028"
@@ -1142,7 +1142,7 @@
  {
   "id": "11a264",
   "jp": "洗濯屋",
-  "en": "",
+  "en": "Laundry",
   "box": "short",
   "slots": [
    "w:0e8024"
@@ -1151,7 +1151,7 @@
  {
   "id": "11a26c",
   "jp": "仕立屋",
-  "en": "",
+  "en": "Tailor",
   "box": "short",
   "slots": [
    "w:0e7fe4"
@@ -1160,7 +1160,7 @@
  {
   "id": "11a274",
   "jp": "その他",
-  "en": "",
+  "en": "Other",
   "box": "short",
   "slots": [
    "w:0e7fd8"
@@ -1169,7 +1169,7 @@
  {
   "id": "11a27c",
   "jp": "闘技場",
-  "en": "",
+  "en": "Arena",
   "box": "short",
   "slots": [
    "w:0e7fcc"
@@ -1178,7 +1178,7 @@
  {
   "id": "11a284",
   "jp": "鍛冶屋",
-  "en": "",
+  "en": "Smithy",
   "box": "short",
   "slots": [
    "w:0e7fc8"
@@ -1187,7 +1187,7 @@
  {
   "id": "11a28c",
   "jp": "港",
-  "en": "",
+  "en": "Harbor",
   "box": "short",
   "slots": [
    "w:0e7fc4"
@@ -1196,7 +1196,7 @@
  {
   "id": "11a290",
   "jp": "王宮",
-  "en": "",
+  "en": "Royal Palace",
   "box": "short",
   "slots": [
    "w:0e7fb8"
@@ -1205,7 +1205,7 @@
  {
   "id": "11a298",
   "jp": "セル",
-  "en": "",
+  "en": "Cel",
   "box": "short",
   "slots": [
    "w:0e8094"
@@ -1214,7 +1214,7 @@
  {
   "id": "11a2a0",
   "jp": "やめた",
-  "en": "",
+  "en": "Never mind",
   "box": "short",
   "slots": [
    "li:0673bc/0673c0"
@@ -1223,7 +1223,7 @@
  {
   "id": "11a2b0",
   "jp": "泊まる",
-  "en": "",
+  "en": "Stay the night",
   "box": "short",
   "slots": [
    "w:0e8148",
@@ -1233,7 +1233,7 @@
  {
   "id": "11a2b8",
   "jp": "やめる",
-  "en": "",
+  "en": "Never mind",
   "box": "short",
   "slots": [
    "w:0e815c"
@@ -1242,7 +1242,7 @@
  {
   "id": "11a2c0",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "short",
   "slots": [
    "w:0e8164"
@@ -1251,7 +1251,7 @@
  {
   "id": "11a2c8",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "short",
   "slots": [
    "w:0e8160"
@@ -1260,7 +1260,7 @@
  {
   "id": "11a2d0",
   "jp": "銀貨",
-  "en": "",
+  "en": "Got []",
   "box": "short",
   "slots": [
    "li:068968/068970",
@@ -1270,7 +1270,7 @@
  {
   "id": "11a2d8",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "short",
   "slots": [
    "w:0e81cc",
@@ -1281,7 +1281,7 @@
  {
   "id": "11a2e0",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "short",
   "slots": [
    "w:0e81d0",
@@ -1292,7 +1292,7 @@
  {
   "id": "11a2e8",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "box": "short",
   "slots": [
    "li:06a480/06a484"
@@ -1301,7 +1301,7 @@
  {
   "id": "11a2f0",
   "jp": "鑑定",
-  "en": "",
+  "en": "Appraise",
   "box": "short",
   "slots": [
    "w:0e8358"
@@ -1310,7 +1310,7 @@
  {
   "id": "11a2f8",
   "jp": "売る",
-  "en": "",
+  "en": "Sell",
   "box": "short",
   "slots": [
    "w:0e8350"
@@ -1319,7 +1319,7 @@
  {
   "id": "11a300",
   "jp": "買う",
-  "en": "",
+  "en": "Buy",
   "box": "short",
   "slots": [
    "w:0e834c",
@@ -1329,7 +1329,7 @@
  {
   "id": "11a308",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "short",
   "slots": [
    "w:0e836c"
@@ -1338,7 +1338,7 @@
  {
   "id": "11a310",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "short",
   "slots": [
    "w:0e8368"
@@ -1347,7 +1347,7 @@
  {
   "id": "11a324",
   "jp": "中庭",
-  "en": "",
+  "en": "Courtyard",
   "box": "short",
   "slots": [
    "w:0e8398"
@@ -1356,7 +1356,7 @@
  {
   "id": "11a32c",
   "jp": "お話",
-  "en": "",
+  "en": "Talk",
   "box": "short",
   "slots": [
    "w:0e83a0"
@@ -1365,7 +1365,7 @@
  {
   "id": "11a334",
   "jp": "受ける",
-  "en": "",
+  "en": "Accept",
   "box": "short",
   "slots": [
    "w:0e83a8"
@@ -1374,7 +1374,7 @@
  {
   "id": "11a33c",
   "jp": "５０日",
-  "en": "",
+  "en": "50 days",
   "box": "short",
   "slots": [
    "w:0e83d4"
@@ -1383,7 +1383,7 @@
  {
   "id": "11a344",
   "jp": "４０日",
-  "en": "",
+  "en": "40 days",
   "box": "short",
   "slots": [
    "w:0e83d0"
@@ -1392,7 +1392,7 @@
  {
   "id": "11a34c",
   "jp": "３０日",
-  "en": "",
+  "en": "30 days",
   "box": "short",
   "slots": [
    "w:0e83cc"
@@ -1401,7 +1401,7 @@
  {
   "id": "11a354",
   "jp": "２０日",
-  "en": "",
+  "en": "20 days",
   "box": "short",
   "slots": [
    "w:0e83c8"
@@ -1410,7 +1410,7 @@
  {
   "id": "11a35c",
   "jp": "１０日",
-  "en": "",
+  "en": "10 days",
   "box": "short",
   "slots": [
    "w:0e83c4"
@@ -1419,7 +1419,7 @@
  {
   "id": "11a364",
   "jp": "全力で",
-  "en": "",
+  "en": "Go all out",
   "box": "short",
   "slots": [
    "w:0e83e0"
@@ -1428,7 +1428,7 @@
  {
   "id": "11a36c",
   "jp": "適度に",
-  "en": "",
+  "en": "In moderation",
   "box": "short",
   "slots": [
    "w:0e83dc"
@@ -1437,7 +1437,7 @@
  {
   "id": "11a374",
   "jp": "やめる",
-  "en": "",
+  "en": "Stop",
   "box": "short",
   "slots": [
    "w:0e8424"
@@ -1446,7 +1446,7 @@
  {
   "id": "11a37c",
   "jp": "以上だ",
-  "en": "",
+  "en": "That's all",
   "box": "short",
   "slots": [
    "li:06bdd0/06bdd8"
@@ -1455,7 +1455,7 @@
  {
   "id": "11a384",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "box": "short",
   "slots": [
    "li:06cde0/06cde4"
@@ -1464,7 +1464,7 @@
  {
   "id": "11a38c",
   "jp": "交換所",
-  "en": "",
+  "en": "Exchange",
   "box": "short",
   "slots": [
    "w:0e8440"
@@ -1473,7 +1473,7 @@
  {
   "id": "11a394",
   "jp": "やめる",
-  "en": "",
+  "en": "Never mind",
   "box": "short",
   "slots": [
    "li:06d5d0/06d5d4"
@@ -1482,7 +1482,7 @@
  {
   "id": "11a39c",
   "jp": "ｐ",
-  "en": "",
+  "en": "[]",
   "box": "short",
   "slots": [
    "li:06d964/06d96c"
@@ -1491,7 +1491,7 @@
  {
   "id": "11a3a0",
   "jp": "銀貨",
-  "en": "",
+  "en": "Got []",
   "box": "short",
   "slots": [
    "li:06dcac/06dcb4"
@@ -1500,7 +1500,7 @@
  {
   "id": "11a3a8",
   "jp": "ぜひ！",
-  "en": "",
+  "en": "Gladly!",
   "box": "short",
   "slots": [
    "w:0e872c"
@@ -1509,7 +1509,7 @@
  {
   "id": "11a3b0",
   "jp": "もどる",
-  "en": "",
+  "en": "Back",
   "box": "short",
   "slots": [
    "w:0e8740"
@@ -1518,7 +1518,7 @@
  {
   "id": "11a3b8",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "short",
   "slots": [
    "w:0e8748"
@@ -1527,7 +1527,7 @@
  {
   "id": "11a3c0",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "short",
   "slots": [
    "w:0e8744"
@@ -1536,7 +1536,7 @@
  {
   "id": "11a3c8",
   "jp": "「",
-  "en": "",
+  "en": "[]",
   "box": "short",
   "slots": [
    "li:06e174/06e180"
@@ -1545,7 +1545,7 @@
  {
   "id": "11a3cc",
   "jp": "月",
-  "en": "",
+  "en": "/",
   "box": "short",
   "slots": [
    "li:06e1b0/06e1b8"
@@ -1554,7 +1554,7 @@
  {
   "id": "11a3d0",
   "jp": "日）",
-  "en": "",
+  "en": "): []",
   "box": "short",
   "slots": [
    "li:06e1cc/06e1d4"
@@ -1563,7 +1563,7 @@
  {
   "id": "11a3d8",
   "jp": "銀貨",
-  "en": "",
+  "en": "[]",
   "box": "short",
   "slots": [
    "li:06ee28/06ee34"
@@ -1572,7 +1572,7 @@
  {
   "id": "11a3e0",
   "jp": "枚",
-  "en": "",
+  "en": " silver",
   "box": "short",
   "slots": [
    "li:06ee48/06ee50"
@@ -1581,7 +1581,7 @@
  {
   "id": "11a3e4",
   "jp": "銀貨",
-  "en": "",
+  "en": "[]",
   "box": "short",
   "slots": [
    "li:06f638/06f644"
@@ -1590,7 +1590,7 @@
  {
   "id": "11a3ec",
   "jp": "枚",
-  "en": "",
+  "en": " silver",
   "box": "short",
   "slots": [
    "li:06f658/06f660"
@@ -1599,7 +1599,7 @@
  {
   "id": "11a3f8",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "short",
   "slots": [
    "w:11a3f4",
@@ -1609,7 +1609,7 @@
  {
   "id": "11a400",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "short",
   "slots": [
    "w:11a3f0",
@@ -1619,7 +1619,7 @@
  {
   "id": "11a464",
   "jp": "もどる",
-  "en": "",
+  "en": "Back",
   "box": "short",
   "slots": [
    "w:0eb954",
@@ -1630,7 +1630,7 @@
  {
   "id": "11a46c",
   "jp": "魔法",
-  "en": "",
+  "en": "Magic",
   "box": "short",
   "slots": [
    "li:07eab8/07eabc"
@@ -1639,7 +1639,7 @@
  {
   "id": "11a474",
   "jp": "移動",
-  "en": "",
+  "en": "Move",
   "box": "short",
   "slots": [
    "w:0eb984"
@@ -1648,7 +1648,7 @@
  {
   "id": "11a47c",
   "jp": "外す",
-  "en": "",
+  "en": "Remove",
   "box": "short",
   "slots": [
    "w:0eb980"
@@ -1657,7 +1657,7 @@
  {
   "id": "11a484",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "box": "short",
   "slots": [
    "li:07f3f4/07f3f8"
@@ -1666,7 +1666,7 @@
  {
   "id": "11a48c",
   "jp": "つかう",
-  "en": "",
+  "en": "Use",
   "box": "short",
   "slots": [
    "li:07f5d8/07f5dc"
@@ -1675,7 +1675,7 @@
  {
   "id": "11a494",
   "jp": "すてる",
-  "en": "",
+  "en": "Throw away",
   "box": "short",
   "slots": [
    "li:07f5b4/07f5b8",
@@ -1685,7 +1685,7 @@
  {
   "id": "11a49c",
   "jp": "やめる",
-  "en": "",
+  "en": "Never mind",
   "box": "short",
   "slots": [
    "w:0eb990"
@@ -1694,7 +1694,7 @@
  {
   "id": "11a4a4",
   "jp": "ロード",
-  "en": "",
+  "en": "Load",
   "box": "short",
   "slots": [
    "w:0eb98c"
@@ -1703,7 +1703,7 @@
  {
   "id": "11a4ac",
   "jp": "セーブ",
-  "en": "",
+  "en": "Save",
   "box": "short",
   "slots": [
    "w:0eb988"
@@ -1712,7 +1712,7 @@
  {
   "id": "11a4b4",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "short",
   "slots": [
    "li:080560/080564"
@@ -1721,7 +1721,7 @@
  {
   "id": "11a4bc",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "short",
   "slots": [
    "li:08056c/080570"
@@ -1730,7 +1730,7 @@
  {
   "id": "11a4c4",
   "jp": "振動",
-  "en": "",
+  "en": "Vibration",
   "box": "short",
   "slots": [
    "w:0eb9a0"
@@ -1739,7 +1739,7 @@
  {
   "id": "11a4cc",
   "jp": "ＯＦＦ",
-  "en": "",
+  "en": "Off",
   "box": "short",
   "slots": [
    "w:0eb9cc",
@@ -1749,7 +1749,7 @@
  {
   "id": "11a4d4",
   "jp": "ビッグ",
-  "en": "",
+  "en": "Big",
   "box": "short",
   "slots": [
    "w:0eb9c0"
@@ -1758,7 +1758,7 @@
  {
   "id": "11a4dc",
   "jp": "ＯＮ",
-  "en": "",
+  "en": "On",
   "box": "short",
   "slots": [
    "w:0eb9d4"
@@ -1767,7 +1767,7 @@
  {
   "id": "11a4e4",
   "jp": "まえ",
-  "en": "",
+  "en": "Front",
   "box": "short",
   "slots": [
    "w:0eb9dc"
@@ -1776,7 +1776,7 @@
  {
   "id": "11a4ec",
   "jp": "うしろ",
-  "en": "",
+  "en": "Back",
   "box": "short",
   "slots": [
    "w:0eb9d8"
@@ -1785,7 +1785,7 @@
  {
   "id": "11a4f4",
   "jp": "きれい",
-  "en": "",
+  "en": "Pretty",
   "box": "short",
   "slots": [
    "w:0eb9e4"
@@ -1794,7 +1794,7 @@
  {
   "id": "11a4fc",
   "jp": "はやい",
-  "en": "",
+  "en": "Fast",
   "box": "short",
   "slots": [
    "w:0eb9e0"
@@ -1803,7 +1803,7 @@
  {
   "id": "11a504",
   "jp": "どばっ",
-  "en": "",
+  "en": "Splash",
   "box": "short",
   "slots": [
    "w:0eb9e8"
@@ -2040,7 +2040,7 @@
  {
   "id": "11ac80",
   "jp": "回",
-  "en": "",
+  "en": "!",
   "box": "short",
   "slots": [
    "li:08ee0c/08ee10",
@@ -2052,7 +2052,7 @@
  {
   "id": "11ac84",
   "jp": "[n]",
-  "en": "",
+  "en": "[n]",
   "box": "short",
   "slots": [
    "li:08ee68/08ee6c",
@@ -2064,7 +2064,7 @@
  {
   "id": "11ac88",
   "jp": "羽！[n]",
-  "en": "",
+  "en": "![n]",
   "box": "short",
   "slots": [
    "li:090558/09055c",
@@ -2078,7 +2078,7 @@
  {
   "id": "11ac90",
   "jp": "本！[n]",
-  "en": "",
+  "en": "![n]",
   "box": "short",
   "slots": [
    "li:092a4c/092a50",
@@ -2092,7 +2092,7 @@
  {
   "id": "11ac98",
   "jp": "発！[n]",
-  "en": "",
+  "en": "![n]",
   "box": "short",
   "slots": [
    "li:0943fc/094400",
@@ -2106,7 +2106,7 @@
  {
   "id": "11acac",
   "jp": "、赤魚",
-  "en": "",
+  "en": ", red []",
   "box": "short",
   "slots": [
    "li:0968a0/0968a4",
@@ -2120,7 +2120,7 @@
  {
   "id": "11acb4",
   "jp": "、計",
-  "en": "",
+  "en": " = []",
   "box": "short",
   "slots": [
    "li:0968fc/096900",

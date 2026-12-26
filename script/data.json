@@ -2,7 +2,7 @@
  {
   "id": "000800",
   "jp": "アメーバ",
-  "en": "",
+  "en": "Amoeba",
   "box": "data",
   "slots": [
    "w:0b5d78"
@@ -11,7 +11,7 @@
  {
   "id": "00080c",
   "jp": "スライム",
-  "en": "",
+  "en": "Slime",
   "box": "data",
   "slots": [
    "w:0b5da4"
@@ -20,7 +20,7 @@
  {
   "id": "000818",
   "jp": "アシッドスライム",
-  "en": "",
+  "en": "Acid Slime",
   "box": "data",
   "slots": [
    "w:0b5dd0"
@@ -29,7 +29,7 @@
  {
   "id": "00082c",
   "jp": "ポイズンスライム",
-  "en": "",
+  "en": "Poison Slime",
   "box": "data",
   "slots": [
    "w:0b5dfc"
@@ -38,7 +38,7 @@
  {
   "id": "000840",
   "jp": "ベノムゼリー",
-  "en": "",
+  "en": "Venom Jelly",
   "box": "data",
   "slots": [
    "w:0b5e28"
@@ -47,7 +47,7 @@
  {
   "id": "000850",
   "jp": "ブラッディゼリー",
-  "en": "",
+  "en": "Bloody Jelly",
   "box": "data",
   "slots": [
    "w:0b5e54"
@@ -56,7 +56,7 @@
  {
   "id": "000864",
   "jp": "ウィッチ",
-  "en": "",
+  "en": "Witch",
   "box": "data",
   "slots": [
    "w:0b5e80",
@@ -66,7 +66,7 @@
  {
   "id": "000870",
   "jp": "ウィル・ウイスプ",
-  "en": "",
+  "en": "Will-o'-Wisp",
   "box": "data",
   "slots": [
    "w:0b5eac"
@@ -75,7 +75,7 @@
  {
   "id": "000884",
   "jp": "スプライト",
-  "en": "",
+  "en": "Sprite",
   "box": "data",
   "slots": [
    "w:0b5ed8"
@@ -84,7 +84,7 @@
  {
   "id": "000890",
   "jp": "スピリット",
-  "en": "",
+  "en": "Spirit",
   "box": "data",
   "slots": [
    "w:0b5f04"
@@ -93,7 +93,7 @@
  {
   "id": "00089c",
   "jp": "ジェネレーター",
-  "en": "",
+  "en": "Generator",
   "box": "data",
   "slots": [
    "w:0b5f30"
@@ -102,7 +102,7 @@
  {
   "id": "0008ac",
   "jp": "ダークマター",
-  "en": "",
+  "en": "Dark Matter",
   "box": "data",
   "slots": [
    "w:0b5f5c"
@@ -111,7 +111,7 @@
  {
   "id": "0008bc",
   "jp": "ウルフリーダー",
-  "en": "",
+  "en": "Wolf Leader",
   "box": "data",
   "slots": [
    "w:0b5fb4"
@@ -120,7 +120,7 @@
  {
   "id": "0008cc",
   "jp": "マッドドック",
-  "en": "",
+  "en": "Mad Dog",
   "box": "data",
   "slots": [
    "w:0b5fe0"
@@ -129,7 +129,7 @@
  {
   "id": "0008dc",
   "jp": "ヘルハウンド",
-  "en": "",
+  "en": "Hellhound",
   "box": "data",
   "slots": [
    "w:0b600c"
@@ -138,7 +138,7 @@
  {
   "id": "0008ec",
   "jp": "ケルベロス",
-  "en": "",
+  "en": "Cerberus",
   "box": "data",
   "slots": [
    "w:0b6038"
@@ -147,7 +147,7 @@
  {
   "id": "0008f8",
   "jp": "エンジェル",
-  "en": "",
+  "en": "Angel",
   "box": "data",
   "slots": [
    "w:0b6064"
@@ -156,7 +156,7 @@
  {
   "id": "000904",
   "jp": "アークエンジェル",
-  "en": "",
+  "en": "Archangel",
   "box": "data",
   "slots": [
    "w:0b6090"
@@ -165,7 +165,7 @@
  {
   "id": "000918",
   "jp": "ダークエンジェル",
-  "en": "",
+  "en": "Dark Angel",
   "box": "data",
   "slots": [
    "w:0b60bc"
@@ -174,7 +174,7 @@
  {
   "id": "00092c",
   "jp": "ガルーダ",
-  "en": "",
+  "en": "Garuda",
   "box": "data",
   "slots": [
    "w:0b60e8"
@@ -183,7 +183,7 @@
  {
   "id": "000938",
   "jp": "ベアイーター",
-  "en": "",
+  "en": "Bear Eater",
   "box": "data",
   "slots": [
    "w:0b6140"
@@ -192,7 +192,7 @@
  {
   "id": "000948",
   "jp": "フェニックス",
-  "en": "",
+  "en": "Phoenix",
   "box": "data",
   "slots": [
    "w:0b616c"
@@ -201,7 +201,7 @@
  {
   "id": "000958",
   "jp": "ジャイアント",
-  "en": "",
+  "en": "Giant",
   "box": "data",
   "slots": [
    "w:0b6198"
@@ -210,7 +210,7 @@
  {
   "id": "000968",
   "jp": "ギガンテス",
-  "en": "",
+  "en": "Gigantes",
   "box": "data",
   "slots": [
    "w:0b61c4"
@@ -219,7 +219,7 @@
  {
   "id": "000974",
   "jp": "ティターン",
-  "en": "",
+  "en": "Titan",
   "box": "data",
   "slots": [
    "w:0b61f0"
@@ -228,7 +228,7 @@
  {
   "id": "000980",
   "jp": "ポセイドン",
-  "en": "",
+  "en": "Poseidon",
   "box": "data",
   "slots": [
    "w:0b621c"
@@ -237,7 +237,7 @@
  {
   "id": "00098c",
   "jp": "クラーケン",
-  "en": "",
+  "en": "Kraken",
   "box": "data",
   "slots": [
    "w:0b6248"
@@ -246,7 +246,7 @@
  {
   "id": "000998",
   "jp": "キングクラーケン",
-  "en": "",
+  "en": "King Kraken",
   "box": "data",
   "slots": [
    "w:0b6274"
@@ -255,7 +255,7 @@
  {
   "id": "0009ac",
   "jp": "アイアンシザー",
-  "en": "",
+  "en": "Iron Scissors",
   "box": "data",
   "slots": [
    "w:0b62cc"
@@ -264,7 +264,7 @@
  {
   "id": "0009bc",
   "jp": "キングクラブ",
-  "en": "",
+  "en": "King Crab",
   "box": "data",
   "slots": [
    "w:0b62f8"
@@ -273,7 +273,7 @@
  {
   "id": "0009cc",
   "jp": "グリフォン",
-  "en": "",
+  "en": "Griffon",
   "box": "data",
   "slots": [
    "w:0b6324"
@@ -282,7 +282,7 @@
  {
   "id": "0009d8",
   "jp": "ヒポグリフ",
-  "en": "",
+  "en": "Hippogriff",
   "box": "data",
   "slots": [
    "w:0b6350"
@@ -291,7 +291,7 @@
  {
   "id": "0009e4",
   "jp": "スフィンクス",
-  "en": "",
+  "en": "Sphinx",
   "box": "data",
   "slots": [
    "w:0b637c"
@@ -300,7 +300,7 @@
  {
   "id": "0009f4",
   "jp": "ゴースト",
-  "en": "",
+  "en": "Ghost",
   "box": "data",
   "slots": [
    "w:0b63a8"
@@ -309,7 +309,7 @@
  {
   "id": "000a00",
   "jp": "ファントム",
-  "en": "",
+  "en": "Phantom",
   "box": "data",
   "slots": [
    "w:0b6400"
@@ -318,7 +318,7 @@
  {
   "id": "000a0c",
   "jp": "ゴーレム",
-  "en": "",
+  "en": "Golem",
   "box": "data",
   "slots": [
    "w:0b6458"
@@ -327,7 +327,7 @@
  {
   "id": "000a18",
   "jp": "ウッドゴーレム",
-  "en": "",
+  "en": "Wood Golem",
   "box": "data",
   "slots": [
    "w:0b6484"
@@ -336,7 +336,7 @@
  {
   "id": "000a28",
   "jp": "ストーンゴーレム",
-  "en": "",
+  "en": "Stone Golem",
   "box": "data",
   "slots": [
    "w:0b64b0"
@@ -345,7 +345,7 @@
  {
   "id": "000a3c",
   "jp": "アイアンゴーレム",
-  "en": "",
+  "en": "Iron Golem",
   "box": "data",
   "slots": [
    "w:0b64dc"
@@ -354,7 +354,7 @@
  {
   "id": "000a50",
   "jp": "ゴブリン",
-  "en": "",
+  "en": "Goblin",
   "box": "data",
   "slots": [
    "w:0b6508"
@@ -363,7 +363,7 @@
  {
   "id": "000a5c",
   "jp": "ホブゴブリン",
-  "en": "",
+  "en": "Hobgoblin",
   "box": "data",
   "slots": [
    "w:0b6534"
@@ -372,7 +372,7 @@
  {
   "id": "000a6c",
   "jp": "ゴブリンロード",
-  "en": "",
+  "en": "Goblin Lord",
   "box": "data",
   "slots": [
    "w:0b6560"
@@ -381,7 +381,7 @@
  {
   "id": "000a7c",
   "jp": "ゴブリンメイジ",
-  "en": "",
+  "en": "Goblin Mage",
   "box": "data",
   "slots": [
    "w:0b658c"
@@ -390,7 +390,7 @@
  {
   "id": "000a8c",
   "jp": "スケルトン",
-  "en": "",
+  "en": "Skeleton",
   "box": "data",
   "slots": [
    "w:0b65b8"
@@ -399,7 +399,7 @@
  {
   "id": "000a98",
   "jp": "ボーンビショップ",
-  "en": "",
+  "en": "Bone Bishop",
   "box": "data",
   "slots": [
    "w:0b65e4"
@@ -408,7 +408,7 @@
  {
   "id": "000aac",
   "jp": "スケルトンナイト",
-  "en": "",
+  "en": "Skeleton Knight",
   "box": "data",
   "slots": [
    "w:0b6610"
@@ -417,7 +417,7 @@
  {
   "id": "000ac0",
   "jp": "スケルトンキング",
-  "en": "",
+  "en": "Skeleton King",
   "box": "data",
   "slots": [
    "w:0b663c"
@@ -426,7 +426,7 @@
  {
   "id": "000ad4",
   "jp": "ドラゴントゥース",
-  "en": "",
+  "en": "Dragon Tooth",
   "box": "data",
   "slots": [
    "w:0b6668"
@@ -435,7 +435,7 @@
  {
   "id": "000ae8",
   "jp": "セイレーン",
-  "en": "",
+  "en": "Siren",
   "box": "data",
   "slots": [
    "w:0b6694"
@@ -444,7 +444,7 @@
  {
   "id": "000af4",
   "jp": "ドリアード",
-  "en": "",
+  "en": "Dryad",
   "box": "data",
   "slots": [
    "w:0b66c0"
@@ -453,7 +453,7 @@
  {
   "id": "000b00",
   "jp": "バンシー",
-  "en": "",
+  "en": "Banshee",
   "box": "data",
   "slots": [
    "w:0b66ec"
@@ -462,7 +462,7 @@
  {
   "id": "000b0c",
   "jp": "ガースト",
-  "en": "",
+  "en": "Ghast",
   "box": "data",
   "slots": [
    "w:0b6770"
@@ -471,7 +471,7 @@
  {
   "id": "000b18",
   "jp": "デーモン",
-  "en": "",
+  "en": "Demon",
   "box": "data",
   "slots": [
    "w:0b679c"
@@ -480,7 +480,7 @@
  {
   "id": "000b24",
   "jp": "アークデーモン",
-  "en": "",
+  "en": "Archdemon",
   "box": "data",
   "slots": [
    "w:0b67c8"
@@ -489,7 +489,7 @@
  {
   "id": "000b34",
   "jp": "デーモンキング",
-  "en": "",
+  "en": "Demon King",
   "box": "data",
   "slots": [
    "w:0b67f4"
@@ -498,7 +498,7 @@
  {
   "id": "000b44",
   "jp": "ガーゴイル",
-  "en": "",
+  "en": "Gargoyle",
   "box": "data",
   "slots": [
    "w:0b6820"
@@ -507,7 +507,7 @@
  {
   "id": "000b50",
   "jp": "ドラゴン",
-  "en": "",
+  "en": "Dragon",
   "box": "data",
   "slots": [
    "w:0b684c"
@@ -516,7 +516,7 @@
  {
   "id": "000b5c",
   "jp": "ティアマット",
-  "en": "",
+  "en": "Tiamat",
   "box": "data",
   "slots": [
    "w:0b6878",
@@ -526,7 +526,7 @@
  {
   "id": "000b6c",
   "jp": "ブルードラゴン",
-  "en": "",
+  "en": "Blue Dragon",
   "box": "data",
   "slots": [
    "w:0b68a4",
@@ -536,7 +536,7 @@
  {
   "id": "000b7c",
   "jp": "アーマードラゴン",
-  "en": "",
+  "en": "Armored Dragon",
   "box": "data",
   "slots": [
    "w:0b68d0",
@@ -546,7 +546,7 @@
  {
   "id": "000b90",
   "jp": "ファイアドラゴン",
-  "en": "",
+  "en": "Fire Dragon",
   "box": "data",
   "slots": [
    "w:0b68fc",
@@ -556,7 +556,7 @@
  {
   "id": "000ba4",
   "jp": "ブラスドラゴン",
-  "en": "",
+  "en": "Brass Dragon",
   "box": "data",
   "slots": [
    "w:0b6928",
@@ -566,7 +566,7 @@
  {
   "id": "000bb4",
   "jp": "マーダーウッド",
-  "en": "",
+  "en": "Murder Wood",
   "box": "data",
   "slots": [
    "w:0b6954"
@@ -575,7 +575,7 @@
  {
   "id": "000bc4",
   "jp": "トレント",
-  "en": "",
+  "en": "Treant",
   "box": "data",
   "slots": [
    "w:0b6980",
@@ -585,7 +585,7 @@
  {
   "id": "000bd0",
   "jp": "ネクロマンサー",
-  "en": "",
+  "en": "Necromancer",
   "box": "data",
   "slots": [
    "w:0b69ac",
@@ -595,7 +595,7 @@
  {
   "id": "000be0",
   "jp": "ウィザード",
-  "en": "",
+  "en": "Wizard",
   "box": "data",
   "slots": [
    "w:0b69d8"
@@ -604,7 +604,7 @@
  {
   "id": "000bec",
   "jp": "ウォーロック",
-  "en": "",
+  "en": "Warlock",
   "box": "data",
   "slots": [
    "w:0b6a04"
@@ -613,7 +613,7 @@
  {
   "id": "000bfc",
   "jp": "サーペント",
-  "en": "",
+  "en": "Serpent",
   "box": "data",
   "slots": [
    "w:0b6a30"
@@ -622,7 +622,7 @@
  {
   "id": "000c08",
   "jp": "キングサーペント",
-  "en": "",
+  "en": "King Serpent",
   "box": "data",
   "slots": [
    "w:0b6a5c"
@@ -631,7 +631,7 @@
  {
   "id": "000c1c",
   "jp": "シーサーペント",
-  "en": "",
+  "en": "Sea Serpent",
   "box": "data",
   "slots": [
    "w:0b6a88"
@@ -640,7 +640,7 @@
  {
   "id": "000c2c",
   "jp": "フェアリー",
-  "en": "",
+  "en": "Fairy",
   "box": "data",
   "slots": [
    "w:0b6ae0",
@@ -650,7 +650,7 @@
  {
   "id": "000c38",
   "jp": "ピクシー",
-  "en": "",
+  "en": "Pixie",
   "box": "data",
   "slots": [
    "w:0b6b0c"
@@ -659,7 +659,7 @@
  {
   "id": "000c44",
   "jp": "サンドウォーム",
-  "en": "",
+  "en": "Sandworm",
   "box": "data",
   "slots": [
    "w:0b6b38"
@@ -668,7 +668,7 @@
  {
   "id": "000c54",
   "jp": "ブラッドウォーム",
-  "en": "",
+  "en": "Blood Worm",
   "box": "data",
   "slots": [
    "w:0b6b64"
@@ -677,7 +677,7 @@
  {
   "id": "000c68",
   "jp": "パープルウォーム",
-  "en": "",
+  "en": "Purple Worm",
   "box": "data",
   "slots": [
    "w:0b6b90"
@@ -686,7 +686,7 @@
  {
   "id": "000c7c",
   "jp": "マーメイド",
-  "en": "",
+  "en": "Mermaid",
   "box": "data",
   "slots": [
    "w:0b6bbc"
@@ -695,7 +695,7 @@
  {
   "id": "000c88",
   "jp": "リザードマン",
-  "en": "",
+  "en": "Lizardman",
   "box": "data",
   "slots": [
    "w:0b6be8",
@@ -705,7 +705,7 @@
  {
   "id": "000c98",
   "jp": "ワーウルフ",
-  "en": "",
+  "en": "Werewolf",
   "box": "data",
   "slots": [
    "w:0b6c14"
@@ -714,7 +714,7 @@
  {
   "id": "000ca4",
   "jp": "ワルキューレ",
-  "en": "",
+  "en": "Valkyrie",
   "box": "data",
   "slots": [
    "w:0b6c40",
@@ -724,7 +724,7 @@
  {
   "id": "000cb4",
   "jp": "ベルナール",
-  "en": "",
+  "en": "Bernard",
   "box": "data",
   "slots": [
    "w:0b6f58"
@@ -733,7 +733,7 @@
  {
   "id": "000cc0",
   "jp": "デュラン",
-  "en": "",
+  "en": "Durand",
   "box": "data",
   "slots": [
    "w:0b6f84"
@@ -742,7 +742,7 @@
  {
   "id": "000ccc",
   "jp": "ルーシア",
-  "en": "",
+  "en": "Lucia",
   "box": "data",
   "slots": [
    "w:0b6fb0"
@@ -751,7 +751,7 @@
  {
   "id": "000cd8",
   "jp": "セリエナ",
-  "en": "",
+  "en": "Celiena",
   "box": "data",
   "slots": [
    "w:0b6fdc"
@@ -760,7 +760,7 @@
  {
   "id": "000ce4",
   "jp": "カディード",
-  "en": "",
+  "en": "Cadide",
   "box": "data",
   "slots": [
    "w:0b708c"
@@ -769,7 +769,7 @@
  {
   "id": "000cf0",
   "jp": "アトレッタ",
-  "en": "",
+  "en": "Atretta",
   "box": "data",
   "slots": [
    "w:0b70b8"
@@ -778,7 +778,7 @@
  {
   "id": "000cfc",
   "jp": "くろきし",
-  "en": "",
+  "en": "Black Knight",
   "box": "data",
   "slots": [
    "w:0b70e4"
@@ -787,7 +787,7 @@
  {
   "id": "000d08",
   "jp": "グロスター",
-  "en": "",
+  "en": "Gloster",
   "box": "data",
   "slots": [
    "w:0b7110"
@@ -796,7 +796,7 @@
  {
   "id": "000d14",
   "jp": "オギュスト",
-  "en": "",
+  "en": "Auguste",
   "box": "data",
   "slots": [
    "w:0b713c"
@@ -805,7 +805,7 @@
  {
   "id": "000d20",
   "jp": "サルトン",
-  "en": "",
+  "en": "Sarton",
   "box": "data",
   "slots": [
    "w:0b7168"
@@ -814,7 +814,7 @@
  {
   "id": "000d2c",
   "jp": "ルブラン",
-  "en": "",
+  "en": "Leblanc",
   "box": "data",
   "slots": [
    "w:0b7194"
@@ -823,7 +823,7 @@
  {
   "id": "000d38",
   "jp": "フロマンタン",
-  "en": "",
+  "en": "Fromentin",
   "box": "data",
   "slots": [
    "w:0b71c0"
@@ -832,7 +832,7 @@
  {
   "id": "000d48",
   "jp": "ホフマン",
-  "en": "",
+  "en": "Hoffmann",
   "box": "data",
   "slots": [
    "w:0b71ec"
@@ -841,7 +841,7 @@
  {
   "id": "000d54",
   "jp": "ノヴァーリス",
-  "en": "",
+  "en": "Novalis",
   "box": "data",
   "slots": [
    "w:0b7270"
@@ -850,7 +850,7 @@
  {
   "id": "000d64",
   "jp": "ジョルジュ",
-  "en": "",
+  "en": "Georges",
   "box": "data",
   "slots": [
    "w:0b72c8"
@@ -859,7 +859,7 @@
  {
   "id": "000d70",
   "jp": "バンデット",
-  "en": "",
+  "en": "Bandit",
   "box": "data",
   "slots": [
    "w:0b734c"
@@ -868,7 +868,7 @@
  {
   "id": "000d7c",
   "jp": "ローバー",
-  "en": "",
+  "en": "Robber",
   "box": "data",
   "slots": [
    "w:0b7378"
@@ -877,7 +877,7 @@
  {
   "id": "000d88",
   "jp": "リトリー",
-  "en": "",
+  "en": "Ritry",
   "box": "data",
   "slots": [
    "w:0b73a4"
@@ -886,7 +886,7 @@
  {
   "id": "000d94",
   "jp": "シュレミール",
-  "en": "",
+  "en": "Schlemihl",
   "box": "data",
   "slots": [
    "w:0b73d0"
@@ -895,7 +895,7 @@
  {
   "id": "000da4",
   "jp": "ヴァレリー",
-  "en": "",
+  "en": "Valery",
   "box": "data",
   "slots": [
    "w:0b73fc"
@@ -904,7 +904,7 @@
  {
   "id": "000db0",
   "jp": "アラニス",
-  "en": "",
+  "en": "Alanis",
   "box": "data",
   "slots": [
    "w:0b7428"
@@ -913,7 +913,7 @@
  {
   "id": "000dbc",
   "jp": "アフィッシュ",
-  "en": "",
+  "en": "Affiche",
   "box": "data",
   "slots": [
    "w:0b7454"
@@ -922,7 +922,7 @@
  {
   "id": "000dcc",
   "jp": "ピエール",
-  "en": "",
+  "en": "Pierre",
   "box": "data",
   "slots": [
    "w:0b74ac"
@@ -931,7 +931,7 @@
  {
   "id": "000dd8",
   "jp": "シュピール",
-  "en": "",
+  "en": "Spiel",
   "box": "data",
   "slots": [
    "w:0b74d8"
@@ -940,7 +940,7 @@
  {
   "id": "000de4",
   "jp": "ベノムサーペント",
-  "en": "",
+  "en": "Venom Serpent",
   "box": "data",
   "slots": [
    "w:0b755c"
@@ -949,7 +949,7 @@
  {
   "id": "000df8",
   "jp": "まりゅう",
-  "en": "",
+  "en": "Demon Dragon",
   "box": "data",
   "slots": [
    "w:0b7588"
@@ -958,7 +958,7 @@
  {
   "id": "000e04",
   "jp": "まじんデス",
-  "en": "",
+  "en": "Demon God Death",
   "box": "data",
   "slots": [
    "w:0b7e1c"
@@ -967,7 +967,7 @@
  {
   "id": "000e10",
   "jp": "全体攻撃魔法　　　　　　特殊　消費１８",
-  "en": "",
+  "en": "Attack all foes / Special / 18 MP",
   "box": "data",
   "slots": [
    "w:0b7e18"
@@ -976,7 +976,7 @@
  {
   "id": "000e38",
   "jp": "電撃のブレスで敵全体を攻撃する　　　　",
-  "en": "",
+  "en": "Lightning breath that hits all foes.",
   "box": "data",
   "slots": [
    "w:0b7e14"
@@ -985,7 +985,7 @@
  {
   "id": "000e60",
   "jp": "ライトニングブレス",
-  "en": "",
+  "en": "Lightning Breath",
   "box": "data",
   "slots": [
    "w:0b7e04"
@@ -994,7 +994,7 @@
  {
   "id": "000e74",
   "jp": "全体攻撃魔法　　　　　　特殊　消費２０",
-  "en": "",
+  "en": "Attack all foes / Special / 20 MP",
   "box": "data",
   "slots": [
    "w:0b7e00"
@@ -1003,7 +1003,7 @@
  {
   "id": "000e9c",
   "jp": "氷のブレスで敵全体を攻撃する　　　　　",
-  "en": "",
+  "en": "Icy breath that hits all foes.",
   "box": "data",
   "slots": [
    "w:0b7dfc"
@@ -1012,7 +1012,7 @@
  {
   "id": "000ec4",
   "jp": "コールドブレス",
-  "en": "",
+  "en": "Cold Breath",
   "box": "data",
   "slots": [
    "w:0b7dec"
@@ -1021,7 +1021,7 @@
  {
   "id": "000ed4",
   "jp": "全体攻撃魔法　　　　　　特殊　消費１７",
-  "en": "",
+  "en": "Attack all foes / Special / 17 MP",
   "box": "data",
   "slots": [
    "w:0b7de8"
@@ -1030,7 +1030,7 @@
  {
   "id": "000efc",
   "jp": "毒のブレスで敵全体を攻撃する　　　　　",
-  "en": "",
+  "en": "Poison breath that hits all foes.",
   "box": "data",
   "slots": [
    "w:0b7de4"
@@ -1039,7 +1039,7 @@
  {
   "id": "000f24",
   "jp": "ポイズンブレス",
-  "en": "",
+  "en": "Poison Breath",
   "box": "data",
   "slots": [
    "w:0b7dd4"
@@ -1048,7 +1048,7 @@
  {
   "id": "000f34",
   "jp": "全体攻撃魔法　　　　　　特殊　消費１５",
-  "en": "",
+  "en": "Attack all foes / Special / 15 MP",
   "box": "data",
   "slots": [
    "w:0b7dd0"
@@ -1057,7 +1057,7 @@
  {
   "id": "000f5c",
   "jp": "炎のブレスで敵全体を攻撃する　　　　　",
-  "en": "",
+  "en": "Fiery breath that hits all foes.",
   "box": "data",
   "slots": [
    "w:0b7dcc"
@@ -1066,7 +1066,7 @@
  {
   "id": "000f84",
   "jp": "ファイアブレス",
-  "en": "",
+  "en": "Fire Breath",
   "box": "data",
   "slots": [
    "w:0b7dbc"
@@ -1075,7 +1075,7 @@
  {
   "id": "000f94",
   "jp": "単体攻撃魔法（瀕死）　　特殊　消費１９",
-  "en": "",
+  "en": "Attack one foe (near death) / Special / 19 MP",
   "box": "data",
   "slots": [
    "w:0b7db8"
@@ -1084,7 +1084,7 @@
  {
   "id": "000fbc",
   "jp": "亜空間への扉を開き敵一体を瀕死にする　",
-  "en": "",
+  "en": "Opens a door to subspace; one foe is near death.",
   "box": "data",
   "slots": [
    "w:0b7db4"
@@ -1093,7 +1093,7 @@
  {
   "id": "000fe4",
   "jp": "ブラックホール",
-  "en": "",
+  "en": "Black Hole",
   "box": "data",
   "slots": [
    "w:0b7da4"
@@ -1102,7 +1102,7 @@
  {
   "id": "000ff4",
   "jp": "単体間接魔法（猛毒）　　特殊　消費　９",
-  "en": "",
+  "en": "Hinder one foe (deadly poison) / Special / 9 MP",
   "box": "data",
   "slots": [
    "w:0b7da0"
@@ -1111,7 +1111,7 @@
  {
   "id": "00101c",
   "jp": "毒素を濃縮した強力な毒で攻撃する　　　",
-  "en": "",
+  "en": "A powerful venom of concentrated toxins.",
   "box": "data",
   "slots": [
    "w:0b7d9c"
@@ -1120,7 +1120,7 @@
  {
   "id": "001044",
   "jp": "単体攻撃魔法　　　　　　特殊　消費　９",
-  "en": "",
+  "en": "Attack one foe / Special / 9 MP",
   "box": "data",
   "slots": [
    "w:0b7d88"
@@ -1129,7 +1129,7 @@
  {
   "id": "00106c",
   "jp": "電撃の束を敵に向かって放ち攻撃する　　",
-  "en": "",
+  "en": "Hurls a bundle of lightning at the foe.",
   "box": "data",
   "slots": [
    "w:0b7d84"
@@ -1138,7 +1138,7 @@
  {
   "id": "001094",
   "jp": "サンダーボルト",
-  "en": "",
+  "en": "Thunderbolt",
   "box": "data",
   "slots": [
    "w:0b7d74"
@@ -1147,7 +1147,7 @@
  {
   "id": "0010a4",
   "jp": "単体補助魔法（能力上昇）特殊　消費　５",
-  "en": "",
+  "en": "Support one ally (stats up) / Special / 5 MP",
   "box": "data",
   "slots": [
    "w:0b7d70"
@@ -1156,7 +1156,7 @@
  {
   "id": "0010cc",
   "jp": "月の魔力で戦闘能力を上昇させる　　　　",
-  "en": "",
+  "en": "The moon's magic raises combat stats.",
   "box": "data",
   "slots": [
    "w:0b7d6c"
@@ -1165,7 +1165,7 @@
  {
   "id": "0010f4",
   "jp": "ムーンライト",
-  "en": "",
+  "en": "Moonlight",
   "box": "data",
   "slots": [
    "w:0b7d5c"
@@ -1174,7 +1174,7 @@
  {
   "id": "001104",
   "jp": "敵を貫く白い光の束　　　　　　　　　　",
-  "en": "",
+  "en": "A beam of white light that pierces foes.",
   "box": "data",
   "slots": [
    "w:0b7d54"
@@ -1183,7 +1183,7 @@
  {
   "id": "00112c",
   "jp": "γレーザー",
-  "en": "",
+  "en": "Gamma Laser",
   "box": "data",
   "slots": [
    "w:0b7d44"
@@ -1192,7 +1192,7 @@
  {
   "id": "001138",
   "jp": "敵を貫く青い光の束　　　　　　　　　　",
-  "en": "",
+  "en": "A beam of blue light that pierces foes.",
   "box": "data",
   "slots": [
    "w:0b7d3c"
@@ -1201,7 +1201,7 @@
  {
   "id": "001160",
   "jp": "βレーザー",
-  "en": "",
+  "en": "Beta Laser",
   "box": "data",
   "slots": [
    "w:0b7d2c"
@@ -1210,7 +1210,7 @@
  {
   "id": "00116c",
   "jp": "敵を貫く赤い光の束　　　　　　　　　　",
-  "en": "",
+  "en": "A beam of red light that pierces foes.",
   "box": "data",
   "slots": [
    "w:0b7d24"
@@ -1219,7 +1219,7 @@
  {
   "id": "001194",
   "jp": "αレーザー",
-  "en": "",
+  "en": "Alpha Laser",
   "box": "data",
   "slots": [
    "w:0b7d14"
@@ -1228,7 +1228,7 @@
  {
   "id": "0011a0",
   "jp": "単体攻撃魔法　　　　　　特殊　消費　１",
-  "en": "",
+  "en": "Attack one foe / Special / 1 MP",
   "box": "data",
   "slots": [
    "w:0b7d10"
@@ -1237,7 +1237,7 @@
  {
   "id": "0011c8",
   "jp": "腕から先を飛ばして敵を攻撃する　　　　",
-  "en": "",
+  "en": "Launches the forearm to strike the foe.",
   "box": "data",
   "slots": [
    "w:0b7d0c"
@@ -1246,7 +1246,7 @@
  {
   "id": "0011f0",
   "jp": "ロケットパンチ",
-  "en": "",
+  "en": "Rocket Punch",
   "box": "data",
   "slots": [
    "w:0b7cfc"
@@ -1255,7 +1255,7 @@
  {
   "id": "001200",
   "jp": "単体攻撃魔法　　　　　　特殊　消費　４",
-  "en": "",
+  "en": "Attack one foe / Special / 4 MP",
   "box": "data",
   "slots": [
    "w:0b7cf8",
@@ -1265,7 +1265,7 @@
  {
   "id": "001228",
   "jp": "暗黒の気弾を敵に向かって放ち攻撃する　",
-  "en": "",
+  "en": "Fires a ball of dark energy at the foe.",
   "box": "data",
   "slots": [
    "w:0b7cf4"
@@ -1274,7 +1274,7 @@
  {
   "id": "001250",
   "jp": "イービルフォース",
-  "en": "",
+  "en": "Evil Force",
   "box": "data",
   "slots": [
    "w:0b7ce4"
@@ -1283,7 +1283,7 @@
  {
   "id": "001264",
   "jp": "単体攻撃魔法　　　　　　特殊　消費　６",
-  "en": "",
+  "en": "Attack one foe / Special / 6 MP",
   "box": "data",
   "slots": [
    "w:0b7ce0"
@@ -1292,7 +1292,7 @@
  {
   "id": "00128c",
   "jp": "はじける魔法の泡で敵を攻撃する　　　　",
-  "en": "",
+  "en": "Attacks with bursting magic bubbles.",
   "box": "data",
   "slots": [
    "w:0b7cdc"
@@ -1301,7 +1301,7 @@
  {
   "id": "0012b4",
   "jp": "バブルランチャー",
-  "en": "",
+  "en": "Bubble Launcher",
   "box": "data",
   "slots": [
    "w:0b7ccc"
@@ -1310,7 +1310,7 @@
  {
   "id": "0012c8",
   "jp": "単体間接魔法（混乱）　　特殊　消費　８",
-  "en": "",
+  "en": "Hinder one foe (confusion) / Special / 8 MP",
   "box": "data",
   "slots": [
    "w:0b7cc8"
@@ -1319,7 +1319,7 @@
  {
   "id": "0012f0",
   "jp": "敵一体の心に直接問いかけ混乱させる　　",
-  "en": "",
+  "en": "A question to the very heart confuses one foe.",
   "box": "data",
   "slots": [
    "w:0b7cc4"
@@ -1328,7 +1328,7 @@
  {
   "id": "001318",
   "jp": "ミステリーパズル",
-  "en": "",
+  "en": "Mystery Puzzle",
   "box": "data",
   "slots": [
    "w:0b7cb4"
@@ -1337,7 +1337,7 @@
  {
   "id": "00132c",
   "jp": "単体攻撃魔法　　　　　　特殊　消費　３",
-  "en": "",
+  "en": "Attack one foe / Special / 3 MP",
   "box": "data",
   "slots": [
    "w:0b7cb0",
@@ -1347,7 +1347,7 @@
  {
   "id": "001354",
   "jp": "ゴブリン特有の体当たりで攻撃する　　　",
-  "en": "",
+  "en": "Attacks with the goblins' own body slam.",
   "box": "data",
   "slots": [
    "w:0b7cac"
@@ -1356,7 +1356,7 @@
  {
   "id": "00137c",
   "jp": "ゴブリンアタック",
-  "en": "",
+  "en": "Goblin Attack",
   "box": "data",
   "slots": [
    "w:0b7c9c"
@@ -1365,7 +1365,7 @@
  {
   "id": "001390",
   "jp": "頭蓋骨を弾丸のように飛ばして攻撃する　",
-  "en": "",
+  "en": "Fires a skull like a cannonball.",
   "box": "data",
   "slots": [
    "w:0b7c94"
@@ -1374,7 +1374,7 @@
  {
   "id": "0013b8",
   "jp": "スカルシェル",
-  "en": "",
+  "en": "Skull Shell",
   "box": "data",
   "slots": [
    "w:0b7c84"
@@ -1383,7 +1383,7 @@
  {
   "id": "0013c8",
   "jp": "発狂させる叫び声で敵を混乱させる　　　",
-  "en": "",
+  "en": "A maddening scream confuses the foe.",
   "box": "data",
   "slots": [
    "w:0b7c7c"
@@ -1392,7 +1392,7 @@
  {
   "id": "0013f0",
   "jp": "クレイジークライ",
-  "en": "",
+  "en": "Crazy Cry",
   "box": "data",
   "slots": [
    "w:0b7c6c"
@@ -1401,7 +1401,7 @@
  {
   "id": "001404",
   "jp": "単体間接魔法（混乱）　　特殊　消費　６",
-  "en": "",
+  "en": "Hinder one foe (confusion) / Special / 6 MP",
   "box": "data",
   "slots": [
    "w:0b7c68",
@@ -1411,7 +1411,7 @@
  {
   "id": "00142c",
   "jp": "謎かけで敵を混乱におとしいれる　　　　",
-  "en": "",
+  "en": "A riddle throws the foe into confusion.",
   "box": "data",
   "slots": [
    "w:0b7c64"
@@ -1420,7 +1420,7 @@
  {
   "id": "001454",
   "jp": "単体間接魔法（ＨＰ吸収）特殊　消費　５",
-  "en": "",
+  "en": "Hinder one foe (drains HP) / Special / 5 MP",
   "box": "data",
   "slots": [
    "w:0b7c50"
@@ -1429,7 +1429,7 @@
  {
   "id": "00147c",
   "jp": "消化液で敵を攻撃しＨＰを吸収する　　　",
-  "en": "",
+  "en": "Digestive juices burn the foe and drain HP.",
   "box": "data",
   "slots": [
    "w:0b7c4c"
@@ -1438,7 +1438,7 @@
  {
   "id": "0014a4",
   "jp": "単体攻撃魔法　　　　　　特殊　消費１２",
-  "en": "",
+  "en": "Attack one foe / Special / 12 MP",
   "box": "data",
   "slots": [
    "w:0b7c38"
@@ -1447,7 +1447,7 @@
  {
   "id": "0014cc",
   "jp": "ワルキューレの槍で敵を攻撃する　　　　",
-  "en": "",
+  "en": "Attacks with a Valkyrie's spear.",
   "box": "data",
   "slots": [
    "w:0b7c34"
@@ -1456,7 +1456,7 @@
  {
   "id": "0014f4",
   "jp": "ジャベリン",
-  "en": "",
+  "en": "Javelin",
   "box": "data",
   "slots": [
    "w:0b7c24"
@@ -1465,7 +1465,7 @@
  {
   "id": "001500",
   "jp": "単体攻撃魔法　　　　　　特殊　消費　２",
-  "en": "",
+  "en": "Attack one foe / Special / 2 MP",
   "box": "data",
   "slots": [
    "w:0b7c20",
@@ -1476,7 +1476,7 @@
  {
   "id": "001528",
   "jp": "強酸性の泡で敵を攻撃する　　　　　　　",
-  "en": "",
+  "en": "Attacks with strongly acidic bubbles.",
   "box": "data",
   "slots": [
    "w:0b7c1c"
@@ -1485,7 +1485,7 @@
  {
   "id": "001550",
   "jp": "アクアバブル",
-  "en": "",
+  "en": "Aqua Bubble",
   "box": "data",
   "slots": [
    "w:0b7c0c"
@@ -1494,7 +1494,7 @@
  {
   "id": "001560",
   "jp": "全体攻撃魔法　　　　　　繰獣８消費２２",
-  "en": "",
+  "en": "Attack all foes / Beast 8 / 22 MP",
   "box": "data",
   "slots": [
    "w:0b7c08"
@@ -1503,7 +1503,7 @@
  {
   "id": "001588",
   "jp": "いのししの群を敵に向かって突進させる　",
-  "en": "",
+  "en": "Sends a herd of wild boars charging in.",
   "box": "data",
   "slots": [
    "w:0b7c04"
@@ -1512,7 +1512,7 @@
  {
   "id": "0015b0",
   "jp": "ワイルドボアー",
-  "en": "",
+  "en": "Wild Boar",
   "box": "data",
   "slots": [
    "w:0b7bf4"
@@ -1521,7 +1521,7 @@
  {
   "id": "0015c0",
   "jp": "単体攻撃魔法　　　　　　繰獣７消費１２",
-  "en": "",
+  "en": "Attack one foe / Beast 7 / 12 MP",
   "box": "data",
   "slots": [
    "w:0b7bf0"
@@ -1530,7 +1530,7 @@
  {
   "id": "0015e8",
   "jp": "熊を呼び出し強力な爪で攻撃させる　　　",
-  "en": "",
+  "en": "Calls a bear to attack with mighty claws.",
   "box": "data",
   "slots": [
    "w:0b7bec"
@@ -1539,7 +1539,7 @@
  {
   "id": "001610",
   "jp": "コールベアー",
-  "en": "",
+  "en": "Call Bear",
   "box": "data",
   "slots": [
    "w:0b7bdc"
@@ -1548,7 +1548,7 @@
  {
   "id": "001620",
   "jp": "全体攻撃魔法　　　　　　繰獣６消費１７",
-  "en": "",
+  "en": "Attack all foes / Beast 6 / 17 MP",
   "box": "data",
   "slots": [
    "w:0b7bd8"
@@ -1557,7 +1557,7 @@
  {
   "id": "001648",
   "jp": "鳥笛で鳥の大群を呼び寄せ敵を襲わせる　",
-  "en": "",
+  "en": "A birdcall brings a great flock to attack.",
   "box": "data",
   "slots": [
    "w:0b7bd4"
@@ -1566,7 +1566,7 @@
  {
   "id": "001670",
   "jp": "バードアタック",
-  "en": "",
+  "en": "Bird Attack",
   "box": "data",
   "slots": [
    "w:0b7bc4"
@@ -1575,7 +1575,7 @@
  {
   "id": "001680",
   "jp": "単体攻撃魔法　　　　　　繰獣５消費　７",
-  "en": "",
+  "en": "Attack one foe / Beast 5 / 7 MP",
   "box": "data",
   "slots": [
    "w:0b7bc0"
@@ -1584,7 +1584,7 @@
  {
   "id": "0016a8",
   "jp": "アンデットの持つ毒の爪で攻撃する　　　",
-  "en": "",
+  "en": "Attacks with an undead's poisonous claws.",
   "box": "data",
   "slots": [
    "w:0b7bbc"
@@ -1593,7 +1593,7 @@
  {
   "id": "0016d0",
   "jp": "アンデットクロー",
-  "en": "",
+  "en": "Undead Claw",
   "box": "data",
   "slots": [
    "w:0b7bac"
@@ -1602,7 +1602,7 @@
  {
   "id": "0016e4",
   "jp": "単体補助魔法（耐物上昇）繰獣４消費　８",
-  "en": "",
+  "en": "Support one ally (resist physical) / Beast 4 / 8 MP",
   "box": "data",
   "slots": [
    "w:0b7ba8"
@@ -1611,7 +1611,7 @@
  {
   "id": "00170c",
   "jp": "味方一体の耐物能力を上昇させる　　　　",
-  "en": "",
+  "en": "Raises one ally's physical resistance.",
   "box": "data",
   "slots": [
    "w:0b7ba4"
@@ -1620,7 +1620,7 @@
  {
   "id": "001734",
   "jp": "タートルシール",
-  "en": "",
+  "en": "Turtle Shield",
   "box": "data",
   "slots": [
    "w:0b7b94"
@@ -1629,7 +1629,7 @@
  {
   "id": "001744",
   "jp": "単体攻撃魔法　　　　　　繰獣３消費　５",
-  "en": "",
+  "en": "Attack one foe / Beast 3 / 5 MP",
   "box": "data",
   "slots": [
    "w:0b7b90"
@@ -1638,7 +1638,7 @@
  {
   "id": "00176c",
   "jp": "鋭い枝を矢のように降らして攻撃する　　",
-  "en": "",
+  "en": "Sharp branches rain down like arrows.",
   "box": "data",
   "slots": [
    "w:0b7b8c"
@@ -1647,7 +1647,7 @@
  {
   "id": "001794",
   "jp": "ブランチアロー",
-  "en": "",
+  "en": "Branch Arrow",
   "box": "data",
   "slots": [
    "w:0b7b7c"
@@ -1656,7 +1656,7 @@
  {
   "id": "0017a4",
   "jp": "全体攻撃魔法　　　　　　繰獣２消費　８",
-  "en": "",
+  "en": "Attack all foes / Beast 2 / 8 MP",
   "box": "data",
   "slots": [
    "w:0b7b78"
@@ -1665,7 +1665,7 @@
  {
   "id": "0017cc",
   "jp": "蜂の巣をつついて蜂を怒らせ敵を襲わせる",
-  "en": "",
+  "en": "Pokes a hive so angry bees attack the foe.",
   "box": "data",
   "slots": [
    "w:0b7b74"
@@ -1674,7 +1674,7 @@
  {
   "id": "0017f4",
   "jp": "マッドホーネット",
-  "en": "",
+  "en": "Mad Hornet",
   "box": "data",
   "slots": [
    "w:0b7b64"
@@ -1683,7 +1683,7 @@
  {
   "id": "001808",
   "jp": "単体攻撃魔法　　　　　　繰獣１消費　２",
-  "en": "",
+  "en": "Attack one foe / Beast 1 / 2 MP",
   "box": "data",
   "slots": [
    "w:0b7b60"
@@ -1692,7 +1692,7 @@
  {
   "id": "001830",
   "jp": "狼を呼び寄せ敵を襲わせる　　　　　　　",
-  "en": "",
+  "en": "Calls wolves to attack the foe.",
   "box": "data",
   "slots": [
    "w:0b7b5c"
@@ -1701,7 +1701,7 @@
  {
   "id": "001858",
   "jp": "ウルフファング",
-  "en": "",
+  "en": "Wolf Fang",
   "box": "data",
   "slots": [
    "w:0b7b4c"
@@ -1710,7 +1710,7 @@
  {
   "id": "001868",
   "jp": "全体攻撃魔法　　　　　　　無８消費４１",
-  "en": "",
+  "en": "Attack all foes / Neutral 8 / 41 MP",
   "box": "data",
   "slots": [
    "w:0b7b48"
@@ -1719,7 +1719,7 @@
  {
   "id": "001890",
   "jp": "宇宙よりいん石を喚び敵の頭上に落とす　",
-  "en": "",
+  "en": "Drops a meteorite from space on the foes.",
   "box": "data",
   "slots": [
    "w:0b7b44"
@@ -1728,7 +1728,7 @@
  {
   "id": "0018b8",
   "jp": "単体攻撃魔法（瀕死）　　　無７消費２０",
-  "en": "",
+  "en": "Attack one foe (near death) / Neutral 7 / 20 MP",
   "box": "data",
   "slots": [
    "w:0b7b30",
@@ -1738,7 +1738,7 @@
  {
   "id": "0018e0",
   "jp": "敵一体の生命活動を止め瀕死にする　　　",
-  "en": "",
+  "en": "Halts one foe's vital functions.",
   "box": "data",
   "slots": [
    "w:0b7b2c",
@@ -1748,7 +1748,7 @@
  {
   "id": "001908",
   "jp": "単体攻撃魔法　　　　　　　無６消費１０",
-  "en": "",
+  "en": "Attack one foe / Neutral 6 / 10 MP",
   "box": "data",
   "slots": [
    "w:0b7b18"
@@ -1757,7 +1757,7 @@
  {
   "id": "001930",
   "jp": "稲妻で敵を攻撃する　　　　　　　　　　",
-  "en": "",
+  "en": "Strikes the foe with lightning.",
   "box": "data",
   "slots": [
    "w:0b7b14"
@@ -1766,7 +1766,7 @@
  {
   "id": "001958",
   "jp": "ライトニング",
-  "en": "",
+  "en": "Lightning",
   "box": "data",
   "slots": [
    "w:0b7b04"
@@ -1775,7 +1775,7 @@
  {
   "id": "001968",
   "jp": "単体補助魔法（素速さ上昇）無５消費１０",
-  "en": "",
+  "en": "Support one ally (speed up) / Neutral 5 / 10 MP",
   "box": "data",
   "slots": [
    "w:0b7b00"
@@ -1784,7 +1784,7 @@
  {
   "id": "001990",
   "jp": "味方一体の行動スピードを上昇させる　　",
-  "en": "",
+  "en": "Raises one ally's speed.",
   "box": "data",
   "slots": [
    "w:0b7afc"
@@ -1793,7 +1793,7 @@
  {
   "id": "0019b8",
   "jp": "クイック",
-  "en": "",
+  "en": "Quick",
   "box": "data",
   "slots": [
    "w:0b7aec"
@@ -1802,7 +1802,7 @@
  {
   "id": "0019c4",
   "jp": "単体間接魔法（混乱）　　　無４消費　６",
-  "en": "",
+  "en": "Hinder one foe (confusion) / Neutral 4 / 6 MP",
   "box": "data",
   "slots": [
    "w:0b7ae8"
@@ -1811,7 +1811,7 @@
  {
   "id": "0019ec",
   "jp": "敵を混乱させる　　　　　　　　　　　　",
-  "en": "",
+  "en": "Confuses the foe.",
   "box": "data",
   "slots": [
    "w:0b7ae4"
@@ -1820,7 +1820,7 @@
  {
   "id": "001a14",
   "jp": "コンフュージョン",
-  "en": "",
+  "en": "Confusion",
   "box": "data",
   "slots": [
    "w:0b7ad4"
@@ -1829,7 +1829,7 @@
  {
   "id": "001a28",
   "jp": "単体間接魔法（毒）　　　　無３消費　４",
-  "en": "",
+  "en": "Hinder one foe (poison) / Neutral 3 / 4 MP",
   "box": "data",
   "slots": [
    "w:0b7ad0"
@@ -1838,7 +1838,7 @@
  {
   "id": "001a50",
   "jp": "空気中の毒素を敵の体内に集める　　　　",
-  "en": "",
+  "en": "Gathers toxins from the air in the foe.",
   "box": "data",
   "slots": [
    "w:0b7acc"
@@ -1847,7 +1847,7 @@
  {
   "id": "001a78",
   "jp": "ポイズン",
-  "en": "",
+  "en": "Poison",
   "box": "data",
   "slots": [
    "w:0b7abc"
@@ -1856,7 +1856,7 @@
  {
   "id": "001a84",
   "jp": "単体間接魔法（命中率低下）無２消費　４",
-  "en": "",
+  "en": "Hinder one foe (accuracy down) / Neutral 2 / 4 MP",
   "box": "data",
   "slots": [
    "w:0b7ab8"
@@ -1865,7 +1865,7 @@
  {
   "id": "001aac",
   "jp": "一時的に敵の視力を奪い命中率を下げる　",
-  "en": "",
+  "en": "Steals the foe's sight to lower accuracy.",
   "box": "data",
   "slots": [
    "w:0b7ab4"
@@ -1874,7 +1874,7 @@
  {
   "id": "001ad4",
   "jp": "ブラインド",
-  "en": "",
+  "en": "Blind",
   "box": "data",
   "slots": [
    "w:0b7aa4"
@@ -1883,7 +1883,7 @@
  {
   "id": "001ae0",
   "jp": "単体攻撃魔法　　　　　　　無１消費　３",
-  "en": "",
+  "en": "Attack one foe / Neutral 1 / 3 MP",
   "box": "data",
   "slots": [
    "w:0b7aa0"
@@ -1892,7 +1892,7 @@
  {
   "id": "001b08",
   "jp": "精神エネルギーを光の矢に換え攻撃する　",
-  "en": "",
+  "en": "Turns mental energy into an arrow of light.",
   "box": "data",
   "slots": [
    "w:0b7a9c"
@@ -1901,7 +1901,7 @@
  {
   "id": "001b30",
   "jp": "エネルギーボルト",
-  "en": "",
+  "en": "Energy Bolt",
   "box": "data",
   "slots": [
    "w:0b7a8c"
@@ -1910,7 +1910,7 @@
  {
   "id": "001b44",
   "jp": "全体攻撃魔法　　　　　　暗黒８消費５０",
-  "en": "",
+  "en": "Attack all foes / Dark 8 / 50 MP",
   "box": "data",
   "slots": [
    "w:0b7a88"
@@ -1919,7 +1919,7 @@
  {
   "id": "001b6c",
   "jp": "暗黒フィールドを作り敵全体を攻撃する　",
-  "en": "",
+  "en": "A field of darkness attacks all foes.",
   "box": "data",
   "slots": [
    "w:0b7a84"
@@ -1928,7 +1928,7 @@
  {
   "id": "001b94",
   "jp": "カオスフィールド",
-  "en": "",
+  "en": "Chaos Field",
   "box": "data",
   "slots": [
    "w:0b7a74"
@@ -1937,7 +1937,7 @@
  {
   "id": "001ba8",
   "jp": "単体攻撃魔法　　　　　　暗黒７消費１２",
-  "en": "",
+  "en": "Attack one foe / Dark 7 / 12 MP",
   "box": "data",
   "slots": [
    "w:0b7a70"
@@ -1946,7 +1946,7 @@
  {
   "id": "001bd0",
   "jp": "悪魔の叫び声で敵一体を攻撃する　　　　",
-  "en": "",
+  "en": "Attacks one foe with a demon's scream.",
   "box": "data",
   "slots": [
    "w:0b7a6c"
@@ -1955,7 +1955,7 @@
  {
   "id": "001bf8",
   "jp": "デーモンスクリーム",
-  "en": "",
+  "en": "Demon Scream",
   "box": "data",
   "slots": [
    "w:0b7a5c"
@@ -1964,7 +1964,7 @@
  {
   "id": "001c0c",
   "jp": "単体攻撃魔法　　　　　　暗黒６消費　８",
-  "en": "",
+  "en": "Attack one foe / Dark 6 / 8 MP",
   "box": "data",
   "slots": [
    "w:0b7a58"
@@ -1973,7 +1973,7 @@
  {
   "id": "001c34",
   "jp": "冥界の門を開き死霊を呼び寄せ攻撃する　",
-  "en": "",
+  "en": "Opens the underworld's gate to call the dead.",
   "box": "data",
   "slots": [
    "w:0b7a54"
@@ -1982,7 +1982,7 @@
  {
   "id": "001c5c",
   "jp": "ヘルズゲート",
-  "en": "",
+  "en": "Hell's Gate",
   "box": "data",
   "slots": [
    "w:0b7a44"
@@ -1991,7 +1991,7 @@
  {
   "id": "001c6c",
   "jp": "全体間接魔法（毒）　　　暗黒５消費１４",
-  "en": "",
+  "en": "Hinder all foes (poison) / Dark 5 / 14 MP",
   "box": "data",
   "slots": [
    "w:0b7a40"
@@ -2000,7 +2000,7 @@
  {
   "id": "001c94",
   "jp": "毒の大地を敵の足もとに発生させる　　　",
-  "en": "",
+  "en": "Creates poisoned earth under the foes' feet.",
   "box": "data",
   "slots": [
    "w:0b7a3c"
@@ -2009,7 +2009,7 @@
  {
   "id": "001cbc",
   "jp": "ダークフィールド",
-  "en": "",
+  "en": "Dark Field",
   "box": "data",
   "slots": [
    "w:0b7a2c"
@@ -2018,7 +2018,7 @@
  {
   "id": "001cd0",
   "jp": "単体間接魔法（能力低下）暗黒４消費１０",
-  "en": "",
+  "en": "Hinder one foe (stats down) / Dark 4 / 10 MP",
   "box": "data",
   "slots": [
    "w:0b7a28"
@@ -2027,7 +2027,7 @@
  {
   "id": "001cf8",
   "jp": "呪いで敵の能力を下げる　　　　　　　　",
-  "en": "",
+  "en": "A curse lowers the foe's stats.",
   "box": "data",
   "slots": [
    "w:0b7a24"
@@ -2036,7 +2036,7 @@
  {
   "id": "001d20",
   "jp": "単体攻撃魔法（ＨＰ吸収）暗黒３消費　９",
-  "en": "",
+  "en": "Attack one foe (drains HP) / Dark 3 / 9 MP",
   "box": "data",
   "slots": [
    "w:0b7a10"
@@ -2045,7 +2045,7 @@
  {
   "id": "001d48",
   "jp": "相手の生命力を吸収し自分のものにする　",
-  "en": "",
+  "en": "Drains the foe's life force to make it yours.",
   "box": "data",
   "slots": [
    "w:0b7a0c"
@@ -2054,7 +2054,7 @@
  {
   "id": "001d70",
   "jp": "ライフスティール",
-  "en": "",
+  "en": "Life Steal",
   "box": "data",
   "slots": [
    "w:0b79fc"
@@ -2063,7 +2063,7 @@
  {
   "id": "001d84",
   "jp": "単体攻撃魔法　　　　　　暗黒２消費　４",
-  "en": "",
+  "en": "Attack one foe / Dark 2 / 4 MP",
   "box": "data",
   "slots": [
    "w:0b79f8"
@@ -2072,7 +2072,7 @@
  {
   "id": "001dac",
   "jp": "地獄の業火で敵を焼き尽くす　　　　　　",
-  "en": "",
+  "en": "Burns the foe up in the flames of hell.",
   "box": "data",
   "slots": [
    "w:0b79f4"
@@ -2081,7 +2081,7 @@
  {
   "id": "001dd4",
   "jp": "ヘルファイア",
-  "en": "",
+  "en": "Hellfire",
   "box": "data",
   "slots": [
    "w:0b79e4"
@@ -2090,7 +2090,7 @@
  {
   "id": "001de4",
   "jp": "単体間接魔法（眠り）　　暗黒１消費　５",
-  "en": "",
+  "en": "Hinder one foe (sleep) / Dark 1 / 5 MP",
   "box": "data",
   "slots": [
    "w:0b79e0"
@@ -2099,7 +2099,7 @@
  {
   "id": "001e0c",
   "jp": "眠りを司る夢魔の力で敵を眠らせる　　　",
-  "en": "",
+  "en": "The demon of dreams puts the foe to sleep.",
   "box": "data",
   "slots": [
    "w:0b79dc"
@@ -2108,7 +2108,7 @@
  {
   "id": "001e34",
   "jp": "ナイトメア",
-  "en": "",
+  "en": "Nightmare",
   "box": "data",
   "slots": [
    "w:0b79cc"
@@ -2117,7 +2117,7 @@
  {
   "id": "001e40",
   "jp": "単体攻撃魔法　　　　　　　聖８消費２６",
-  "en": "",
+  "en": "Attack one foe / Holy 8 / 26 MP",
   "box": "data",
   "slots": [
    "w:0b79c8"
@@ -2126,7 +2126,7 @@
  {
   "id": "001e68",
   "jp": "聖なる裁きで敵一体を攻撃する　　　　　",
-  "en": "",
+  "en": "Attacks one foe with holy judgment.",
   "box": "data",
   "slots": [
    "w:0b79c4"
@@ -2135,7 +2135,7 @@
  {
   "id": "001e90",
   "jp": "ジャッジメント",
-  "en": "",
+  "en": "Judgment",
   "box": "data",
   "slots": [
    "w:0b79b4"
@@ -2144,7 +2144,7 @@
  {
   "id": "001ea0",
   "jp": "全体攻撃魔法　　　　　　　聖７消費２３",
-  "en": "",
+  "en": "Attack all foes / Holy 7 / 23 MP",
   "box": "data",
   "slots": [
    "w:0b79b0"
@@ -2153,7 +2153,7 @@
  {
   "id": "001ec8",
   "jp": "敵の頭上に聖なる光の雨がふる　　　　　",
-  "en": "",
+  "en": "Holy light rains down upon the foes.",
   "box": "data",
   "slots": [
    "w:0b79ac"
@@ -2162,7 +2162,7 @@
  {
   "id": "001ef0",
   "jp": "ホーリーレイン",
-  "en": "",
+  "en": "Holy Rain",
   "box": "data",
   "slots": [
    "w:0b799c"
@@ -2171,7 +2171,7 @@
  {
   "id": "001f00",
   "jp": "全体補助魔法（能力上昇）　聖６消費２２",
-  "en": "",
+  "en": "Support all allies (stats up) / Holy 6 / 22 MP",
   "box": "data",
   "slots": [
    "w:0b7998"
@@ -2180,7 +2180,7 @@
  {
   "id": "001f28",
   "jp": "精神を昂揚させる歌で味方の能力を上げる",
-  "en": "",
+  "en": "A stirring song raises the party's stats.",
   "box": "data",
   "slots": [
    "w:0b7994"
@@ -2189,7 +2189,7 @@
  {
   "id": "001f50",
   "jp": "バトルソング",
-  "en": "",
+  "en": "Battle Song",
   "box": "data",
   "slots": [
    "w:0b7984"
@@ -2198,7 +2198,7 @@
  {
   "id": "001f60",
   "jp": "単体回復魔法（中回復）　　聖５消費　８",
-  "en": "",
+  "en": "Heal one ally (medium) / Holy 5 / 8 MP",
   "box": "data",
   "slots": [
    "w:0b7980"
@@ -2207,7 +2207,7 @@
  {
   "id": "001f88",
   "jp": "奇跡の水滴で味方のＨＰを回復する　　　",
-  "en": "",
+  "en": "A miraculous drop restores an ally's HP.",
   "box": "data",
   "slots": [
    "w:0b797c"
@@ -2216,7 +2216,7 @@
  {
   "id": "001fb0",
   "jp": "エンジェルティアー",
-  "en": "",
+  "en": "Angel's Tear",
   "box": "data",
   "slots": [
    "w:0b796c"
@@ -2225,7 +2225,7 @@
  {
   "id": "001fc4",
   "jp": "単体補助魔法（素速さ上昇）聖４消費１２",
-  "en": "",
+  "en": "Support one ally (speed up) / Holy 4 / 12 MP",
   "box": "data",
   "slots": [
    "w:0b7968"
@@ -2234,7 +2234,7 @@
  {
   "id": "001fec",
   "jp": "聖なる結界で味方一体のスピードを上げる",
-  "en": "",
+  "en": "A holy barrier raises one ally's speed.",
   "box": "data",
   "slots": [
    "w:0b7964"
@@ -2243,7 +2243,7 @@
  {
   "id": "002014",
   "jp": "ホーリープレイス",
-  "en": "",
+  "en": "Holy Place",
   "box": "data",
   "slots": [
    "w:0b7954"
@@ -2252,7 +2252,7 @@
  {
   "id": "002028",
   "jp": "単体攻撃魔法　　　　　　　聖３消費　５",
-  "en": "",
+  "en": "Attack one foe / Holy 3 / 5 MP",
   "box": "data",
   "slots": [
    "w:0b7950"
@@ -2261,7 +2261,7 @@
  {
   "id": "002050",
   "jp": "掌から気弾を飛ばし敵を攻撃する　　　　",
-  "en": "",
+  "en": "Fires a ball of energy from the palm.",
   "box": "data",
   "slots": [
    "w:0b794c"
@@ -2270,7 +2270,7 @@
  {
   "id": "002078",
   "jp": "フォース",
-  "en": "",
+  "en": "Force",
   "box": "data",
   "slots": [
    "w:0b793c"
@@ -2279,7 +2279,7 @@
  {
   "id": "002084",
   "jp": "単体間接魔法（命中率低下）聖２消費　４",
-  "en": "",
+  "en": "Hinder one foe (accuracy down) / Holy 2 / 4 MP",
   "box": "data",
   "slots": [
    "w:0b7938"
@@ -2288,7 +2288,7 @@
  {
   "id": "0020ac",
   "jp": "閃光で一時的に敵を盲目にする　　　　　",
-  "en": "",
+  "en": "A flash of light briefly blinds the foe.",
   "box": "data",
   "slots": [
    "w:0b7934"
@@ -2297,7 +2297,7 @@
  {
   "id": "0020d4",
   "jp": "フラッシュ",
-  "en": "",
+  "en": "Flash",
   "box": "data",
   "slots": [
    "w:0b7924"
@@ -2306,7 +2306,7 @@
  {
   "id": "0020e0",
   "jp": "単体状態回復魔法　　　　　聖１消費　３",
-  "en": "",
+  "en": "Cure one ally / Holy 1 / 3 MP",
   "box": "data",
   "slots": [
    "w:0b7920"
@@ -2315,7 +2315,7 @@
  {
   "id": "002108",
   "jp": "神の奇跡を起こし味方の状態異常を治す　",
-  "en": "",
+  "en": "A divine miracle cures status ailments.",
   "box": "data",
   "slots": [
    "w:0b791c"
@@ -2324,7 +2324,7 @@
  {
   "id": "002130",
   "jp": "キュアーディジーズ",
-  "en": "",
+  "en": "Cure Disease",
   "box": "data",
   "slots": [
    "w:0b790c"
@@ -2333,7 +2333,7 @@
  {
   "id": "002144",
   "jp": "全体攻撃魔法　　　　　　　風８消費３４",
-  "en": "",
+  "en": "Attack all foes / Wind 8 / 34 MP",
   "box": "data",
   "slots": [
    "w:0b7908"
@@ -2342,7 +2342,7 @@
  {
   "id": "00216c",
   "jp": "真空の竜巻を創り出し敵全体を攻撃する　",
-  "en": "",
+  "en": "A vacuum tornado attacks all foes.",
   "box": "data",
   "slots": [
    "w:0b7904"
@@ -2351,7 +2351,7 @@
  {
   "id": "002194",
   "jp": "ハリケーン",
-  "en": "",
+  "en": "Hurricane",
   "box": "data",
   "slots": [
    "w:0b78f4"
@@ -2360,7 +2360,7 @@
  {
   "id": "0021a0",
   "jp": "単体攻撃魔法（瀕死）　　　風７消費２１",
-  "en": "",
+  "en": "Attack one foe (near death) / Wind 7 / 21 MP",
   "box": "data",
   "slots": [
    "w:0b78f0"
@@ -2369,7 +2369,7 @@
  {
   "id": "0021c8",
   "jp": "敵の周囲に死をもたらす雲を発生させる　",
-  "en": "",
+  "en": "Surrounds the foe with a cloud of death.",
   "box": "data",
   "slots": [
    "w:0b78ec"
@@ -2378,7 +2378,7 @@
  {
   "id": "0021f0",
   "jp": "デスクラウド",
-  "en": "",
+  "en": "Death Cloud",
   "box": "data",
   "slots": [
    "w:0b78dc"
@@ -2387,7 +2387,7 @@
  {
   "id": "002200",
   "jp": "単体間接魔法（眠り）　　　風６消費　８",
-  "en": "",
+  "en": "Hinder one foe (sleep) / Wind 6 / 8 MP",
   "box": "data",
   "slots": [
    "w:0b78d8"
@@ -2396,7 +2396,7 @@
  {
   "id": "002228",
   "jp": "敵の周囲に眠りをもたらす雲を発生させる",
-  "en": "",
+  "en": "Surrounds the foe with a cloud of sleep.",
   "box": "data",
   "slots": [
    "w:0b78d4"
@@ -2405,7 +2405,7 @@
  {
   "id": "002250",
   "jp": "スリープクラウド",
-  "en": "",
+  "en": "Sleep Cloud",
   "box": "data",
   "slots": [
    "w:0b78c4"
@@ -2414,7 +2414,7 @@
  {
   "id": "002264",
   "jp": "単体間接魔法（素速さ低下）風５消費　６",
-  "en": "",
+  "en": "Hinder one foe (speed down) / Wind 5 / 6 MP",
   "box": "data",
   "slots": [
    "w:0b78c0"
@@ -2423,7 +2423,7 @@
  {
   "id": "00228c",
   "jp": "敵を束縛の風で縛り付けスピードを下げる",
-  "en": "",
+  "en": "Binding winds slow the foe down.",
   "box": "data",
   "slots": [
    "w:0b78bc"
@@ -2432,7 +2432,7 @@
  {
   "id": "0022b4",
   "jp": "エアバインド",
-  "en": "",
+  "en": "Air Bind",
   "box": "data",
   "slots": [
    "w:0b78ac"
@@ -2441,7 +2441,7 @@
  {
   "id": "0022c4",
   "jp": "単体間接魔法（混乱）　　　風４消費　６",
-  "en": "",
+  "en": "Hinder one foe (confusion) / Wind 4 / 6 MP",
   "box": "data",
   "slots": [
    "w:0b78a8"
@@ -2450,7 +2450,7 @@
  {
   "id": "0022ec",
   "jp": "敵の周囲に混乱をもたらす雲を発生させる",
-  "en": "",
+  "en": "Surrounds the foe with a cloud of confusion.",
   "box": "data",
   "slots": [
    "w:0b78a4"
@@ -2459,7 +2459,7 @@
  {
   "id": "002314",
   "jp": "パニッククラウド",
-  "en": "",
+  "en": "Panic Cloud",
   "box": "data",
   "slots": [
    "w:0b7894"
@@ -2468,7 +2468,7 @@
  {
   "id": "002328",
   "jp": "単体攻撃魔法　　　　　　　風３消費　４",
-  "en": "",
+  "en": "Attack one foe / Wind 3 / 4 MP",
   "box": "data",
   "slots": [
    "w:0b7890"
@@ -2477,7 +2477,7 @@
  {
   "id": "002350",
   "jp": "無数の衝撃波で敵を攻撃する　　　　　　",
-  "en": "",
+  "en": "Countless shock waves strike the foe.",
   "box": "data",
   "slots": [
    "w:0b788c"
@@ -2486,7 +2486,7 @@
  {
   "id": "002378",
   "jp": "ソニックブーム",
-  "en": "",
+  "en": "Sonic Boom",
   "box": "data",
   "slots": [
    "w:0b787c"
@@ -2495,7 +2495,7 @@
  {
   "id": "002388",
   "jp": "単体補助魔法（追加攻撃）　風２消費　３",
-  "en": "",
+  "en": "Support one ally (bonus damage) / Wind 2 / 3 MP",
   "box": "data",
   "slots": [
    "w:0b7878"
@@ -2504,7 +2504,7 @@
  {
   "id": "0023b0",
   "jp": "物理攻撃に風の追加ダメージ効果を与える",
-  "en": "",
+  "en": "Adds wind damage to physical attacks.",
   "box": "data",
   "slots": [
    "w:0b7874"
@@ -2513,7 +2513,7 @@
  {
   "id": "0023d8",
   "jp": "ウィンドウェポン",
-  "en": "",
+  "en": "Wind Weapon",
   "box": "data",
   "slots": [
    "w:0b7864"
@@ -2522,7 +2522,7 @@
  {
   "id": "0023ec",
   "jp": "単体補助魔法（耐風上昇）　風１消費　２",
-  "en": "",
+  "en": "Support one ally (resist wind) / Wind 1 / 2 MP",
   "box": "data",
   "slots": [
    "w:0b7860"
@@ -2531,7 +2531,7 @@
  {
   "id": "002414",
   "jp": "味方一体の耐風能力を上昇させる　　　　",
-  "en": "",
+  "en": "Raises one ally's wind resistance.",
   "box": "data",
   "slots": [
    "w:0b785c"
@@ -2540,7 +2540,7 @@
  {
   "id": "00243c",
   "jp": "レジストウィンド",
-  "en": "",
+  "en": "Resist Wind",
   "box": "data",
   "slots": [
    "w:0b784c"
@@ -2549,7 +2549,7 @@
  {
   "id": "002450",
   "jp": "全体攻撃魔法　　　　　　　土８消費２９",
-  "en": "",
+  "en": "Attack all foes / Earth 8 / 29 MP",
   "box": "data",
   "slots": [
    "w:0b7848"
@@ -2558,7 +2558,7 @@
  {
   "id": "002478",
   "jp": "地震を起こし敵全体を攻撃する　　　　　",
-  "en": "",
+  "en": "An earthquake attacks all foes.",
   "box": "data",
   "slots": [
    "w:0b7844"
@@ -2567,7 +2567,7 @@
  {
   "id": "0024a0",
   "jp": "アースクエイク",
-  "en": "",
+  "en": "Earthquake",
   "box": "data",
   "slots": [
    "w:0b7834"
@@ -2576,7 +2576,7 @@
  {
   "id": "0024b0",
   "jp": "単体補助魔法（全耐性上昇）土７消費１０",
-  "en": "",
+  "en": "Support one ally (resist all) / Earth 7 / 10 MP",
   "box": "data",
   "slots": [
    "w:0b7830"
@@ -2585,7 +2585,7 @@
  {
   "id": "0024d8",
   "jp": "水晶の結界で味方一体の全耐性を上げる　",
-  "en": "",
+  "en": "A crystal barrier raises all resistances.",
   "box": "data",
   "slots": [
    "w:0b782c"
@@ -2594,7 +2594,7 @@
  {
   "id": "002500",
   "jp": "クリスタルバリア",
-  "en": "",
+  "en": "Crystal Barrier",
   "box": "data",
   "slots": [
    "w:0b781c"
@@ -2603,7 +2603,7 @@
  {
   "id": "002514",
   "jp": "単体攻撃魔法　　　　　　　土６消費　９",
-  "en": "",
+  "en": "Attack one foe / Earth 6 / 9 MP",
   "box": "data",
   "slots": [
    "w:0b7818"
@@ -2612,7 +2612,7 @@
  {
   "id": "00253c",
   "jp": "敵の頭上に巨石を落とす　　　　　　　　",
-  "en": "",
+  "en": "Drops a huge boulder on the foe's head.",
   "box": "data",
   "slots": [
    "w:0b7814"
@@ -2621,7 +2621,7 @@
  {
   "id": "002564",
   "jp": "ドロップロックス",
-  "en": "",
+  "en": "Drop Rocks",
   "box": "data",
   "slots": [
    "w:0b7804"
@@ -2630,7 +2630,7 @@
  {
   "id": "002578",
   "jp": "全体攻撃魔法　　　　　　　土５消費１２",
-  "en": "",
+  "en": "Attack all foes / Earth 5 / 12 MP",
   "box": "data",
   "slots": [
    "w:0b7800"
@@ -2639,7 +2639,7 @@
  {
   "id": "0025a0",
   "jp": "敵全体に石つぶてを降らして攻撃する　　",
-  "en": "",
+  "en": "A rain of stones attacks all foes.",
   "box": "data",
   "slots": [
    "w:0b77fc"
@@ -2648,7 +2648,7 @@
  {
   "id": "0025c8",
   "jp": "ストーンシャワー",
-  "en": "",
+  "en": "Stone Shower",
   "box": "data",
   "slots": [
    "w:0b77ec"
@@ -2657,7 +2657,7 @@
  {
   "id": "0025dc",
   "jp": "全体回復魔法　　　　　　　土４消費１５",
-  "en": "",
+  "en": "Heal all allies / Earth 4 / 15 MP",
   "box": "data",
   "slots": [
    "w:0b77e8"
@@ -2666,7 +2666,7 @@
  {
   "id": "002604",
   "jp": "大地からの癒しの波動でＨＰを回復する　",
-  "en": "",
+  "en": "A healing wave from the earth restores HP.",
   "box": "data",
   "slots": [
    "w:0b77e4"
@@ -2675,7 +2675,7 @@
  {
   "id": "00262c",
   "jp": "アースヒール",
-  "en": "",
+  "en": "Earth Heal",
   "box": "data",
   "slots": [
    "w:0b77d4"
@@ -2684,7 +2684,7 @@
  {
   "id": "00263c",
   "jp": "単体間接魔法（素速さ低下）土３消費　４",
-  "en": "",
+  "en": "Hinder one foe (speed down) / Earth 3 / 4 MP",
   "box": "data",
   "slots": [
    "w:0b77d0"
@@ -2693,7 +2693,7 @@
  {
   "id": "002664",
   "jp": "大地の束縛の手で敵のスピードを下げる　",
-  "en": "",
+  "en": "The earth's binding hands slow the foe.",
   "box": "data",
   "slots": [
    "w:0b77cc"
@@ -2702,7 +2702,7 @@
  {
   "id": "00268c",
   "jp": "単体補助魔法（追加攻撃）　土２消費　３",
-  "en": "",
+  "en": "Support one ally (bonus damage) / Earth 2 / 3 MP",
   "box": "data",
   "slots": [
    "w:0b77b8"
@@ -2711,7 +2711,7 @@
  {
   "id": "0026b4",
   "jp": "物理攻撃に地の追加ダメージ効果を与える",
-  "en": "",
+  "en": "Adds earth damage to physical attacks.",
   "box": "data",
   "slots": [
    "w:0b77b4"
@@ -2720,7 +2720,7 @@
  {
   "id": "0026dc",
   "jp": "アースウェポン",
-  "en": "",
+  "en": "Earth Weapon",
   "box": "data",
   "slots": [
    "w:0b77a4"
@@ -2729,7 +2729,7 @@
  {
   "id": "0026ec",
   "jp": "単体補助魔法（耐地上昇）　土１消費　２",
-  "en": "",
+  "en": "Support one ally (resist earth) / Earth 1 / 2 MP",
   "box": "data",
   "slots": [
    "w:0b77a0"
@@ -2738,7 +2738,7 @@
  {
   "id": "002714",
   "jp": "味方一体の耐地能力を上昇させる　　　　",
-  "en": "",
+  "en": "Raises one ally's earth resistance.",
   "box": "data",
   "slots": [
    "w:0b779c"
@@ -2747,7 +2747,7 @@
  {
   "id": "00273c",
   "jp": "レジストアース",
-  "en": "",
+  "en": "Resist Earth",
   "box": "data",
   "slots": [
    "w:0b778c",
@@ -2757,7 +2757,7 @@
  {
   "id": "00274c",
   "jp": "全体回復魔法（全回復）　　水８消費３０",
-  "en": "",
+  "en": "Heal all allies (full) / Water 8 / 30 MP",
   "box": "data",
   "slots": [
    "w:0b7788"
@@ -2766,7 +2766,7 @@
  {
   "id": "002774",
   "jp": "癒しの雨で味方全体のＨＰを全回復する　",
-  "en": "",
+  "en": "Healing rain fully restores the party's HP.",
   "box": "data",
   "slots": [
    "w:0b7784"
@@ -2775,7 +2775,7 @@
  {
   "id": "00279c",
   "jp": "キュアーレイン",
-  "en": "",
+  "en": "Cure Rain",
   "box": "data",
   "slots": [
    "w:0b7774"
@@ -2784,7 +2784,7 @@
  {
   "id": "0027ac",
   "jp": "全体攻撃魔法　　　　　　　水７消費２６",
-  "en": "",
+  "en": "Attack all foes / Water 7 / 26 MP",
   "box": "data",
   "slots": [
    "w:0b7770"
@@ -2793,7 +2793,7 @@
  {
   "id": "0027d4",
   "jp": "敵全体を強酸性の雨で攻撃する　　　　　",
-  "en": "",
+  "en": "Strongly acidic rain attacks all foes.",
   "box": "data",
   "slots": [
    "w:0b776c"
@@ -2802,7 +2802,7 @@
  {
   "id": "0027fc",
   "jp": "アシッドレイン",
-  "en": "",
+  "en": "Acid Rain",
   "box": "data",
   "slots": [
    "w:0b775c"
@@ -2811,7 +2811,7 @@
  {
   "id": "00280c",
   "jp": "単体攻撃魔法　　　　　　　水６消費　９",
-  "en": "",
+  "en": "Attack one foe / Water 6 / 9 MP",
   "box": "data",
   "slots": [
    "w:0b7758"
@@ -2820,7 +2820,7 @@
  {
   "id": "002834",
   "jp": "敵一体を氷漬けにして攻撃する　　　　　",
-  "en": "",
+  "en": "Encases one foe in ice.",
   "box": "data",
   "slots": [
    "w:0b7754"
@@ -2829,7 +2829,7 @@
  {
   "id": "00285c",
   "jp": "フリーズ",
-  "en": "",
+  "en": "Freeze",
   "box": "data",
   "slots": [
    "w:0b7744"
@@ -2838,7 +2838,7 @@
  {
   "id": "002868",
   "jp": "単体回復魔法（全回復）　　水５消費１１",
-  "en": "",
+  "en": "Heal one ally (full) / Water 5 / 11 MP",
   "box": "data",
   "slots": [
    "w:0b7740"
@@ -2847,7 +2847,7 @@
  {
   "id": "002890",
   "jp": "どんな傷でも癒す水滴でＨＰを全回復する",
-  "en": "",
+  "en": "Drops that heal any wound restore all HP.",
   "box": "data",
   "slots": [
    "w:0b773c"
@@ -2856,7 +2856,7 @@
  {
   "id": "0028b8",
   "jp": "リペアウォーター",
-  "en": "",
+  "en": "Repair Water",
   "box": "data",
   "slots": [
    "w:0b772c"
@@ -2865,7 +2865,7 @@
  {
   "id": "0028cc",
   "jp": "単体間接魔法（命中低下）　水４消費　３",
-  "en": "",
+  "en": "Hinder one foe (accuracy down) / Water 4 / 3 MP",
   "box": "data",
   "slots": [
    "w:0b7728"
@@ -2874,7 +2874,7 @@
  {
   "id": "0028f4",
   "jp": "空気中の水分を霧状にして命中率を下げる",
-  "en": "",
+  "en": "Turns moisture to mist to lower accuracy.",
   "box": "data",
   "slots": [
    "w:0b7724"
@@ -2883,7 +2883,7 @@
  {
   "id": "00291c",
   "jp": "単体回復魔法（小回復）　　水３消費　４",
-  "en": "",
+  "en": "Heal one ally (small) / Water 3 / 4 MP",
   "box": "data",
   "slots": [
    "w:0b7710"
@@ -2892,7 +2892,7 @@
  {
   "id": "002944",
   "jp": "傷を癒す水滴で味方のＨＰを回復する　　",
-  "en": "",
+  "en": "Healing drops restore an ally's HP.",
   "box": "data",
   "slots": [
    "w:0b770c"
@@ -2901,7 +2901,7 @@
  {
   "id": "00296c",
   "jp": "ヒールウォーター",
-  "en": "",
+  "en": "Heal Water",
   "box": "data",
   "slots": [
    "w:0b76fc"
@@ -2910,7 +2910,7 @@
  {
   "id": "002980",
   "jp": "単体補助魔法（追加攻撃）　水２消費　３",
-  "en": "",
+  "en": "Support one ally (bonus damage) / Water 2 / 3 MP",
   "box": "data",
   "slots": [
    "w:0b76f8"
@@ -2919,7 +2919,7 @@
  {
   "id": "0029a8",
   "jp": "物理攻撃に氷の追加ダメージ効果を与える",
-  "en": "",
+  "en": "Adds ice damage to physical attacks.",
   "box": "data",
   "slots": [
    "w:0b76f4"
@@ -2928,7 +2928,7 @@
  {
   "id": "0029d0",
   "jp": "フリーズウェポン",
-  "en": "",
+  "en": "Freeze Weapon",
   "box": "data",
   "slots": [
    "w:0b76e4"
@@ -2937,7 +2937,7 @@
  {
   "id": "0029e4",
   "jp": "単体補助魔法（耐水上昇）　水１消費　２",
-  "en": "",
+  "en": "Support one ally (resist water) / Water 1 / 2 MP",
   "box": "data",
   "slots": [
    "w:0b76e0"
@@ -2946,7 +2946,7 @@
  {
   "id": "002a0c",
   "jp": "味方一体の耐水能力を上昇させる　　　　",
-  "en": "",
+  "en": "Raises one ally's water resistance.",
   "box": "data",
   "slots": [
    "w:0b76dc"
@@ -2955,7 +2955,7 @@
  {
   "id": "002a34",
   "jp": "レジストウォーター",
-  "en": "",
+  "en": "Resist Water",
   "box": "data",
   "slots": [
    "w:0b76cc"
@@ -2964,7 +2964,7 @@
  {
   "id": "002a48",
   "jp": "全体攻撃魔法　　　　　　　火８消費４７",
-  "en": "",
+  "en": "Attack all foes / Fire 8 / 47 MP",
   "box": "data",
   "slots": [
    "w:0b76c8"
@@ -2973,7 +2973,7 @@
  {
   "id": "002a70",
   "jp": "真紅の炎で敵全体を攻撃する　　　　　　",
-  "en": "",
+  "en": "Crimson flames attack all foes.",
   "box": "data",
   "slots": [
    "w:0b76c4"
@@ -2982,7 +2982,7 @@
  {
   "id": "002a98",
   "jp": "クリムゾンフレア",
-  "en": "",
+  "en": "Crimson Flare",
   "box": "data",
   "slots": [
    "w:0b76b4"
@@ -2991,7 +2991,7 @@
  {
   "id": "002aac",
   "jp": "全体攻撃魔法　　　　　　　火７消費２５",
-  "en": "",
+  "en": "Attack all foes / Fire 7 / 25 MP",
   "box": "data",
   "slots": [
    "w:0b76b0"
@@ -3000,7 +3000,7 @@
  {
   "id": "002ad4",
   "jp": "敵エリアの中心で熱爆発を起こし攻撃する",
-  "en": "",
+  "en": "A heat blast erupts in the foes' midst.",
   "box": "data",
   "slots": [
    "w:0b76ac"
@@ -3009,7 +3009,7 @@
  {
   "id": "002afc",
   "jp": "エクスプロージョン",
-  "en": "",
+  "en": "Explosion",
   "box": "data",
   "slots": [
    "w:0b769c"
@@ -3018,7 +3018,7 @@
  {
   "id": "002b10",
   "jp": "全体攻撃魔法　　　　　　　火６消費１２",
-  "en": "",
+  "en": "Attack all foes / Fire 6 / 12 MP",
   "box": "data",
   "slots": [
    "w:0b7698"
@@ -3027,7 +3027,7 @@
  {
   "id": "002b38",
   "jp": "炎の竜巻を創りだし敵全体をおおい尽くす",
-  "en": "",
+  "en": "A tornado of flame engulfs all foes.",
   "box": "data",
   "slots": [
    "w:0b7694"
@@ -3036,7 +3036,7 @@
  {
   "id": "002b60",
   "jp": "ファイアストーム",
-  "en": "",
+  "en": "Firestorm",
   "box": "data",
   "slots": [
    "w:0b7684"
@@ -3045,7 +3045,7 @@
  {
   "id": "002b74",
   "jp": "単体攻撃魔法　　　　　　　火５消費１０",
-  "en": "",
+  "en": "Attack one foe / Fire 5 / 10 MP",
   "box": "data",
   "slots": [
    "w:0b7680"
@@ -3054,7 +3054,7 @@
  {
   "id": "002b9c",
   "jp": "敵を焼き尽くす炎の壁を創り出す　　　　",
-  "en": "",
+  "en": "Creates a wall of fire that burns the foe.",
   "box": "data",
   "slots": [
    "w:0b767c"
@@ -3063,7 +3063,7 @@
  {
   "id": "002bc4",
   "jp": "ファイアウォール",
-  "en": "",
+  "en": "Firewall",
   "box": "data",
   "slots": [
    "w:0b766c"
@@ -3072,7 +3072,7 @@
  {
   "id": "002bd8",
   "jp": "単体状態回復魔法　　　　　火４消費　６",
-  "en": "",
+  "en": "Cure one ally / Fire 4 / 6 MP",
   "box": "data",
   "slots": [
    "w:0b7668"
@@ -3081,7 +3081,7 @@
  {
   "id": "002c00",
   "jp": "癒しの炎で状態異常を回復する　　　　　",
-  "en": "",
+  "en": "Healing flames cure status ailments.",
   "box": "data",
   "slots": [
    "w:0b7664"
@@ -3090,7 +3090,7 @@
  {
   "id": "002c28",
   "jp": "プリファイア",
-  "en": "",
+  "en": "Purifire",
   "box": "data",
   "slots": [
    "w:0b7654"
@@ -3099,7 +3099,7 @@
  {
   "id": "002c38",
   "jp": "単体攻撃魔法　　　　　　　火３消費　４",
-  "en": "",
+  "en": "Attack one foe / Fire 3 / 4 MP",
   "box": "data",
   "slots": [
    "w:0b7650"
@@ -3108,7 +3108,7 @@
  {
   "id": "002c60",
   "jp": "敵に火球を投げつけ攻撃する　　　　　　",
-  "en": "",
+  "en": "Hurls a ball of fire at the foe.",
   "box": "data",
   "slots": [
    "w:0b764c"
@@ -3117,7 +3117,7 @@
  {
   "id": "002c88",
   "jp": "ファイアボール",
-  "en": "",
+  "en": "Fireball",
   "box": "data",
   "slots": [
    "w:0b763c"
@@ -3126,7 +3126,7 @@
  {
   "id": "002c98",
   "jp": "単体補助魔法（追加攻撃）　火２消費　３",
-  "en": "",
+  "en": "Support one ally (bonus damage) / Fire 2 / 3 MP",
   "box": "data",
   "slots": [
    "w:0b7638"
@@ -3135,7 +3135,7 @@
  {
   "id": "002cc0",
   "jp": "物理攻撃に炎の追加ダメージ効果を与える",
-  "en": "",
+  "en": "Adds fire damage to physical attacks.",
   "box": "data",
   "slots": [
    "w:0b7634"
@@ -3144,7 +3144,7 @@
  {
   "id": "002ce8",
   "jp": "ファイアウェポン",
-  "en": "",
+  "en": "Fire Weapon",
   "box": "data",
   "slots": [
    "w:0b7624"
@@ -3153,7 +3153,7 @@
  {
   "id": "002cfc",
   "jp": "単体補助魔法（耐火上昇）　火１消費　２",
-  "en": "",
+  "en": "Support one ally (resist fire) / Fire 1 / 2 MP",
   "box": "data",
   "slots": [
    "w:0b7620"
@@ -3162,7 +3162,7 @@
  {
   "id": "002d24",
   "jp": "味方一体の耐火能力を上昇させる　　　　",
-  "en": "",
+  "en": "Raises one ally's fire resistance.",
   "box": "data",
   "slots": [
    "w:0b761c"
@@ -3171,7 +3171,7 @@
  {
   "id": "002d4c",
   "jp": "レジストファイア",
-  "en": "",
+  "en": "Resist Fire",
   "box": "data",
   "slots": [
    "w:0b760c",
@@ -3181,7 +3181,7 @@
  {
   "id": "002d60",
   "jp": "マジックリンク",
-  "en": "",
+  "en": "Magic Link",
   "box": "data",
   "slots": [
    "w:0b7e84"
@@ -3190,7 +3190,7 @@
  {
   "id": "002d70",
   "jp": "こうげき",
-  "en": "",
+  "en": "Attack",
   "box": "data",
   "slots": [
    "w:0b7e7c"
@@ -3199,7 +3199,7 @@
  {
   "id": "002d7c",
   "jp": "でんげき",
-  "en": "",
+  "en": "Shock",
   "box": "data",
   "slots": [
    "w:0b7e74"
@@ -3208,7 +3208,7 @@
  {
   "id": "002d88",
   "jp": "ぐるぐるぱんち",
-  "en": "",
+  "en": "Windmill Punch",
   "box": "data",
   "slots": [
    "w:0b7e6c"
@@ -3217,7 +3217,7 @@
  {
   "id": "002d98",
   "jp": "はばたく",
-  "en": "",
+  "en": "Wing Beat",
   "box": "data",
   "slots": [
    "w:0b7e64"
@@ -3226,7 +3226,7 @@
  {
   "id": "002da4",
   "jp": "たいあたり",
-  "en": "",
+  "en": "Tackle",
   "box": "data",
   "slots": [
    "w:0b7e5c"
@@ -3235,7 +3235,7 @@
  {
   "id": "002db0",
   "jp": "つっつく",
-  "en": "",
+  "en": "Peck",
   "box": "data",
   "slots": [
    "w:0b7e54"
@@ -3244,7 +3244,7 @@
  {
   "id": "002dbc",
   "jp": "ひっかく",
-  "en": "",
+  "en": "Scratch",
   "box": "data",
   "slots": [
    "w:0b7e44"
@@ -3253,7 +3253,7 @@
  {
   "id": "002dc8",
   "jp": "こんらん",
-  "en": "",
+  "en": "Confused",
   "box": "data",
   "slots": [
    "w:0b8084"
@@ -3262,7 +3262,7 @@
  {
   "id": "002dd4",
   "jp": "もうどく",
-  "en": "",
+  "en": "Poisoned",
   "box": "data",
   "slots": [
    "w:0b807c"
@@ -3271,7 +3271,7 @@
  {
   "id": "002de0",
   "jp": "もうもく",
-  "en": "",
+  "en": "Blinded",
   "box": "data",
   "slots": [
    "w:0b806c"
@@ -3280,7 +3280,7 @@
  {
   "id": "002dec",
   "jp": "スピードアップ",
-  "en": "",
+  "en": "Speed Up",
   "box": "data",
   "slots": [
    "w:0b8064"
@@ -3289,7 +3289,7 @@
  {
   "id": "002dfc",
   "jp": "スピードダウン",
-  "en": "",
+  "en": "Speed Down",
   "box": "data",
   "slots": [
    "w:0b805c"
@@ -3298,7 +3298,7 @@
  {
   "id": "002e0c",
   "jp": "レジストぶつり",
-  "en": "",
+  "en": "Resist Physical",
   "box": "data",
   "slots": [
    "w:0b804c"
@@ -3307,7 +3307,7 @@
  {
   "id": "002e1c",
   "jp": "レジストウインド",
-  "en": "",
+  "en": "Resist Wind",
   "box": "data",
   "slots": [
    "w:0b803c"
@@ -3316,7 +3316,7 @@
  {
   "id": "002e30",
   "jp": "レジストウオータ",
-  "en": "",
+  "en": "Resist Water",
   "box": "data",
   "slots": [
    "w:0b8034"
@@ -3325,7 +3325,7 @@
  {
   "id": "002e44",
   "jp": "レジストＡＬＬ",
-  "en": "",
+  "en": "Resist All",
   "box": "data",
   "slots": [
    "w:0b8024"
@@ -3334,7 +3334,7 @@
  {
   "id": "002e54",
   "jp": "アースウエポン",
-  "en": "",
+  "en": "Earth Weapon",
   "box": "data",
   "slots": [
    "w:0b801c"
@@ -3343,7 +3343,7 @@
  {
   "id": "002e64",
   "jp": "ウインドウエポン",
-  "en": "",
+  "en": "Wind Weapon",
   "box": "data",
   "slots": [
    "w:0b8014"
@@ -3352,7 +3352,7 @@
  {
   "id": "002e78",
   "jp": "フリーズウエポン",
-  "en": "",
+  "en": "Freeze Weapon",
   "box": "data",
   "slots": [
    "w:0b800c"
@@ -3361,7 +3361,7 @@
  {
   "id": "002e8c",
   "jp": "ファイアウエポン",
-  "en": "",
+  "en": "Fire Weapon",
   "box": "data",
   "slots": [
    "w:0b8004"
@@ -3370,7 +3370,7 @@
  {
   "id": "002ea0",
   "jp": "のうりょくダウン",
-  "en": "",
+  "en": "Stats Down",
   "box": "data",
   "slots": [
    "w:0b7ffc"
@@ -3379,7 +3379,7 @@
  {
   "id": "002eb4",
   "jp": "のうりょくアップ",
-  "en": "",
+  "en": "Stats Up",
   "box": "data",
   "slots": [
    "w:0b7ff4"
@@ -3388,7 +3388,7 @@
  {
   "id": "002ec8",
   "jp": "レシスの実",
-  "en": "",
+  "en": "Lesis Nut",
   "box": "data",
   "slots": [
    "w:0b8b4c"
@@ -3397,7 +3397,7 @@
  {
   "id": "002ed4",
   "jp": "【体力回復食品：ＨＰ３０回復】[n]体力を回復する小さな木の実。[n]小さいけど効果絶大。長持ちするよ。",
-  "en": "",
+  "en": "<Healing Food: Restores 30 HP>[n]A little nut that restores your health. Tiny, but it works wonders. Keeps for ages, too.",
   "box": "data",
   "slots": [
    "w:0b8b58"
@@ -3406,7 +3406,7 @@
  {
   "id": "002f38",
   "jp": "木の実？",
-  "en": "",
+  "en": "Nut?",
   "box": "data",
   "slots": [
    "w:0b8b5c",
@@ -3424,7 +3424,7 @@
  {
   "id": "002f44",
   "jp": "ＨＰ３０回復",
-  "en": "",
+  "en": "Restores 30 HP",
   "box": "data",
   "slots": [
    "w:0b8b60"
@@ -3433,7 +3433,7 @@
  {
   "id": "002f54",
   "jp": "【体力回復食品：ＨＰ６０回復】[n]体力を回復する保存用のパン。[n]味は普通のパンなんだけどなぁ…",
-  "en": "",
+  "en": "<Healing Food: Restores 60 HP>[n]Long-lasting bread that restores your health. It tastes like plain old bread to me, but...",
   "box": "data",
   "slots": [
    "w:0b8b70"
@@ -3442,7 +3442,7 @@
  {
   "id": "002fb4",
   "jp": "ＨＰ６０回復",
-  "en": "",
+  "en": "Restores 60 HP",
   "box": "data",
   "slots": [
    "w:0b8b78"
@@ -3451,7 +3451,7 @@
  {
   "id": "002fc4",
   "jp": "【体力回復食品：ＨＰ９０回復】[n]体力を回復する乾燥したお肉。[n]長持ちするけど、独特の臭いがあるの。",
-  "en": "",
+  "en": "<Healing Food: Restores 90 HP>[n]Dried meat that restores your health. It keeps well, but it has a... distinctive smell.",
   "box": "data",
   "slots": [
    "w:0b8b88"
@@ -3460,7 +3460,7 @@
  {
   "id": "003028",
   "jp": "ＨＰ９０回復",
-  "en": "",
+  "en": "Restores 90 HP",
   "box": "data",
   "slots": [
    "w:0b8b90"
@@ -3469,7 +3469,7 @@
  {
   "id": "003038",
   "jp": "丘やぎのチーズ",
-  "en": "",
+  "en": "Hill Goat Cheese",
   "box": "data",
   "slots": [
    "w:0b8b94"
@@ -3478,7 +3478,7 @@
  {
   "id": "003048",
   "jp": "【体力回復食品：ＨＰ１２０回復】[n]とっても美味しいチーズ。本当はお洒落な高級料理屋で優雅に食べたいんだけど…",
-  "en": "",
+  "en": "<Healing Food: Restores 120 HP>[n]Really yummy cheese. What I'd REALLY like is to savor it in some chic, fancy restaurant...",
   "box": "data",
   "slots": [
    "w:0b8ba0"
@@ -3487,7 +3487,7 @@
  {
   "id": "0030b8",
   "jp": "チーズ？",
-  "en": "",
+  "en": "Cheese?",
   "box": "data",
   "slots": [
    "w:0b8ba4",
@@ -3497,7 +3497,7 @@
  {
   "id": "0030c4",
   "jp": "ＨＰ１２０回復",
-  "en": "",
+  "en": "Restores 120 HP",
   "box": "data",
   "slots": [
    "w:0b8ba8"
@@ -3506,7 +3506,7 @@
  {
   "id": "0030d4",
   "jp": "ポーション",
-  "en": "",
+  "en": "Potion",
   "box": "data",
   "slots": [
    "w:0b8bac"
@@ -3515,7 +3515,7 @@
  {
   "id": "0030e0",
   "jp": "【体力回復薬　：最大値の５０％回復】[n]魔法使いさん達が作っている、病気やケガを治す薬。あまり美味しくない。",
-  "en": "",
+  "en": "<Healing Medicine: Restores 50% of max HP>[n]Medicine wizards make to cure illness and injuries. Doesn't taste very good.",
   "box": "data",
   "slots": [
    "w:0b8bb8"
@@ -3524,7 +3524,7 @@
  {
   "id": "00314c",
   "jp": "ＨＰ５０％回復",
-  "en": "",
+  "en": "Restores 50% HP",
   "box": "data",
   "slots": [
    "w:0b8bc0"
@@ -3533,7 +3533,7 @@
  {
   "id": "00315c",
   "jp": "ハイポーション",
-  "en": "",
+  "en": "High Potion",
   "box": "data",
   "slots": [
    "w:0b8bc4"
@@ -3542,7 +3542,7 @@
  {
   "id": "00316c",
   "jp": "【体力回復薬　：ＨＰ完全回復】[n]とっても偉い魔法使いさんしか作れないんだって。高いけど効果は絶大！",
-  "en": "",
+  "en": "<Healing Medicine: Fully restores HP>[n]They say only really great wizards can make it. It's expensive, but boy, does it work!",
   "box": "data",
   "slots": [
    "w:0b8bd0"
@@ -3551,7 +3551,7 @@
  {
   "id": "0031d0",
   "jp": "ＨＰ１００％回復",
-  "en": "",
+  "en": "Restores 100% HP",
   "box": "data",
   "slots": [
    "w:0b8bd8"
@@ -3560,7 +3560,7 @@
  {
   "id": "0031e4",
   "jp": "バミールの実",
-  "en": "",
+  "en": "Bamir Nut",
   "box": "data",
   "slots": [
    "w:0b8bdc"
@@ -3569,7 +3569,7 @@
  {
   "id": "0031f4",
   "jp": "【体力消耗食品：ＨＰ３０減少】[n]見た目は美味しそうだけど…食べると吐き気をもよおす。とにかく不味い…",
-  "en": "",
+  "en": "<Harmful Food: Lose 30 HP>[n]It looks yummy, but... eat it and you'll feel sick. Whatever else it is, it's just plain nasty...",
   "box": "data",
   "slots": [
    "w:0b8be8"
@@ -3578,7 +3578,7 @@
  {
   "id": "00325c",
   "jp": "ＨＰ３０減少",
-  "en": "",
+  "en": "Lose 30 HP",
   "box": "data",
   "slots": [
    "w:0b8bf0"
@@ -3587,7 +3587,7 @@
  {
   "id": "00326c",
   "jp": "カビパン",
-  "en": "",
+  "en": "Moldy Bread",
   "box": "data",
   "slots": [
    "w:0b8bf4"
@@ -3596,7 +3596,7 @@
  {
   "id": "003278",
   "jp": "【体力消耗食品：ＨＰ６０減少】[n]いつから持ってたのかも既に記憶にない[n]年期モノのパン…",
-  "en": "",
+  "en": "<Harmful Food: Lose 60 HP>[n]A well-aged loaf. I honestly can't even remember how long I've been carrying it...",
   "box": "data",
   "slots": [
    "w:0b8c00"
@@ -3605,7 +3605,7 @@
  {
   "id": "0032d0",
   "jp": "ＨＰ６０減少",
-  "en": "",
+  "en": "Lose 60 HP",
   "box": "data",
   "slots": [
    "w:0b8c08"
@@ -3614,7 +3614,7 @@
  {
   "id": "0032e0",
   "jp": "腐ったほし肉",
-  "en": "",
+  "en": "Rotten Dried Meat",
   "box": "data",
   "slots": [
    "w:0b8c0c"
@@ -3623,7 +3623,7 @@
  {
   "id": "0032f0",
   "jp": "【体力消耗食品：ＨＰ９０減少】[n]日にちが経ちすぎて腐っちゃったみたい。食べたらお腹こわすよ！気をつけよう。",
-  "en": "",
+  "en": "<Harmful Food: Lose 90 HP>[n]I guess it got too old and went bad. You'll get a tummy ache if you eat it! Be careful.",
   "box": "data",
   "slots": [
    "w:0b8c18"
@@ -3632,7 +3632,7 @@
  {
   "id": "00335c",
   "jp": "ＨＰ９０減少",
-  "en": "",
+  "en": "Lose 90 HP",
   "box": "data",
   "slots": [
    "w:0b8c20"
@@ -3641,7 +3641,7 @@
  {
   "id": "00336c",
   "jp": "腐ったチーズ",
-  "en": "",
+  "en": "Rotten Cheese",
   "box": "data",
   "slots": [
    "w:0b8c24"
@@ -3650,7 +3650,7 @@
  {
   "id": "00337c",
   "jp": "【体力消耗食品：ＨＰ１２０減少】[n]発酵しすぎたチーズ。大好きな人もいる[n]みたいだけど、私はちょっと…",
-  "en": "",
+  "en": "<Harmful Food: Lose 120 HP>[n]Cheese that fermented too long. Some people seem to love the stuff, but it's a bit much for me...",
   "box": "data",
   "slots": [
    "w:0b8c30"
@@ -3659,7 +3659,7 @@
  {
   "id": "0033e4",
   "jp": "ＨＰ１２０減少",
-  "en": "",
+  "en": "Lose 120 HP",
   "box": "data",
   "slots": [
    "w:0b8c38"
@@ -3668,7 +3668,7 @@
  {
   "id": "0033f4",
   "jp": "ポイズンポーション",
-  "en": "",
+  "en": "Poison Potion",
   "box": "data",
   "slots": [
    "w:0b8c3c"
@@ -3677,7 +3677,7 @@
  {
   "id": "003408",
   "jp": "【弱性毒薬　　：最大値の５０％減少】[n]闇に生きる魔導士さん達が作っているという噂。死ぬことは無いみたいだけど…",
-  "en": "",
+  "en": "<Weak Poison: Lose 50% of max HP>[n]Rumor has it sorcerers who live in the shadows make it. It won't kill you, apparently, but...",
   "box": "data",
   "slots": [
    "w:0b8c48"
@@ -3686,7 +3686,7 @@
  {
   "id": "003478",
   "jp": "ＨＰ５０％減少",
-  "en": "",
+  "en": "Lose 50% HP",
   "box": "data",
   "slots": [
    "w:0b8c50"
@@ -3695,7 +3695,7 @@
  {
   "id": "003488",
   "jp": "デスポーション",
-  "en": "",
+  "en": "Death Potion",
   "box": "data",
   "slots": [
    "w:0b8c54"
@@ -3704,7 +3704,7 @@
  {
   "id": "003498",
   "jp": "【瀕死性毒薬　：ＨＰ１】[n]飲んだら…考えるだけでも怖いよ。ポーションと似てるから気をつけないと…",
-  "en": "",
+  "en": "<Near-Death Poison: 1 HP left>[n]If you drank this... I'm scared just thinking about it. It looks like a Potion, so watch out...",
   "box": "data",
   "slots": [
    "w:0b8c60"
@@ -3713,7 +3713,7 @@
  {
   "id": "0034fc",
   "jp": "マナマの実",
-  "en": "",
+  "en": "Manama Nut",
   "box": "data",
   "slots": [
    "w:0b8c6c"
@@ -3722,7 +3722,7 @@
  {
   "id": "003508",
   "jp": "【魔力回復食品：ＭＰ３０回復】[n]「魔法の実」って言われている。北の方でしか採れないので、この辺では貴重な実。",
-  "en": "",
+  "en": "<Magic Food: Restores 30 MP>[n]People call it the \"magic nut.\" It only grows up north, so it's precious around here.",
   "box": "data",
   "slots": [
    "w:0b8c78"
@@ -3731,7 +3731,7 @@
  {
   "id": "003578",
   "jp": "ＭＰ３０回復",
-  "en": "",
+  "en": "Restores 30 MP",
   "box": "data",
   "slots": [
    "w:0b8c80"
@@ -3740,7 +3740,7 @@
  {
   "id": "003588",
   "jp": "マナポーション",
-  "en": "",
+  "en": "Mana Potion",
   "box": "data",
   "slots": [
    "w:0b8c84"
@@ -3749,7 +3749,7 @@
  {
   "id": "003598",
   "jp": "【魔力回復薬　：ＭＰ完全回復】[n]魔法使いの友。さすがに高いけど、魔力を消耗する遺跡探検には持っていきたいね。",
-  "en": "",
+  "en": "<Magic Medicine: Fully restores MP>[n]A wizard's best friend. It's pricey, sure, but you'll want one when exploring ruins wears you out.",
   "box": "data",
   "slots": [
    "w:0b8c90"
@@ -3758,7 +3758,7 @@
  {
   "id": "003608",
   "jp": "ＭＰ１００％回復",
-  "en": "",
+  "en": "Restores 100% MP",
   "box": "data",
   "slots": [
    "w:0b8c98"
@@ -3767,7 +3767,7 @@
  {
   "id": "00361c",
   "jp": "ナママの実",
-  "en": "",
+  "en": "Namama Nut",
   "box": "data",
   "slots": [
    "w:0b8c9c"
@@ -3776,7 +3776,7 @@
  {
   "id": "003628",
   "jp": "【魔力消耗食品：ＭＰ３０減少】[n]マナマの実と名前も形もそっくり！でも、食べると魔法力が一時的に落ちちゃう…",
-  "en": "",
+  "en": "<Harmful Magic Food: Lose 30 MP>[n]Its name and shape are just like a Manama Nut's! But eat one and your magic drops for a while...",
   "box": "data",
   "slots": [
    "w:0b8ca8"
@@ -3785,7 +3785,7 @@
  {
   "id": "003694",
   "jp": "ＭＰ４０減少",
-  "en": "",
+  "en": "Lose 40 MP",
   "box": "data",
   "slots": [
    "w:0b8cb0"
@@ -3794,7 +3794,7 @@
  {
   "id": "0036a4",
   "jp": "エクスポーション",
-  "en": "",
+  "en": "Ex Potion",
   "box": "data",
   "slots": [
    "w:0b8cb4"
@@ -3803,7 +3803,7 @@
  {
   "id": "0036b8",
   "jp": "【完全回復薬　：ＨＰ・ＭＰ完全回復】[n]由緒正しき魔法の薬。飲めばたちどころに元気になれる！…お値段も高め…",
-  "en": "",
+  "en": "<Full Recovery Medicine: All HP and MP>[n]A magic medicine with a proud history. One sip and you're all better!... The price is up there, too...",
   "box": "data",
   "slots": [
    "w:0b8cc0"
@@ -3812,7 +3812,7 @@
  {
   "id": "003724",
   "jp": "ＨＰ＆ＭＰ１００％回復",
-  "en": "",
+  "en": "Restores 100% HP & MP",
   "box": "data",
   "slots": [
    "w:0b8cc8"
@@ -3821,7 +3821,7 @@
  {
   "id": "00373c",
   "jp": "エリクサー",
-  "en": "",
+  "en": "Elixir",
   "box": "data",
   "slots": [
    "w:0b8ccc"
@@ -3830,7 +3830,7 @@
  {
   "id": "003748",
   "jp": "【完全回復香　：味方ＨＰＭＰ完全回復】お香なので周りにみんな集まって焚くの。とってもいい香りがする…",
-  "en": "",
+  "en": "<Full Recovery Incense: Party's HP and MP>[n]It's incense, so everyone gathers around while it burns. It smells so nice...",
   "box": "data",
   "slots": [
    "w:0b8cd8"
@@ -3839,7 +3839,7 @@
  {
   "id": "0037b0",
   "jp": "全員ＨＰ＆ＭＰ１００％回復",
-  "en": "",
+  "en": "Restores 100% HP & MP to all",
   "box": "data",
   "slots": [
    "w:0b8ce0"
@@ -3848,7 +3848,7 @@
  {
   "id": "0037cc",
   "jp": "リターンロープ",
-  "en": "",
+  "en": "Return Rope",
   "box": "data",
   "slots": [
    "w:0b8ce4"
@@ -3857,7 +3857,7 @@
  {
   "id": "0037dc",
   "jp": "【ダンジョン瞬間脱出アイテム】[n]これを持たずして遺跡に入るべからず！[n]…って、ベルナールさんが言ってたなぁ。",
-  "en": "",
+  "en": "<Instant Dungeon Escape Item>[n]\"Never set foot in ruins without one!\"[n]...Or so Bernard-san told me.",
   "box": "data",
   "slots": [
    "w:0b8cf0"
@@ -3866,7 +3866,7 @@
  {
   "id": "00384c",
   "jp": "ロープ？",
-  "en": "",
+  "en": "Rope?",
   "box": "data",
   "slots": [
    "w:0b8cf4"
@@ -3875,7 +3875,7 @@
  {
   "id": "003858",
   "jp": "ダンジョン脱出",
-  "en": "",
+  "en": "Escape a dungeon",
   "box": "data",
   "slots": [
    "w:0b8cf8"
@@ -3884,7 +3884,7 @@
  {
   "id": "003868",
   "jp": "成長の実",
-  "en": "",
+  "en": "Nut of Growth",
   "box": "data",
   "slots": [
    "w:0b8cfc"
@@ -3893,7 +3893,7 @@
  {
   "id": "003874",
   "jp": "【魔獣合成アイテム（Ａ）】[n]魔獣と合成すると上位種ができるみたい…食べられないよ。",
-  "en": "",
+  "en": "<Monster Fusion Item (A)>[n]Fuse it with a monster and it seems to become a higher species... You can't eat it, though.",
   "box": "data",
   "slots": [
    "w:0b8d08"
@@ -3902,7 +3902,7 @@
  {
   "id": "0038c8",
   "jp": "合成用アイテム",
-  "en": "",
+  "en": "Fusion item",
   "box": "data",
   "slots": [
    "w:0b8d10",
@@ -3923,7 +3923,7 @@
  {
   "id": "0038d8",
   "jp": "燃える土",
-  "en": "",
+  "en": "Burning Soil",
   "box": "data",
   "slots": [
    "w:0b8d14"
@@ -3932,7 +3932,7 @@
  {
   "id": "0038e4",
   "jp": "【魔獣合成アイテム（Ｂ）】[n]火を近づけると燃えだす土。沼地で取れるんだけど…もう行きたくないなぁ…",
-  "en": "",
+  "en": "<Monster Fusion Item (B)>[n]Soil that bursts into flame near fire. You find it in the marsh, but... I never want to go back there...",
   "box": "data",
   "slots": [
    "w:0b8d20"
@@ -3941,7 +3941,7 @@
  {
   "id": "003948",
   "jp": "【魔獣合成アイテム（Ｃ）】[n]ビリビリする石。合成以外にも何か使い道が有りそうだけど…ま、いいか。",
-  "en": "",
+  "en": "<Monster Fusion Item (C)>[n]A stone that goes zap, zap. I bet there's some use for it besides fusion, but... oh, well.",
   "box": "data",
   "slots": [
    "w:0b8d38"
@@ -3950,7 +3950,7 @@
  {
   "id": "0039ac",
   "jp": "暗黒霊液",
-  "en": "",
+  "en": "Dark Ichor",
   "box": "data",
   "slots": [
    "w:0b8d44"
@@ -3959,7 +3959,7 @@
  {
   "id": "0039b8",
   "jp": "【魔獣合成アイテム（Ｄ）】[n]邪悪な気を当てた液体なんだって。[n]持ってるといつもヒンヤリと涼しい…",
-  "en": "",
+  "en": "<Monster Fusion Item (D)>[n]A liquid steeped in evil energy, they say. It's always nice and cool when you carry it...",
   "box": "data",
   "slots": [
    "w:0b8d50"
@@ -3968,7 +3968,7 @@
  {
   "id": "003a1c",
   "jp": "ノージュの樹液",
-  "en": "",
+  "en": "Noge Sap",
   "box": "data",
   "slots": [
    "w:0b8d5c"
@@ -3977,7 +3977,7 @@
  {
   "id": "003a2c",
   "jp": "【魔獣合成アイテム（Ｅ）】[n]ノージュという木の樹液。樹液というだけあってネバネバしている。",
-  "en": "",
+  "en": "<Monster Fusion Item (E)>[n]Sap from a tree called the noge. And like you'd expect from sap, it's all sticky.",
   "box": "data",
   "slots": [
    "w:0b8d68"
@@ -3986,7 +3986,7 @@
  {
   "id": "003a88",
   "jp": "消不の火",
-  "en": "",
+  "en": "Undying Flame",
   "box": "data",
   "slots": [
    "w:0b8d74"
@@ -3995,7 +3995,7 @@
  {
   "id": "003a94",
   "jp": "【魔獣合成アイテム（Ｆ）】[n]太古の昔から消えることのない炎。貴重そうだけど、使っちゃっていいのかなぁ…",
-  "en": "",
+  "en": "<Monster Fusion Item (F)>[n]A flame that hasn't gone out since ancient times. It seems precious... Is it really okay to use it?",
   "box": "data",
   "slots": [
    "w:0b8d80"
@@ -4004,7 +4004,7 @@
  {
   "id": "003afc",
   "jp": "森精の涙石",
-  "en": "",
+  "en": "Dryad's Tearstone",
   "box": "data",
   "slots": [
    "w:0b8d8c"
@@ -4013,7 +4013,7 @@
  {
   "id": "003b08",
   "jp": "【魔獣合成アイテム（Ｇ）】[n]森の精が流した涙が石になったもの。[n]なんか悲しい思いが伝わってくるよ…",
-  "en": "",
+  "en": "<Monster Fusion Item (G)>[n]Tears shed by a spirit of the forest, turned to stone. I can sort of feel the sadness in it...",
   "box": "data",
   "slots": [
    "w:0b8d98"
@@ -4022,7 +4022,7 @@
  {
   "id": "003b6c",
   "jp": "騎士の剣",
-  "en": "",
+  "en": "Knight's Sword",
   "box": "data",
   "slots": [
    "w:0b8da4"
@@ -4031,7 +4031,7 @@
  {
   "id": "003b78",
   "jp": "【魔獣合成アイテム（Ｈ）】[n]フォルケンさんが作った名剣！…だと思うけど、私は剣は使えないから分からない…",
-  "en": "",
+  "en": "<Monster Fusion Item (H)>[n]A fine blade forged by Folken-san!... I think. I can't use swords, so I wouldn't know...",
   "box": "data",
   "slots": [
    "w:0b8db0"
@@ -4040,7 +4040,7 @@
  {
   "id": "003be4",
   "jp": "魔術士の杖",
-  "en": "",
+  "en": "Sorcerer's Staff",
   "box": "data",
   "slots": [
    "w:0b8dbc"
@@ -4049,7 +4049,7 @@
  {
   "id": "003bf0",
   "jp": "【魔獣合成アイテム（Ｉ）】[n]魔法使いの持っている杖。私も魔法を使えるけど…杖は使わなくてもいいみたい。",
-  "en": "",
+  "en": "<Monster Fusion Item (I)>[n]A staff that wizards carry. I can use magic too, but... I guess I don't need a staff for it.",
   "box": "data",
   "slots": [
    "w:0b8dc8"
@@ -4058,7 +4058,7 @@
  {
   "id": "003c58",
   "jp": "僧侶の冠",
-  "en": "",
+  "en": "Priest's Crown",
   "box": "data",
   "slots": [
    "w:0b8dd4"
@@ -4067,7 +4067,7 @@
  {
   "id": "003c64",
   "jp": "【魔獣合成アイテム（Ｊ）】[n]神殿でよく手に入る、昔の僧侶の冠。[n]デュランさんがかぶったら似合いそう！",
-  "en": "",
+  "en": "<Monster Fusion Item (J)>[n]An old priest's crown, often found in temples. I bet it would look great on Durand-san!",
   "box": "data",
   "slots": [
    "w:0b8de0"
@@ -4076,7 +4076,7 @@
  {
   "id": "003ccc",
   "jp": "【魔獣合成アイテム（Ｋ）】[n]ドラゴンの力が封じ込められている牙。[n]でも、どうやって放つかは…謎。",
-  "en": "",
+  "en": "<Monster Fusion Item (K)>[n]A fang with a dragon's power sealed inside. How you'd let it out, though... is a mystery.",
   "box": "data",
   "slots": [
    "w:0b8df8"
@@ -4085,7 +4085,7 @@
  {
   "id": "003d30",
   "jp": "【魔獣合成アイテム（Ｌ）】[n]魔法力を持った鉄なんだって。[n]見た目は普通の鉄なのに、とっても軽い！",
-  "en": "",
+  "en": "<Monster Fusion Item (L)>[n]Iron with magic power, they say. It looks like ordinary iron, but it's super light!",
   "box": "data",
   "slots": [
    "w:0b8e10"
@@ -4094,7 +4094,7 @@
  {
   "id": "003d94",
   "jp": "悲しみの壺",
-  "en": "",
+  "en": "Urn of Sorrow",
   "box": "data",
   "slots": [
    "w:0b8e1c"
@@ -4103,7 +4103,7 @@
  {
   "id": "003da0",
   "jp": "【魔獣合成アイテム（Ｍ）】[n]異国の壺。持つ者を悲しい気分にさせる。この壺…涙を欲しがっているのかな？",
-  "en": "",
+  "en": "<Monster Fusion Item (M)>[n]An urn from a foreign land. It makes its owner sad. Maybe this urn... wants tears?",
   "box": "data",
   "slots": [
    "w:0b8e28"
@@ -4112,7 +4112,7 @@
  {
   "id": "003e08",
   "jp": "ガーネット",
-  "en": "",
+  "en": "Garnet",
   "box": "data",
   "slots": [
    "w:0b8e34"
@@ -4121,7 +4121,7 @@
  {
   "id": "003e14",
   "jp": "【宝石（Ａ）】[n]鮮やかな赤い色をした宝石。[n]持っていると病気を癒すんだって。",
-  "en": "",
+  "en": "<Gem (A)>[n]A gem of brilliant red.[n]They say carrying one cures illness.",
   "box": "data",
   "slots": [
    "w:0b8e40"
@@ -4130,7 +4130,7 @@
  {
   "id": "003e64",
   "jp": "アメジスト",
-  "en": "",
+  "en": "Amethyst",
   "box": "data",
   "slots": [
    "w:0b8e4c"
@@ -4139,7 +4139,7 @@
  {
   "id": "003e70",
   "jp": "【宝石（Ｂ）】[n]紫色の宝石。紫色が濃いほど貴重で高価[n]なんだそうな。水晶の仲間。",
-  "en": "",
+  "en": "<Gem (B)>[n]A purple gem. The deeper the purple, the rarer and pricier it is, I'm told. It's a kind of quartz.",
   "box": "data",
   "slots": [
    "w:0b8e58"
@@ -4148,7 +4148,7 @@
  {
   "id": "003ec4",
   "jp": "アクアマリン",
-  "en": "",
+  "en": "Aquamarine",
   "box": "data",
   "slots": [
    "w:0b8e64"
@@ -4157,7 +4157,7 @@
  {
   "id": "003ed4",
   "jp": "【宝石（Ｃ）】[n]水と海の宝石と言われているよ。[n]確かに海の色をしてるもんなぁ…",
-  "en": "",
+  "en": "<Gem (C)>[n]They call it the gem of water and sea.[n]It really is the color of the ocean...",
   "box": "data",
   "slots": [
    "w:0b8e70"
@@ -4166,7 +4166,7 @@
  {
   "id": "003f24",
   "jp": "ダイヤモンド",
-  "en": "",
+  "en": "Diamond",
   "box": "data",
   "slots": [
    "w:0b8e7c"
@@ -4175,7 +4175,7 @@
  {
   "id": "003f34",
   "jp": "【宝石（Ｄ）】[n]宝石の王様って言われている。すごい輝きを放っていてとっても綺麗。値段も高い。",
-  "en": "",
+  "en": "<Gem (D)>[n]They call it the king of gems. It sparkles like anything, and it's so pretty. The price is high, too.",
   "box": "data",
   "slots": [
    "w:0b8e88"
@@ -4184,7 +4184,7 @@
  {
   "id": "003f94",
   "jp": "エメラルド",
-  "en": "",
+  "en": "Emerald",
   "box": "data",
   "slots": [
    "w:0b8e94"
@@ -4193,7 +4193,7 @@
  {
   "id": "003fa0",
   "jp": "【宝石（Ｅ）】[n]深い緑の…森の宝石…[n]見ていると何だか…心が落ち着くの…",
-  "en": "",
+  "en": "<Gem (E)>[n]The deep green... gem of the forest...[n]Looking at it... calms my heart, somehow...",
   "box": "data",
   "slots": [
    "w:0b8ea0"
@@ -4202,7 +4202,7 @@
  {
   "id": "003fec",
   "jp": "【宝石（Ｆ）】[n]白色の真球。みんな小さくて、大きいものはとっても値段が高いという話。",
-  "en": "",
+  "en": "<Gem (F)>[n]A perfect white sphere. They're all small, and I hear the big ones cost an awful lot.",
   "box": "data",
   "slots": [
    "w:0b8eb8"
@@ -4211,7 +4211,7 @@
  {
   "id": "004044",
   "jp": "【宝石（Ｇ）】[n]燃えるような赤い宝石…[n]情熱とか愛情って意味があるんだって。",
-  "en": "",
+  "en": "<Gem (G)>[n]A red gem that seems to burn...[n]They say it stands for passion and love.",
   "box": "data",
   "slots": [
    "w:0b8ed0"
@@ -4220,7 +4220,7 @@
  {
   "id": "004094",
   "jp": "サードオニックス",
-  "en": "",
+  "en": "Sardonyx",
   "box": "data",
   "slots": [
    "w:0b8edc"
@@ -4229,7 +4229,7 @@
  {
   "id": "0040a8",
   "jp": "【宝石（Ｈ）】[n]赤と白のストライプが美しい宝石。[n]見れば見るほど面白い模様！",
-  "en": "",
+  "en": "<Gem (H)>[n]A gem with beautiful red and white stripes.[n]The more I look, the more fun the pattern gets!",
   "box": "data",
   "slots": [
    "w:0b8ee8"
@@ -4238,7 +4238,7 @@
  {
   "id": "0040f8",
   "jp": "サファイア",
-  "en": "",
+  "en": "Sapphire",
   "box": "data",
   "slots": [
    "w:0b8ef4"
@@ -4247,7 +4247,7 @@
  {
   "id": "004104",
   "jp": "【宝石（Ｉ）】[n]深い青の石。その青の深さは、全てを飲み込んでしまいそう…",
-  "en": "",
+  "en": "<Gem (I)>[n]A deep blue stone. A blue so deep, it looks like it could swallow up everything...",
   "box": "data",
   "slots": [
    "w:0b8f00"
@@ -4256,7 +4256,7 @@
  {
   "id": "004150",
   "jp": "オパール",
-  "en": "",
+  "en": "Opal",
   "box": "data",
   "slots": [
    "w:0b8f0c"
@@ -4265,7 +4265,7 @@
  {
   "id": "00415c",
   "jp": "【宝石（Ｊ）】[n]柔らかく優しい輝きを放つ石。[n]光の当て方で虹色に輝くの！",
-  "en": "",
+  "en": "<Gem (J)>[n]A stone with a soft, gentle glow.[n]It shines in rainbow colors, depending on the light!",
   "box": "data",
   "slots": [
    "w:0b8f18"
@@ -4274,7 +4274,7 @@
  {
   "id": "0041a8",
   "jp": "トパーズ",
-  "en": "",
+  "en": "Topaz",
   "box": "data",
   "slots": [
    "w:0b8f24"
@@ -4283,7 +4283,7 @@
  {
   "id": "0041b4",
   "jp": "【宝石（Ｋ）】[n]澄んだ黄色の宝石。黄金の象徴で、持っているとお金持ちになれる！？",
-  "en": "",
+  "en": "<Gem (K)>[n]A clear yellow gem. It's a symbol of gold, so carrying one makes you rich!?",
   "box": "data",
   "slots": [
    "w:0b8f30"
@@ -4292,7 +4292,7 @@
  {
   "id": "004208",
   "jp": "ターコイズ",
-  "en": "",
+  "en": "Turquoise",
   "box": "data",
   "slots": [
    "w:0b8f3c"
@@ -4301,7 +4301,7 @@
  {
   "id": "004214",
   "jp": "【宝石（Ｌ）】[n]鮮やかな水色の宝石。持っていると災厄[n]から身を守ってくれる。",
-  "en": "",
+  "en": "<Gem (L)>[n]A gem of brilliant sky blue. Carry it, and it protects you from disaster.",
   "box": "data",
   "slots": [
    "w:0b8f48"
@@ -4310,7 +4310,7 @@
  {
   "id": "004264",
   "jp": "イミテーション",
-  "en": "",
+  "en": "Imitation",
   "box": "data",
   "slots": [
    "w:0b8f54"
@@ -4319,7 +4319,7 @@
  {
   "id": "004274",
   "jp": "【宝石（Ｍ）】[n]宝石！…と思ったら、ただのガラス玉…[n]あ～あ…ツイてないなぁ…",
-  "en": "",
+  "en": "<Gem (M)>[n]A gem!... Or so I thought, but it's just a glass bead... Aww... Just my luck...",
   "box": "data",
   "slots": [
    "w:0b8f60"
@@ -4328,7 +4328,7 @@
  {
   "id": "0042c4",
   "jp": "体力の実",
-  "en": "",
+  "en": "Nut of Vitality",
   "box": "data",
   "slots": [
    "w:0b8f6c"
@@ -4337,7 +4337,7 @@
  {
   "id": "0042d0",
   "jp": "【能力上昇食品：最大ＨＰアップ】[n]食べると見るみるうちに体力がアップ！[n]魔法のような種だね！",
-  "en": "",
+  "en": "<Stat-Boosting Food: Max HP up>[n]Eat it and your health shoots up before your very eyes! It's like a magic seed!",
   "box": "data",
   "slots": [
    "w:0b8f78"
@@ -4346,7 +4346,7 @@
  {
   "id": "004330",
   "jp": "ＭＡＸＨＰ＋３",
-  "en": "",
+  "en": "Max HP +3",
   "box": "data",
   "slots": [
    "w:0b8f80"
@@ -4355,7 +4355,7 @@
  {
   "id": "004340",
   "jp": "精神の実",
-  "en": "",
+  "en": "Nut of Spirit",
   "box": "data",
   "slots": [
    "w:0b8f84"
@@ -4364,7 +4364,7 @@
  {
   "id": "00434c",
   "jp": "【能力上昇食品：最大ＭＰアップ】[n]食べると魔力がアップする実。[n]私みたいな冒険者には涙モノのアイテム。",
-  "en": "",
+  "en": "<Stat-Boosting Food: Max MP up>[n]Eating this nut boosts your magic power. For an adventurer like me, it's enough to make you cry.",
   "box": "data",
   "slots": [
    "w:0b8f90"
@@ -4373,7 +4373,7 @@
  {
   "id": "0043b4",
   "jp": "ＭＡＸＭＰ＋３",
-  "en": "",
+  "en": "Max MP +3",
   "box": "data",
   "slots": [
    "w:0b8f98"
@@ -4382,7 +4382,7 @@
  {
   "id": "0043c4",
   "jp": "パワーの実",
-  "en": "",
+  "en": "Nut of Power",
   "box": "data",
   "slots": [
    "w:0b8f9c"
@@ -4391,7 +4391,7 @@
  {
   "id": "0043d0",
   "jp": "【能力上昇食品：ＳＴＲ値アップ】[n]食べると力がつく実。食べ過ぎると腕とか太くなっちゃうのかなぁ…",
-  "en": "",
+  "en": "<Stat-Boosting Food: STR up>[n]Eating this nut makes you stronger. If I eat too many, will my arms get all bulky...?",
   "box": "data",
   "slots": [
    "w:0b8fa8"
@@ -4400,7 +4400,7 @@
  {
   "id": "004434",
   "jp": "ＳＴＲ＋１",
-  "en": "",
+  "en": "STR +1",
   "box": "data",
   "slots": [
    "w:0b8fb0"
@@ -4409,7 +4409,7 @@
  {
   "id": "004440",
   "jp": "インテルの実",
-  "en": "",
+  "en": "Nut of Intellect",
   "box": "data",
   "slots": [
    "w:0b8fb4"
@@ -4418,7 +4418,7 @@
  {
   "id": "004450",
   "jp": "【能力上昇食品：ＩＮＴ値アップ】[n]食べると頭が良くなる実だって。[n]沢山食べれば賢くなれるかな…？",
-  "en": "",
+  "en": "<Stat-Boosting Food: INT up>[n]They say eating this nut makes you smarter. If I eat lots, maybe I'll be wise...?",
   "box": "data",
   "slots": [
    "w:0b8fc0"
@@ -4427,7 +4427,7 @@
  {
   "id": "0044b4",
   "jp": "ＩＮＴ＋１",
-  "en": "",
+  "en": "INT +1",
   "box": "data",
   "slots": [
    "w:0b8fc8"
@@ -4436,7 +4436,7 @@
  {
   "id": "0044c0",
   "jp": "素早さの実",
-  "en": "",
+  "en": "Nut of Swiftness",
   "box": "data",
   "slots": [
    "w:0b8fcc"
@@ -4445,7 +4445,7 @@
  {
   "id": "0044cc",
   "jp": "【能力上昇食品：ＡＧＩ値アップ】[n]食べると少し素早く動けるようになる。[n]盗賊の間で大人気…？　…かな？",
-  "en": "",
+  "en": "<Stat-Boosting Food: AGI up>[n]Eat it and you can move a little faster. All the rage among thieves...? ...Maybe?",
   "box": "data",
   "slots": [
    "w:0b8fd8"
@@ -4454,7 +4454,7 @@
  {
   "id": "004534",
   "jp": "ＡＧＩ＋１",
-  "en": "",
+  "en": "AGI +1",
   "box": "data",
   "slots": [
    "w:0b8fe0"
@@ -4463,7 +4463,7 @@
  {
   "id": "004540",
   "jp": "覇王の剣",
-  "en": "",
+  "en": "Conqueror's Sword",
   "box": "data",
   "slots": [
    "w:0b8fe4"
@@ -4472,7 +4472,7 @@
  {
   "id": "00454c",
   "jp": "【貴重品（Ａ）】[n]セルエステス建国王の愛用していた剣！[n]…ってもしかして凄い貴重品じゃない！？",
-  "en": "",
+  "en": "<Treasure (A)>[n]The favorite sword of the founding king of Celestes! ...Wait, isn't that, like, a priceless treasure!?",
   "box": "data",
   "slots": [
    "w:0b8ff0"
@@ -4481,7 +4481,7 @@
  {
   "id": "0045ac",
   "jp": "魔鋼の腕輪",
-  "en": "",
+  "en": "Magic Steel Bracelet",
   "box": "data",
   "slots": [
    "w:0b8ffc"
@@ -4490,7 +4490,7 @@
  {
   "id": "0045b8",
   "jp": "【貴重品（Ｂ）】[n]魔鋼石で造られた腕輪。軽くて丈夫だけど呪われたら嫌だから装備したくない。",
-  "en": "",
+  "en": "<Treasure (B)>[n]A bracelet of magic steel. It's light and sturdy, but I won't wear it. I don't want to get cursed.",
   "box": "data",
   "slots": [
    "w:0b9008"
@@ -4499,7 +4499,7 @@
  {
   "id": "004614",
   "jp": "知恵の耳飾り",
-  "en": "",
+  "en": "Earrings of Wisdom",
   "box": "data",
   "slots": [
    "w:0b9014"
@@ -4508,7 +4508,7 @@
  {
   "id": "004624",
   "jp": "【貴重品（Ｃ）】[n]黒髪の聖女が身につけていた耳飾り。[n]私のアクセサリの好みともぴったり！",
-  "en": "",
+  "en": "<Treasure (C)>[n]Earrings worn by the Black-Haired Saint.[n]They're exactly my taste in accessories, too!",
   "box": "data",
   "slots": [
    "w:0b9020"
@@ -4517,7 +4517,7 @@
  {
   "id": "004680",
   "jp": "理解の眼鏡",
-  "en": "",
+  "en": "Glasses of Insight",
   "box": "data",
   "slots": [
    "w:0b902c"
@@ -4526,7 +4526,7 @@
  {
   "id": "00468c",
   "jp": "【貴重品（Ｄ）】[n]魔法の知識がない者でも、魔導書などが[n]読めるようになる眼鏡。",
-  "en": "",
+  "en": "<Treasure (D)>[n]Glasses that let even people who know nothing of magic read grimoires and the like.",
   "box": "data",
   "slots": [
    "w:0b9038"
@@ -4535,7 +4535,7 @@
  {
   "id": "0046dc",
   "jp": "流星のサークレット",
-  "en": "",
+  "en": "Meteor Circlet",
   "box": "data",
   "slots": [
    "w:0b9044"
@@ -4544,7 +4544,7 @@
  {
   "id": "0046f0",
   "jp": "【貴重品（Ｅ）】[n]４００年前にこの地に落下した流星から[n]作られたサークレット。",
-  "en": "",
+  "en": "<Treasure (E)>[n]A circlet made from a meteor that fell on this land 400 years ago.",
   "box": "data",
   "slots": [
    "w:0b9050"
@@ -4553,7 +4553,7 @@
  {
   "id": "004740",
   "jp": "至高のペンダント",
-  "en": "",
+  "en": "Supreme Pendant",
   "box": "data",
   "slots": [
    "w:0b905c"
@@ -4562,7 +4562,7 @@
  {
   "id": "004754",
   "jp": "【貴重品（Ｆ）】[n]名工ビジョールという人の造った逸品！[n]確かに非の打ち所がない程綺麗…",
-  "en": "",
+  "en": "<Treasure (F)>[n]A masterpiece by a famous craftsman named Bijoul! It really is pretty, without a single flaw...",
   "box": "data",
   "slots": [
    "w:0b9068"
@@ -4571,7 +4571,7 @@
  {
   "id": "0047ac",
   "jp": "妖精の帽子",
-  "en": "",
+  "en": "Fairy Hat",
   "box": "data",
   "slots": [
    "w:0b9074"
@@ -4580,7 +4580,7 @@
  {
   "id": "0047b8",
   "jp": "【貴重品（Ｇ）】[n]羽妖精さんが好んでかぶる帽子だよ。[n]今思えば羽妖精さんって…",
-  "en": "",
+  "en": "<Treasure (G)>[n]A hat the winged fairies love to wear.[n]Come to think of it, those winged fairies...",
   "box": "data",
   "slots": [
    "w:0b9080"
@@ -4589,7 +4589,7 @@
  {
   "id": "004808",
   "jp": "真理の書物",
-  "en": "",
+  "en": "Book of Truth",
   "box": "data",
   "slots": [
    "w:0b908c"
@@ -4598,7 +4598,7 @@
  {
   "id": "004814",
   "jp": "【貴重品（Ｈ）】[n]この世界の全てが記されているといわれる本。読みたいけど汚れていて読めない。",
-  "en": "",
+  "en": "<Treasure (H)>[n]They say everything in this world is written in it. I'd love to read it, but it's too dirty.",
   "box": "data",
   "slots": [
    "w:0b9098"
@@ -4607,7 +4607,7 @@
  {
   "id": "004874",
   "jp": "伝承の石盤",
-  "en": "",
+  "en": "Tablet of Legend",
   "box": "data",
   "slots": [
    "w:0b90a4"
@@ -4616,7 +4616,7 @@
  {
   "id": "004880",
   "jp": "【貴重品（Ｉ）】[n]昔の英雄の伝説が刻まれた石盤。[n]まだ羊皮紙とか無かった時代の物かな？",
-  "en": "",
+  "en": "<Treasure (I)>[n]A stone tablet carved with the legend of an ancient hero. Maybe it's from before parchment?",
   "box": "data",
   "slots": [
    "w:0b90b0"
@@ -4625,7 +4625,7 @@
  {
   "id": "0048d8",
   "jp": "黄金のリンゴ",
-  "en": "",
+  "en": "Golden Apple",
   "box": "data",
   "slots": [
    "w:0b90bc"
@@ -4634,7 +4634,7 @@
  {
   "id": "0048e8",
   "jp": "【貴重品（Ｊ）】[n]金細工のみごとなリンゴ！形が崩れない[n]ように、慎重に扱わないと…",
-  "en": "",
+  "en": "<Treasure (J)>[n]An apple of splendid goldwork! I have to handle it carefully so it doesn't lose its shape...",
   "box": "data",
   "slots": [
    "w:0b90c8"
@@ -4643,7 +4643,7 @@
  {
   "id": "00493c",
   "jp": "囁きの貝殻",
-  "en": "",
+  "en": "Whispering Seashell",
   "box": "data",
   "slots": [
    "w:0b90d4"
@@ -4652,7 +4652,7 @@
  {
   "id": "004948",
   "jp": "【貴重品（Ｋ）】[n]小さな妖精が住んでいると言われる貝殻。耳を当てると妖精たちの声が聞こえる…",
-  "en": "",
+  "en": "<Treasure (K)>[n]They say tiny fairies live inside. Put it to your ear and you can hear their voices...",
   "box": "data",
   "slots": [
    "w:0b90e0"
@@ -4661,7 +4661,7 @@
  {
   "id": "0049a8",
   "jp": "嘆きの指輪",
-  "en": "",
+  "en": "Ring of Lament",
   "box": "data",
   "slots": [
    "w:0b90ec"
@@ -4670,7 +4670,7 @@
  {
   "id": "0049b4",
   "jp": "【貴重品（Ｌ）】[n]不遇の姫が所持していた指輪。持つ者を[n]不幸にするんだって…いやだなぁ…",
-  "en": "",
+  "en": "<Treasure (L)>[n]A ring that belonged to an ill-fated princess. They say it brings its owner misfortune... Yikes...",
   "box": "data",
   "slots": [
    "w:0b90f8"
@@ -4679,7 +4679,7 @@
  {
   "id": "004a10",
   "jp": "【貴重品（Ｍ）】[n]月の光のような淡い光を放つ宝石。[n]でも端から見てると本当に水滴みたい…",
-  "en": "",
+  "en": "<Treasure (M)>[n]A gem with a pale glow like moonlight.[n]Seen from the side, it really looks like a drop of water...",
   "box": "data",
   "slots": [
    "w:0b9110"
@@ -4688,7 +4688,7 @@
  {
   "id": "004a6c",
   "jp": "血染めの魔神像",
-  "en": "",
+  "en": "Bloodstained Demon Idol",
   "box": "data",
   "slots": [
    "w:0b911c"
@@ -4697,7 +4697,7 @@
  {
   "id": "004a7c",
   "jp": "【貴重品（Ｎ）】[n]魔神を崇拝する教団が作った石像。[n]魔神を崇拝だなんて…許せない…",
-  "en": "",
+  "en": "<Treasure (N)>[n]A stone idol made by a cult that worships the Demon God. Worshiping the Demon God... Unforgivable...",
   "box": "data",
   "slots": [
    "w:0b9128"
@@ -4706,7 +4706,7 @@
  {
   "id": "004ad0",
   "jp": "星の宝玉",
-  "en": "",
+  "en": "Star Orb",
   "box": "data",
   "slots": [
    "w:0b9134"
@@ -4715,7 +4715,7 @@
  {
   "id": "004adc",
   "jp": "【重要アイテム：伝説の宝玉】[n]エルザ様から頂いた白い珠。[n]効果は…教えてくれなかった…",
-  "en": "",
+  "en": "<Key Item: Legendary Orb>[n]A white orb that Elza-sama gave me.[n]As for what it does... she wouldn't tell me...",
   "box": "data",
   "slots": [
    "w:0b9140"
@@ -4724,7 +4724,7 @@
  {
   "id": "004b34",
   "jp": "太陽の宝玉",
-  "en": "",
+  "en": "Sun Orb",
   "box": "data",
   "slots": [
    "w:0b914c"
@@ -4733,7 +4733,7 @@
  {
   "id": "004b40",
   "jp": "【重要アイテム：伝説の宝玉】[n]アグリア様から頂いた赤い珠。[n]効果は「自分で調べなさい」だって…",
-  "en": "",
+  "en": "<Key Item: Legendary Orb>[n]A red orb that Agria-sama gave me.[n]As for what it does: \"Find out for yourself\"...",
   "box": "data",
   "slots": [
    "w:0b9158"
@@ -4742,7 +4742,7 @@
  {
   "id": "004ba0",
   "jp": "月の宝玉 ",
-  "en": "",
+  "en": "Moon Orb",
   "box": "data",
   "slots": [
    "w:0b9164"
@@ -4751,7 +4751,7 @@
  {
   "id": "004bac",
   "jp": "【重要アイテム：伝説の宝玉】[n]エーナ様から頂いた青い珠。[n]やっぱりこれも効果は分からずじまい…",
-  "en": "",
+  "en": "<Key Item: Legendary Orb>[n]A blue orb that Aena-sama gave me.[n]And I never did find out what this one does, either...",
   "box": "data",
   "slots": [
    "w:0b9170"
@@ -4760,7 +4760,7 @@
  {
   "id": "004c0c",
   "jp": "甦生の秘宝",
-  "en": "",
+  "en": "Relic of Revival",
   "box": "data",
   "slots": [
    "w:0b917c"
@@ -4769,7 +4769,7 @@
  {
   "id": "004c18",
   "jp": "【重要アイテム：伝説の宝玉】[n]これを使うと人が生き返るんだって…[n]でも、石化には効かないの…",
-  "en": "",
+  "en": "<Key Item: Legendary Orb>[n]They say it can bring someone back to life... But it doesn't work on people turned to stone...",
   "box": "data",
   "slots": [
    "w:0b9188"
@@ -4778,7 +4778,7 @@
  {
   "id": "004c78",
   "jp": "通行許可証",
-  "en": "",
+  "en": "Palace Pass",
   "box": "data",
   "slots": [
    "w:0b9194"
@@ -4787,7 +4787,7 @@
  {
   "id": "004c84",
   "jp": "【重要アイテム：許可証】[n]マーグル宮殿に入るための通行許可証。[n]本当に私なんかが出入りしていいのかな…",
-  "en": "",
+  "en": "<Key Item: Palace Pass>[n]A pass to enter Margle Palace. Is it really okay for someone like me to come and go there...?",
   "box": "data",
   "slots": [
    "w:0b91a0"
@@ -4796,7 +4796,7 @@
  {
   "id": "004cec",
   "jp": "【重要アイテム：解毒薬】[n]強力な解毒剤。[n]マムシでもタランチュラでもＯＫ！",
-  "en": "",
+  "en": "<Key Item: Antidote>[n]A powerful antidote.[n]Vipers, tarantulas, no problem!",
   "box": "data",
   "slots": [
    "w:0b91b8"
@@ -4805,7 +4805,7 @@
  {
   "id": "004d38",
   "jp": "虹色の円盤",
-  "en": "",
+  "en": "Rainbow Disc",
   "box": "data",
   "slots": [
    "w:0b91c4"
@@ -4814,7 +4814,7 @@
  {
   "id": "004d44",
   "jp": "【重要アイテム：貴重品】[n]デュランさんの宝物。[n]今度会ったら真っ先に渡そう！",
-  "en": "",
+  "en": "<Key Item: Valuable>[n]Durand-san's treasure. I'll give it back the very next time I see him!",
   "box": "data",
   "slots": [
    "w:0b91d0"
@@ -4823,7 +4823,7 @@
  {
   "id": "004d94",
   "jp": "友情の指輪",
-  "en": "",
+  "en": "Friendship Ring",
   "box": "data",
   "slots": [
    "w:0b91dc"
@@ -4832,7 +4832,7 @@
  {
   "id": "004da0",
   "jp": "【重要アイテム：思い出の品】[n]ルーシアちゃんとお揃いの思い出の指輪。ルーシアちゃん、元気でやってるかな…",
-  "en": "",
+  "en": "<Key Item: Keepsake>[n]A keepsake ring that matches Lucia-chan's. I wonder if Lucia-chan is doing well...",
   "box": "data",
   "slots": [
    "w:0b91e8"
@@ -4841,7 +4841,7 @@
  {
   "id": "004e0c",
   "jp": "幻の小麦粉",
-  "en": "",
+  "en": "Phantom Flour",
   "box": "data",
   "slots": [
    "w:0b91f4"
@@ -4850,7 +4850,7 @@
  {
   "id": "004e18",
   "jp": "【重要アイテム：料理材料】[n]カレン様に頼まれたケーキの材料。",
-  "en": "",
+  "en": "<Key Item: Cooking Ingredient>[n]An ingredient for the cake Caren-sama asked me for.",
   "box": "data",
   "slots": [
    "w:0b9200"
@@ -4859,7 +4859,7 @@
  {
   "id": "004e58",
   "jp": "国王暗殺計画書",
-  "en": "",
+  "en": "Plan to Assassinate the King",
   "box": "data",
   "slots": [
    "w:0b920c"
@@ -4868,7 +4868,7 @@
  {
   "id": "004e68",
   "jp": "【重要アイテム：重要書類】[n]ソレイラントの廃屋で見つけたもの。[n]…って、ちょっとこれは…",
-  "en": "",
+  "en": "<Key Item: Important Document>[n]I found this in the abandoned house in Soleilant.[n]...Hey, wait, isn't this...",
   "box": "data",
   "slots": [
    "w:0b9218"
@@ -4877,7 +4877,7 @@
  {
   "id": "004ec4",
   "jp": "【重要アイテム：思い出の品】[n]ベルナールさんとセリエナさんからもらったお守りの宝石。意味は『永久の想い』",
-  "en": "",
+  "en": "<Key Item: Keepsake>[n]A lucky gem Bernard-san and Celiena-san gave me. It means \"everlasting love.\"",
   "box": "data",
   "slots": [
    "w:0b9230"
@@ -4886,7 +4886,7 @@
  {
   "id": "004f30",
   "jp": "ミレーヌの服",
-  "en": "",
+  "en": "Mylene's Dress",
   "box": "data",
   "slots": [
    "w:0b923c"
@@ -4895,7 +4895,7 @@
  {
   "id": "004f40",
   "jp": "【重要アイテム：貴重品】[n]ミレーヌさんから頼まれてた服。[n]フィレイさんお手製の素敵なドレス",
-  "en": "",
+  "en": "<Key Item: Valuable>[n]The clothes Mylene-san asked me for.[n]A gorgeous dress, handmade by Filey-san.",
   "box": "data",
   "slots": [
    "w:0b9248"
@@ -4904,7 +4904,7 @@
  {
   "id": "004f9c",
   "jp": "ウェディングドレス",
-  "en": "",
+  "en": "Wedding Dress",
   "box": "data",
   "slots": [
    "w:0b9254"
@@ -4913,7 +4913,7 @@
  {
   "id": "004fb0",
   "jp": "【重要アイテム：貴重品】[n]布きれで作った素敵なドレス！[n]早くメイラさんの所へ持っていこう！",
-  "en": "",
+  "en": "<Key Item: Valuable>[n]A gorgeous dress made from scraps of cloth! I have to hurry and take it to Mayla-san!",
   "box": "data",
   "slots": [
    "w:0b9260"
@@ -4922,7 +4922,7 @@
  {
   "id": "00500c",
   "jp": "覇者のメダル",
-  "en": "",
+  "en": "Champion's Medal",
   "box": "data",
   "slots": [
    "w:0b926c"
@@ -4931,7 +4931,7 @@
  {
   "id": "00501c",
   "jp": "【重要アイテム：思い出の品】[n]武闘大会Ａランク優勝の証！[n]随分苦労したものね…",
-  "en": "",
+  "en": "<Key Item: Keepsake>[n]Proof that I won the A Rank arena tournament! I sure went through a lot for it...",
   "box": "data",
   "slots": [
    "w:0b9278"
@@ -4940,7 +4940,7 @@
  {
   "id": "00506c",
   "jp": "アイテムがいっぱいです[n]捨てるアイテムを選んで下さい",
-  "en": "",
+  "en": "You can't carry any more items.[n]Choose an item to throw away.",
   "box": "data",
   "slots": [
    "li:03f484/03f48c"
@@ -4949,7 +4949,7 @@
  {
   "id": "0050a4",
   "jp": "レベルアップしたよ！",
-  "en": "",
+  "en": "I leveled up!",
   "box": "data",
   "slots": [
    "li:040378/040380"
@@ -4958,7 +4958,7 @@
  {
   "id": "0050bc",
   "jp": "を覚えた",
-  "en": "",
+  "en": " learned",
   "box": "data",
   "slots": [
    "li:040474/04047c"
@@ -4976,7 +4976,7 @@
  {
   "id": "0051c8",
   "jp": "を手に入れた。",
-  "en": "",
+  "en": " acquired!",
   "box": "data",
   "slots": [
    "li:04a8cc/04a8d4",
@@ -4986,7 +4986,7 @@
  {
   "id": "0051d8",
   "jp": "枚を手に入れた。",
-  "en": "",
+  "en": " silver.",
   "box": "data",
   "slots": [
    "li:04aa50/04aa58"
@@ -4995,7 +4995,7 @@
  {
   "id": "0051ec",
   "jp": "ノアのＨＰが無くなりました[n]回復するのに１日かかりました",
-  "en": "",
+  "en": "Noir's HP ran out.[n]It took her a day to recover.",
   "box": "data",
   "slots": [
    "li:04aac4/04aacc"
@@ -5004,7 +5004,7 @@
  {
   "id": "005228",
   "jp": "ぼうぎょ",
-  "en": "",
+  "en": "Defend",
   "box": "data",
   "slots": [
    "w:0e40cc"
@@ -5013,7 +5013,7 @@
  {
   "id": "005234",
   "jp": "とらえる",
-  "en": "",
+  "en": "Capture",
   "box": "data",
   "slots": [
    "w:0e40c0"
@@ -5022,7 +5022,7 @@
  {
   "id": "005240",
   "jp": "しょうかん",
-  "en": "",
+  "en": "Summon",
   "box": "data",
   "slots": [
    "w:0e40bc"
@@ -5031,7 +5031,7 @@
  {
   "id": "00524c",
   "jp": "こうげき",
-  "en": "",
+  "en": "Attack",
   "box": "data",
   "slots": [
    "w:0e40b4"
@@ -5040,7 +5040,7 @@
  {
   "id": "00530c",
   "jp": "きかない",
-  "en": "",
+  "en": "No Effect",
   "box": "data",
   "slots": [
    "li:056d4c/056d50",
@@ -5050,7 +5050,7 @@
  {
   "id": "005318",
   "jp": "とらえる",
-  "en": "",
+  "en": "Capture",
   "box": "data",
   "slots": [
    "li:057f24/057f30"
@@ -5059,7 +5059,7 @@
  {
   "id": "005324",
   "jp": "ふかのう",
-  "en": "",
+  "en": "Impossible",
   "box": "data",
   "slots": [
    "li:058060/05808c"
@@ -5068,7 +5068,7 @@
  {
   "id": "005330",
   "jp": "しっぱい",
-  "en": "",
+  "en": "Failed",
   "box": "data",
   "slots": [
    "li:058530/058558"

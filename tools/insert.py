@@ -86,7 +86,9 @@ class Pool:
         return sum(b - a for a, b in self.free)
 
 
-NEEDED = ["Year "]  # one byte each in every build: LIST_DATE
+# one byte each in every build: LIST_DATE, then pieces of messages ("part") longer than the Japanese they replace
+NEEDED = ["Year ", " silver", "Found ", "Take a letter to ", "This is: ","Victory points", "Handkerchiefs "]
+EMPTY = "[]"  # script/ English of a piece that must draw nothing
 
 
 def dictionary(entries=None):
@@ -98,7 +100,7 @@ def dictionary(entries=None):
 
 def to_engine(text):
     """script/ text to the engine's plain form: [n] is the line break."""
-    return text.replace("[n]", "\n")
+    return text.replace("[n]", "\n").replace(EMPTY, "")
 
 
 def page(exe, slot):

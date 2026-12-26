@@ -2,7 +2,7 @@
  {
   "id": "005840",
   "jp": "』を見つけました",
-  "en": "",
+  "en": "!",
   "box": "system",
   "slots": [
    "li:05dd40/05dd48"
@@ -29,7 +29,7 @@
  {
   "id": "005bd8",
   "jp": "注文取り",
-  "en": "",
+  "en": "Taking orders",
   "box": "system",
   "slots": [
    "w:0e7dcc"
@@ -38,7 +38,7 @@
  {
   "id": "005be4",
   "jp": "近くの洞窟",
-  "en": "",
+  "en": "Nearby Cave",
   "box": "system",
   "slots": [
    "w:0e7ed0"
@@ -47,7 +47,7 @@
  {
   "id": "005bf0",
   "jp": "近くの廃屋",
-  "en": "",
+  "en": "Nearby Ruin",
   "box": "system",
   "slots": [
    "w:0e7e80",
@@ -57,7 +57,7 @@
  {
   "id": "005bfc",
   "jp": "近くの丘",
-  "en": "",
+  "en": "Nearby Hill",
   "box": "system",
   "slots": [
    "w:0e7e30",
@@ -67,7 +67,7 @@
  {
   "id": "005c08",
   "jp": "近くの街道",
-  "en": "",
+  "en": "Nearby Road",
   "box": "system",
   "slots": [
    "w:0e7e20",
@@ -77,7 +77,7 @@
  {
   "id": "005c14",
   "jp": "地下水道",
-  "en": "",
+  "en": "Sewers",
   "box": "system",
   "slots": [
    "w:0e7e10",
@@ -87,7 +87,7 @@
  {
   "id": "005c20",
   "jp": "近くの森",
-  "en": "",
+  "en": "Nearby Forest",
   "box": "system",
   "slots": [
    "w:0e7de0",
@@ -99,7 +99,7 @@
  {
   "id": "005c2c",
   "jp": "日以内に（～",
-  "en": "",
+  "en": " days (by []",
   "box": "system",
   "slots": [
    "li:065d60/065d68",
@@ -110,7 +110,7 @@
  {
   "id": "005c3c",
   "jp": "今日中に",
-  "en": "",
+  "en": "Due today: []",
   "box": "system",
   "slots": [
    "li:065db0/065db8",
@@ -123,7 +123,7 @@
  {
   "id": "005c48",
   "jp": "期限切れだけど",
-  "en": "",
+  "en": "Overdue, but: []",
   "box": "system",
   "slots": [
    "li:065dc0/065dc4",
@@ -136,7 +136,7 @@
  {
   "id": "005c58",
   "jp": "の酒場に届ける",
-  "en": "",
+  "en": "'s tavern",
   "box": "system",
   "slots": [
    "li:065e10/065e18"
@@ -145,7 +145,7 @@
  {
   "id": "005c68",
   "jp": "仕事だよ",
-  "en": "",
+  "en": ".",
   "box": "system",
   "slots": [
    "li:065e20/065e28",
@@ -155,7 +155,7 @@
  {
   "id": "005c74",
   "jp": "の酒場まで護衛する",
-  "en": "",
+  "en": "'s tavern",
   "box": "system",
   "slots": [
    "li:065f80/065f88"
@@ -164,7 +164,7 @@
  {
   "id": "005c88",
   "jp": "日以内（～",
-  "en": "",
+  "en": " days (by []",
   "box": "system",
   "slots": [
    "li:065fb8/065fc0",
@@ -174,7 +174,7 @@
  {
   "id": "005c94",
   "jp": "を退治する仕事だよ",
-  "en": "",
+  "en": " extermination.",
   "box": "system",
   "slots": [
    "li:0660d4/0660dc"
@@ -228,7 +228,7 @@
  {
   "id": "005e08",
   "jp": "で売られている",
-  "en": "",
+  "en": " sells the []",
   "box": "system",
   "slots": [
    "li:066240/066248"
@@ -237,7 +237,7 @@
  {
   "id": "005e18",
   "jp": "をミレーヌさんに届ける仕事だよ",
-  "en": "",
+  "en": " that Mylene-san wants. Buy it and bring it to her.",
   "box": "system",
   "slots": [
    "li:066278/066280"
@@ -255,7 +255,7 @@
  {
   "id": "005e54",
   "jp": "期限切れ…",
-  "en": "",
+  "en": "Overdue...",
   "box": "system",
   "slots": [
    "li:0662f4/0662f8"
@@ -291,7 +291,7 @@
  {
   "id": "005f44",
   "jp": "魔法屋「月の秘密」",
-  "en": "",
+  "en": "Magic Shop: Secret of the Moon",
   "box": "system",
   "slots": [
    "w:0e8020"
@@ -300,7 +300,7 @@
  {
   "id": "005f58",
   "jp": "魔法屋「白銀の瞳」",
-  "en": "",
+  "en": "Magic Shop: The Silver Eye",
   "box": "system",
   "slots": [
    "w:0e801c"
@@ -309,7 +309,7 @@
  {
   "id": "005f6c",
   "jp": "魔法屋「赤の絨毯」",
-  "en": "",
+  "en": "Magic Shop: The Red Carpet",
   "box": "system",
   "slots": [
    "w:0e8018"
@@ -318,7 +318,7 @@
  {
   "id": "005f80",
   "jp": "道具屋「一陣の風」",
-  "en": "",
+  "en": "Item Shop: A Gust of Wind",
   "box": "system",
   "slots": [
    "w:0e8014"
@@ -327,7 +327,7 @@
  {
   "id": "005f94",
   "jp": "道具屋「時の扉」",
-  "en": "",
+  "en": "Item Shop: The Door of Time",
   "box": "system",
   "slots": [
    "w:0e8010"
@@ -336,7 +336,7 @@
  {
   "id": "005fa8",
   "jp": "酒場「白波亭」",
-  "en": "",
+  "en": "Tavern: The White Wave",
   "box": "system",
   "slots": [
    "w:0e800c"
@@ -345,7 +345,7 @@
  {
   "id": "005fb8",
   "jp": "酒場「沈む夕日亭」",
-  "en": "",
+  "en": "Tavern: The Setting Sun",
   "box": "system",
   "slots": [
    "w:0e8008"
@@ -354,7 +354,7 @@
  {
   "id": "005fcc",
   "jp": "酒場「浮き島亭」",
-  "en": "",
+  "en": "Tavern: The Floating Island",
   "box": "system",
   "slots": [
    "w:0e8004"
@@ -363,7 +363,7 @@
  {
   "id": "005fe0",
   "jp": "酒場「樫の扉亭」",
-  "en": "",
+  "en": "Tavern: The Oaken Door",
   "box": "system",
   "slots": [
    "w:0e8000"
@@ -372,7 +372,7 @@
  {
   "id": "005ff4",
   "jp": "酒場「黄昏の杯亭」",
-  "en": "",
+  "en": "Tavern: The Twilight Cup",
   "box": "system",
   "slots": [
    "w:0e7ffc"
@@ -381,7 +381,7 @@
  {
   "id": "006008",
   "jp": "酒場「鋼の宴亭」",
-  "en": "",
+  "en": "Tavern: The Feast of Steel",
   "box": "system",
   "slots": [
    "w:0e7ff8"
@@ -390,7 +390,7 @@
  {
   "id": "00601c",
   "jp": "酒場「赤毛の娘亭」",
-  "en": "",
+  "en": "Tavern: The Redheaded Lass",
   "box": "system",
   "slots": [
    "w:0e7ff4"
@@ -399,7 +399,7 @@
  {
   "id": "006030",
   "jp": "酒場「森の恵み亭」",
-  "en": "",
+  "en": "Tavern: The Forest's Bounty",
   "box": "system",
   "slots": [
    "w:0e7ff0"
@@ -408,7 +408,7 @@
  {
   "id": "006044",
   "jp": "村から出る",
-  "en": "",
+  "en": "Leave the village",
   "box": "system",
   "slots": [
    "w:0e7fec"
@@ -417,7 +417,7 @@
  {
   "id": "006050",
   "jp": "街から出る",
-  "en": "",
+  "en": "Leave the city",
   "box": "system",
   "slots": [
    "w:0e7fe8"
@@ -426,7 +426,7 @@
  {
   "id": "00605c",
   "jp": "ディスティーンの家",
-  "en": "",
+  "en": "Destin's House",
   "box": "system",
   "slots": [
    "w:0e7fe0"
@@ -435,7 +435,7 @@
  {
   "id": "006070",
   "jp": "ノアの家",
-  "en": "",
+  "en": "Noir's House",
   "box": "system",
   "slots": [
    "w:0e7fdc"
@@ -444,7 +444,7 @@
  {
   "id": "00607c",
   "jp": "自由市場",
-  "en": "",
+  "en": "Free Market",
   "box": "system",
   "slots": [
    "w:0e7fd4"
@@ -453,7 +453,7 @@
  {
   "id": "006088",
   "jp": "ジャン邸",
-  "en": "",
+  "en": "Jean's Mansion",
   "box": "system",
   "slots": [
    "w:0e7fd0"
@@ -462,7 +462,7 @@
  {
   "id": "006094",
   "jp": "デュランの家",
-  "en": "",
+  "en": "Durand's House",
   "box": "system",
   "slots": [
    "w:0e7fc0"
@@ -471,7 +471,7 @@
  {
   "id": "0060a4",
   "jp": "アカデミー",
-  "en": "",
+  "en": "Academy",
   "box": "system",
   "slots": [
    "w:0e7fbc"
@@ -480,7 +480,7 @@
  {
   "id": "0060b0",
   "jp": "アルディナ",
-  "en": "",
+  "en": "Aldina",
   "box": "system",
   "slots": [
    "w:0e80dc"
@@ -489,7 +489,7 @@
  {
   "id": "0060bc",
   "jp": "水上都市アルディナ",
-  "en": "",
+  "en": "Aldina, City on the Water",
   "box": "system",
   "slots": [
    "w:0e80d8"
@@ -498,7 +498,7 @@
  {
   "id": "0060d0",
   "jp": "エーファン",
-  "en": "",
+  "en": "Ephan",
   "box": "system",
   "slots": [
    "w:0e80c4"
@@ -507,7 +507,7 @@
  {
   "id": "0060dc",
   "jp": "空中都市エーファン",
-  "en": "",
+  "en": "Ephan, City in the Sky",
   "box": "system",
   "slots": [
    "w:0e80c0"
@@ -516,7 +516,7 @@
  {
   "id": "0060f0",
   "jp": "ソレイラント",
-  "en": "",
+  "en": "Soleilant",
   "box": "system",
   "slots": [
    "w:0e80ac"
@@ -525,7 +525,7 @@
  {
   "id": "006100",
   "jp": "王都ソレイラント",
-  "en": "",
+  "en": "Royal Capital Soleilant",
   "box": "system",
   "slots": [
    "w:0e80a8"
@@ -534,7 +534,7 @@
  {
   "id": "006114",
   "jp": "工業都市セル",
-  "en": "",
+  "en": "Cel, City of Industry",
   "box": "system",
   "slots": [
    "w:0e8090"
@@ -543,7 +543,7 @@
  {
   "id": "006124",
   "jp": "ヒルヒラ",
-  "en": "",
+  "en": "Hilhira",
   "box": "system",
   "slots": [
    "w:0e807c"
@@ -552,7 +552,7 @@
  {
   "id": "006130",
   "jp": "商業都市ヒルヒラ",
-  "en": "",
+  "en": "Hilhira, City of Commerce",
   "box": "system",
   "slots": [
    "w:0e8078"
@@ -561,7 +561,7 @@
  {
   "id": "006144",
   "jp": "シャムール村",
-  "en": "",
+  "en": "Chamour Village",
   "box": "system",
   "slots": [
    "w:0e8060",
@@ -571,7 +571,7 @@
  {
   "id": "006154",
   "jp": "バスター村",
-  "en": "",
+  "en": "Bastor Village",
   "box": "system",
   "slots": [
    "w:0e8048",
@@ -581,7 +581,7 @@
  {
   "id": "006160",
   "jp": "ニーケ村",
-  "en": "",
+  "en": "Nieke Village",
   "box": "system",
   "slots": [
    "w:0e8030",
@@ -591,7 +591,7 @@
  {
   "id": "00616c",
   "jp": "街外れの廃屋",
-  "en": "",
+  "en": "Ruin at the Edge of Town",
   "box": "system",
   "slots": [
    "li:06725c/067260"
@@ -600,7 +600,7 @@
  {
   "id": "00617c",
   "jp": "街の近くの洞窟",
-  "en": "",
+  "en": "Cave near the City",
   "box": "system",
   "slots": [
    "li:067264/067268"
@@ -609,7 +609,7 @@
  {
   "id": "00618c",
   "jp": "依頼を果たしたことで[n]銀貨",
-  "en": "",
+  "en": "Job complete![n]Got []",
   "box": "system",
   "slots": [
    "li:067520/067528"
@@ -618,7 +618,7 @@
  {
   "id": "0061a8",
   "jp": "枚を手に入れた",
-  "en": "",
+  "en": " silver.",
   "box": "system",
   "slots": [
    "li:06753c/067544"
@@ -636,7 +636,7 @@
  {
   "id": "0062bc",
   "jp": "酒場を出る",
-  "en": "",
+  "en": "Leave the tavern",
   "box": "system",
   "slots": [
    "w:0e8154"
@@ -645,7 +645,7 @@
  {
   "id": "0062c8",
   "jp": "依頼の破棄",
-  "en": "",
+  "en": "Drop a job",
   "box": "system",
   "slots": [
    "w:0e8150"
@@ -654,7 +654,7 @@
  {
   "id": "0062d4",
   "jp": "依頼を受ける",
-  "en": "",
+  "en": "Accept a job",
   "box": "system",
   "slots": [
    "w:0e814c"
@@ -663,7 +663,7 @@
  {
   "id": "0062e4",
   "jp": "うわさ話",
-  "en": "",
+  "en": "Rumors",
   "box": "system",
   "slots": [
    "w:0e8144"
@@ -672,7 +672,7 @@
  {
   "id": "0062f0",
   "jp": "枚を手に入れた",
-  "en": "",
+  "en": " silver.",
   "box": "system",
   "slots": [
    "li:068984/06898c",
@@ -691,7 +691,7 @@
  {
   "id": "00631c",
   "jp": "街にもどる",
-  "en": "",
+  "en": "Return to the city",
   "box": "system",
   "slots": [
    "w:0e81c8"
@@ -700,7 +700,7 @@
  {
   "id": "006328",
   "jp": "魔獣をうる",
-  "en": "",
+  "en": "Sell monsters",
   "box": "system",
   "slots": [
    "w:0e81c4"
@@ -709,7 +709,7 @@
  {
   "id": "006334",
   "jp": "魔法をうる",
-  "en": "",
+  "en": "Sell magic",
   "box": "system",
   "slots": [
    "w:0e81c0"
@@ -718,7 +718,7 @@
  {
   "id": "006340",
   "jp": "魔法をかう",
-  "en": "",
+  "en": "Buy magic",
   "box": "system",
   "slots": [
    "w:0e81bc"
@@ -727,7 +727,7 @@
  {
   "id": "00634c",
   "jp": "これは『",
-  "en": "",
+  "en": "This is: []",
   "box": "system",
   "slots": [
    "li:06aa54/06aa58"
@@ -736,7 +736,7 @@
  {
   "id": "006358",
   "jp": "』じゃ～",
-  "en": "",
+  "en": ". Yes indeed, hohoho~!",
   "box": "system",
   "slots": [
    "li:06aad4/06aadc"
@@ -745,7 +745,7 @@
  {
   "id": "006364",
   "jp": "』ですね",
-  "en": "",
+  "en": ", my dear.",
   "box": "system",
   "slots": [
    "li:06aae4/06aae8"
@@ -754,7 +754,7 @@
  {
   "id": "006370",
   "jp": "店を出る",
-  "en": "",
+  "en": "Leave the shop",
   "box": "system",
   "slots": [
    "w:0e835c"
@@ -763,7 +763,7 @@
  {
   "id": "00637c",
   "jp": "ほりだし物",
-  "en": "",
+  "en": "Special finds",
   "box": "system",
   "slots": [
    "w:0e8354"
@@ -772,7 +772,7 @@
  {
   "id": "006388",
   "jp": "買わない",
-  "en": "",
+  "en": "Don't buy",
   "box": "system",
   "slots": [
    "w:0e8364"
@@ -781,7 +781,7 @@
  {
   "id": "006394",
   "jp": "やっぱりやめる",
-  "en": "",
+  "en": "Never mind",
   "box": "system",
   "slots": [
    "w:0e8374"
@@ -790,7 +790,7 @@
  {
   "id": "0063a4",
   "jp": "鑑定する",
-  "en": "",
+  "en": "Appraise",
   "box": "system",
   "slots": [
    "w:0e8370"
@@ -799,7 +799,7 @@
  {
   "id": "0063b0",
   "jp": "街にもどる",
-  "en": "",
+  "en": "Return to the city",
   "box": "system",
   "slots": [
    "w:0e839c"
@@ -808,7 +808,7 @@
  {
   "id": "0063bc",
   "jp": "鍛錬の間",
-  "en": "",
+  "en": "Training Hall",
   "box": "system",
   "slots": [
    "w:0e8394"
@@ -817,7 +817,7 @@
  {
   "id": "0063c8",
   "jp": "カレンの部屋",
-  "en": "",
+  "en": "Caren's Room",
   "box": "system",
   "slots": [
    "w:0e8390"
@@ -826,7 +826,7 @@
  {
   "id": "0063d8",
   "jp": "謁見の間",
-  "en": "",
+  "en": "Audience Chamber",
   "box": "system",
   "slots": [
    "w:0e838c"
@@ -835,7 +835,7 @@
  {
   "id": "0063e4",
   "jp": "控えの間",
-  "en": "",
+  "en": "Antechamber",
   "box": "system",
   "slots": [
    "w:0e8388"
@@ -844,7 +844,7 @@
  {
   "id": "0063f0",
   "jp": "移動する",
-  "en": "",
+  "en": "Go elsewhere",
   "box": "system",
   "slots": [
    "w:0e83a4"
@@ -853,7 +853,7 @@
  {
   "id": "0063fc",
   "jp": "受けない",
-  "en": "",
+  "en": "Don't accept",
   "box": "system",
   "slots": [
    "w:0e83ac"
@@ -862,7 +862,7 @@
  {
   "id": "006420",
   "jp": "サバイバル",
-  "en": "",
+  "en": "Survival",
   "box": "system",
   "slots": [
    "w:0e83c0"
@@ -871,7 +871,7 @@
  {
   "id": "00642c",
   "jp": "レベルを上げる",
-  "en": "",
+  "en": "Raise your level",
   "box": "system",
   "slots": [
    "w:0e83bc"
@@ -880,7 +880,7 @@
  {
   "id": "00643c",
   "jp": "素早さを鍛える",
-  "en": "",
+  "en": "Train your speed",
   "box": "system",
   "slots": [
    "w:0e83b8"
@@ -889,7 +889,7 @@
  {
   "id": "00644c",
   "jp": "精神を鍛える",
-  "en": "",
+  "en": "Train your mind",
   "box": "system",
   "slots": [
    "w:0e83b4"
@@ -898,7 +898,7 @@
  {
   "id": "00645c",
   "jp": "体を鍛える",
-  "en": "",
+  "en": "Train your body",
   "box": "system",
   "slots": [
    "w:0e83b0"
@@ -907,7 +907,7 @@
  {
   "id": "006468",
   "jp": "スパルタ",
-  "en": "",
+  "en": "Spartan",
   "box": "system",
   "slots": [
    "w:0e83e4"
@@ -916,7 +916,7 @@
  {
   "id": "006474",
   "jp": "あっさり",
-  "en": "",
+  "en": "Easygoing",
   "box": "system",
   "slots": [
    "w:0e83d8"
@@ -925,7 +925,7 @@
  {
   "id": "006480",
   "jp": "街にもどる",
-  "en": "",
+  "en": "Return to the city",
   "box": "system",
   "slots": [
    "w:0e83fc"
@@ -934,7 +934,7 @@
  {
   "id": "00648c",
   "jp": "魔獣合成の書",
-  "en": "",
+  "en": "Book of Monster Fusion",
   "box": "system",
   "slots": [
    "w:0e83f8"
@@ -943,7 +943,7 @@
  {
   "id": "00649c",
   "jp": "名前変更",
-  "en": "",
+  "en": "Change name",
   "box": "system",
   "slots": [
    "w:0e83f4"
@@ -952,7 +952,7 @@
  {
   "id": "0064a8",
   "jp": "魔獣養成",
-  "en": "",
+  "en": "Monster Training",
   "box": "system",
   "slots": [
    "w:0e83f0"
@@ -961,7 +961,7 @@
  {
   "id": "0064b4",
   "jp": "魔獣調教",
-  "en": "",
+  "en": "Monster Taming",
   "box": "system",
   "slots": [
    "w:0e83ec"
@@ -970,7 +970,7 @@
  {
   "id": "0064c0",
   "jp": "魔獣合成",
-  "en": "",
+  "en": "Monster Fusion",
   "box": "system",
   "slots": [
    "w:0e83e8"
@@ -979,7 +979,7 @@
  {
   "id": "0064cc",
   "jp": "やっぱりやめる",
-  "en": "",
+  "en": "Never mind",
   "box": "system",
   "slots": [
    "w:0e8404",
@@ -989,7 +989,7 @@
  {
   "id": "0064dc",
   "jp": "合成開始",
-  "en": "",
+  "en": "Start fusion",
   "box": "system",
   "slots": [
    "w:0e8400"
@@ -998,7 +998,7 @@
  {
   "id": "0064e8",
   "jp": "魔獣調教開始",
-  "en": "",
+  "en": "Start taming",
   "box": "system",
   "slots": [
    "w:0e8408"
@@ -1007,7 +1007,7 @@
  {
   "id": "0064f8",
   "jp": "やっぱやめ",
-  "en": "",
+  "en": "No, never mind",
   "box": "system",
   "slots": [
    "w:0e8414"
@@ -1016,7 +1016,7 @@
  {
   "id": "006504",
   "jp": "特訓開始",
-  "en": "",
+  "en": "Start training",
   "box": "system",
   "slots": [
    "w:0e8410"
@@ -1025,7 +1025,7 @@
  {
   "id": "006510",
   "jp": "引き取る",
-  "en": "",
+  "en": "Take back",
   "box": "system",
   "slots": [
    "w:0e841c"
@@ -1034,7 +1034,7 @@
  {
   "id": "00651c",
   "jp": "あずける",
-  "en": "",
+  "en": "Leave with them",
   "box": "system",
   "slots": [
    "w:0e8418",
@@ -1152,7 +1152,7 @@
  {
   "id": "00677c",
   "jp": "ベースモンスター",
-  "en": "",
+  "en": "Base Monster",
   "box": "system",
   "slots": [
    "li:06cf10/06cf14"
@@ -1161,7 +1161,7 @@
  {
   "id": "006790",
   "jp": "ベースアイテム",
-  "en": "",
+  "en": "Base Item",
   "box": "system",
   "slots": [
    "li:06cf44/06cf48"
@@ -1170,7 +1170,7 @@
  {
   "id": "0067f4",
   "jp": "街にもどる",
-  "en": "",
+  "en": "Return to the city",
   "box": "system",
   "slots": [
    "w:0e8444",
@@ -1180,7 +1180,7 @@
  {
   "id": "006800",
   "jp": "闘技大会参加",
-  "en": "",
+  "en": "Enter a tournament",
   "box": "system",
   "slots": [
    "w:0e843c"
@@ -1189,7 +1189,7 @@
  {
   "id": "006810",
   "jp": "Ｅランク",
-  "en": "",
+  "en": "E Rank",
   "box": "system",
   "slots": [
    "w:0e8458"
@@ -1198,7 +1198,7 @@
  {
   "id": "00681c",
   "jp": "Ｄランク",
-  "en": "",
+  "en": "D Rank",
   "box": "system",
   "slots": [
    "w:0e8454"
@@ -1207,7 +1207,7 @@
  {
   "id": "006828",
   "jp": "Ｃランク",
-  "en": "",
+  "en": "C Rank",
   "box": "system",
   "slots": [
    "w:0e8450"
@@ -1216,7 +1216,7 @@
  {
   "id": "006834",
   "jp": "Ｂランク",
-  "en": "",
+  "en": "B Rank",
   "box": "system",
   "slots": [
    "w:0e844c"
@@ -1225,7 +1225,7 @@
  {
   "id": "006840",
   "jp": "Ａランク",
-  "en": "",
+  "en": "A Rank",
   "box": "system",
   "slots": [
    "w:0e8448"
@@ -1234,7 +1234,7 @@
  {
   "id": "00684c",
   "jp": "説明を聞こう",
-  "en": "",
+  "en": "Tell me how it works",
   "box": "system",
   "slots": [
    "w:0e8464"
@@ -1243,7 +1243,7 @@
  {
   "id": "00685c",
   "jp": "選手登録するよ",
-  "en": "",
+  "en": "Register as a fighter",
   "box": "system",
   "slots": [
    "w:0e8460"
@@ -1252,7 +1252,7 @@
  {
   "id": "00686c",
   "jp": "勝利ポイントを",
-  "en": "",
+  "en": "Victory points: +",
   "box": "system",
   "slots": [
    "li:06d7ec/06d7f0"
@@ -1261,7 +1261,7 @@
  {
   "id": "00687c",
   "jp": "手に入れた",
-  "en": "",
+  "en": "!",
   "box": "system",
   "slots": [
    "li:06d80c/06d814"
@@ -1270,7 +1270,7 @@
  {
   "id": "006888",
   "jp": "これがいい",
-  "en": "",
+  "en": "This one",
   "box": "system",
   "slots": [
    "li:06d8f8/06d8fc"
@@ -1279,7 +1279,7 @@
  {
   "id": "006894",
   "jp": "ちょっと待って",
-  "en": "",
+  "en": "Hold on a second",
   "box": "system",
   "slots": [
    "li:06d904/06d908"
@@ -1288,7 +1288,7 @@
  {
   "id": "0068a4",
   "jp": "勝利ポイント",
-  "en": "",
+  "en": "Victory points: []",
   "box": "system",
   "slots": [
    "li:06d944/06d94c"
@@ -1297,7 +1297,7 @@
  {
   "id": "0068b4",
   "jp": "「ほほう！これは珍しい！[n]『",
-  "en": "",
+  "en": "Oho! What a rare find![n]",
   "box": "system",
   "slots": [
    "li:06dc28/06dc30"
@@ -1306,7 +1306,7 @@
  {
   "id": "0068d4",
   "jp": "』ですね」",
-  "en": "",
+  "en": ", I see!",
   "box": "system",
   "slots": [
    "li:06dc5c/06dc64"
@@ -1315,7 +1315,7 @@
  {
   "id": "0068e0",
   "jp": "枚手に入れた",
-  "en": "",
+  "en": " silver.",
   "box": "system",
   "slots": [
    "li:06dce0/06dce8"
@@ -1324,7 +1324,7 @@
  {
   "id": "0068f0",
   "jp": "街にもどる",
-  "en": "",
+  "en": "Return to the city",
   "box": "system",
   "slots": [
    "w:0e8728"
@@ -1333,7 +1333,7 @@
  {
   "id": "0068fc",
   "jp": "ミレーヌの部屋",
-  "en": "",
+  "en": "Mylene's Room",
   "box": "system",
   "slots": [
    "w:0e8724"
@@ -1342,7 +1342,7 @@
  {
   "id": "00690c",
   "jp": "ジャンの部屋",
-  "en": "",
+  "en": "Jean's Room",
   "box": "system",
   "slots": [
    "w:0e8720"
@@ -1351,7 +1351,7 @@
  {
   "id": "00691c",
   "jp": "契約内容",
-  "en": "",
+  "en": "Terms of the Contract",
   "box": "system",
   "slots": [
    "w:0e8734"
@@ -1360,7 +1360,7 @@
  {
   "id": "006928",
   "jp": "遠慮します",
-  "en": "",
+  "en": "No, thank you",
   "box": "system",
   "slots": [
    "w:0e8730"
@@ -1369,7 +1369,7 @@
  {
   "id": "006934",
   "jp": "依頼の終了",
-  "en": "",
+  "en": "Finish the job",
   "box": "system",
   "slots": [
    "w:0e873c"
@@ -1378,7 +1378,7 @@
  {
   "id": "006940",
   "jp": "依頼を受ける",
-  "en": "",
+  "en": "Accept the job",
   "box": "system",
   "slots": [
    "w:0e8738"
@@ -1387,7 +1387,7 @@
  {
   "id": "006950",
   "jp": "日以内に（～",
-  "en": "",
+  "en": " days (by []",
   "box": "system",
   "slots": [
    "li:06e194/06e19c"
@@ -1396,7 +1396,7 @@
  {
   "id": "006960",
   "jp": "がほしいんですの。確か",
-  "en": "",
+  "en": " is my wish. I hear []",
   "box": "system",
   "slots": [
    "li:06e204/06e20c"
@@ -1405,7 +1405,7 @@
  {
   "id": "006978",
   "jp": "で売っているらしいんですが…」",
-  "en": "",
+  "en": " has it for sale, though...",
   "box": "system",
   "slots": [
    "li:06e23c/06e244"
@@ -1414,7 +1414,7 @@
  {
   "id": "006998",
   "jp": "「待ってたわよ！ごくろうさま銀貨",
-  "en": "",
+  "en": "At last! Thank you, dear! Here, []",
   "box": "system",
   "slots": [
    "li:06e3dc/06e3e4"
@@ -1423,7 +1423,7 @@
  {
   "id": "0069bc",
   "jp": "枚で買い取らせていただくわ」",
-  "en": "",
+  "en": " silver for your trouble.",
   "box": "system",
   "slots": [
    "li:06e3f8/06e400",
@@ -1433,7 +1433,7 @@
  {
   "id": "0069dc",
   "jp": "「あぁそれね。本当はもっと早くに欲しかったのですけど…まぁ、いいわ銀貨",
-  "en": "",
+  "en": "Oh, that. I did want it rather sooner... Well, never mind. Here, []",
   "box": "system",
   "slots": [
    "li:06e424/06e42c"
@@ -1442,7 +1442,7 @@
  {
   "id": "006a24",
   "jp": "どうしようかな～",
-  "en": "",
+  "en": "Hmm, what should I do~?",
   "box": "system",
   "slots": [
    "w:0e87d4"
@@ -1451,7 +1451,7 @@
  {
   "id": "006a38",
   "jp": "あと一声…",
-  "en": "",
+  "en": "Just a little lower...",
   "box": "system",
   "slots": [
    "w:0e87cc"
@@ -1460,7 +1460,7 @@
  {
   "id": "006a44",
   "jp": "もうちょっと安く！",
-  "en": "",
+  "en": "Make it a bit cheaper!",
   "box": "system",
   "slots": [
    "w:0e87c4"
@@ -1469,7 +1469,7 @@
  {
   "id": "006a58",
   "jp": "高いよぉ…",
-  "en": "",
+  "en": "That's so expensive...",
   "box": "system",
   "slots": [
    "w:0e87bc"
@@ -1478,7 +1478,7 @@
  {
   "id": "006a64",
   "jp": "沢山買っちゃおうかな～",
-  "en": "",
+  "en": "Maybe I'll buy lots of things~!",
   "box": "system",
   "slots": [
    "w:0e87b4"
@@ -1487,7 +1487,7 @@
  {
   "id": "006a7c",
   "jp": "大切に使うから！",
-  "en": "",
+  "en": "I'll take good care of it!",
   "box": "system",
   "slots": [
    "w:0e87ac"
@@ -1496,7 +1496,7 @@
  {
   "id": "006a90",
   "jp": "明日の生活にも困って…",
-  "en": "",
+  "en": "I can barely get by as it is...",
   "box": "system",
   "slots": [
    "w:0e87a4"
@@ -1505,7 +1505,7 @@
  {
   "id": "006aa8",
   "jp": "父も母ももういないの…",
-  "en": "",
+  "en": "My father and mother are gone...",
   "box": "system",
   "slots": [
    "w:0e879c"
@@ -1514,7 +1514,7 @@
  {
   "id": "006ac0",
   "jp": "お金無いんです…",
-  "en": "",
+  "en": "I don't have any money...",
   "box": "system",
   "slots": [
    "w:0e8794"
@@ -1523,7 +1523,7 @@
  {
   "id": "006ad4",
   "jp": "わざわざ遠くから来たの！",
-  "en": "",
+  "en": "I came all this way for it!",
   "box": "system",
   "slots": [
    "w:0e878c"
@@ -1532,7 +1532,7 @@
  {
   "id": "006af0",
   "jp": "かっこいいですね！",
-  "en": "",
+  "en": "You're so handsome!",
   "box": "system",
   "slots": [
    "w:0e8784"
@@ -1541,7 +1541,7 @@
  {
   "id": "006b04",
   "jp": "お兄さま、素敵！",
-  "en": "",
+  "en": "Oh, big brother, you're dreamy!",
   "box": "system",
   "slots": [
    "w:0e877c"
@@ -1550,7 +1550,7 @@
  {
   "id": "006b18",
   "jp": "あと銀貨３枚足りないの",
-  "en": "",
+  "en": "I'm just 3 silver short",
   "box": "system",
   "slots": [
    "w:0e8774"
@@ -1559,7 +1559,7 @@
  {
   "id": "006b30",
   "jp": "あの店の方が安かったなぁ",
-  "en": "",
+  "en": "That other shop was cheaper",
   "box": "system",
   "slots": [
    "w:0e876c"
@@ -1568,7 +1568,7 @@
  {
   "id": "006b4c",
   "jp": "さて、と…帰ろうかな…",
-  "en": "",
+  "en": "Well... Maybe I'll head home...",
   "box": "system",
   "slots": [
    "w:0e8764"
@@ -1577,7 +1577,7 @@
  {
   "id": "006b64",
   "jp": "この辺ってモノ高いのね…",
-  "en": "",
+  "en": "Everything's so pricey here...",
   "box": "system",
   "slots": [
    "w:0e875c"
@@ -1586,7 +1586,7 @@
  {
   "id": "006b80",
   "jp": "これしかマケないの！？",
-  "en": "",
+  "en": "That's all you'll knock off!?",
   "box": "system",
   "slots": [
    "w:0e8754"
@@ -1595,7 +1595,7 @@
  {
   "id": "006b98",
   "jp": "まだ余裕なんでしょ？",
-  "en": "",
+  "en": "You can go lower, can't you?",
   "box": "system",
   "slots": [
    "w:0e874c"
@@ -1604,7 +1604,7 @@
  {
   "id": "006bb0",
   "jp": "買った！",
-  "en": "",
+  "en": "Sold!",
   "box": "system",
   "slots": [
    "li:06ecec/06ecf0"
@@ -1613,7 +1613,7 @@
  {
   "id": "006bbc",
   "jp": "やめた…",
-  "en": "",
+  "en": "Forget it...",
   "box": "system",
   "slots": [
    "li:06ecfc/06ed00"
@@ -1622,7 +1622,7 @@
  {
   "id": "006bc8",
   "jp": "どうしようかな～",
-  "en": "",
+  "en": "Hmm, what should I do~?",
   "box": "system",
   "slots": [
    "w:0e8864"
@@ -1631,7 +1631,7 @@
  {
   "id": "006bdc",
   "jp": "あと一声…",
-  "en": "",
+  "en": "Just a little lower...",
   "box": "system",
   "slots": [
    "w:0e885c"
@@ -1640,7 +1640,7 @@
  {
   "id": "006be8",
   "jp": "もうちょっと安く！",
-  "en": "",
+  "en": "Make it a bit cheaper!",
   "box": "system",
   "slots": [
    "w:0e8854"
@@ -1649,7 +1649,7 @@
  {
   "id": "006bfc",
   "jp": "高いよぉ…",
-  "en": "",
+  "en": "That's so expensive...",
   "box": "system",
   "slots": [
    "w:0e884c"
@@ -1658,7 +1658,7 @@
  {
   "id": "006c08",
   "jp": "沢山買っちゃおうかな～",
-  "en": "",
+  "en": "Maybe I'll buy lots of things~!",
   "box": "system",
   "slots": [
    "w:0e8844"
@@ -1667,7 +1667,7 @@
  {
   "id": "006c20",
   "jp": "大切に使うから！",
-  "en": "",
+  "en": "I'll take good care of it!",
   "box": "system",
   "slots": [
    "w:0e883c"
@@ -1676,7 +1676,7 @@
  {
   "id": "006c34",
   "jp": "明日の生活にも困って…",
-  "en": "",
+  "en": "I can barely get by as it is...",
   "box": "system",
   "slots": [
    "w:0e8834"
@@ -1685,7 +1685,7 @@
  {
   "id": "006c4c",
   "jp": "父も母ももういないの…",
-  "en": "",
+  "en": "My father and mother are gone...",
   "box": "system",
   "slots": [
    "w:0e882c"
@@ -1694,7 +1694,7 @@
  {
   "id": "006c64",
   "jp": "お金無いんです…",
-  "en": "",
+  "en": "I don't have any money...",
   "box": "system",
   "slots": [
    "w:0e8824"
@@ -1703,7 +1703,7 @@
  {
   "id": "006c78",
   "jp": "ジーナさんがよろしくって",
-  "en": "",
+  "en": "Gina-san says hello",
   "box": "system",
   "slots": [
    "w:0e881c"
@@ -1712,7 +1712,7 @@
  {
   "id": "006c94",
   "jp": "わざわざ遠くから来たの！",
-  "en": "",
+  "en": "I came all this way for it!",
   "box": "system",
   "slots": [
    "w:0e8814"
@@ -1721,7 +1721,7 @@
  {
   "id": "006cb0",
   "jp": "かっこいいですね！",
-  "en": "",
+  "en": "You're so handsome!",
   "box": "system",
   "slots": [
    "w:0e880c"
@@ -1730,7 +1730,7 @@
  {
   "id": "006cc4",
   "jp": "あと銀貨３枚足りないの",
-  "en": "",
+  "en": "I'm just 3 silver short",
   "box": "system",
   "slots": [
    "w:0e8804"
@@ -1739,7 +1739,7 @@
  {
   "id": "006cdc",
   "jp": "あの店の方が安かったなぁ",
-  "en": "",
+  "en": "That other shop was cheaper",
   "box": "system",
   "slots": [
    "w:0e87fc"
@@ -1748,7 +1748,7 @@
  {
   "id": "006cf8",
   "jp": "さて、と…帰ろうかな…",
-  "en": "",
+  "en": "Well... Maybe I'll head home...",
   "box": "system",
   "slots": [
    "w:0e87f4"
@@ -1757,7 +1757,7 @@
  {
   "id": "006d10",
   "jp": "この辺ってモノ高いのね…",
-  "en": "",
+  "en": "Everything's so pricey here...",
   "box": "system",
   "slots": [
    "w:0e87ec"
@@ -1766,7 +1766,7 @@
  {
   "id": "006d2c",
   "jp": "これしかマケないの！？",
-  "en": "",
+  "en": "That's all you'll knock off!?",
   "box": "system",
   "slots": [
    "w:0e87e4"
@@ -1775,7 +1775,7 @@
  {
   "id": "006d44",
   "jp": "まだ余裕なんでしょ？",
-  "en": "",
+  "en": "You can go lower, can't you?",
   "box": "system",
   "slots": [
    "w:0e87dc"
@@ -1784,7 +1784,7 @@
  {
   "id": "006d5c",
   "jp": "買った！",
-  "en": "",
+  "en": "Sold!",
   "box": "system",
   "slots": [
    "li:06f4fc/06f500"
@@ -1793,7 +1793,7 @@
  {
   "id": "006d68",
   "jp": "やめた…",
-  "en": "",
+  "en": "Forget it...",
   "box": "system",
   "slots": [
    "li:06f50c/06f510"
@@ -1802,7 +1802,7 @@
  {
   "id": "006d74",
   "jp": "ゆっくりしようかな",
-  "en": "",
+  "en": "Maybe I'll take it easy",
   "box": "system",
   "slots": [
    "li:06fb0c/06fb10"
@@ -1811,7 +1811,7 @@
  {
   "id": "006d88",
   "jp": "もう行かなくちゃ！",
-  "en": "",
+  "en": "I have to get going!",
   "box": "system",
   "slots": [
    "li:06fb18/06fb1c"
@@ -1820,7 +1820,7 @@
  {
   "id": "006d9c",
   "jp": "（…あと…",
-  "en": "",
+  "en": "(...Just []",
   "box": "system",
   "slots": [
    "li:06fc6c/06fc80"
@@ -1838,7 +1838,7 @@
  {
   "id": "006fb0",
   "jp": "コンフィグ",
-  "en": "",
+  "en": "Settings",
   "box": "system",
   "slots": [
    "w:0eb950",
@@ -1848,7 +1848,7 @@
  {
   "id": "006fbc",
   "jp": "メモリーカード",
-  "en": "",
+  "en": "Memory Card",
   "box": "system",
   "slots": [
    "w:0eb94c",
@@ -1858,7 +1858,7 @@
  {
   "id": "006fcc",
   "jp": "依頼の確認",
-  "en": "",
+  "en": "Jobs",
   "box": "system",
   "slots": [
    "w:0eb948",
@@ -1868,7 +1868,7 @@
  {
   "id": "006fd8",
   "jp": "アイテム",
-  "en": "",
+  "en": "Items",
   "box": "system",
   "slots": [
    "w:0eb944",
@@ -1878,7 +1878,7 @@
  {
   "id": "006fe4",
   "jp": "パーティー",
-  "en": "",
+  "en": "Party",
   "box": "system",
   "slots": [
    "w:0eb940",
@@ -1888,7 +1888,7 @@
  {
   "id": "006ff0",
   "jp": "入れ替え",
-  "en": "",
+  "en": "Swap",
   "box": "system",
   "slots": [
    "w:0eb97c"
@@ -1968,7 +1968,7 @@
  {
   "id": "007104",
   "jp": "データがありません",
-  "en": "",
+  "en": "No data",
   "box": "system",
   "slots": [
    "li:0802a0/0802a8"
@@ -2049,7 +2049,7 @@
  {
   "id": "007250",
   "jp": "ダンジョン日付",
-  "en": "",
+  "en": "Dungeon Date",
   "box": "system",
   "slots": [
    "w:0eb9b8"
@@ -2058,7 +2058,7 @@
  {
   "id": "007260",
   "jp": "ダンジョンマップ",
-  "en": "",
+  "en": "Dungeon Map",
   "box": "system",
   "slots": [
    "w:0eb9b4"
@@ -2067,7 +2067,7 @@
  {
   "id": "007274",
   "jp": "メッセージ表示",
-  "en": "",
+  "en": "Message Display",
   "box": "system",
   "slots": [
    "w:0eb9b0"
@@ -2076,7 +2076,7 @@
  {
   "id": "007284",
   "jp": "背景データタイプ",
-  "en": "",
+  "en": "Background Type",
   "box": "system",
   "slots": [
    "w:0eb9ac"
@@ -2085,7 +2085,7 @@
  {
   "id": "007298",
   "jp": "名前設定カーソル",
-  "en": "",
+  "en": "Name Entry Cursor",
   "box": "system",
   "slots": [
    "w:0eb9a8"
@@ -2094,7 +2094,7 @@
  {
   "id": "0072ac",
   "jp": "戦闘中の音声",
-  "en": "",
+  "en": "Battle Voices",
   "box": "system",
   "slots": [
    "w:0eb9a4"
@@ -2103,7 +2103,7 @@
  {
   "id": "0072bc",
   "jp": "スピード戦闘",
-  "en": "",
+  "en": "Speedy Battles",
   "box": "system",
   "slots": [
    "w:0eb99c"
@@ -2112,7 +2112,7 @@
  {
   "id": "0072cc",
   "jp": "効果音ボリューム",
-  "en": "",
+  "en": "Sound Volume",
   "box": "system",
   "slots": [
    "w:0eb998"
@@ -2121,7 +2121,7 @@
  {
   "id": "0072e0",
   "jp": "音楽ボリューム",
-  "en": "",
+  "en": "Music Volume",
   "box": "system",
   "slots": [
    "w:0eb994"
@@ -2130,7 +2130,7 @@
  {
   "id": "0072f0",
   "jp": "スモール",
-  "en": "",
+  "en": "Small",
   "box": "system",
   "slots": [
    "w:0eb9c8"
@@ -2139,7 +2139,7 @@
  {
   "id": "0072fc",
   "jp": "ノーマル",
-  "en": "",
+  "en": "Normal",
   "box": "system",
   "slots": [
    "w:0eb9c4"
@@ -2148,7 +2148,7 @@
  {
   "id": "007308",
   "jp": "たらたら",
-  "en": "",
+  "en": "Sluggish",
   "box": "system",
   "slots": [
    "w:0eb9ec"
@@ -6615,7 +6615,7 @@
  {
   "id": "00debc",
   "jp": "が仲間に加わります。[n]どこに配置しますか？",
-  "en": "",
+  "en": " is joining you![n]Where will you put them?",
   "box": "system",
   "slots": [
    "li:08b218/08b220"
@@ -6786,7 +6786,7 @@
  {
   "id": "03c55c",
   "jp": "漁業でギョ",
-  "en": "",
+  "en": "Fishing for Fishies",
   "box": "system",
   "slots": [
    "w:100bec"
@@ -6795,7 +6795,7 @@
  {
   "id": "03c568",
   "jp": "運命の洗濯",
-  "en": "",
+  "en": "Laundry of Destiny",
   "box": "system",
   "slots": [
    "w:100be8"
@@ -6804,7 +6804,7 @@
  {
   "id": "03c574",
   "jp": "野菜レスキュー",
-  "en": "",
+  "en": "Veggie Rescue",
   "box": "system",
   "slots": [
    "w:100be4"
@@ -6813,7 +6813,7 @@
  {
   "id": "03c584",
   "jp": "ケッコー走るよ",
-  "en": "",
+  "en": "A Clucking Good Run",
   "box": "system",
   "slots": [
    "w:100be0"
@@ -6822,7 +6822,7 @@
  {
   "id": "03c594",
   "jp": "注文取り",
-  "en": "",
+  "en": "Taking Orders",
   "box": "system",
   "slots": [
    "w:100bdc"
@@ -6831,7 +6831,7 @@
  {
   "id": "03c5a0",
   "jp": "おサルのように皿洗い",
-  "en": "",
+  "en": "Washing Dishes Like a Monkey",
   "box": "system",
   "slots": [
    "w:100bd8"
@@ -7092,7 +7092,7 @@
  {
   "id": "03ce54",
   "jp": "連打回数は",
-  "en": "",
+  "en": "Hits: []",
   "box": "system",
   "slots": [
    "li:08d520/08d524",
@@ -7105,7 +7105,7 @@
  {
   "id": "03ce60",
   "jp": "回！！[n]",
-  "en": "",
+  "en": "!![n]",
   "box": "system",
   "slots": [
    "li:08d574/08d578",
@@ -7119,7 +7119,7 @@
  {
   "id": "03ce6c",
   "jp": "報酬として銀貨",
-  "en": "",
+  "en": "You earn []",
   "box": "system",
   "slots": [
    "li:08d5c0/08d5c4",
@@ -7137,7 +7137,7 @@
  {
   "id": "03ce7c",
   "jp": "枚を受け取った！",
-  "en": "",
+  "en": " silver!",
   "box": "system",
   "slots": [
    "li:08d630/08d634",
@@ -7155,7 +7155,7 @@
  {
   "id": "03ce90",
   "jp": "残念！！報酬は無し！",
-  "en": "",
+  "en": "Too bad!! No reward!",
   "box": "system",
   "slots": [
    "li:08d69c/08d6a0",
@@ -7175,7 +7175,7 @@
  {
   "id": "03cea8",
   "jp": "取りつけた注文",
-  "en": "",
+  "en": "Orders taken: []",
   "box": "system",
   "slots": [
    "li:08ed48/08ed4c",
@@ -7189,7 +7189,7 @@
  {
   "id": "03ceb8",
   "jp": "個、お手つき",
-  "en": "",
+  "en": ", mistakes: []",
   "box": "system",
   "slots": [
    "li:08eda0/08eda4",
@@ -7205,7 +7205,7 @@
  {
   "id": "03cec8",
   "jp": "報酬として銀貨",
-  "en": "",
+  "en": "You earn []",
   "box": "system",
   "slots": [
    "li:08ef04/08ef08",
@@ -7223,7 +7223,7 @@
  {
   "id": "03ced8",
   "jp": "枚を受け取った！",
-  "en": "",
+  "en": " silver!",
   "box": "system",
   "slots": [
    "li:08ef74/08ef78",
@@ -7241,7 +7241,7 @@
  {
   "id": "03ceec",
   "jp": "残念！！報酬は無し！",
-  "en": "",
+  "en": "Too bad!! No reward!",
   "box": "system",
   "slots": [
    "li:08f034/08f038",
@@ -7261,7 +7261,7 @@
  {
   "id": "03cf24",
   "jp": "つかまえたニワトリは",
-  "en": "",
+  "en": "Chickens caught: []",
   "box": "system",
   "slots": [
    "li:0904bc/0904c0",
@@ -7276,7 +7276,7 @@
  {
   "id": "03cf3c",
   "jp": "報酬として銀貨",
-  "en": "",
+  "en": "You earn []",
   "box": "system",
   "slots": [
    "li:0905e0/0905e4",
@@ -7294,7 +7294,7 @@
  {
   "id": "03cf4c",
   "jp": "枚を受け取った！",
-  "en": "",
+  "en": " silver!",
   "box": "system",
   "slots": [
    "li:090650/090654",
@@ -7312,7 +7312,7 @@
  {
   "id": "03cf60",
   "jp": "残念！！報酬は無し！",
-  "en": "",
+  "en": "Too bad!! No reward!",
   "box": "system",
   "slots": [
    "li:0906f0/0906f4",
@@ -7332,7 +7332,7 @@
  {
   "id": "03cf8c",
   "jp": "じゃがいも",
-  "en": "",
+  "en": "Potatoes []",
   "box": "system",
   "slots": [
    "li:092914/092918",
@@ -7345,7 +7345,7 @@
  {
   "id": "03cf98",
   "jp": "個、タマネギ",
-  "en": "",
+  "en": ", onions []",
   "box": "system",
   "slots": [
    "li:092968/09296c",
@@ -7361,7 +7361,7 @@
  {
   "id": "03cfa8",
   "jp": "玉、[n]にんじん",
-  "en": "",
+  "en": ",[n]carrots []",
   "box": "system",
   "slots": [
    "li:0929d4/0929d8",
@@ -7379,7 +7379,7 @@
  {
   "id": "03cfb8",
   "jp": "報酬として銀貨",
-  "en": "",
+  "en": "You earn []",
   "box": "system",
   "slots": [
    "li:092aa4/092aa8",
@@ -7397,7 +7397,7 @@
  {
   "id": "03cfc8",
   "jp": "枚を受け取った！",
-  "en": "",
+  "en": " silver!",
   "box": "system",
   "slots": [
    "li:092b28/092b2c",
@@ -7415,7 +7415,7 @@
  {
   "id": "03cfdc",
   "jp": "残念！！報酬は無し！",
-  "en": "",
+  "en": "Too bad!! No reward!",
   "box": "system",
   "slots": [
    "li:092ba0/092ba4",
@@ -7435,7 +7435,7 @@
  {
   "id": "03cff4",
   "jp": "ハンカチ",
-  "en": "",
+  "en": "Handkerchiefs []",
   "box": "system",
   "slots": [
    "li:09426c/094270",
@@ -7447,7 +7447,7 @@
  {
   "id": "03d000",
   "jp": "枚、シャツ",
-  "en": "",
+  "en": ", shirts []",
   "box": "system",
   "slots": [
    "li:0942b4/0942b8",
@@ -7463,7 +7463,7 @@
  {
   "id": "03d00c",
   "jp": "枚、[n]くつした",
-  "en": "",
+  "en": ",[n]socks []",
   "box": "system",
   "slots": [
    "li:09431c/094320",
@@ -7481,7 +7481,7 @@
  {
   "id": "03d01c",
   "jp": "枚！、花瓶",
-  "en": "",
+  "en": ", vases []",
   "box": "system",
   "slots": [
    "li:094394/094398",
@@ -7497,7 +7497,7 @@
  {
   "id": "03d028",
   "jp": "報酬として銀貨",
-  "en": "",
+  "en": "You earn []",
   "box": "system",
   "slots": [
    "li:094454/094458",
@@ -7515,7 +7515,7 @@
  {
   "id": "03d038",
   "jp": "枚を受け取った！",
-  "en": "",
+  "en": " silver!",
   "box": "system",
   "slots": [
    "li:0944d8/0944dc",
@@ -7533,7 +7533,7 @@
  {
   "id": "03d04c",
   "jp": "残念！！報酬は無し！",
-  "en": "",
+  "en": "Too bad!! No reward!",
   "box": "system",
   "slots": [
    "li:094550/094554",
@@ -7553,7 +7553,7 @@
  {
   "id": "03d064",
   "jp": "釣り上げた魚は青魚",
-  "en": "",
+  "en": "Fish caught: blue []",
   "box": "system",
   "slots": [
    "li:0967d4/0967d8",
@@ -7568,7 +7568,7 @@
  {
   "id": "03d078",
   "jp": "、[n]あんこう",
-  "en": "",
+  "en": ",[n]monkfish []",
   "box": "system",
   "slots": [
    "li:096834/096838",
@@ -7584,7 +7584,7 @@
  {
   "id": "03d088",
   "jp": "匹！！[n]",
-  "en": "",
+  "en": " fish!![n]",
   "box": "system",
   "slots": [
    "li:096958/09695c",
@@ -7598,7 +7598,7 @@
  {
   "id": "03d094",
   "jp": "報酬として銀貨",
-  "en": "",
+  "en": "You earn []",
   "box": "system",
   "slots": [
    "li:0969a4/0969a8",
@@ -7616,7 +7616,7 @@
  {
   "id": "03d0a4",
   "jp": "枚を受け取った！",
-  "en": "",
+  "en": " silver!",
   "box": "system",
   "slots": [
    "li:096a14/096a18",
@@ -7634,7 +7634,7 @@
  {
   "id": "03d0b8",
   "jp": "残念！！報酬は無し！",
-  "en": "",
+  "en": "Too bad!! No reward!",
   "box": "system",
   "slots": [
    "li:096a80/096a84",
