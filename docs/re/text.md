@@ -50,6 +50,11 @@ strings: event lines in `script/events/evNNN.json` in story order with their spe
 names and descriptions (`data.json`), short strings, the name grid and the memory card title. A string used by several
 events is listed once, under the first. Shift-JIS needs no table: `[n]` is ↓.
 
+What people say outside events is in `system.json`. **verified:** the table 0xeb9f0-0xec9a8 has the events' format, so
+these lines carry their `speaker`. An event's choices sit in lists of their own (4th word of its entry in the event
+table; script op 0x50 picks one of the five lists at 0xed8c4); those outside the event files carry its `event`.
+`tbl/story.tsv` says which of the other strings the story review reads and why the rest are left out.
+
 `slots` says how each string is reached: `w:` pointer word, `li:` `lui` + `addiu`, `gp:` `$gp` relative, `load:`
 **its bytes are loaded by value** (the code copies the literal with `lw`/`lwl`, a fixed number of bytes). A `load:`
 string cannot be moved or made longer without patching that code: about 50 strings, mostly the save screen and the

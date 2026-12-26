@@ -2,11 +2,13 @@
 
     python -X utf8 tools/phase6.py
 
-lint of the whole script; every string inside its box; every chapter's story pass current and ok; every row of
-docs/re/graphics.md redrawn by a function of tools/gfx_draw.py or kept with a reason."""
+lint of the whole script; every string inside its box; every string in a story chapter or skipped with a reason
+(tbl/story.tsv); every chapter's story pass current and ok; every row of docs/re/graphics.md redrawn by a function of
+tools/gfx_draw.py or kept with a reason."""
 import re
 import subprocess
 import sys
+import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -23,15 +25,25 @@ def run(args):
     return r.returncode, (r.stdout + r.stderr).strip()
 
 
-def stale_chapters():
-    """the chapter files hold today's English: after a script edit they must be written again and reviewed"""
-    old = {p.name: p.read_bytes() for p in (ROOT / STORY / "chapters").glob("*.txt")}
-    out = ROOT / "work/qa/story_now"
-    run(["tools/batches.py", "chapters", "--out", str(out)])  # exits 1: names and menus are in no chapter
-    new = {p.name: p.read_bytes() for p in out.glob("*.txt")}
-    if not new:
-        return ["no chapter files"]
-    return [f"{n}: the script changed after the review" for n in sorted(new) if old.get(n) != new[n]]
+def stale_chapters(story=ROOT / STORY):
+    """the reviewed chapter files, and the manifest, are exactly the chapters of today's script: every string is in
+    one of them or skipped in tbl/story.tsv, and an edit after the review shows"""
+    with tempfile.TemporaryDirectory() as out:
+        code, text = run(["tools/batches.py", "chapters", "--out", out])
+        new = {p.name: p.read_bytes() for p in Path(out).glob("*.txt")}
+    bad = [f"batches.py chapters failed:\n{text}"] if code or not new else []
+    old = {p.name: p.read_bytes() for p in (story / "chapters").glob("*.txt")}
+    manifest = story / "manifest.tsv"
+    listed = {line.split("\t")[0] + ".txt" for line in manifest.read_text(encoding="utf-8").splitlines() if line
+              } if manifest.exists() else set()
+    for name in sorted({*new, *old, *listed}):
+        if name not in new:
+            bad.append(f"{name}: no chapter of today's script")
+        elif name not in old or name not in listed:
+            bad.append(f"{name}: not among the reviewed files" if name not in old else f"{name}: not in the manifest")
+        elif old[name] != new[name]:
+            bad.append(f"{name}: the script changed after the review")
+    return bad
 
 
 def graphics():

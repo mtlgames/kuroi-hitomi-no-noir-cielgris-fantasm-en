@@ -9,6 +9,8 @@ Everything you need is in this prompt.
   `glossary.md` (rulings at the top).
 - The chapter: every line in story order, `>> id | speaker | JP` / `EN`. Read all of it to `## END - N entries`; state N.
   Branches of a scene (a choice, a second visit) follow each other in the file: they are no continuity breaks.
+- A line starting `## ` is a note on the entries after it: who speaks, when, and which are alternatives. In chapters 14
+  to 18, `[]` marks where the game joins an item, a name or a number to a piece of a sentence, and every other entry stands alone (the game picks one): judge each speaker's voice, callbacks to the story, and facts.
 
 ## Judge, across the whole chapter
 - Continuity: each line follows from the one before; setups, callbacks and references back are kept; who knows what

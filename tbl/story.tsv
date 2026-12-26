@@ -1,0 +1,97 @@
+use	file	strings	note
+# Which strings outside script/events/ the story pass reads (tools/batches.py chapters). use: a `tables:` name of docs/synopsis.md, or skip.
+# strings: FIRST-LAST ids, one id, or group:NAME (tbl/groups.tsv) for what no other row took. The choices of an event need no row.
+home	system	00bbf0-00bd58	Baron, when Noir visits home: one line a visit, at any time after ev002
+home	system	006d74-006da8	Noir at home: rest or go (alternatives), then her thought as the days run out. The number is drawn between the last two
+home	system	00c7dc-00cb50	Eluano, Destin's mother, while he is stone: one line a visit. "That boy" is Destin
+home	system	00bd7c-00bf84	Michelle at home in Bastor: one line a visit. She calls herself Michelle in five of them: ruled right (D17)
+home	system	00c25c-00c4e4	Rosetta, Durand's wife, in Bastor: one line a visit
+home	system	00bfdc-00c224	Filey, the dressmaker in Ephan: one line a visit
+home	system	00c524-00c790	Folken, the smith in Cel: one line a visit
+home	system	0090ac-009130	Mayla, the laundress in Hilhira, about a day's work: thanks for good work / a poor result / Noir accepts / no work today / the offer
+home	system	009028-009080	Baites, the fisherman in Nieke, about a day's fishing: good work / a poor result / Noir accepts / no work today / the offer
+home	system	0075bc-0075f8	Jean, the collector in Hilhira, buys rare items: he got one / she has none
+home	system	0068b4-0068e0	Jean's line on a rare item, in pieces: the item's name is drawn between the first two
+home	system	00914c-00924c	Mylene, Jean's wife, about her errands: alternatives by the state of the errand; the last is their first meeting
+home	system	006960-0069dc	Mylene's errand, in pieces: "(item)" + would be lovely. I believe + (shop) + has it for sale; then her thanks when it comes in time, and when it comes late, each with the pay in silver
+home	system	006928	Noir's answer to an errand: no
+home	short	11a3a8	Noir's answer to an errand: yes
+palace	system	00773c-007778	The gatekeeper, before Noir knows his name
+palace	system	007634-007724	Don Perdon, the palace gatekeeper: one line a visit, by the state of the story
+palace	system	007538-007580	Noir's thoughts while looking for someone in the palace
+palace	system	00992c-00a150	Brandol, minister, in the audience chamber: one line a visit, by season (December to January)
+palace	system	00a194-00a79c	Cadide, the prince, in the training hall: the first four around a practice match, then one line a visit, by season
+palace	system	00a7d0-00ae04	Caren, the princess, in her room or the courtyard: one line a visit, by season. "My brother" is Cadide
+palace	system	00ae64-00b4b8	King Cordia, in the audience chamber: one line a visit, by season
+palace	system	00b500-00bbac	Seyrune, captain of the royal guard: one line a visit, by season
+towns	system	00d888-00dd8c	What the map says of each town (narration)
+towns	system	007f60-008fbc	Rumors at the taverns: independent lines. Aldina (Gina), Ephan (Grand), Soleilant, Cel, Hilhira (a barkeeper each), Chamour (a barmaid who has known Noir all her life), Bastor (an old barkeeper), Nieke (Waille)
+towns	system	00d594-00d688	No more rumors: one line for each tavern, in the same order of towns
+towns	system	00cfdc	Good night at any tavern: six hosts share this line, so it must fit all of them
+towns	system	00cff4-00d194	Noir cannot pay for the night: one line for each tavern, in the same order of towns
+towns	system	00d1dc-00d308	Noir did a day's work badly: one line for each tavern, in the same order of towns
+towns	system	00d32c-00d3e8	Noir takes a day's work: one line for each tavern, in the same order of towns
+towns	system	00d3fc-00d494	The host asks her to start: one line for each tavern, in the same order of towns
+towns	system	00d4b0-00d560	Good morning: one line for each tavern, in the same order of towns
+towns	system	005ca8-005e9c	Noir's job list: what each job asks. One of them is in pieces, with a shop and an item drawn between
+towns	system	0061b8	Noir's job list: a job she finished too late
+towns	system	006300	Noir, when the person she escorted fell in a fight
+towns	system	006ffc	Noir, when her job list is empty
+towns	system	00d6d8-00d7fc	Noir at a tavern: jobs, the night, her money. "You lost 100 silver." is the game speaking
+shops	system	006a24-006bbc	What Noir can say to haggle with Tom at the Free Market: a menu, alternatives. Compliments and hard-luck stories, true or not
+shops	system	006bc8-006d68	The same with Gar at Aldina's harbor. Gina is the woman he is sweet on
+shops	system	009648-009908	Tom at the Free Market: alternatives by how the haggling goes. The first few lines are also Gar's (both speakers are named)
+shops	system	0092a8-009624	Gar at the harbor: alternatives by how the haggling goes
+shops	system	00634c-006364	An item shopkeeper names what he appraised, in pieces: "This is (item)" + the old man's ending, or the smooth one's
+shops	system	00cb5c-00cde8	Item shops and Noir's thoughts in them: alternatives. Two shopkeepers: an old man who draws his words out, and a smooth, polite one
+shops	system	00ce1c-00cf34	The smooth item shopkeeper's welcome, then the magic shops: alternatives. Three magic shopkeepers: a polite one, a curt one who says "young lady", and an old one
+shops	system	00cf50-00cfc8	Noir's thoughts in a magic shop
+shops	system	00746c-007528	Noir, about a monster she could sell, and her items; "Okay, here we go!" starts a day's work
+shops	system	007594-0075a8	Noir, before a menu
+shops	system	00d6c0	Noir, with a new monster and a full party
+shops	system	007bec-007f28	The receptionist of the arena in Cel: alternatives; the explanation of the rules runs from the last lines backwards
+shops	system	006528-00675c	Cardless, the lofty clerk of the Wizards' Academy: how taming and fusion work
+shops	system	0077a4-007bdc	Cardless: alternatives by service (fusion, training, collecting a monster)
+bag	data	002ed4-00501c	What Noir carries: each item's name, then her own note on it (her voice; the part in <> is a label), then its effect
+bag	data	0050a4	Noir, after a battle
+bag	data	0051ec	The game speaking: Noir lost a battle outside the story
+skip	data	group:monster	monster names: glossary.md and the batch review
+skip	data	group:spell	spell names
+skip	data	group:spell_info	what a spell does, in the manual's voice; nobody says it
+skip	data	group:item	item names
+skip	data	group:command	battle commands
+skip	data	group:popup	battle labels
+skip	data	group:part	pieces of "X acquired"
+skip	data	group:card	memory card title
+skip	data	00506c	system prompt: too many items
+skip	grid	group:grid	name-entry letters
+skip	save	group:card	memory card title
+skip	speakers	group:speaker	name plates: glossary.md; the chapters show them in Japanese
+skip	short	group:capture	battle label
+skip	short	group:card	memory card title
+skip	short	group:command	battle commands
+skip	short	group:config	settings
+skip	short	group:config_value	settings
+skip	short	group:digit	digits
+skip	short	group:effect	what an item does
+skip	short	group:item	item names
+skip	short	group:menu	menu labels and place names
+skip	short	group:message	brackets and a countdown
+skip	short	group:monster	monster and fighter names
+skip	short	group:part	pieces of counts and dates
+skip	short	group:popup	battle labels
+skip	short	group:request	kinds of job
+skip	short	group:spell	spell names
+skip	system	005854-005884	system message: a chest cannot be emptied
+skip	system	00701c-0070e4	memory card
+skip	system	007118-007234	memory card
+skip	system	0073fc-00744c	system message: a new place on the map
+skip	system	03c5b8-03ce28	how to play the six odd-job games, and their pause menu
+skip	system	03d0d0-03d1bc	memory card and controller
+skip	system	group:config	settings
+skip	system	group:config_value	settings
+skip	system	group:label	headings of the fusion book
+skip	system	group:menu	menu labels, place and shop names, titles of the odd-job games
+skip	system	group:part	pieces of results and counts
+skip	system	group:request	names of jobs
+skip	system	group:save	memory card notices

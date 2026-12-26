@@ -196,10 +196,46 @@ def width_problems(entry, en):
         return ["cannot be encoded"]
 
 
+def shared():
+    """({use: [note or entry]}, {use: [id]} of the skipped, [problems]): the strings outside the events, by tbl/story.tsv
+    (use, file, strings, note). use: the name in a `tables:` line of the synopsis, or `skip`, for text that tells no
+    story. strings: FIRST-LAST ids, or group:NAME for what no other row took. A choice of an event has none: story()."""
+    left = {p.stem: {e["id"]: e for e in entries if e.get("jp") and "event" not in e}
+            for p, _, entries in docs() if p.parent == SCRIPT}
+    talk, skipped, bad = {}, [], []
+    rows = [r for r in read_tsv(ROOT / "tbl/story.tsv")[1:] if not r[0].startswith("#")]
+    for row in sorted(rows, key=lambda r: r[2].startswith("group:")):  # stable: file order within each kind
+        if len(row) != 4 or not row[3].strip():
+            bad.append(f"tbl/story.tsv: not 4 columns with a note: {row}")
+            continue
+        use, name, which, note = row
+        rest = left.get(name, {})
+        if which.startswith("group:"):
+            got = [i for i, e in rest.items() if box_of(e) == which[6:]]
+        else:
+            first, _, last = which.partition("-")
+            got = [i for i in rest if first <= i <= (last or first)]
+            if got[:1] != [first] or got[-1:] != [last or first]:
+                bad.append(f"tbl/story.tsv: {name} {which}: an end is no string, or another row has it")
+        if not got:
+            bad.append(f"tbl/story.tsv: {name} {which}: no string left for it")
+        taken = [rest.pop(i) for i in got]
+        if use == "skip":
+            skipped += got
+        else:
+            talk.setdefault(use, []).extend([note, *taken])
+    return talk, skipped, bad
+
+
 def story(synopsis):
-    """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
-    under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
-    out, heading = [], None
+    """[(chapter, [note or entry, in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line
+    (globs under script/, in story order; the choices an event offers follow its lines) or a `tables: USE ..` line
+    (rows of tbl/story.tsv)."""
+    out, heading, talk, choices = [], None, shared()[0], {}
+    for path, _, entries in docs():
+        for e in entries if path.parent == SCRIPT else ():
+            if "event" in e:
+                choices.setdefault(e["event"], []).append(e)
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             heading = line[3:].strip()  # "Who is who" has no scripts line: no empty chapter to review
@@ -209,6 +245,11 @@ def story(synopsis):
                 for path in sorted(SCRIPT.glob(g)):
                     doc = json.loads(path.read_text(encoding="utf-8"))
                     out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
+                    if path.stem in choices:
+                        out[-1][1].append(f"{path.stem}: more of the choices Noir gets in this event (alternatives)")
+                        out[-1][1].extend(choices[path.stem])
+        elif heading and line.lower().startswith("tables:"):
+            out.append((heading, [x for use in line.split(":", 1)[1].split() for x in talk.pop(use, [])]))
     return out
 
 
@@ -548,24 +589,33 @@ def pairs(names, out, lang2=None):
 
 
 def chapters(synopsis, out):
-    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
+    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them), a
+    `## note` before each group from tbl/story.tsv. Exit 1 unless every string is in one chapter or skipped there."""
     out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
-    for n, (name, entries) in enumerate(story(synopsis), 1):
+    _, skipped, bad = shared()
+    placed, written = Counter(), set()
+    for n, (name, parts) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
-        placed |= {entry_key(e) for e in entries}
+        entries = [e for e in parts if not isinstance(e, str) and e.get("jp")]
+        rows = [f"## {e}\n" if isinstance(e, str) else f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n"
+                for e in parts if isinstance(e, str) or e.get("jp")]
+        path.write_text("".join(rows) + f"## END - {len(entries)} entries\n", encoding="utf-8", newline="\n")
+        placed.update(entry_key(e) for e in entries)
         written.add(path.name)
-    lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
+        if not entries:
+            bad.append(f"{path.name}: no entries")
+    bad += [f"{k}: in {c} chapters" for k, c in placed.items() if c > 1]
+    lost = [k for k, e in index().items() if e.get("jp") and k not in placed and k not in set(skipped)]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")
     if stray:
         print(f"warning: old chapter files not written this run: {stray[:8]}")
+    print(f"{len(placed)} entries in the chapters, {len(skipped)} skipped by tbl/story.tsv")
     if lost:
-        print(f"{len(lost)} entries in no chapter (add `scripts:` globs to {synopsis}): {lost[:8]}")
-    return 1 if lost or not written else 0
+        print(f"{len(lost)} entries in no chapter (`scripts:` or `tables:` in {synopsis}, rows of tbl/story.tsv): {lost[:8]}")
+    print("".join(f"{b}\n" for b in bad), end="")
+    return 1 if lost or bad or not written else 0
 
 
 def fit(text, box=None, key=None):

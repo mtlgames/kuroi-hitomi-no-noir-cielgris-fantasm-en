@@ -1814,6 +1814,7 @@
   "jp": "………",
   "en": "...",
   "box": "short",
+  "event": "ev068",
   "slots": [
    "w:0ed8a8"
   ]
@@ -1823,6 +1824,7 @@
   "jp": "許せる",
   "en": "I can forgive him",
   "box": "short",
+  "event": "ev106",
   "slots": [
    "w:0ed8b4"
   ]
@@ -1832,6 +1834,7 @@
   "jp": "はい",
   "en": "Yes",
   "box": "short",
+  "event": "ev049",
   "slots": [
    "w:0f34c8"
   ]
@@ -1841,6 +1844,7 @@
   "jp": "はい",
   "en": "Yes",
   "box": "short",
+  "event": "ev054",
   "slots": [
    "w:0f3c14"
   ]
@@ -1850,6 +1854,7 @@
   "jp": "譲る",
   "en": "Hand it over",
   "box": "short",
+  "event": "ev055",
   "slots": [
    "w:0f3d70"
   ]
@@ -1859,6 +1864,7 @@
   "jp": "実は…",
   "en": "Actually...",
   "box": "short",
+  "event": "ev056",
   "slots": [
    "w:0f4418"
   ]
@@ -1868,6 +1874,7 @@
   "jp": "はい！",
   "en": "Yes!",
   "box": "short",
+  "event": "ev074",
   "slots": [
    "w:0f7714"
   ]
@@ -1877,6 +1884,7 @@
   "jp": "手伝う",
   "en": "Help her",
   "box": "short",
+  "event": "ev093",
   "slots": [
    "w:0f910c"
   ]
@@ -1886,6 +1894,7 @@
   "jp": "行く",
   "en": "Go",
   "box": "short",
+  "event": "ev120",
   "slots": [
    "w:0fc130"
   ]
@@ -1895,6 +1904,7 @@
   "jp": "会う",
   "en": "See him",
   "box": "short",
+  "event": "ev132",
   "slots": [
    "w:0fd30c"
   ]

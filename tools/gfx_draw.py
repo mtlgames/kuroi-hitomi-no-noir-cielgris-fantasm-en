@@ -281,7 +281,7 @@ LOST_TO_THE_DEMON = [
     "",
     "Yet there was no one to *grieve* for the girl's death.",
     "For those who would have *grieved* had followed her,",
-    "by the Demon God's hand......"]
+    "by the Demon God's hand..."]
 LOST_THE_GROUND = [
     "With a tremendous impact, the girl lost consciousness.",
     "And after that, she never stood up again.",

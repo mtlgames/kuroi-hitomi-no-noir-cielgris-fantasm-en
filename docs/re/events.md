@@ -4,7 +4,7 @@ Addresses are RAM (file offset + 0x8000f800).
 
 ## Event table (verified: `tools/debug/warp.py regen`, 173 scenes)
 
-- 0x800fc55c: 173 entries of 16 bytes: {setup conditions, script, message table, extra}.
+- 0x800fc55c: 173 entries of 16 bytes: {setup conditions, script, message table, list of choices or 0}.
 - `0x80099628(a0 = n)` runs event n. main() calls it with 1 and 2 after New Game (call site 0x8004d604).
 - The message table is {u32 command, u32 string} pairs, ending at the first word that is not a string pointer.
   The 173 tables cover 4448 of the 5073 strings in the two script ranges (`text.md`); the rest are system and place

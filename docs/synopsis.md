@@ -223,6 +223,39 @@ scripts: events/ev171.json events/ev172.json events/ev070.json events/ev069.json
 - ev068, end: years later Nil asks what Noir has learned. "Being alive." She goes home.
 - ev169, ev170: after a happy victory: Durand's farewell, and Eluano's thanks and peace with Noir.
 
+## 14. At Home and among Friends
+
+tables: home
+
+- What people say when Noir drops in between events. `tbl/story.tsv` maps these chapters: each `##` note in the chapter file says who speaks and when. **Every line stands alone** (the game picks one a visit), so two in a row are never a conversation.
+- Baron worries and hides it in fatherly advice. Eluano calls herself おばさん, misses her son and swallows the reproach she never voices (see ev005, ev170); she compares her empty house with Baron's.
+- Michelle, Rosetta, Filey, Folken, Mayla, Baites, Jean and Mylene sound as in their events (chapters 4, 5, 7).
+
+## 15. At the Palace
+
+tables: palace
+
+- The same for the palace: Don Perdon at the gate, Brandol, Prince Cadide, Princess Caren, King Cordia, Seyrune. Many lines follow the season.
+- Running threads: the king's hunting, which Brandol suffers and Seyrune must guard; the friendship tournament Cadide never wins against Seyrune; Caren's poor health and her quiet wish for company; monsters multiplying.
+
+## 16. Towns and Taverns
+
+tables: towns
+
+- Narration for each town, tavern rumors, and the hosts' lines on lodging and a day's work. Each host keeps one voice: Gina (Aldina), Grand (Ephan), a barkeeper each in Soleilant, Cel and Hilhira, the barmaid of Chamour, the old barkeeper of Bastor, Waille (Nieke).
+
+## 17. Shops, Arena and Academy
+
+tables: shops
+
+- Haggling with Tom and Gar is a comic duel: Noir's tricks against their patter. Item and magic shopkeepers, the arena's receptionist, and Cardless, the Academy's lofty clerk (ev063).
+
+## 18. What Noir Carries
+
+tables: bag
+
+- Noir's notes on her items, some of them keepsakes from the story (the orbs, Durand's disc, Lucia's ring, the Moon's Eye).
+
 ## Open questions
 
 Speaker labels: ten lines the original shows under the wrong name are corrected in the script and in the game

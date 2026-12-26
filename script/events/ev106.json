@@ -1001,7 +1001,7 @@
  {
   "id": "02bba0",
   "jp": "イヤです。やりません！",
-  "en": "No way. I'm not doing it!",
+  "en": "No, thank you. I won't do it!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [
@@ -1021,7 +1021,7 @@
  {
   "id": "02bb34",
   "jp": "い～え、やりません！",
-  "en": "Nope, I'm not doing it!",
+  "en": "No, thank you. I still won't do it!",
   "box": "dialogue",
   "speaker": "ノア",
   "slots": [

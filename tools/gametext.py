@@ -23,6 +23,10 @@ SPEAKER_COUNT = 83
 # lines the game shows under the wrong name (docs/decisions.md D19): who really says them. The build corrects them.
 SPOKEN_BY = {0x01A870: "ベルナール", 0x032134: "ベルナール", 0x020D50: "バロン", 0x02E95C: "カレン",
              **dict.fromkeys((0x01BA98, 0x01B9FC, 0x02288C, 0x0227D8, 0x01D690, 0x02C954), "ノア")}
+TALKS = (0xEB9F0, 0xEC9A8)  # {command, string pointer} pairs like the events': what people say outside events
+# choice lists reached by script op 0x50 (its argument indexes 0x800fd0c4), not by the event's own list: list -> event
+SHARED_CHOICES = {0x800FD09C: 64, 0x800FD0A4: 68, 0x800FD0AC: 106, 0x800FD0B4: 106, 0x800FD0BC: 109}
+CODE_CHOICES = {0xDE84: 32, 0xDE94: 32, 0xDEAC: 32}  # string -> event: the list 0x8009ade0 builds, how to save Waz
 RANGES = {"data": (0x800, 0x5338), "main": (0x5840, 0x3D204), "save": (0xB93C8, 0xB940C),
           "short": (0x119CAC, 0x11ACCE)}
 GRID, GRID_ROWS, GRID_SIZE = 0xE7BF0, 10, 41  # name-entry character grid: fixed-size records
@@ -174,6 +178,31 @@ def messages(d):
         yield n, table
 
 
+def talks(d):
+    """{string offset: [speaker id]} of the talk table; two shopkeepers can share a line."""
+    out = {}
+    for o in range(*TALKS, 8):
+        if is_pointer(u32(d, o + 4)):
+            ids = out.setdefault(u32(d, o + 4) - BASE, [])
+            if (who := u32(d, o) & 0xFF) not in ids:
+                ids.append(who)
+    return out
+
+
+def choices(d):
+    """{string offset: event number} of the choices an event offers (4th word of its entry in the event table)."""
+    lists = [(u32(d, EVENTS - BASE + 16 * n + 12), n) for n in range(EVENT_COUNT)]
+    out = dict(CODE_CHOICES)
+    for start, n in [*lists, *SHARED_CHOICES.items()]:
+        o = start - BASE
+        for _ in range(2 if start in SHARED_CHOICES else 8 if start else 0):
+            if not is_pointer(u32(d, o)):
+                break
+            out.setdefault(u32(d, o) - BASE, n)
+            o += 4
+    return out
+
+
 def speaker_slots(d):
     """[(speaker id, name string offset)]"""
     return [(i, u32(d, SPEAKERS - BASE + 4 * i) - BASE) for i in range(1, SPEAKER_COUNT)]
@@ -195,20 +224,25 @@ def speaker_fixes(d):
 
 def extract(d):
     """{path under script/: [entry]}. Every string is listed once: speaker names first, then each event's lines in
-    story order, then the rest by range."""
+    story order, then the rest by range: with its speaker when it is in the talk table, with its event when it is a
+    choice an event offers."""
     found = strings(d)
     every = {o: s for group in found.values() for o, s in group.items()}
     refs = references(d, {o: len(s) for o, s in every.items()})
     names = {i: decode(every[o]) for i, o in speaker_slots(d)}
     files, taken = {}, set()
+    talk = {o: " / ".join(dict.fromkeys(names[i] for i in ids if i in names)) for o, ids in talks(d).items()}
+    choice = choices(d)
 
-    def add(path, box, offset, speaker=""):
+    def add(path, box, offset, speaker="", event=None):
         if offset in taken or offset not in every:
             return
         taken.add(offset)
         e = {"id": f"{offset:06x}", "jp": decode(every[offset]), "en": "", "box": box}
         if speaker:
             e["speaker"] = speaker
+        if event is not None:
+            e["event"] = f"ev{event:03d}"
         e["slots"] = refs[offset]
         files.setdefault(path, []).append(e)
 
@@ -221,7 +255,7 @@ def extract(d):
         path = {"main": "system.json", "data": "data.json", "short": "short.json", "grid": "grid.json",
                 "save": "save.json"}[name]
         for o in found[name]:
-            add(path, box, o)
+            add(path, box, o, talk.get(o, ""), choice.get(o))
     return files
 
 

@@ -71,7 +71,7 @@ No thee and thou, no inversions. Weight comes from short declaratives and exact 
 | **Mer** | ～わ, ～のよ, そ。 | Chatty and wronged, moves on fast | 02c454 さすがに４０年近くも牢に繋がれてるときついわ -> Nearly forty years on a chain does wear a girl out. |
 | **Folken** | 俺; 嬢ちゃん; おう, ～ぜ, ガハハッ | "Missy", loud and generous. ガハハッ = "Gahaha!" every time | 02e590 嬢ちゃんのその笑顔がお代だ。ガハハッ -> That smile of yours is all the pay I need, missy. Gahaha! |
 | **Filey** | 私, おまえさん; ～だよ, ～さ | Motherly tradeswoman: "dear", "leave it to me" | 029ddc 大丈夫！私に任せときな！ -> Don't you worry! Leave it to me! |
-| **Aile**, **Michelle** | own name for "I", だよ, ねぇねぇ | Whole short sentences, excited "and"s. Use "I", not their name, except once for charm | 02ef88 ねぇねぇ見て見てきれいでしょ？ -> Look, look! Isn't it pretty? |
+| **Aile**, **Michelle** | own name for "I", だよ, ねぇねぇ | Whole short sentences, excited "and"s. Use "I", not their name, except once for charm. Michelle's parents are Mama and Papa | 02ef88 ねぇねぇ見て見てきれいでしょ？ -> Look, look! Isn't it pretty? |
 | **Rosetta** | まぁまぁ, あら, ～のね, ～下さい | "Oh my", brisk kindness | 018f30 困ったときはね、みんな助け[n]合うものなのよ -> When someone's in trouble, we all help each other. |
 | **Mayla** | ～の, ～わ, ふふふ | Sweet, sunny, too busy to listen | 02861c それじゃお手伝いに来てくれたのね？ -> Oh, so you're here to help! |
 | **Jean** | 私, 君; ～よ, ～かね | Affable man of means. ノアさん once he knows her | 01c440 よくわからずに契約したいのか？ -> You want a contract, and you don't know what for? |

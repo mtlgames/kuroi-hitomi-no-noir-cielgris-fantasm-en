@@ -3515,7 +3515,7 @@
  {
   "id": "0030e0",
   "jp": "【体力回復薬　：最大値の５０％回復】[n]魔法使いさん達が作っている、病気やケガを治す薬。あまり美味しくない。",
-  "en": "<Healing Medicine: Restores 50% of max HP>[n]Medicine wizards make to cure illness and injuries. Doesn't taste very good.",
+  "en": "<Healing Medicine: Restores 50% of maximum HP>[n]Medicine wizards make to cure illness and injuries. Doesn't taste very good.",
   "box": "data",
   "slots": [
    "w:0b8bb8"
@@ -3677,7 +3677,7 @@
  {
   "id": "003408",
   "jp": "【弱性毒薬　　：最大値の５０％減少】[n]闇に生きる魔導士さん達が作っているという噂。死ぬことは無いみたいだけど…",
-  "en": "<Weak Poison: Lose 50% of max HP>[n]Rumor has it sorcerers who live in the shadows make it. It won't kill you, apparently, but...",
+  "en": "<Weak Poison: Lose 50% of maximum HP>[n]Rumor has it sorcerers who live in the shadows make it. It won't kill you, apparently, but...",
   "box": "data",
   "slots": [
    "w:0b8c48"
