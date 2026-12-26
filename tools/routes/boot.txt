@@ -1,0 +1,2 @@
+# cold boot, no input, to the title menu (up by frame 4200)
+4500 -

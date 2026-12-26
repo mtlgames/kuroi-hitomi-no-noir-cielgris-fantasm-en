@@ -12,4 +12,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `boot.md` | black boot in PCSX-Redux and its fix, file loader, libcd addresses, disc rebuild | verified, cause of the drop guessed |
