@@ -1,0 +1,313 @@
+[
+ {
+  "id": "02d0e0",
+  "jp": "（あっ！デュランさんだ！）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fab5c"
+  ]
+ },
+ {
+  "id": "02d0cc",
+  "jp": "デュランさ～ん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fab64",
+   "w:0fab8c"
+  ]
+ },
+ {
+  "id": "02d098",
+  "jp": "やぁ、ノアさん。[n]いや～、先日はどうもすいません",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0fab6c"
+  ]
+ },
+ {
+  "id": "02d064",
+  "jp": "私としたことが、つまらない話しを長々としてしまい…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0fab74"
+  ]
+ },
+ {
+  "id": "02d044",
+  "jp": "それそれ、その話なんですよ～",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fab7c"
+  ]
+ },
+ {
+  "id": "02cffc",
+  "jp": "（あれ？デュランさんだ…[n]そういえば水恐怖症、本当に治ってるかなぁ）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fab84"
+  ]
+ },
+ {
+  "id": "02cfc4",
+  "jp": "やぁ、ノアさん。お久しぶりですね。[n]最近はどうですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0fab94"
+  ]
+ },
+ {
+  "id": "02cf70",
+  "jp": "はい、おかげさまで。[n]ところでデュランさん、以前水恐怖症の話をされていましたよね？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fab9c"
+  ]
+ },
+ {
+  "id": "02cf08",
+  "jp": "水恐怖症…あ、あっははは、あの話[n]ですか。その節は私の話につき合わせてしまい、申し訳ありませんでした",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0faba4"
+  ]
+ },
+ {
+  "id": "02cee8",
+  "jp": "いえ、その話しの事なんです！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fabac"
+  ]
+ },
+ {
+  "id": "02ced0",
+  "jp": "え？その話が…何か？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0fabb4"
+  ]
+ },
+ {
+  "id": "02ceb0",
+  "jp": "聞いて下さいよ～デュランさん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fabbc"
+  ]
+ },
+ {
+  "id": "02ce78",
+  "jp": "私たまたまニーケ村で幽霊屋敷の調査を頼まれたんですよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fabc4"
+  ]
+ },
+ {
+  "id": "02ce68",
+  "jp": "そうしたら…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fabcc"
+  ]
+ },
+ {
+  "id": "02ce58",
+  "jp": "そうしたら…？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0fabd4"
+  ]
+ },
+ {
+  "id": "02ce20",
+  "jp": "デュランさんに呪いをかけた人魚に会う事ができたんです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fabdc"
+  ]
+ },
+ {
+  "id": "02cdd0",
+  "jp": "その人魚…メールさんっていうんですが廃屋の地下牢に閉じこめられていたん[n]です",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fabe4"
+  ]
+ },
+ {
+  "id": "02cd9c",
+  "jp": "で、お礼にデュランさんの呪いを解いてもらったんです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fabec"
+  ]
+ },
+ {
+  "id": "02cd88",
+  "jp": "ほ、本当ですか！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0fabf4"
+  ]
+ },
+ {
+  "id": "02cd50",
+  "jp": "はい！…それから呪いをかけられた[n]理由もわかったんです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fabfc"
+  ]
+ },
+ {
+  "id": "02cd10",
+  "jp": "デュランさんのお父さんが怪我をした[n]メールさんを助けたんです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fac0c"
+  ]
+ },
+ {
+  "id": "02cce4",
+  "jp": "なぜ、それで呪いをかけられるような[n]目に…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0fac14"
+  ]
+ },
+ {
+  "id": "02ccc0",
+  "jp": "ええ、そこまでならよかったんですが",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fac1c"
+  ]
+ },
+ {
+  "id": "02cc70",
+  "jp": "その後デュランさんのお父さん、メールさんを地元の貴族に売ってしまったん[n]ですよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fac24"
+  ]
+ },
+ {
+  "id": "02cc4c",
+  "jp": "何ですって！私の父がそんなことを…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0fac2c"
+  ]
+ },
+ {
+  "id": "02cbe8",
+  "jp": "…多分しようがなかったんですよ…。[n]その時婚約していた恋人…デュランさんのお母さんが大変な病気で…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fac34"
+  ]
+ },
+ {
+  "id": "02cbd0",
+  "jp": "その薬代を作るために…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fac3c"
+  ]
+ },
+ {
+  "id": "02cba0",
+  "jp": "…そ、そうだったんですか。それで人魚の恨みを…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0fac44"
+  ]
+ },
+ {
+  "id": "02cb80",
+  "jp": "でも、これで全て解決しましたね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fac4c"
+  ]
+ },
+ {
+  "id": "02cb44",
+  "jp": "え、ええ…。ノアさんのお陰です。[n]ありがとうございました",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0fac54"
+  ]
+ },
+ {
+  "id": "02cb34",
+  "jp": "いいんですよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fac5c"
+  ]
+ }
+]

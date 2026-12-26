@@ -1,0 +1,252 @@
+[
+ {
+  "id": "02d4f0",
+  "jp": "こんにちはアイルちゃん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fad00"
+  ]
+ },
+ {
+  "id": "02d4c4",
+  "jp": "あ、泥だらけのお姉ちゃんだ！こんにちは！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アイル",
+  "slots": [
+   "w:0fad08"
+  ]
+ },
+ {
+  "id": "02d488",
+  "jp": "（ど、泥だらけって…[n]あ、あなたが泥をかけたんでしょうに）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fad10"
+  ]
+ },
+ {
+  "id": "02d470",
+  "jp": "え？お姉ちゃん…誰？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アイル",
+  "slots": [
+   "w:0fad18"
+  ]
+ },
+ {
+  "id": "02d438",
+  "jp": "（が～ん！…そ、そうか、しばらく会ってなかったし…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fad20"
+  ]
+ },
+ {
+  "id": "02d3f0",
+  "jp": "ほ、ほら、ずーっと前に、アイルちゃんのお母さんに服を作ってもらった…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fad28"
+  ]
+ },
+ {
+  "id": "02d3bc",
+  "jp": "あ～っ！思い出したっ！[n]泥だらけのお姉ちゃんだ～！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アイル",
+  "slots": [
+   "w:0fad30"
+  ]
+ },
+ {
+  "id": "02d3a0",
+  "jp": "あははっ、そ、そうそう！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fad38"
+  ]
+ },
+ {
+  "id": "02d368",
+  "jp": "（あ、あなたが泥をかけたんでしょうに……ま、いっか…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fad40"
+  ]
+ },
+ {
+  "id": "02d320",
+  "jp": "ねぇお姉ちゃん、雪って見たことある？…アイルね雪って見たことがないの",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アイル",
+  "slots": [
+   "w:0fad48"
+  ]
+ },
+ {
+  "id": "02d2bc",
+  "jp": "雪？ううん、お姉ちゃんも見たことなぁもっと、も～っと北のほうに行けば[n]雪が見られるっていうけど…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fad50"
+  ]
+ },
+ {
+  "id": "02d270",
+  "jp": "お姉ちゃん見たことないのかぁ…。[n]アイル…一度でいいから見てみたい[n]なぁ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アイル",
+  "slots": [
+   "w:0fad58"
+  ]
+ },
+ {
+  "id": "02d264",
+  "jp": "雪…ねぇ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fad60"
+  ]
+ },
+ {
+  "id": "02d23c",
+  "jp": "（魔法を組み合わせれば出来るかなぁ？）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fad68"
+  ]
+ },
+ {
+  "id": "02d218",
+  "jp": "うん！お姉ちゃんにいい考えがある！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fad70"
+  ]
+ },
+ {
+  "id": "02d1d8",
+  "jp": "もしかしたらアイルちゃんに雪を見せてあげられるかもしれないよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fad78"
+  ]
+ },
+ {
+  "id": "02d1cc",
+  "jp": "ホント！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アイル",
+  "slots": [
+   "w:0fad80"
+  ]
+ },
+ {
+  "id": "02d1a8",
+  "jp": "うん。お姉ちゃんの魔法を使えば…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fad88"
+  ]
+ },
+ {
+  "id": "02d194",
+  "jp": "早速やってみよう！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fad90"
+  ]
+ },
+ {
+  "id": "02d164",
+  "jp": "うわぁ～きれい！！これが雪…白くって冷たい！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アイル",
+  "slots": [
+   "w:0fada0"
+  ]
+ },
+ {
+  "id": "11aa0c",
+  "jp": "本当…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fada8"
+  ]
+ },
+ {
+  "id": "02d148",
+  "jp": "お姉ちゃん、ありがとう！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アイル",
+  "slots": [
+   "w:0fadb0"
+  ]
+ },
+ {
+  "id": "02d134",
+  "jp": "ううん、いいのよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fadb8"
+  ]
+ },
+ {
+  "id": "02d0fc",
+  "jp": "（いくら何でも雪を降らせるなんて…。[n]私には無理だわ）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fadc0"
+  ]
+ },
+ {
+  "id": "02d508",
+  "jp": "やっぱり無理",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セイルーン",
+  "slots": [
+   "w:0fadc8"
+  ]
+ }
+]

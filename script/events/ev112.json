@@ -1,0 +1,52 @@
+[
+ {
+  "id": "02ede8",
+  "jp": "カレン様！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbadc"
+  ]
+ },
+ {
+  "id": "02edd4",
+  "jp": "あらっ、ノアさん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fbae4"
+  ]
+ },
+ {
+  "id": "02eda8",
+  "jp": "カレン様…もうお体の方は大丈夫なんですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbaec"
+  ]
+ },
+ {
+  "id": "02ed88",
+  "jp": "えっ！？ええ…もうだいぶ前に…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fbaf4"
+  ]
+ },
+ {
+  "id": "02ed70",
+  "jp": "そうですか…よかった",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbafc"
+  ]
+ }
+]

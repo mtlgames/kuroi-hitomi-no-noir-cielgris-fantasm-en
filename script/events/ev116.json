@@ -1,0 +1,284 @@
+[
+ {
+  "id": "02f22c",
+  "jp": "こんにち…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbbb8"
+  ]
+ },
+ {
+  "id": "02f21c",
+  "jp": "ノ、ノアさん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ローゼッタ",
+  "slots": [
+   "w:0fbbc0"
+  ]
+ },
+ {
+  "id": "02f1e8",
+  "jp": "ミ、ミッシェルを…ミッシェルを見かけませんでした？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ローゼッタ",
+  "slots": [
+   "w:0fbbc8"
+  ]
+ },
+ {
+  "id": "02f1bc",
+  "jp": "見てないですけど…。どうかしたんですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbbd0"
+  ]
+ },
+ {
+  "id": "02f154",
+  "jp": "あの子が…いないんです、どこにも！[n]近所の子供たちに聞いたら、あの子が[n]村の外に行くのを見かけたって",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ローゼッタ",
+  "slots": [
+   "w:0fbbd8"
+  ]
+ },
+ {
+  "id": "02f114",
+  "jp": "村の外！？大変じゃないですか、村の外には魔獣がいるんですよ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbbe0"
+  ]
+ },
+ {
+  "id": "02f0bc",
+  "jp": "そ、そうなの。ノアさん！頼れるのは、あなただけなの。お願い！あの子を探して来て下さい！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ローゼッタ",
+  "slots": [
+   "w:0fbbe8"
+  ]
+ },
+ {
+  "id": "02f0ac",
+  "jp": "（いない…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbbf8"
+  ]
+ },
+ {
+  "id": "02f094",
+  "jp": "（ここにもいない…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbc00"
+  ]
+ },
+ {
+  "id": "02f06c",
+  "jp": "（どこにいるの？ミッシェルちゃん…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbc08"
+  ]
+ },
+ {
+  "id": "11aa34",
+  "jp": "！！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbc10",
+   "w:0fbf50",
+   "w:0fbf68"
+  ]
+ },
+ {
+  "id": "02f054",
+  "jp": "ミ、ミッシェルちゃん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbc18"
+  ]
+ },
+ {
+  "id": "02f028",
+  "jp": "あ～ノアお姉ちゃん！また来てくれたんだ～！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ミッシェル",
+  "slots": [
+   "w:0fbc20"
+  ]
+ },
+ {
+  "id": "02f00c",
+  "jp": "うん、そうよ。こんにちは",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbc28"
+  ]
+ },
+ {
+  "id": "02efe8",
+  "jp": "うんと、え～っと、ノアお姉ちゃん？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ミッシェル",
+  "slots": [
+   "w:0fbc30"
+  ]
+ },
+ {
+  "id": "02efd8",
+  "jp": "え？そ、そうよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbc38"
+  ]
+ },
+ {
+  "id": "02efbc",
+  "jp": "（忘れちゃってたのかな…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbc40"
+  ]
+ },
+ {
+  "id": "02ef88",
+  "jp": "ねぇねぇ見て見てきれいでしょ？[n]一生懸命作ったの",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ミッシェル",
+  "slots": [
+   "w:0fbc48"
+  ]
+ },
+ {
+  "id": "02ef70",
+  "jp": "これママにあげるんだ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ミッシェル",
+  "slots": [
+   "w:0fbc50"
+  ]
+ },
+ {
+  "id": "02ef54",
+  "jp": "よかった…。無事みたいね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbc58"
+  ]
+ },
+ {
+  "id": "02ef18",
+  "jp": "ねぇ、ミッシェルちゃん、お姉ちゃんと一緒にママの所に帰ろう",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbc60"
+  ]
+ },
+ {
+  "id": "11aa2c",
+  "jp": "うん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ミッシェル",
+  "slots": [
+   "w:0fbc68"
+  ]
+ },
+ {
+  "id": "02ef04",
+  "jp": "ママ、ただいま！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ミッシェル",
+  "slots": [
+   "w:0fbc70"
+  ]
+ },
+ {
+  "id": "02eef4",
+  "jp": "ミッシェル！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ローゼッタ",
+  "slots": [
+   "w:0fbc78"
+  ]
+ },
+ {
+  "id": "02eed8",
+  "jp": "…ノアさん、ありがとう！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ローゼッタ",
+  "slots": [
+   "w:0fbc80"
+  ]
+ },
+ {
+  "id": "02eeb4",
+  "jp": "いえ、いいんですよ、ローゼッタさん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbc88"
+  ]
+ },
+ {
+  "id": "02ee94",
+  "jp": "…ミッシェルちゃん、バイバイ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbc90"
+  ]
+ },
+ {
+  "id": "02ee74",
+  "jp": "バイバ～イ、ノアお姉ちゃん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ミッシェル",
+  "slots": [
+   "w:0fbc98"
+  ]
+ }
+]

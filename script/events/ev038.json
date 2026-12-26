@@ -1,0 +1,122 @@
+[
+ {
+  "id": "01adbc",
+  "jp": "ジーナさん、ちょっと聞きたいことが[n]あるんですけど…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2aa0"
+  ]
+ },
+ {
+  "id": "01adb0",
+  "jp": "なぁ～に？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジーナ",
+  "slots": [
+   "w:0f2aa8"
+  ]
+ },
+ {
+  "id": "01ad84",
+  "jp": "えっと…『蒼き月の遺跡』って知ってますか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2ab0"
+  ]
+ },
+ {
+  "id": "01ad6c",
+  "jp": "「『蒼き月の遺跡』？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジーナ",
+  "slots": [
+   "w:0f2ab8"
+  ]
+ },
+ {
+  "id": "01ad48",
+  "jp": "う～ん…。ゴメンねぇ、知らないわ～",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジーナ",
+  "slots": [
+   "w:0f2ac0"
+  ]
+ },
+ {
+  "id": "01ad38",
+  "jp": "そうですか…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2ac8"
+  ]
+ },
+ {
+  "id": "01acf0",
+  "jp": "そういうことって港にいるガルが詳しいんじゃないかな？港に行ってみれば？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジーナ",
+  "slots": [
+   "w:0f2ad0"
+  ]
+ },
+ {
+  "id": "11a758",
+  "jp": "港？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2ad8"
+  ]
+ },
+ {
+  "id": "01acc4",
+  "jp": "あれぇ？あなた…まだ港に行ってなかったの？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジーナ",
+  "slots": [
+   "w:0f2ae0"
+  ]
+ },
+ {
+  "id": "01acb8",
+  "jp": "は、はぁ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2ae8"
+  ]
+ },
+ {
+  "id": "01ac98",
+  "jp": "いい機会だから行ってみたら？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジーナ",
+  "slots": [
+   "w:0f2af0"
+  ]
+ },
+ {
+  "id": "01ac80",
+  "jp": "あっ、はい。そうします",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2af8"
+  ]
+ }
+]

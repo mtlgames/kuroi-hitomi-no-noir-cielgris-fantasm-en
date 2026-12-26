@@ -1,0 +1,724 @@
+[
+ {
+  "id": "11a1a4",
+  "jp": "？？？",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7aa4"
+  ]
+ },
+ {
+  "id": "11a19c",
+  "jp": "ノア",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7aa8",
+   "w:0e7aac"
+  ]
+ },
+ {
+  "id": "005bc8",
+  "jp": "ディスティーン",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ab0"
+  ]
+ },
+ {
+  "id": "005bbc",
+  "jp": "ベルナール",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ab4"
+  ]
+ },
+ {
+  "id": "005bb0",
+  "jp": "デュラン",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ab8"
+  ]
+ },
+ {
+  "id": "005ba4",
+  "jp": "セリエナ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7abc"
+  ]
+ },
+ {
+  "id": "005b98",
+  "jp": "ルーシア",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ac0"
+  ]
+ },
+ {
+  "id": "11a194",
+  "jp": "コペ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ac4"
+  ]
+ },
+ {
+  "id": "11a18c",
+  "jp": "ジェノ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ac8"
+  ]
+ },
+ {
+  "id": "005b8c",
+  "jp": "酒場の主人",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7acc"
+  ]
+ },
+ {
+  "id": "005b78",
+  "jp": "酒場のおばちゃん",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ad0"
+  ]
+ },
+ {
+  "id": "005b68",
+  "jp": "魔法屋の主人",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ad4"
+  ]
+ },
+ {
+  "id": "005b5c",
+  "jp": "道具屋主人",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ad8"
+  ]
+ },
+ {
+  "id": "11a184",
+  "jp": "グラン",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7adc"
+  ]
+ },
+ {
+  "id": "11a17c",
+  "jp": "ジーナ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ae0"
+  ]
+ },
+ {
+  "id": "11a174",
+  "jp": "ワイユ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ae4"
+  ]
+ },
+ {
+  "id": "005b50",
+  "jp": "エルアーノ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ae8"
+  ]
+ },
+ {
+  "id": "005b44",
+  "jp": "フォルケン",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7aec"
+  ]
+ },
+ {
+  "id": "005b38",
+  "jp": "ミッシェル",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7af0"
+  ]
+ },
+ {
+  "id": "005b2c",
+  "jp": "ローゼッタ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7af4"
+  ]
+ },
+ {
+  "id": "005b20",
+  "jp": "フィレイ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7af8"
+  ]
+ },
+ {
+  "id": "11a16c",
+  "jp": "バロン",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7afc"
+  ]
+ },
+ {
+  "id": "005b14",
+  "jp": "セイルーン",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b00"
+  ]
+ },
+ {
+  "id": "005b04",
+  "jp": "コルディア王",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b04"
+  ]
+ },
+ {
+  "id": "11a164",
+  "jp": "カレン",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b08"
+  ]
+ },
+ {
+  "id": "005af8",
+  "jp": "カディード",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b0c"
+  ]
+ },
+ {
+  "id": "005aec",
+  "jp": "ブランドル",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b10"
+  ]
+ },
+ {
+  "id": "11a15c",
+  "jp": "トム",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b14"
+  ]
+ },
+ {
+  "id": "11a154",
+  "jp": "ガル",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b18"
+  ]
+ },
+ {
+  "id": "005ae0",
+  "jp": "バイテス",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b1c"
+  ]
+ },
+ {
+  "id": "11a14c",
+  "jp": "魔神",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b20"
+  ]
+ },
+ {
+  "id": "005ad0",
+  "jp": "大地の女神ニル",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b24"
+  ]
+ },
+ {
+  "id": "11a144",
+  "jp": "門番",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b28"
+  ]
+ },
+ {
+  "id": "005ac0",
+  "jp": "ドンペルドン",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b2c"
+  ]
+ },
+ {
+  "id": "005ab4",
+  "jp": "酔っ払い",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b30"
+  ]
+ },
+ {
+  "id": "005aa4",
+  "jp": "飛びリスの子供",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b34"
+  ]
+ },
+ {
+  "id": "005a98",
+  "jp": "ボネボネ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b38"
+  ]
+ },
+ {
+  "id": "11a13c",
+  "jp": "トト",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b3c"
+  ]
+ },
+ {
+  "id": "11a134",
+  "jp": "ジャン",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b40"
+  ]
+ },
+ {
+  "id": "005a8c",
+  "jp": "ミレーヌ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b44"
+  ]
+ },
+ {
+  "id": "11a12c",
+  "jp": "商人",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b48"
+  ]
+ },
+ {
+  "id": "005a80",
+  "jp": "カルドレス",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b4c"
+  ]
+ },
+ {
+  "id": "11a124",
+  "jp": "魔竜",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b50"
+  ]
+ },
+ {
+  "id": "11a11c",
+  "jp": "羽妖精",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b54"
+  ]
+ },
+ {
+  "id": "005a6c",
+  "jp": "火竜ダルティフィス",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b58"
+  ]
+ },
+ {
+  "id": "005a5c",
+  "jp": "地竜バザルト",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b5c"
+  ]
+ },
+ {
+  "id": "005a4c",
+  "jp": "風竜ラファール",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b60"
+  ]
+ },
+ {
+  "id": "005a3c",
+  "jp": "水竜フルーヴ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b64"
+  ]
+ },
+ {
+  "id": "005a2c",
+  "jp": "風の女神エルザ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b68"
+  ]
+ },
+ {
+  "id": "005a18",
+  "jp": "火の女神アグリア",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b6c"
+  ]
+ },
+ {
+  "id": "005a08",
+  "jp": "水の女神エーナ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b70"
+  ]
+ },
+ {
+  "id": "11a114",
+  "jp": "メイラ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b74",
+   "w:0e7ba8"
+  ]
+ },
+ {
+  "id": "0059fc",
+  "jp": "アトレッタ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b78"
+  ]
+ },
+ {
+  "id": "11a10c",
+  "jp": "盗賊",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b7c"
+  ]
+ },
+ {
+  "id": "11a104",
+  "jp": "男の声",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b80"
+  ]
+ },
+ {
+  "id": "11a0fc",
+  "jp": "女の声",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b84"
+  ]
+ },
+ {
+  "id": "11a0f4",
+  "jp": "アイル",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b88"
+  ]
+ },
+ {
+  "id": "11a0ec",
+  "jp": "男の子",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b8c"
+  ]
+ },
+ {
+  "id": "11a0e4",
+  "jp": "女の子",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b90"
+  ]
+ },
+ {
+  "id": "0059f0",
+  "jp": "おじさん",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b94"
+  ]
+ },
+ {
+  "id": "0059e4",
+  "jp": "おばさん",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b98"
+  ]
+ },
+ {
+  "id": "11a0dc",
+  "jp": "人魚",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7b9c"
+  ]
+ },
+ {
+  "id": "11a0d4",
+  "jp": "メール",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ba0"
+  ]
+ },
+ {
+  "id": "0059d8",
+  "jp": "おばあさん",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7ba4"
+  ]
+ },
+ {
+  "id": "0059cc",
+  "jp": "宝玉の精",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7bac"
+  ]
+ },
+ {
+  "id": "0059c0",
+  "jp": "ノアのお腹",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7bb0"
+  ]
+ },
+ {
+  "id": "0059b4",
+  "jp": "おじいさん",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7bb4"
+  ]
+ },
+ {
+  "id": "11a0cc",
+  "jp": "白い竜",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7bb8"
+  ]
+ },
+ {
+  "id": "0059a0",
+  "jp": "神竜シエルグリス",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7bbc"
+  ]
+ },
+ {
+  "id": "005994",
+  "jp": "チンピラＡ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7bc0"
+  ]
+ },
+ {
+  "id": "005988",
+  "jp": "チンピラＢ",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7bc4"
+  ]
+ },
+ {
+  "id": "11a0c4",
+  "jp": "男の人",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7bc8"
+  ]
+ },
+ {
+  "id": "11a0bc",
+  "jp": "女の人",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7bcc"
+  ]
+ },
+ {
+  "id": "00597c",
+  "jp": "巨大な竜",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7bd0"
+  ]
+ },
+ {
+  "id": "005970",
+  "jp": "男の子の声",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7bd4"
+  ]
+ },
+ {
+  "id": "005964",
+  "jp": "女の子の声",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7bd8"
+  ]
+ },
+ {
+  "id": "11a0b4",
+  "jp": "受付嬢",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7bdc"
+  ]
+ },
+ {
+  "id": "11a0ac",
+  "jp": "黒騎士",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7be0"
+  ]
+ },
+ {
+  "id": "005958",
+  "jp": "お兄さん",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7be4"
+  ]
+ },
+ {
+  "id": "00594c",
+  "jp": "お姉さん",
+  "en": "",
+  "box": "speaker",
+  "slots": [
+   "w:0e7be8"
+  ]
+ }
+]

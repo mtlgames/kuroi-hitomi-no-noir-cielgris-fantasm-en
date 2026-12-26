@@ -1,0 +1,193 @@
+[
+ {
+  "id": "02fc1c",
+  "jp": "ねぇ、トト。そういえばまだ海に行った事無かったね。[n]今から行ってみようか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc09c"
+  ]
+ },
+ {
+  "id": "02fc10",
+  "jp": "みゅー！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0fc0a4"
+  ]
+ },
+ {
+  "id": "02fbf4",
+  "jp": "よし！じゃあ行ってみよう！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc0ac"
+  ]
+ },
+ {
+  "id": "02fbdc",
+  "jp": "うわぁ～海だよ！トト！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc0b4"
+  ]
+ },
+ {
+  "id": "02fbcc",
+  "jp": "みゅうみゅう！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0fc0bc"
+  ]
+ },
+ {
+  "id": "02fb94",
+  "jp": "（あれ？あそこにいるのは確か…漁師のバイテスさん…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc0c4"
+  ]
+ },
+ {
+  "id": "02fb58",
+  "jp": "およっ？ノアさんじゃねえか！[n]どうしたんだい、こんな所で",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バイテス",
+  "slots": [
+   "w:0fc0cc"
+  ]
+ },
+ {
+  "id": "02fb34",
+  "jp": "ええ…ちょっと海が見たかったから…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc0d4"
+  ]
+ },
+ {
+  "id": "02fafc",
+  "jp": "海が見たいって？へぇ～そんなこと思う人もいるんだなぁ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バイテス",
+  "slots": [
+   "w:0fc0dc"
+  ]
+ },
+ {
+  "id": "02faf0",
+  "jp": "そうだ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バイテス",
+  "slots": [
+   "w:0fc0e4"
+  ]
+ },
+ {
+  "id": "02fab0",
+  "jp": "今から漁に出る所なんだが、どうだい？ノアさんも一緒に行くかい？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バイテス",
+  "slots": [
+   "w:0fc0ec"
+  ]
+ },
+ {
+  "id": "02fa78",
+  "jp": "今回はちょっと手こずりそうなんでな。手伝ってほしいんだ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バイテス",
+  "slots": [
+   "w:0fc0f4"
+  ]
+ },
+ {
+  "id": "02fa60",
+  "jp": "（どうしようかな？）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc0fc"
+  ]
+ },
+ {
+  "id": "02fa3c",
+  "jp": "じ、じゃあ連れていってもらおうかな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc104"
+  ]
+ },
+ {
+  "id": "02f9f4",
+  "jp": "おう！じゃあよろしく頼むぜ。ちゃんと釣った魚の分は銀貨を支払うからさ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バイテス",
+  "slots": [
+   "w:0fc10c"
+  ]
+ },
+ {
+  "id": "02f9c4",
+  "jp": "俺はいつもここにいるから、また今度手伝ってくれ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バイテス",
+  "slots": [
+   "w:0fc114"
+  ]
+ },
+ {
+  "id": "02f9b8",
+  "jp": "じゃあな！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バイテス",
+  "slots": [
+   "w:0fc11c",
+   "w:0fc12c"
+  ]
+ },
+ {
+  "id": "02f978",
+  "jp": "そうか…。じゃあ俺はいつもここにいるから、また今度手伝ってくれ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バイテス",
+  "slots": [
+   "w:0fc124"
+  ]
+ },
+ {
+  "id": "02fc68",
+  "jp": "行かない",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "チンピラＡ",
+  "slots": [
+   "w:0fc134"
+  ]
+ }
+]

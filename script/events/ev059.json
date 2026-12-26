@@ -1,0 +1,102 @@
+[
+ {
+  "id": "01fbec",
+  "jp": "おおっ、お嬢ちゃん。そうだ、覚えてるかい？前にお嬢ちゃんに譲ってもらった王様の暗殺計画書がな…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酒場の主人",
+  "slots": [
+   "w:0f4f04"
+  ]
+ },
+ {
+  "id": "01fbd8",
+  "jp": "あ、暗殺計画書が？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f4f0c"
+  ]
+ },
+ {
+  "id": "01fbc0",
+  "jp": "王宮に持っていったら…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酒場の主人",
+  "slots": [
+   "w:0f4f14"
+  ]
+ },
+ {
+  "id": "01fba8",
+  "jp": "も、持っていったら？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f4f1c"
+  ]
+ },
+ {
+  "id": "01fb74",
+  "jp": "褒美として、なんと銀貨１００００枚も貰ったんだよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酒場の主人",
+  "slots": [
+   "w:0f4f24"
+  ]
+ },
+ {
+  "id": "01fb5c",
+  "jp": "い、１００００枚！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f4f2c"
+  ]
+ },
+ {
+  "id": "01fb38",
+  "jp": "だって、あれ…銀貨２０００枚で…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f4f34"
+  ]
+ },
+ {
+  "id": "01fb04",
+  "jp": "おっと、お嬢ちゃん商売ってのは[n]そういうモンだよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酒場の主人",
+  "slots": [
+   "w:0f4f3c"
+  ]
+ },
+ {
+  "id": "01faf4",
+  "jp": "そ、そんなぁ～",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f4f44"
+  ]
+ },
+ {
+  "id": "01fadc",
+  "jp": "ま、恨みっこなしだよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酒場の主人",
+  "slots": [
+   "w:0f4f4c"
+  ]
+ }
+]

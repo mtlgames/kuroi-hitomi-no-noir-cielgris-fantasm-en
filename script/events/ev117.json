@@ -1,0 +1,102 @@
+[
+ {
+  "id": "02f3a4",
+  "jp": "あ～、ノアお姉ちゃん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ミッシェル",
+  "slots": [
+   "w:0fbdb0"
+  ]
+ },
+ {
+  "id": "02f368",
+  "jp": "ママはお買い物に行ってるよ。[n]ミッシェルね～、お留守番なの",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ミッシェル",
+  "slots": [
+   "w:0fbdb8"
+  ]
+ },
+ {
+  "id": "02f344",
+  "jp": "えらいね～。一人で寂しくなかった？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbdc0"
+  ]
+ },
+ {
+  "id": "02f308",
+  "jp": "ううん。寂しくなかったよ。だってママすぐに帰ってくるもん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ミッシェル",
+  "slots": [
+   "w:0fbdc8"
+  ]
+ },
+ {
+  "id": "02f2e4",
+  "jp": "…でもパパはあんまり帰ってこない",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ミッシェル",
+  "slots": [
+   "w:0fbdd0"
+  ]
+ },
+ {
+  "id": "02f2cc",
+  "jp": "（ミッシェルちゃん…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbdd8"
+  ]
+ },
+ {
+  "id": "02f2bc",
+  "jp": "（…そうだ！）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbde0"
+  ]
+ },
+ {
+  "id": "02f264",
+  "jp": "それじゃお姉ちゃんが今度パパにあったら、ちゃんと帰って来るように言っておいてあげるね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbde8"
+  ]
+ },
+ {
+  "id": "02f24c",
+  "jp": "ホント！？わぁ～い！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ミッシェル",
+  "slots": [
+   "w:0fbdf0"
+  ]
+ },
+ {
+  "id": "02f238",
+  "jp": "ねっ！元気出して！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbdf8"
+  ]
+ }
+]

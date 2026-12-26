@@ -1,0 +1,242 @@
+[
+ {
+  "id": "02b028",
+  "jp": "（…もうそろそろお昼にしよう。どこかに美味しそうなお店ないかな？）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fa044"
+  ]
+ },
+ {
+  "id": "02b018",
+  "jp": "（え～っと…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fa04c"
+  ]
+ },
+ {
+  "id": "02afe4",
+  "jp": "（ん？あの子よそ見しながらあんな[n]　に走ったら…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fa054"
+  ]
+ },
+ {
+  "id": "11a9b8",
+  "jp": "あっ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fa05c"
+  ]
+ },
+ {
+  "id": "02afbc",
+  "jp": "（やっぱり転んだ。しょうがないなぁ）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fa064"
+  ]
+ },
+ {
+  "id": "02afa8",
+  "jp": "…う、うわぁ～ん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の子",
+  "slots": [
+   "w:0fa06c"
+  ]
+ },
+ {
+  "id": "02af90",
+  "jp": "どこか痛いところは？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fa074"
+  ]
+ },
+ {
+  "id": "02af84",
+  "jp": "うわぁ～ん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の子",
+  "slots": [
+   "w:0fa07c"
+  ]
+ },
+ {
+  "id": "02af64",
+  "jp": "痛くない、痛くない、大丈夫よ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fa084"
+  ]
+ },
+ {
+  "id": "02af54",
+  "jp": "うわぁ～～ん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の子",
+  "slots": [
+   "w:0fa08c"
+  ]
+ },
+ {
+  "id": "02af30",
+  "jp": "（だめ全然泣きやんでくれない…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fa094"
+  ]
+ },
+ {
+  "id": "02af0c",
+  "jp": "あら、どうしたのこんなところで？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0fa09c"
+  ]
+ },
+ {
+  "id": "02aef4",
+  "jp": "あっ、セリエナさん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fa0a4"
+  ]
+ },
+ {
+  "id": "02aed0",
+  "jp": "なに？あなた子供一人あやせないの？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0fa0ac"
+  ]
+ },
+ {
+  "id": "02aeac",
+  "jp": "しょうがないわね。私に任せなさい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0fa0b4"
+  ]
+ },
+ {
+  "id": "02ae94",
+  "jp": "お姉さんの目を見るのよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0fa0bc"
+  ]
+ },
+ {
+  "id": "02ae5c",
+  "jp": "そういい子ね。大丈夫よ、安心して。[n]どう？まだ痛い？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0fa0c4"
+  ]
+ },
+ {
+  "id": "02ae48",
+  "jp": "…えっぐ…えっぐ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の子",
+  "slots": [
+   "w:0fa0cc"
+  ]
+ },
+ {
+  "id": "02ae2c",
+  "jp": "…だ……だい…じょうぶ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の子",
+  "slots": [
+   "w:0fa0d4"
+  ]
+ },
+ {
+  "id": "02ae1c",
+  "jp": "もう大丈夫よね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0fa0dc"
+  ]
+ },
+ {
+  "id": "02ae08",
+  "jp": "…と、こんな感じ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0fa0e4"
+  ]
+ },
+ {
+  "id": "02ade4",
+  "jp": "あなた意外とダメなのね、こういうの",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0fa0ec"
+  ]
+ },
+ {
+  "id": "02ad94",
+  "jp": "（がーん！そ、そんなぁ～[n]子供あやすの、結構得意だと思っていたんだけどなぁ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fa0f4"
+  ]
+ },
+ {
+  "id": "02ad88",
+  "jp": "大丈夫？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fa0fc"
+  ]
+ }
+]

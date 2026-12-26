@@ -4,6 +4,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root; once per clone: `git config core.hooksPath tools/hooks`)
 - Build:    `python -X utf8 tools/build.py`  -> build/noir_en.bin/.cue (checks the dump against `rom.sha1`, unpacks to `work/disc/` if missing; `--identity` = no edits, must equal the dump)
+- Extract:  `python -X utf8 tools/gametext.py dump`  -> `script/*.json` (keeps the English already there)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/run_emu.py build/noir_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Release:  `python -X utf8 tools/release.py --version 1.0`  (not written yet: phase 9; patch + verify, never publish without the user)

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "0129ac",
+  "jp": "ねぇ、トト…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef66c"
+  ]
+ },
+ {
+  "id": "11a658",
+  "jp": "みゅ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0ef674"
+  ]
+ },
+ {
+  "id": "012964",
+  "jp": "怪我もすっかりなおったし、森が恋しくなったら、いつでも戻っていいんだよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef67c"
+  ]
+ },
+ {
+  "id": "012954",
+  "jp": "みぃみぃ…？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0ef684"
+  ]
+ },
+ {
+  "id": "012918",
+  "jp": "違うの。別にあなたのこと嫌いになったわけじゃないの。ただ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef68c"
+  ]
+ },
+ {
+  "id": "0128d8",
+  "jp": "ただ、あなたがさみしい思いをしてるんじゃないかなって思ったの",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef694"
+  ]
+ },
+ {
+  "id": "0128cc",
+  "jp": "みぅみぅ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0ef69c"
+  ]
+ },
+ {
+  "id": "01289c",
+  "jp": "ホント？ホントに私と一緒にいるのが楽しいの？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef6a4"
+  ]
+ },
+ {
+  "id": "11a650",
+  "jp": "みう！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0ef6ac"
+  ]
+ },
+ {
+  "id": "012888",
+  "jp": "…ありがとう、トト",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef6b4"
+  ]
+ },
+ {
+  "id": "012868",
+  "jp": "じゃあ、これからもよろしくね！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef6bc"
+  ]
+ },
+ {
+  "id": "01285c",
+  "jp": "みゅ～！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0ef6c4"
+  ]
+ }
+]

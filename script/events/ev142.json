@@ -1,0 +1,568 @@
+[
+ {
+  "id": "034f98",
+  "jp": "（あれ？ルーシアちゃん…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdcd4"
+  ]
+ },
+ {
+  "id": "034f4c",
+  "jp": "（あっ！そういえば…シエルグリスのこと調べてあげるって言ったきりだった…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdcdc"
+  ]
+ },
+ {
+  "id": "034f1c",
+  "jp": "（でも、私も色々あったし…[n]仕方ないよね…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdce4"
+  ]
+ },
+ {
+  "id": "034ee4",
+  "jp": "こんにちは、ルーシアちゃん。今日は[n]ここに泊まるの？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdcec"
+  ]
+ },
+ {
+  "id": "034eb4",
+  "jp": "うん。…お店の人がワーズも泊めても[n]いいって",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ルーシア",
+  "slots": [
+   "w:0fdcf4"
+  ]
+ },
+ {
+  "id": "034e6c",
+  "jp": "良かったね！[n]そういえば、あれから何か分かった？[n]シエルグリスのこと",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdcfc"
+  ]
+ },
+ {
+  "id": "11aaf4",
+  "jp": "……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ルーシア",
+  "slots": [
+   "w:0fdd04",
+   "w:0fdd3c",
+   "w:0fde4c",
+   "w:0fde5c",
+   "w:0fe098",
+   "w:0fe0c0",
+   "w:0fe0d8",
+   "w:0fe100",
+   "w:0fe46c",
+   "w:0fe564",
+   "w:0fe5c4",
+   "w:0fe624"
+  ]
+ },
+ {
+  "id": "034e24",
+  "jp": "そっか…。[n]あ、そうだ！今日、お姉ちゃんも一緒に泊まってもいいかな？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdd0c"
+  ]
+ },
+ {
+  "id": "11aaec",
+  "jp": "…うん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ルーシア",
+  "slots": [
+   "w:0fdd14"
+  ]
+ },
+ {
+  "id": "034db8",
+  "jp": "…なんだか私たちが初めて会ったときのこと思い出しちゃった。確かあのときもこうして二人で宿に泊まったんだよね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdd1c"
+  ]
+ },
+ {
+  "id": "034dac",
+  "jp": "…ワーズも",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ルーシア",
+  "slots": [
+   "w:0fdd24"
+  ]
+ },
+ {
+  "id": "034d98",
+  "jp": "そう、ワーズもね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdd2c"
+  ]
+ },
+ {
+  "id": "11aae8",
+  "jp": "…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdd34",
+   "w:0fe090",
+   "w:0fe0f8",
+   "w:0fe55c"
+  ]
+ },
+ {
+  "id": "034d64",
+  "jp": "…そ、そろそろ寝ようか？あんまり話すことないし…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdd44"
+  ]
+ },
+ {
+  "id": "11aae0",
+  "jp": "うん…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ルーシア",
+  "slots": [
+   "w:0fdd4c"
+  ]
+ },
+ {
+  "id": "034d4c",
+  "jp": "それじゃ、おやすみ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdd54"
+  ]
+ },
+ {
+  "id": "034d34",
+  "jp": "（う…、ううん……）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdd5c"
+  ]
+ },
+ {
+  "id": "034d24",
+  "jp": "（何だろう…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdd64"
+  ]
+ },
+ {
+  "id": "034cfc",
+  "jp": "（どうしてこんなに悲しいんだろう…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdd6c"
+  ]
+ },
+ {
+  "id": "034cd4",
+  "jp": "（お母さん…。お父さん…。会いたい…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ルーシア",
+  "slots": [
+   "w:0fdd74"
+  ]
+ },
+ {
+  "id": "034cb8",
+  "jp": "（ルーシアちゃんの声……）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdd7c"
+  ]
+ },
+ {
+  "id": "034c9c",
+  "jp": "（私……今どこにいるの？）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdd84"
+  ]
+ },
+ {
+  "id": "034c4c",
+  "jp": "そこにいるのはノアか…？どうやら君はルーシアの夢の中に紛れ込んでしまったようだ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "slots": [
+   "w:0fdd8c"
+  ]
+ },
+ {
+  "id": "034c40",
+  "jp": "（誰…？）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdd94"
+  ]
+ },
+ {
+  "id": "034c14",
+  "jp": "私の名はシエルグリス。また会ったな、ノア…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "白い竜",
+  "slots": [
+   "w:0fdd9c"
+  ]
+ },
+ {
+  "id": "034bcc",
+  "jp": "シエルグリス…あなたがこの世界の…創造主と言われているシエルグリス…？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdda4"
+  ]
+ },
+ {
+  "id": "034ba0",
+  "jp": "そうだ…。そしてあの魔神の片割れでもある…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "神竜シエルグリス",
+  "slots": [
+   "w:0fddac"
+  ]
+ },
+ {
+  "id": "11aad8",
+  "jp": "！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fddb4"
+  ]
+ },
+ {
+  "id": "034b90",
+  "jp": "どういうこと？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fddbc"
+  ]
+ },
+ {
+  "id": "034b3c",
+  "jp": "…私はかつて一人の神だった。…そしてその中には私と、あの魔神の精神体が共存していた",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "神竜シエルグリス",
+  "slots": [
+   "w:0fddc4"
+  ]
+ },
+ {
+  "id": "034ad0",
+  "jp": "その中で私は光や善の精神を受け持ち、魔神は闇と悪の精神を受け持っていた。だが魔神はそれに耐えられなかった",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "神竜シエルグリス",
+  "slots": [
+   "w:0fddcc"
+  ]
+ },
+ {
+  "id": "034ac4",
+  "jp": "（……）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fddd4",
+   "w:0fe928"
+  ]
+ },
+ {
+  "id": "034a68",
+  "jp": "…常に光の中にいた私を恨めしく思った魔神は私から離れようとした。だが、元々我々は二人で一人",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "神竜シエルグリス",
+  "slots": [
+   "w:0fdddc"
+  ]
+ },
+ {
+  "id": "034a04",
+  "jp": "我々がそれぞれ分離したとき、今まで[n]持っていた、世界をも創造できた力も…同時に消え失せてしまった…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "神竜シエルグリス",
+  "slots": [
+   "w:0fdde4"
+  ]
+ },
+ {
+  "id": "0349f4",
+  "jp": "（そんな…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fddec"
+  ]
+ },
+ {
+  "id": "034994",
+  "jp": "（だって…ルーシアちゃんはあなたの力でお父さんやお母さんを生き返らせよう…って…！…ずっと…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fddf4"
+  ]
+ },
+ {
+  "id": "034950",
+  "jp": "（お母さん…。お父さん…。会いたい…。お願い…シエルグリス……）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ルーシア",
+  "slots": [
+   "w:0fddfc"
+  ]
+ },
+ {
+  "id": "0348e8",
+  "jp": "…今の私には、世界を創造することは[n]おろか、人間一人の生命を創造する事すら出来ないのだ。すまない……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "神竜シエルグリス",
+  "slots": [
+   "w:0fde04"
+  ]
+ },
+ {
+  "id": "0348cc",
+  "jp": "（そ、そんなことって…！）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fde0c"
+  ]
+ },
+ {
+  "id": "034888",
+  "jp": "（神様なんでしょう？それじゃルーシアがあんまりにもかわいそう…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fde14"
+  ]
+ },
+ {
+  "id": "03483c",
+  "jp": "すまない……。だがこうして夢に出る事すらも…、私には力が残っていないのだ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "神竜シエルグリス",
+  "slots": [
+   "w:0fde1c"
+  ]
+ },
+ {
+  "id": "034820",
+  "jp": "（……そんな…ひどいよ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fde24"
+  ]
+ },
+ {
+  "id": "034810",
+  "jp": "すまない……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "神竜シエルグリス",
+  "slots": [
+   "w:0fde2c"
+  ]
+ },
+ {
+  "id": "0347e0",
+  "jp": "（そうだ、ルーシアちゃん！[n]…あれ、いない）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fde34"
+  ]
+ },
+ {
+  "id": "0347c8",
+  "jp": "ルーシアちゃーーーん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fde3c"
+  ]
+ },
+ {
+  "id": "0347b0",
+  "jp": "あっ、ルーシアちゃん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fde44",
+   "w:0fde94"
+  ]
+ },
+ {
+  "id": "03477c",
+  "jp": "ルーシアちゃん……。その…、シエルグリスのこと……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fde54"
+  ]
+ },
+ {
+  "id": "03473c",
+  "jp": "ルーシアちゃん…。気を落とさないで…きっと他にも方法があるよ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fde64"
+  ]
+ },
+ {
+  "id": "034720",
+  "jp": "…だから諦めちゃダメだよ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fde6c"
+  ]
+ },
+ {
+  "id": "034700",
+  "jp": "……ありがとう、お姉ちゃん…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ルーシア",
+  "slots": [
+   "w:0fde74"
+  ]
+ },
+ {
+  "id": "0346f0",
+  "jp": "私…諦めない…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ルーシア",
+  "slots": [
+   "w:0fde7c"
+  ]
+ },
+ {
+  "id": "0346dc",
+  "jp": "うん！そうだよ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fde84"
+  ]
+ },
+ {
+  "id": "0346a0",
+  "jp": "……私にはワーズがいるから…[n]ありがとう…。バ…バイバイ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ルーシア",
+  "slots": [
+   "w:0fde8c"
+  ]
+ },
+ {
+  "id": "03463c",
+  "jp": "（…あぁ…こんな事になるなら、もっと[n]シエルグリスのこと、ちゃんと調べて[n]あげておけば良かった…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fde9c"
+  ]
+ },
+ {
+  "id": "03461c",
+  "jp": "（…私、何やってるんだろ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fdea4"
+  ]
+ }
+]

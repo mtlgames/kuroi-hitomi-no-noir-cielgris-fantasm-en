@@ -1,0 +1,868 @@
+[
+ {
+  "id": "00f1f8",
+  "jp": "よいしょ…っと",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eda9c"
+  ]
+ },
+ {
+  "id": "00f1b4",
+  "jp": "ふぅ…いいお天気～！[n]あ～あ、水くみよりも…水遊びがしたいなぁ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edaa4"
+  ]
+ },
+ {
+  "id": "00f198",
+  "jp": "さてと、お昼の用意をして…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edaac"
+  ]
+ },
+ {
+  "id": "00f18c",
+  "jp": "ノ～ア～！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の子の声",
+  "slots": [
+   "w:0edab4"
+  ]
+ },
+ {
+  "id": "11a5d0",
+  "jp": "きゃ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edabc"
+  ]
+ },
+ {
+  "id": "00f150",
+  "jp": "も、もう～おどかさないでよ。[n]ディスティーンのいじわる！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edac4"
+  ]
+ },
+ {
+  "id": "00f100",
+  "jp": "あはは！ごめんごめん。[n]…ところでノア、あしたコリンの滝に[n]遊びに行かない？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edacc"
+  ]
+ },
+ {
+  "id": "00f0ec",
+  "jp": "えっ！？あ、うん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edad4"
+  ]
+ },
+ {
+  "id": "00f0c4",
+  "jp": "（独り言…聞こえちゃったのかなぁ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edadc"
+  ]
+ },
+ {
+  "id": "00f0b0",
+  "jp": "あした迎えに行くよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edae4"
+  ]
+ },
+ {
+  "id": "00f09c",
+  "jp": "じゃあね～ノア～！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edaec"
+  ]
+ },
+ {
+  "id": "11a5c8",
+  "jp": "ふぅ～",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edaf4",
+   "w:0ef370"
+  ]
+ },
+ {
+  "id": "00f080",
+  "jp": "う～ん、風が気持ちいい…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edafc"
+  ]
+ },
+ {
+  "id": "00f068",
+  "jp": "ノア～！早くおいでよ～",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edb04"
+  ]
+ },
+ {
+  "id": "00f058",
+  "jp": "えっ！あ、うん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edb0c"
+  ]
+ },
+ {
+  "id": "00f02c",
+  "jp": "よぉし！さ～て泳ぐぞ～。[n]ノアも泳ぐだろ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edb14"
+  ]
+ },
+ {
+  "id": "00f014",
+  "jp": "えっ！？えっと…あの…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edb1c"
+  ]
+ },
+ {
+  "id": "00efd4",
+  "jp": "（お、泳ぐつもり無かったから着替え…[n]持ってきてないよぉ～）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edb24"
+  ]
+ },
+ {
+  "id": "00efc0",
+  "jp": "どうしたのノア？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edb2c",
+   "w:0edbe4"
+  ]
+ },
+ {
+  "id": "00efac",
+  "jp": "ええ、ああ…うん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edb34"
+  ]
+ },
+ {
+  "id": "11a5c0",
+  "jp": "…ん？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edb3c",
+   "w:0edba4"
+  ]
+ },
+ {
+  "id": "00ef98",
+  "jp": "何かしら…あれ…？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edb44"
+  ]
+ },
+ {
+  "id": "00ef84",
+  "jp": "…え？あれって？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edb4c"
+  ]
+ },
+ {
+  "id": "00ef44",
+  "jp": "……ああ、本当だ。何だろうあの洞窟。今まであんなの無かったのに",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edb54"
+  ]
+ },
+ {
+  "id": "00ef20",
+  "jp": "そうだ！ちょっと入ってみようよノア",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edb5c"
+  ]
+ },
+ {
+  "id": "11a5b8",
+  "jp": "でも…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edb64"
+  ]
+ },
+ {
+  "id": "00ef10",
+  "jp": "大丈夫だよ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edb6c"
+  ]
+ },
+ {
+  "id": "00eee0",
+  "jp": "ね、ねえ。やっぱり戻ろうよ～[n]ディスティーン…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edb74"
+  ]
+ },
+ {
+  "id": "00eed0",
+  "jp": "大丈夫だって",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edb7c"
+  ]
+ },
+ {
+  "id": "00eeb4",
+  "jp": "（何か嫌な予感がする…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edb84"
+  ]
+ },
+ {
+  "id": "00eea4",
+  "jp": "ノア、早く！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edb8c"
+  ]
+ },
+ {
+  "id": "00ee98",
+  "jp": "う、うん…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edb94"
+  ]
+ },
+ {
+  "id": "00ee60",
+  "jp": "ほらっ、ディスティーン。もう行き止まりだよ。だから…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edb9c"
+  ]
+ },
+ {
+  "id": "00ee3c",
+  "jp": "この床…何か描いてある。何だろう…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edbac"
+  ]
+ },
+ {
+  "id": "11a5b0",
+  "jp": "！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edbb4",
+   "w:0edc94",
+   "w:0ee664"
+  ]
+ },
+ {
+  "id": "00ee24",
+  "jp": "ディスティーン…今の…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edbbc"
+  ]
+ },
+ {
+  "id": "00edf0",
+  "jp": "わからない…。[n]それよりノア、そこから離れるんだ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edbc4"
+  ]
+ },
+ {
+  "id": "00eddc",
+  "jp": "な、なに！？きゃ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edbcc"
+  ]
+ },
+ {
+  "id": "00edcc",
+  "jp": "ゴゴゴゴゴッ！",
+  "en": "",
+  "box": "dialogue",
+  "slots": [
+   "w:0edbd4"
+  ]
+ },
+ {
+  "id": "00edb0",
+  "jp": "お、おさまったみた…い！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edbdc"
+  ]
+ },
+ {
+  "id": "00eda4",
+  "jp": "……あっ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edbec"
+  ]
+ },
+ {
+  "id": "00ed8c",
+  "jp": "……１０００年ぶりか…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "slots": [
+   "w:0edbfc"
+  ]
+ },
+ {
+  "id": "00ed78",
+  "jp": "……ほぅ…人間…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "slots": [
+   "w:0edc04"
+  ]
+ },
+ {
+  "id": "00ed68",
+  "jp": "！？！？！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edc0c"
+  ]
+ },
+ {
+  "id": "00ed58",
+  "jp": "……人の子よ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "slots": [
+   "w:0edc14"
+  ]
+ },
+ {
+  "id": "00ed34",
+  "jp": "…我を封印から解いた事、感謝する…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "slots": [
+   "w:0edc1c"
+  ]
+ },
+ {
+  "id": "00ed1c",
+  "jp": "…褒美に…我が直々に…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "slots": [
+   "w:0edc24"
+  ]
+ },
+ {
+  "id": "00ed08",
+  "jp": "…死をくれてやる…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "slots": [
+   "w:0edc2c"
+  ]
+ },
+ {
+  "id": "00ece4",
+  "jp": "ノアー！逃げろーー！！でやぁぁぁ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edc34"
+  ]
+ },
+ {
+  "id": "00ecd8",
+  "jp": "フンッ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "slots": [
+   "w:0edc3c"
+  ]
+ },
+ {
+  "id": "00eccc",
+  "jp": "はっ！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edc44"
+  ]
+ },
+ {
+  "id": "00ecc0",
+  "jp": "か、体が…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ディスティーン",
+  "slots": [
+   "w:0edc4c"
+  ]
+ },
+ {
+  "id": "00eca4",
+  "jp": "ディ、ディスティーーーン！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edc54"
+  ]
+ },
+ {
+  "id": "00ec90",
+  "jp": "いやぁーーー！！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edc5c"
+  ]
+ },
+ {
+  "id": "00ec7c",
+  "jp": "…ふん、まぁいい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "slots": [
+   "w:0edc64"
+  ]
+ },
+ {
+  "id": "00ec48",
+  "jp": "人の子よ…おまえは生かしておいてやるふはははははっ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "slots": [
+   "w:0edc6c"
+  ]
+ },
+ {
+  "id": "00ec30",
+  "jp": "……ディス…ティーン…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edc74"
+  ]
+ },
+ {
+  "id": "11a5ac",
+  "jp": "…",
+  "en": "",
+  "box": "dialogue",
+  "slots": [
+   "w:0edc7c",
+   "w:0ee14c",
+   "w:0ee214",
+   "w:0ee2f4",
+   "w:0ee314",
+   "w:0ee49c",
+   "w:0eef90",
+   "w:0ef038"
+  ]
+ },
+ {
+  "id": "00ec1c",
+  "jp": "………ア…ノア…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "女の声",
+  "slots": [
+   "w:0edc8c"
+  ]
+ },
+ {
+  "id": "00ec04",
+  "jp": "………ノア…ここよ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "女の声",
+  "slots": [
+   "w:0edc9c"
+  ]
+ },
+ {
+  "id": "00ebf8",
+  "jp": "だ、誰！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edca4"
+  ]
+ },
+ {
+  "id": "00ebe0",
+  "jp": "私は…大地の女神ニル…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "女の人",
+  "slots": [
+   "w:0edcac"
+  ]
+ },
+ {
+  "id": "00ebcc",
+  "jp": "大地の…女神…様？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edcb4"
+  ]
+ },
+ {
+  "id": "00ebac",
+  "jp": "じゃあディスティーンを助けて！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edcbc"
+  ]
+ },
+ {
+  "id": "00eb74",
+  "jp": "ごめんなさいノア。私に彼を助ける力は無いわ…。ただ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0edcc4"
+  ]
+ },
+ {
+  "id": "11a5a4",
+  "jp": "ただ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edccc"
+  ]
+ },
+ {
+  "id": "00eb2c",
+  "jp": "教える事はできるわ。あの者は魔神。遙か昔、私と私の姉たちで封印した者",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0edcd4"
+  ]
+ },
+ {
+  "id": "00eb20",
+  "jp": "魔…神？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edcdc"
+  ]
+ },
+ {
+  "id": "00eac8",
+  "jp": "そうです。しかし時が経ち封印の力が[n]弱まったのでしょう。[n]魔神は復活してしまいました…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0edce4"
+  ]
+ },
+ {
+  "id": "00ea74",
+  "jp": "だから、魔神を倒せれば…もう一度封印できれば彼を助ける事ができるかもしれません…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0edcec"
+  ]
+ },
+ {
+  "id": "00ea64",
+  "jp": "本当ですかっ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edcf4"
+  ]
+ },
+ {
+  "id": "00ea50",
+  "jp": "約束はできません…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0edcfc"
+  ]
+ },
+ {
+  "id": "00e9f4",
+  "jp": "ですが、このまま魔神を放っておけば[n]彼だけでなく、沢山の人たちが命を[n]落とす事になります…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0edd04"
+  ]
+ },
+ {
+  "id": "00e9d0",
+  "jp": "…わかりました。私やってみます！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edd14"
+  ]
+ },
+ {
+  "id": "00e9b0",
+  "jp": "大変な…大変な旅になりますよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0edd1c"
+  ]
+ },
+ {
+  "id": "00e99c",
+  "jp": "覚悟はできています",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edd24"
+  ]
+ },
+ {
+  "id": "00e950",
+  "jp": "…そう。あなたは強い子ね。[n]わかりました。[n]私にできる精一杯の事ですが…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0edd2c"
+  ]
+ },
+ {
+  "id": "00e908",
+  "jp": "今あなたに魔法の力を授けました。しかし、今の力では到底魔神は倒せません",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0edd34"
+  ]
+ },
+ {
+  "id": "00e8c8",
+  "jp": "後はあなた自身が努力し成長して魔神を倒す力を手に入れて下さい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0edd3c"
+  ]
+ },
+ {
+  "id": "11a59c",
+  "jp": "はい！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edd44",
+   "w:0ee194",
+   "w:0ee714",
+   "w:0eed34",
+   "w:0ef204",
+   "w:0ef4f4",
+   "w:0ef5e4"
+  ]
+ },
+ {
+  "id": "00e88c",
+  "jp": "私はいつでもあなたを見守っています。挫けずに頑張って下さい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0edd4c"
+  ]
+ },
+ {
+  "id": "00e880",
+  "jp": "ニル様…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edd54"
+  ]
+ },
+ {
+  "id": "00e86c",
+  "jp": "……ディスティーン",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edd64"
+  ]
+ },
+ {
+  "id": "00e860",
+  "jp": "…絶対に…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edd6c"
+  ]
+ },
+ {
+  "id": "00e84c",
+  "jp": "…絶対に助けるから",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0edd74"
+  ]
+ }
+]

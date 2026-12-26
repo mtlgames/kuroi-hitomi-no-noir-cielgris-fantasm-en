@@ -1,0 +1,484 @@
+[
+ {
+  "id": "038f2c",
+  "jp": "さて、着いたぞ。星が出るのは夜だし、しばらく時間があるけど、どうする？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff3e4"
+  ]
+ },
+ {
+  "id": "038f18",
+  "jp": "……宿にいます…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff3ec"
+  ]
+ },
+ {
+  "id": "038ef4",
+  "jp": "そうか。じゃ、後で呼びに行くからな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff3f4"
+  ]
+ },
+ {
+  "id": "038ee8",
+  "jp": "……はい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff3fc"
+  ]
+ },
+ {
+  "id": "038ed0",
+  "jp": "ふぅ……。ねえ、トト…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff404"
+  ]
+ },
+ {
+  "id": "11abb0",
+  "jp": "みぅ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0ff40c"
+  ]
+ },
+ {
+  "id": "038e94",
+  "jp": "私…、本当にディスティーンを助ける[n]ことが出来るのかな…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff414"
+  ]
+ },
+ {
+  "id": "11aba8",
+  "jp": "みぅ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0ff41c",
+   "w:0ff574"
+  ]
+ },
+ {
+  "id": "038e88",
+  "jp": "…………",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff424"
+  ]
+ },
+ {
+  "id": "038e64",
+  "jp": "来たな、ちびちゃん。じゃ、行こうか",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff42c"
+  ]
+ },
+ {
+  "id": "11aba0",
+  "jp": "はい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff434"
+  ]
+ },
+ {
+  "id": "038e58",
+  "jp": "…！！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff43c"
+  ]
+ },
+ {
+  "id": "038e40",
+  "jp": "どうだい？…綺麗だろ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff444"
+  ]
+ },
+ {
+  "id": "038e1c",
+  "jp": "す…すごい…。こんなに沢山の星…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff44c"
+  ]
+ },
+ {
+  "id": "038dc4",
+  "jp": "空には本当は、こんなに沢山の星が[n]有るんだ。普段見えているのは、ほんの一握りの星だけだ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff454"
+  ]
+ },
+ {
+  "id": "11ab98",
+  "jp": "………",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff46c",
+   "w:0ff900"
+  ]
+ },
+ {
+  "id": "038d6c",
+  "jp": "本当はこんなに綺麗な星空なのに…[n]この本当の星空を知ってる人って意外と少ないんだよな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff474"
+  ]
+ },
+ {
+  "id": "038d20",
+  "jp": "頑張れば叶う事だって、ダメだと[n]思っていたら…叶わなくなってしまうものさ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff484"
+  ]
+ },
+ {
+  "id": "038cd8",
+  "jp": "いつも下ばっかり見て歩いていたらさ、こんな綺麗な星空は見れないだろ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff48c"
+  ]
+ },
+ {
+  "id": "11ab90",
+  "jp": "はい…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff494"
+  ]
+ },
+ {
+  "id": "038ccc",
+  "jp": "あ、あの…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff4a4"
+  ]
+ },
+ {
+  "id": "038cc0",
+  "jp": "何だい？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff4ac"
+  ]
+ },
+ {
+  "id": "038c6c",
+  "jp": "…ベルナールさんは、どうしてこんなに私に…その…色々と、良くしてくれるんですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff4b4"
+  ]
+ },
+ {
+  "id": "038c24",
+  "jp": "ははは、それは…ちびちゃんを見てると行動が危くて放っておけないからかな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff4bc"
+  ]
+ },
+ {
+  "id": "038c18",
+  "jp": "やっぱり…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff4c4"
+  ]
+ },
+ {
+  "id": "038bd4",
+  "jp": "それからな、ちびちゃんがとっても強い意志を持って行動しているからだ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff4cc"
+  ]
+ },
+ {
+  "id": "11ab88",
+  "jp": "え？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff4d4"
+  ]
+ },
+ {
+  "id": "038b90",
+  "jp": "崖から転がり落ちても、何度でも這い[n]上がってくるのを見ていると…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff4dc"
+  ]
+ },
+ {
+  "id": "038b54",
+  "jp": "なんだか親身になって…力になって[n]やりたいと思うものさ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff4e4"
+  ]
+ },
+ {
+  "id": "038b1c",
+  "jp": "ちびちゃん。今まで、ここまで諦めずに頑張ってきたんだろ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff4f4"
+  ]
+ },
+ {
+  "id": "038afc",
+  "jp": "これからも、自分を信じて頑張れ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff4fc"
+  ]
+ },
+ {
+  "id": "038aac",
+  "jp": "しっかり空を見て歩けば、必ず光は[n]見つかるさ。その手助けならいくらでもするから",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff504"
+  ]
+ },
+ {
+  "id": "038a90",
+  "jp": "……ありがとうございます…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff514"
+  ]
+ },
+ {
+  "id": "038a4c",
+  "jp": "ま、何にせよ、ちびちゃんにここの星空を見せる事ができて良かったよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff51c"
+  ]
+ },
+ {
+  "id": "038a14",
+  "jp": "ちびちゃんには、いつか見せたいって、思っていたからね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff524"
+  ]
+ },
+ {
+  "id": "038a00",
+  "jp": "ベルナールさん……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff52c"
+  ]
+ },
+ {
+  "id": "0389e8",
+  "jp": "夕べはよく眠れたかい？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff534"
+  ]
+ },
+ {
+  "id": "0389dc",
+  "jp": "あ、はい…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff53c"
+  ]
+ },
+ {
+  "id": "038988",
+  "jp": "それは良かった。じゃあ俺はこれから[n]遺跡に向かうから、ここでお別れだな。また会おう",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff544"
+  ]
+ },
+ {
+  "id": "038970",
+  "jp": "あ！ベルナールさん…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff54c"
+  ]
+ },
+ {
+  "id": "038960",
+  "jp": "ん？なんだい？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff554"
+  ]
+ },
+ {
+  "id": "03893c",
+  "jp": "あの、…ありがとうございました！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff55c"
+  ]
+ },
+ {
+  "id": "03892c",
+  "jp": "…元気でやれよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ff564"
+  ]
+ },
+ {
+  "id": "038908",
+  "jp": "（ベルナールさん…。ありがとう）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff56c"
+  ]
+ },
+ {
+  "id": "11ab80",
+  "jp": "トト…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff57c"
+  ]
+ },
+ {
+  "id": "0388e4",
+  "jp": "これからも一緒に頑張っていこうね！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff584"
+  ]
+ },
+ {
+  "id": "11ab78",
+  "jp": "みぅ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0ff58c"
+  ]
+ },
+ {
+  "id": "0388bc",
+  "jp": "（そうだよね…もう私は一人じゃない！）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff594"
+  ]
+ }
+]

@@ -1,0 +1,371 @@
+[
+ {
+  "id": "00e838",
+  "jp": "やあ！ノアさん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed934"
+  ]
+ },
+ {
+  "id": "00e804",
+  "jp": "あ、デュランさん…[n]…なんかとても嬉しそうですね…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ed93c"
+  ]
+ },
+ {
+  "id": "00e7cc",
+  "jp": "ええ！いや～、やっと見つかったんですよ！虹色の円盤が！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed944"
+  ]
+ },
+ {
+  "id": "00e78c",
+  "jp": "本当ですか！[n]良かったですね！！…でも…よく見つかりましたね…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ed94c"
+  ]
+ },
+ {
+  "id": "00e754",
+  "jp": "ええ、それが、偶然ヒルヒラの自由市場で見つけたのです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed954"
+  ]
+ },
+ {
+  "id": "00e700",
+  "jp": "しかし…あの市場は、盗品や落とし物を堂々と売る辺り、どうも私は好きになれませんね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed95c"
+  ]
+ },
+ {
+  "id": "00e6dc",
+  "jp": "ノアさんも気をつけてくださいね！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed964"
+  ]
+ },
+ {
+  "id": "00e6d0",
+  "jp": "は、はい！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ed96c",
+   "w:0ee804",
+   "w:0eede4"
+  ]
+ },
+ {
+  "id": "00e67c",
+  "jp": "…いや～、しかし…何にしても、これでまた妻や子供の姿が見られるようになりました！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed974"
+  ]
+ },
+ {
+  "id": "11a594",
+  "jp": "……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ed97c",
+   "w:0edbf4",
+   "w:0edc84",
+   "w:0edd0c",
+   "w:0edd5c",
+   "w:0ee154",
+   "w:0ee1b4",
+   "w:0ee21c",
+   "w:0ee254",
+   "w:0ee2bc",
+   "w:0ee2d4",
+   "w:0ee2fc",
+   "w:0ee31c",
+   "w:0ee364",
+   "w:0ee38c",
+   "w:0ee3b4",
+   "w:0ee3cc",
+   "w:0ee4a4",
+   "w:0ee4bc",
+   "w:0ee4ec",
+   "w:0ee52c",
+   "w:0ee55c",
+   "w:0ee59c",
+   "w:0ee5bc",
+   "w:0ee5ec",
+   "w:0eef70",
+   "w:0eef98"
+  ]
+ },
+ {
+  "id": "00e65c",
+  "jp": "…ノアさん？どうかしましたか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed984"
+  ]
+ },
+ {
+  "id": "00e614",
+  "jp": "…デュランさん…。家にはもう長いこと帰っていないんじゃないんですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ed98c"
+  ]
+ },
+ {
+  "id": "00e5a8",
+  "jp": "え？ええ…。ですが、仕方有りません。神に仕える身としては、これしきの事で寂しがってなどいられませんから…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed994"
+  ]
+ },
+ {
+  "id": "00e578",
+  "jp": "でも…それじゃ…[n]ミッシェルちゃんが可哀想…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ed99c"
+  ]
+ },
+ {
+  "id": "00e568",
+  "jp": "ノア…さん？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed9a4"
+  ]
+ },
+ {
+  "id": "00e520",
+  "jp": "私、お母さんがいないんです。まだ私が小さかった頃に病気で死んじゃって…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ed9ac"
+  ]
+ },
+ {
+  "id": "00e4d0",
+  "jp": "…子供って、両親にそばにいて欲しいんです。だからたまには家に帰ってあげて下さい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ed9b4"
+  ]
+ },
+ {
+  "id": "00e4c0",
+  "jp": "……ノアさん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed9bc"
+  ]
+ },
+ {
+  "id": "00e4b4",
+  "jp": "そうですね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed9c4"
+  ]
+ },
+ {
+  "id": "00e48c",
+  "jp": "ご、ごめんなさい。[n]生意気な事言って…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ed9cc"
+  ]
+ },
+ {
+  "id": "00e444",
+  "jp": "でも！…でも…これだけは、どうしても言いたかったんです…[n]ごめんなさい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ed9d4"
+  ]
+ },
+ {
+  "id": "00e404",
+  "jp": "ノアさん…。いや私こそ大切な事を[n]思い出させて貰ったみたいです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed9dc"
+  ]
+ },
+ {
+  "id": "00e3d0",
+  "jp": "そうだ！これから二人に会いに行ったらどうですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ed9e4"
+  ]
+ },
+ {
+  "id": "00e3b8",
+  "jp": "こ、これからですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed9ec"
+  ]
+ },
+ {
+  "id": "00e3a8",
+  "jp": "はい！これから",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ed9f4"
+  ]
+ },
+ {
+  "id": "00e398",
+  "jp": "そ、そうですね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0ed9fc"
+  ]
+ },
+ {
+  "id": "00e358",
+  "jp": "ノアさん。本当にありがとう。[n]大切な事を思い出させてくれて…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0eda04"
+  ]
+ },
+ {
+  "id": "00e324",
+  "jp": "いいんですよ。それより早く二人に会いに行って下さい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eda0c"
+  ]
+ },
+ {
+  "id": "00e308",
+  "jp": "はい！それでは失礼します",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0eda14"
+  ]
+ },
+ {
+  "id": "00e2f8",
+  "jp": "（家族…か…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eda1c"
+  ]
+ },
+ {
+  "id": "00e2dc",
+  "jp": "あっ、それからノアさん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0eda24"
+  ]
+ },
+ {
+  "id": "00e2d0",
+  "jp": "は、はい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eda2c",
+   "w:0ee6ec"
+  ]
+ },
+ {
+  "id": "00e270",
+  "jp": "私の家はバスター村にありますから、[n]よろしかったら旅の途中にでも寄ってみて下さい。大歓迎ですよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0eda34"
+  ]
+ },
+ {
+  "id": "00e254",
+  "jp": "（私も…たまには帰ろ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eda3c"
+  ]
+ }
+]

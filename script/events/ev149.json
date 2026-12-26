@@ -1,0 +1,291 @@
+[
+ {
+  "id": "036fb0",
+  "jp": "（…さて、町に来たは良いけど…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fea34"
+  ]
+ },
+ {
+  "id": "036f5c",
+  "jp": "（よく考えてみれば、酒場の依頼ばっかり受けていても、何の解決にもならないのよね…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fea3c"
+  ]
+ },
+ {
+  "id": "036ef8",
+  "jp": "（もっと真面目にやってれば、もうディスティーンを助けてあげられていたかも[n]しれないのに…私……）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fea44"
+  ]
+ },
+ {
+  "id": "036eb0",
+  "jp": "あら、ノアじゃない？どうしたの…？[n]いつもに増してさえない顔しちゃって",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0fea4c"
+  ]
+ },
+ {
+  "id": "036e88",
+  "jp": "あ、……セリエナさん。[n]お久しぶりです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fea54"
+  ]
+ },
+ {
+  "id": "036e54",
+  "jp": "え？…何言ってるの？この間逢った[n]ばかりじゃない",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0fea5c"
+  ]
+ },
+ {
+  "id": "036e04",
+  "jp": "あ、そうでしたね…。[n]最近、いろんな事が起きすぎて少し混乱しているみたいで…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fea64"
+  ]
+ },
+ {
+  "id": "036dc8",
+  "jp": "あ、そうでしたね…。[n]最近ちょっと気分が落ちちゃってて…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fea6c"
+  ]
+ },
+ {
+  "id": "036d9c",
+  "jp": "そう…[n]丁度いいわ、その辺でお茶でもどう？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0fea74"
+  ]
+ },
+ {
+  "id": "036d90",
+  "jp": "あ、はい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fea7c"
+  ]
+ },
+ {
+  "id": "036d6c",
+  "jp": "セリエナさんは、最近はどうですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fea84"
+  ]
+ },
+ {
+  "id": "036d3c",
+  "jp": "ふぅ、ここの所、どうも景気が悪くていけないわね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0fea8c"
+  ]
+ },
+ {
+  "id": "036ce4",
+  "jp": "今に始まった事じゃないけど、魔獣が沢山出没する頃から、徐々に不景気に[n]なってきてるのよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0fea94"
+  ]
+ },
+ {
+  "id": "11ab3c",
+  "jp": "……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fea9c",
+   "w:0fead4",
+   "w:0feaf4",
+   "w:0fed9c",
+   "w:0fedcc",
+   "w:0feef0",
+   "w:0fef28",
+   "w:0fef38",
+   "w:0fef98",
+   "w:0ff134",
+   "w:0ff294",
+   "w:0ff2f4",
+   "w:0ff314",
+   "w:0ff33c",
+   "w:0ff464",
+   "w:0ff47c",
+   "w:0ff49c",
+   "w:0ff8d0",
+   "w:0ff8f8"
+  ]
+ },
+ {
+  "id": "036cb4",
+  "jp": "不景気だと、うちパパの家業にも響くから大変よ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0feaa4"
+  ]
+ },
+ {
+  "id": "036ca4",
+  "jp": "そうですね…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0feaac"
+  ]
+ },
+ {
+  "id": "036c80",
+  "jp": "…ところで、あなたの方はどうなの？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0feab4"
+  ]
+ },
+ {
+  "id": "036c6c",
+  "jp": "え？私…ですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0feabc"
+  ]
+ },
+ {
+  "id": "036c3c",
+  "jp": "魔神よ、魔神！[n]少しは手がかりは集まったの？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0feac4"
+  ]
+ },
+ {
+  "id": "036c30",
+  "jp": "それが…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0feacc"
+  ]
+ },
+ {
+  "id": "036c1c",
+  "jp": "ふぅ、まだなのね…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0feadc"
+  ]
+ },
+ {
+  "id": "036bcc",
+  "jp": "…でも私、前から思っていたんだけど、魔神って人間なんかがかなう相手なのかしら",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0feae4"
+  ]
+ },
+ {
+  "id": "036bb8",
+  "jp": "そ、それは…多分",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0feaec"
+  ]
+ },
+ {
+  "id": "036b70",
+  "jp": "…ま、せいぜい頑張るのね。それじゃ、私は今日はこれで失礼するわ。またね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0feafc"
+  ]
+ },
+ {
+  "id": "036b4c",
+  "jp": "（人間なんかに倒せるのか、か…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0feb04"
+  ]
+ },
+ {
+  "id": "036b34",
+  "jp": "（倒せるのかなあ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0feb0c"
+  ]
+ },
+ {
+  "id": "036b28",
+  "jp": "（……）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0feb14",
+   "w:0fee90"
+  ]
+ }
+]

@@ -1,0 +1,331 @@
+[
+ {
+  "id": "013b74",
+  "jp": "よお、ねぇちゃん！一緒に飲もうぜ～[n]ヒック",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酔っ払い",
+  "slots": [
+   "w:0efb1c"
+  ]
+ },
+ {
+  "id": "11a698",
+  "jp": "！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0efb24"
+  ]
+ },
+ {
+  "id": "013b40",
+  "jp": "（ま、また酔っぱらい？もう、いい加減にしてよぉ）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0efb2c"
+  ]
+ },
+ {
+  "id": "013b24",
+  "jp": "な？いいだろ、まぁ座れよぉ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酔っ払い",
+  "slots": [
+   "w:0efb34"
+  ]
+ },
+ {
+  "id": "013af8",
+  "jp": "もう！お酒臭いからあっちに行ってください！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0efb3c"
+  ]
+ },
+ {
+  "id": "013ac0",
+  "jp": "ちょっとそこのゲスな男！…いい加減にしたらどうかしら？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efb44"
+  ]
+ },
+ {
+  "id": "013aa4",
+  "jp": "な、なんだネーチャン！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酔っ払い",
+  "slots": [
+   "w:0efb4c"
+  ]
+ },
+ {
+  "id": "013a88",
+  "jp": "（セ、セリエナさん！？）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0efb54"
+  ]
+ },
+ {
+  "id": "013a50",
+  "jp": "じゃあ、あんたが代わりに相手してくれるのかぁ？ヒック",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酔っ払い",
+  "slots": [
+   "w:0efb5c"
+  ]
+ },
+ {
+  "id": "013a24",
+  "jp": "相手…ねぇ。いいわ、お相手して差し上げるわ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efb64"
+  ]
+ },
+ {
+  "id": "013a10",
+  "jp": "こーんな風にね！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efb6c"
+  ]
+ },
+ {
+  "id": "0139f8",
+  "jp": "パシィィィーン！！！",
+  "en": "",
+  "box": "dialogue",
+  "slots": [
+   "w:0efb74"
+  ]
+ },
+ {
+  "id": "0139d8",
+  "jp": "さっ、今のうちに外に出るわよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efb7c"
+  ]
+ },
+ {
+  "id": "0139cc",
+  "jp": "は、はい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0efb84"
+  ]
+ },
+ {
+  "id": "013974",
+  "jp": "あ、あの…ありがとうございました。[n]でも、どうして助けてくれたりなんか[n]したんですか",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0efb8c"
+  ]
+ },
+ {
+  "id": "01392c",
+  "jp": "え！？[n]べ、別に…あなたが困っていたから[n]助けたってわけじゃないのよ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efb94"
+  ]
+ },
+ {
+  "id": "013910",
+  "jp": "…ふぅ、…なんていうか…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efba4"
+  ]
+ },
+ {
+  "id": "11a694",
+  "jp": "…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efbac"
+  ]
+ },
+ {
+  "id": "0138f8",
+  "jp": "…ほっとけないのよね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efbb4"
+  ]
+ },
+ {
+  "id": "11a68c",
+  "jp": "え！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0efbbc"
+  ]
+ },
+ {
+  "id": "0138d8",
+  "jp": "ほら、…何となく…似てるのよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efbc4"
+  ]
+ },
+ {
+  "id": "0138bc",
+  "jp": "…え？……だれにですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0efbcc"
+  ]
+ },
+ {
+  "id": "01389c",
+  "jp": "も、もう！いいわ、この話は！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efbd4"
+  ]
+ },
+ {
+  "id": "01386c",
+  "jp": "ところで、魔神が復活するっていう話…本当なの？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efbdc"
+  ]
+ },
+ {
+  "id": "013854",
+  "jp": "え！？何でその話を！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0efbe4"
+  ]
+ },
+ {
+  "id": "013830",
+  "jp": "この前ベルナールからちょっと、ね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efbec"
+  ]
+ },
+ {
+  "id": "0137ec",
+  "jp": "そうですか…。[n]はい…信じて貰えないかもしれないですけど…本当です",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0efbf4"
+  ]
+ },
+ {
+  "id": "0137d4",
+  "jp": "…ふぅ～ん、大変なのね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efbfc"
+  ]
+ },
+ {
+  "id": "013790",
+  "jp": "いいわ、私も何か手伝ってあげるわ。[n]それらしい情報とか調べてあげる",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efc04"
+  ]
+ },
+ {
+  "id": "01377c",
+  "jp": "え！？本当ですか！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0efc0c"
+  ]
+ },
+ {
+  "id": "013734",
+  "jp": "べ、別にあなたの為じゃないわよ。私の知的好奇心から手伝うだけなんだから",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "セリエナ",
+  "slots": [
+   "w:0efc14"
+  ]
+ },
+ {
+  "id": "013718",
+  "jp": "あ、ありがとうございます！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0efc1c"
+  ]
+ },
+ {
+  "id": "013704",
+  "jp": "（セリエナさん…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0efc24"
+  ]
+ }
+]

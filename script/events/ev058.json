@@ -1,0 +1,124 @@
+[
+ {
+  "id": "01fac4",
+  "jp": "（また、この人だ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f4cb4"
+  ]
+ },
+ {
+  "id": "01fa84",
+  "jp": "（この人とっても強いし…それになんだか戦いにくいんだよなぁ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f4cbc"
+  ]
+ },
+ {
+  "id": "01fa64",
+  "jp": "どうしたんですか、ノアさん？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0f4cc4"
+  ]
+ },
+ {
+  "id": "01fa50",
+  "jp": "手加減はなしですよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0f4cd4"
+  ]
+ },
+ {
+  "id": "01fa30",
+  "jp": "謝る事はないですよ、ノアさん。",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0f4cf4"
+  ]
+ },
+ {
+  "id": "01f9fc",
+  "jp": "あ…申し遅れていました。[n]私の名前はカディード…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0f4cfc"
+  ]
+ },
+ {
+  "id": "01f9e8",
+  "jp": "カディード…さん…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f4d04"
+  ]
+ },
+ {
+  "id": "01f9c4",
+  "jp": "こ、今度こそ勝たせてもらいますよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f4d84"
+  ]
+ },
+ {
+  "id": "01f984",
+  "jp": "はははっ。私もそう簡単には負けない[n]つもりですよ、ノアさん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カディード",
+  "slots": [
+   "w:0f4d8c"
+  ]
+ },
+ {
+  "id": "01f968",
+  "jp": "今度は負けてしまいましたね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カディード",
+  "slots": [
+   "w:0f4d94"
+  ]
+ },
+ {
+  "id": "01f944",
+  "jp": "今回も私の勝ちでしたね、ノアさん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0f4db4",
+   "w:0f4dc4"
+  ]
+ },
+ {
+  "id": "01f924",
+  "jp": "何度でも挑戦、お受けしますよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0f4dbc",
+   "w:0f4dcc"
+  ]
+ }
+]

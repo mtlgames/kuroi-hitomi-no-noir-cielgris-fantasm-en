@@ -1,0 +1,154 @@
+[
+ {
+  "id": "11a94c",
+  "jp": "（…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f8ecc"
+  ]
+ },
+ {
+  "id": "028840",
+  "jp": "（……）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f8ed4",
+   "w:0f8ee4"
+  ]
+ },
+ {
+  "id": "028824",
+  "jp": "（な、何か視線を感じる…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f8edc",
+   "w:0f9018"
+  ]
+ },
+ {
+  "id": "028814",
+  "jp": "（あの人だ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f8eec"
+  ]
+ },
+ {
+  "id": "028800",
+  "jp": "あ、あの～、何か…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f8ef4"
+  ]
+ },
+ {
+  "id": "0287e8",
+  "jp": "あんた…冒険者だろ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "女の人",
+  "slots": [
+   "w:0f8efc"
+  ]
+ },
+ {
+  "id": "0287cc",
+  "jp": "え？ええ。そうですけど…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f8f04"
+  ]
+ },
+ {
+  "id": "0287b4",
+  "jp": "うん。いい目をしてる…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "女の人",
+  "slots": [
+   "w:0f8f0c"
+  ]
+ },
+ {
+  "id": "028780",
+  "jp": "どうだ私と組まないか？私の仕事を手伝って欲しいんだ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "女の人",
+  "slots": [
+   "w:0f8f14"
+  ]
+ },
+ {
+  "id": "028758",
+  "jp": "えっ！？そんな…[n]急に言われましても…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f8f1c"
+  ]
+ },
+ {
+  "id": "02873c",
+  "jp": "『おい、いたぞ！奴だ！』",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の声",
+  "slots": [
+   "w:0f8f24"
+  ]
+ },
+ {
+  "id": "028710",
+  "jp": "ちっ！こんな所まで追っかけてきやがったか…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "女の人",
+  "slots": [
+   "w:0f8f2c"
+  ]
+ },
+ {
+  "id": "0286ec",
+  "jp": "悪い続きはまた今度、縁があったらな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "女の人",
+  "slots": [
+   "w:0f8f34"
+  ]
+ },
+ {
+  "id": "11a944",
+  "jp": "じゃ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "女の人",
+  "slots": [
+   "w:0f8f3c"
+  ]
+ },
+ {
+  "id": "0286d0",
+  "jp": "（な、何だったんだろう…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f8f44"
+  ]
+ }
+]

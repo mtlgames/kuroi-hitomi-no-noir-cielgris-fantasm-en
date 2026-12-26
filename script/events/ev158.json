@@ -1,0 +1,292 @@
+[
+ {
+  "id": "039af0",
+  "jp": "（あっ、ジェノさんがいる…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ff9f0"
+  ]
+ },
+ {
+  "id": "039ae0",
+  "jp": "やぁ、ノアさん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ff9f8"
+  ]
+ },
+ {
+  "id": "039ac8",
+  "jp": "こんにちは、ジェノさん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ffa00"
+  ]
+ },
+ {
+  "id": "039a90",
+  "jp": "そういえば、ノアさんはお一人で旅をしてるんですよね？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ffa08"
+  ]
+ },
+ {
+  "id": "039a80",
+  "jp": "はい。そうです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ffa10"
+  ]
+ },
+ {
+  "id": "039a74",
+  "jp": "みゅ～…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0ffa18"
+  ]
+ },
+ {
+  "id": "039a40",
+  "jp": "あわわ。ち、違います。[n]こ、この子がいつも一緒です",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ffa20"
+  ]
+ },
+ {
+  "id": "039a24",
+  "jp": "（ゴメン、トト。つい…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ffa28"
+  ]
+ },
+ {
+  "id": "039a18",
+  "jp": "みぃぃぃ～",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0ffa30"
+  ]
+ },
+ {
+  "id": "0399dc",
+  "jp": "はははっ。ノアさんには飛びリスさんのお友達もいるんですか",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ffa38"
+  ]
+ },
+ {
+  "id": "0399a8",
+  "jp": "私も動物が大好きで、よく詩を歌って[n]あげるんですよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ffa40"
+  ]
+ },
+ {
+  "id": "039998",
+  "jp": "動物にですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ffa48"
+  ]
+ },
+ {
+  "id": "039984",
+  "jp": "おかしいですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ffa50"
+  ]
+ },
+ {
+  "id": "039954",
+  "jp": "い、いえ。あまりそういう話を聞かないもので…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ffa58"
+  ]
+ },
+ {
+  "id": "0398f0",
+  "jp": "私は人間はもちろん、動物や…魔獣に[n]いたるまで全ての生き物に感動を与える最高の詩を創りたいんです！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ffa60"
+  ]
+ },
+ {
+  "id": "0398d0",
+  "jp": "…動物や…魔獣まで感動する詩…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ffa68"
+  ]
+ },
+ {
+  "id": "0398a4",
+  "jp": "それには私の納得のいく題材が必要なのです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ffa70"
+  ]
+ },
+ {
+  "id": "039874",
+  "jp": "今もその題材を探して旅をしてる訳なんですけど…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ffa78"
+  ]
+ },
+ {
+  "id": "039864",
+  "jp": "そうですか…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ffa80"
+  ]
+ },
+ {
+  "id": "039838",
+  "jp": "実はもう題材が見え始めてきたんですけどね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ffa88"
+  ]
+ },
+ {
+  "id": "03982c",
+  "jp": "えっ！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ffa90"
+  ]
+ },
+ {
+  "id": "03980c",
+  "jp": "ある少女の物語を詠いたいと…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ffa98"
+  ]
+ },
+ {
+  "id": "0397fc",
+  "jp": "ある…少女…？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ffaa0"
+  ]
+ },
+ {
+  "id": "0397d8",
+  "jp": "ふふふ。さて、誰のことでしょうね？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ffaa8"
+  ]
+ },
+ {
+  "id": "0397b4",
+  "jp": "それでは…今日はこれで失礼しますね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ffab0"
+  ]
+ },
+ {
+  "id": "039790",
+  "jp": "ニーケ村以来ですね、お会いするのは",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ffab8"
+  ]
+ },
+ {
+  "id": "039784",
+  "jp": "そうですね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ffac0"
+  ]
+ },
+ {
+  "id": "039740",
+  "jp": "しばらくお姿を見ていなかったので、何かあったのではと心配しましたよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ジェノ",
+  "slots": [
+   "w:0ffac8"
+  ]
+ },
+ {
+  "id": "039710",
+  "jp": "そ、そうですか。お心遣い、ありがとうございます",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ffad0"
+  ]
+ }
+]

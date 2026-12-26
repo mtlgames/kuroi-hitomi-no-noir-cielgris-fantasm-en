@@ -1,0 +1,272 @@
+[
+ {
+  "id": "01b97c",
+  "jp": "ああ、ノアさん、ノアさん！[n]はぁ…はぁ…　…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0f2f10"
+  ]
+ },
+ {
+  "id": "01b944",
+  "jp": "デ…デュランさん…[n]どうしたんですか？そんなに急いで…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2f18"
+  ]
+ },
+ {
+  "id": "01b92c",
+  "jp": "いや…はぁ…　はぁ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0f2f20"
+  ]
+ },
+ {
+  "id": "01b8e4",
+  "jp": "先日お逢いしたときに、伝えなければいけない事をすっかり忘れていまして…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0f2f28"
+  ]
+ },
+ {
+  "id": "01b8b8",
+  "jp": "実は、もう一つの魔法の在処が分かったのです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0f2f30"
+  ]
+ },
+ {
+  "id": "01b89c",
+  "jp": "（あっ、デュランさんだ）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2f38"
+  ]
+ },
+ {
+  "id": "01b868",
+  "jp": "（風の神殿のこと、デュランさんに話しておこう…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2f40"
+  ]
+ },
+ {
+  "id": "01b84c",
+  "jp": "デュランさん！こんにちは！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2f48"
+  ]
+ },
+ {
+  "id": "01b804",
+  "jp": "ああ、ノアさん。ちょうどよい所に…。もう一つ魔法の在処がわかりました",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0f2f50"
+  ]
+ },
+ {
+  "id": "01b7ec",
+  "jp": "風の神殿にあるそうです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0f2f58"
+  ]
+ },
+ {
+  "id": "01b7dc",
+  "jp": "風の神殿は…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0f2f60"
+  ]
+ },
+ {
+  "id": "01b7c4",
+  "jp": "あ、あのデュランさん…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2f68"
+  ]
+ },
+ {
+  "id": "01b7a8",
+  "jp": "な、何ですか、ノアさん？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0f2f70"
+  ]
+ },
+ {
+  "id": "01b778",
+  "jp": "その魔法なんですけど…偶然風の神殿を見つけて…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2f78"
+  ]
+ },
+ {
+  "id": "01b738",
+  "jp": "えっ？もう魔法を手に入れたのですか？それは、よかったですね！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0f2f80"
+  ]
+ },
+ {
+  "id": "01b718",
+  "jp": "となると残る魔法はあと１つ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0f2f88"
+  ]
+ },
+ {
+  "id": "01b6f8",
+  "jp": "となると残る魔法はあと２つ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0f2f90"
+  ]
+ },
+ {
+  "id": "01b6e0",
+  "jp": "もう少しです、ノアさん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "デュラン",
+  "slots": [
+   "w:0f2f98"
+  ]
+ },
+ {
+  "id": "01b6d4",
+  "jp": "は、はい！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2fa0"
+  ]
+ },
+ {
+  "id": "01b6c0",
+  "jp": "よう、ちびちゃん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0f2fa8"
+  ]
+ },
+ {
+  "id": "01b69c",
+  "jp": "あ、ベルナールさん、こんにちは！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2fb0"
+  ]
+ },
+ {
+  "id": "01b668",
+  "jp": "そういえば、ちびちゃん、遺跡まわってるんだっけな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0f2fb8"
+  ]
+ },
+ {
+  "id": "01b650",
+  "jp": "…はい、そうですけど",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2fc0"
+  ]
+ },
+ {
+  "id": "01b62c",
+  "jp": "風の神殿ってのを見つけたんだが…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0f2fc8"
+  ]
+ },
+ {
+  "id": "01b5fc",
+  "jp": "あはっ、そこならもう行って来ちゃいましたよ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2fd0"
+  ]
+ },
+ {
+  "id": "01b5cc",
+  "jp": "な、なに！？[n]やれやれ、先を越されちまったな…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0f2fd8"
+  ]
+ },
+ {
+  "id": "01b5bc",
+  "jp": "残念でしたっ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2fe0"
+  ]
+ }
+]

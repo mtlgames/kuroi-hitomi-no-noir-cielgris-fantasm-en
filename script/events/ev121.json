@@ -1,0 +1,283 @@
+[
+ {
+  "id": "03002c",
+  "jp": "よう！ちびちゃんじゃないか。[n]仕事中かい？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0fc220"
+  ]
+ },
+ {
+  "id": "03000c",
+  "jp": "あ、ベルナールさん。こんにちは",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc228"
+  ]
+ },
+ {
+  "id": "02ffe0",
+  "jp": "道端で火なんか焚いて、これから食事ですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc230"
+  ]
+ },
+ {
+  "id": "02ffbc",
+  "jp": "ああ、もうそろそろ日が暮れるからな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0fc238"
+  ]
+ },
+ {
+  "id": "02ff80",
+  "jp": "そうだ、ちょうど出来たところなんだがちびちゃんもどうだい？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0fc240"
+  ]
+ },
+ {
+  "id": "02ff74",
+  "jp": "…え…？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc248"
+  ]
+ },
+ {
+  "id": "02ff38",
+  "jp": "（ご飯って…もしかして後ろで煮えたぎってる液体のこと…？）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc250"
+  ]
+ },
+ {
+  "id": "02ff08",
+  "jp": "ベ、ベルナールさん…[n]その、今日の夕食って…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc258"
+  ]
+ },
+ {
+  "id": "02fef0",
+  "jp": "ああ、今日の献立かい？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0fc260"
+  ]
+ },
+ {
+  "id": "02fe9c",
+  "jp": "今日はベルナール特製『イモリとネルの木の皮』鍋さ。見てくれは悪いが味は[n]格別だぞ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0fc268"
+  ]
+ },
+ {
+  "id": "02fe5c",
+  "jp": "あ、あの…えっと…私はちょっと…。[n]そう！私、お腹はあんまり…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc270"
+  ]
+ },
+ {
+  "id": "02fe48",
+  "jp": "『ぎゅるる～～』",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノアのお腹",
+  "slots": [
+   "w:0fc278"
+  ]
+ },
+ {
+  "id": "02fe38",
+  "jp": "空いてるってさ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0fc280"
+  ]
+ },
+ {
+  "id": "02fdf4",
+  "jp": "ちびちゃん！冒険者たるもの、食える時に食えるものを食う。鉄則だぞ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0fc288"
+  ]
+ },
+ {
+  "id": "02fde0",
+  "jp": "ささ、食った食った",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0fc290"
+  ]
+ },
+ {
+  "id": "02fdd4",
+  "jp": "は、はぁ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc298",
+   "w:0fc4d4"
+  ]
+ },
+ {
+  "id": "02fdb8",
+  "jp": "ほら、そっちの…ちび助も",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0fc2a0"
+  ]
+ },
+ {
+  "id": "02fda8",
+  "jp": "みゅぅ～………",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0fc2a8"
+  ]
+ },
+ {
+  "id": "02fd98",
+  "jp": "じ、じゃあ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc2b0"
+  ]
+ },
+ {
+  "id": "02fd80",
+  "jp": "ほら、トトも食べようよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc2b8"
+  ]
+ },
+ {
+  "id": "02fd6c",
+  "jp": "みゅみゅぅ～………",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0fc2c0"
+  ]
+ },
+ {
+  "id": "02fd60",
+  "jp": "（ぱくっ）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc2c8"
+  ]
+ },
+ {
+  "id": "11aa50",
+  "jp": "！！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc2d0"
+  ]
+ },
+ {
+  "id": "02fd50",
+  "jp": "…………………",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0fc2d8"
+  ]
+ },
+ {
+  "id": "02fd0c",
+  "jp": "どうだい？意外と美味いだろう。[n]また機会があったらご馳走してやるよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0fc2e0"
+  ]
+ },
+ {
+  "id": "02fce0",
+  "jp": "は、はい…。[n]じゃ、じゃあ…今日はこれで…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc2e8"
+  ]
+ },
+ {
+  "id": "02fc8c",
+  "jp": "ああ、気をつけてな。ちびちゃん。[n]って…お、おい、フラフラしてるけど…大丈夫か？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0fc2f0"
+  ]
+ },
+ {
+  "id": "02fc74",
+  "jp": "うう…だ、大丈夫…です",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fc2f8"
+  ]
+ }
+]

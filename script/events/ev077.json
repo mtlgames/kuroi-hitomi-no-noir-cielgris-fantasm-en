@@ -1,0 +1,161 @@
+[
+ {
+  "id": "025f0c",
+  "jp": "（う～ん、いいお天気～。蝶も飛んで…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7a74"
+  ]
+ },
+ {
+  "id": "025ef8",
+  "jp": "（ん！？あの蝶…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7a8c"
+  ]
+ },
+ {
+  "id": "11a8d8",
+  "jp": "あっ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7a94"
+  ]
+ },
+ {
+  "id": "025ee0",
+  "jp": "（ち、蝶じゃない！）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7a9c"
+  ]
+ },
+ {
+  "id": "025eb0",
+  "jp": "（もしかして…羽妖精？[n]　本当にいたんだ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7aa4"
+  ]
+ },
+ {
+  "id": "025e78",
+  "jp": "…なに？なんか用？さっきから私のことじろじろ見てるけど",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "羽妖精",
+  "slots": [
+   "w:0f7aac"
+  ]
+ },
+ {
+  "id": "025e60",
+  "jp": "（し、しゃべった！）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7abc"
+  ]
+ },
+ {
+  "id": "025df4",
+  "jp": "ご、ごめんなさい。気を悪くしたなら、謝るわ。ただ、あなたみたいな…その…妖精さんを初めて見たものだから…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7ac4"
+  ]
+ },
+ {
+  "id": "025dd4",
+  "jp": "別に謝ってもらわなくてもいいわ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "羽妖精",
+  "slots": [
+   "w:0f7acc"
+  ]
+ },
+ {
+  "id": "025dc4",
+  "jp": "えっと、その…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7ad4"
+  ]
+ },
+ {
+  "id": "025da0",
+  "jp": "ああ！その帽子すご～く素敵ですね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7adc"
+  ]
+ },
+ {
+  "id": "025d88",
+  "jp": "ふん、下手なお世辞ね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "羽妖精",
+  "slots": [
+   "w:0f7ae4"
+  ]
+ },
+ {
+  "id": "025d5c",
+  "jp": "まぁ、いいわ。そんなに気に入ったならあげる",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "羽妖精",
+  "slots": [
+   "w:0f7aec"
+  ]
+ },
+ {
+  "id": "025d38",
+  "jp": "あげるからどこか行って。[n]…はい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "羽妖精",
+  "slots": [
+   "w:0f7af4"
+  ]
+ },
+ {
+  "id": "025d28",
+  "jp": "えっ、ああっ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7afc"
+  ]
+ },
+ {
+  "id": "025d10",
+  "jp": "妖精の帽子を手に入れた",
+  "en": "",
+  "box": "dialogue",
+  "slots": [
+   "w:0f7b04"
+  ]
+ }
+]

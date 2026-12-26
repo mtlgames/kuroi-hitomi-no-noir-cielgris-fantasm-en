@@ -1,0 +1,223 @@
+[
+ {
+  "id": "02f954",
+  "jp": "（…そういえば、いま貰った宝玉）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbf30"
+  ]
+ },
+ {
+  "id": "02f940",
+  "jp": "（これは一体…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbf38"
+  ]
+ },
+ {
+  "id": "11aa44",
+  "jp": "…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbf40",
+   "w:0fbfe0"
+  ]
+ },
+ {
+  "id": "11aa3c",
+  "jp": "……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbf48",
+   "w:0fbfe8"
+  ]
+ },
+ {
+  "id": "02f930",
+  "jp": "（な、何！？）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbf58"
+  ]
+ },
+ {
+  "id": "02f914",
+  "jp": "『…我を…所持する者よ…』",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "slots": [
+   "w:0fbf60"
+  ]
+ },
+ {
+  "id": "02f8fc",
+  "jp": "（宝玉が…喋った！？）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbf70"
+  ]
+ },
+ {
+  "id": "02f8d4",
+  "jp": "（…ううん…直接心に呼びかけてくる…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbf78"
+  ]
+ },
+ {
+  "id": "02f8c0",
+  "jp": "『我は宝玉の精…』",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "slots": [
+   "w:0fbf80"
+  ]
+ },
+ {
+  "id": "02f8b0",
+  "jp": "ほ、宝玉の精？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbf88"
+  ]
+ },
+ {
+  "id": "02f890",
+  "jp": "『我は蘇生の力を秘める宝玉…』",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "宝玉の精",
+  "slots": [
+   "w:0fbf90"
+  ]
+ },
+ {
+  "id": "02f884",
+  "jp": "蘇生…？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbf98"
+  ]
+ },
+ {
+  "id": "02f84c",
+  "jp": "『そうだ。その力が使いたければ我を掲げ　願えばよい…』",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "宝玉の精",
+  "slots": [
+   "w:0fbfa0"
+  ]
+ },
+ {
+  "id": "02f82c",
+  "jp": "『ただし願いは一度きりだ…』",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "宝玉の精",
+  "slots": [
+   "w:0fbfa8"
+  ]
+ },
+ {
+  "id": "02f810",
+  "jp": "一度きり…。……そ、そうだ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbfb0"
+  ]
+ },
+ {
+  "id": "02f7d4",
+  "jp": "その力は…その蘇生の力は石化した人間にも…効くんですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbfb8"
+  ]
+ },
+ {
+  "id": "02f794",
+  "jp": "『否…。我の力は蘇生のみ。肉体から離れ　た魂を呼び戻すのみ…』",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "宝玉の精",
+  "slots": [
+   "w:0fbfc0"
+  ]
+ },
+ {
+  "id": "02f754",
+  "jp": "『魂を入れられる肉体がなければ魂を呼び　戻すことは出来ぬ…』",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "宝玉の精",
+  "slots": [
+   "w:0fbfc8"
+  ]
+ },
+ {
+  "id": "02f740",
+  "jp": "……そう…ですか…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbfd0"
+  ]
+ },
+ {
+  "id": "02f704",
+  "jp": "『では我を所持する者…我の力が欲しけれ　ば願うがよい…』",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "宝玉の精",
+  "slots": [
+   "w:0fbfd8"
+  ]
+ },
+ {
+  "id": "02f6ec",
+  "jp": "宝玉が…一つになった…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fbff0"
+  ]
+ },
+ {
+  "id": "02f6d4",
+  "jp": "蘇生の秘宝を手に入れた",
+  "en": "",
+  "box": "dialogue",
+  "slots": [
+   "w:0fbff8"
+  ]
+ }
+]

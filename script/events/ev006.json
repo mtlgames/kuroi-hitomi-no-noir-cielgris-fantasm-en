@@ -1,0 +1,412 @@
+[
+ {
+  "id": "11a640",
+  "jp": "魔獣！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eef30"
+  ]
+ },
+ {
+  "id": "011774",
+  "jp": "…それに飛びリスの子！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eef38"
+  ]
+ },
+ {
+  "id": "01174c",
+  "jp": "（ほっとけない！あの子を助けなきゃ！）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eef40"
+  ]
+ },
+ {
+  "id": "011728",
+  "jp": "大丈夫…安心して、魔獣は倒したから",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eef48"
+  ]
+ },
+ {
+  "id": "01171c",
+  "jp": "ふぅー！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "飛びリスの子供",
+  "slots": [
+   "w:0eef50"
+  ]
+ },
+ {
+  "id": "011704",
+  "jp": "怖がらないでいいのよ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eef58"
+  ]
+ },
+ {
+  "id": "0116c4",
+  "jp": "あっ！あなた…怪我してるじゃない！[n]今の魔獣にやられたのね…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eef60"
+  ]
+ },
+ {
+  "id": "011690",
+  "jp": "お願い、じっとしていて…傷口を調べるだけだから…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eef68"
+  ]
+ },
+ {
+  "id": "01167c",
+  "jp": "そう、いい子ね…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eef78"
+  ]
+ },
+ {
+  "id": "11a638",
+  "jp": "くっ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eef80"
+  ]
+ },
+ {
+  "id": "01165c",
+  "jp": "ごめん…助けてあげられなくて…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eef88"
+  ]
+ },
+ {
+  "id": "01164c",
+  "jp": "…あ、あれ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eefa0"
+  ]
+ },
+ {
+  "id": "01161c",
+  "jp": "私の方が負けたはずなのに…魔獣が逃げていく！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eefa8"
+  ]
+ },
+ {
+  "id": "01160c",
+  "jp": "ふぅー！！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "飛びリスの子供",
+  "slots": [
+   "w:0eefb8"
+  ]
+ },
+ {
+  "id": "0115fc",
+  "jp": "あ、あなた…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eefc0"
+  ]
+ },
+ {
+  "id": "0115c0",
+  "jp": "ふふふ。さっきまで魔獣に襲われていたのに…私を守ろうと…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eefc8"
+  ]
+ },
+ {
+  "id": "0115a0",
+  "jp": "…ありがとう…ありがとうね…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eefd0"
+  ]
+ },
+ {
+  "id": "01158c",
+  "jp": "みゅう！みゅう！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "飛びリスの子供",
+  "slots": [
+   "w:0eefd8"
+  ]
+ },
+ {
+  "id": "011574",
+  "jp": "私は…私は大丈夫よ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eefe0"
+  ]
+ },
+ {
+  "id": "011530",
+  "jp": "それよりあなたの方こそ怪我してるじゃない。今の魔獣にやられたのね…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eefe8"
+  ]
+ },
+ {
+  "id": "011518",
+  "jp": "…思ったより傷が深いわ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eeff0"
+  ]
+ },
+ {
+  "id": "0114dc",
+  "jp": "そうだ！傷が治るまで私についてくる？一人旅もさみしいし…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0eeff8"
+  ]
+ },
+ {
+  "id": "0114cc",
+  "jp": "ねぇ、どう？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef000"
+  ]
+ },
+ {
+  "id": "0114c0",
+  "jp": "みゅ～！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "飛びリスの子供",
+  "slots": [
+   "w:0ef008"
+  ]
+ },
+ {
+  "id": "0114ac",
+  "jp": "ホント？いいのね？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef010"
+  ]
+ },
+ {
+  "id": "01149c",
+  "jp": "みぃ、みぃ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "飛びリスの子供",
+  "slots": [
+   "w:0ef018"
+  ]
+ },
+ {
+  "id": "011478",
+  "jp": "それじゃあなたに名前を付けなくちゃ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef020"
+  ]
+ },
+ {
+  "id": "011460",
+  "jp": "どんなのがいいかしら…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef028"
+  ]
+ },
+ {
+  "id": "11a630",
+  "jp": "う～ん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef030"
+  ]
+ },
+ {
+  "id": "11a628",
+  "jp": "……ボ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef040"
+  ]
+ },
+ {
+  "id": "011454",
+  "jp": "ボネボネ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef048"
+  ]
+ },
+ {
+  "id": "011430",
+  "jp": "ねぇ、ボネボネっていうのはどう？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef050"
+  ]
+ },
+ {
+  "id": "011424",
+  "jp": "みぅ～～…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ボネボネ",
+  "slots": [
+   "w:0ef058"
+  ]
+ },
+ {
+  "id": "011410",
+  "jp": "えっ！？嫌なの？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef060"
+  ]
+ },
+ {
+  "id": "0113e0",
+  "jp": "…いい名前だと思ったんだけどな…。[n]じゃあ……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef068"
+  ]
+ },
+ {
+  "id": "11a620",
+  "jp": "トト！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef070"
+  ]
+ },
+ {
+  "id": "0113d0",
+  "jp": "トトならどう？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef078"
+  ]
+ },
+ {
+  "id": "0113c4",
+  "jp": "みぅ～！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0ef080"
+  ]
+ },
+ {
+  "id": "011390",
+  "jp": "気に入ってくれたのね？じゃああなたの名前はトト！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef088"
+  ]
+ },
+ {
+  "id": "01137c",
+  "jp": "よろしくねトト！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ef090"
+  ]
+ },
+ {
+  "id": "01136c",
+  "jp": "みゅみゅみゅ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0ef098"
+  ]
+ }
+]

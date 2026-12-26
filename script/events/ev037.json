@@ -1,0 +1,62 @@
+[
+ {
+  "id": "11a750",
+  "jp": "あの～",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2a1c"
+  ]
+ },
+ {
+  "id": "01ac6c",
+  "jp": "あら、いらっしゃい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "女の人",
+  "slots": [
+   "w:0f2a24"
+  ]
+ },
+ {
+  "id": "01ac54",
+  "jp": "えっと、マスターは…？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2a2c"
+  ]
+ },
+ {
+  "id": "01ac08",
+  "jp": "マスター？ああ、マスターね。[n]マスターならいないわよ。お店には出てこないの",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "女の人",
+  "slots": [
+   "w:0f2a34"
+  ]
+ },
+ {
+  "id": "01abfc",
+  "jp": "えっ！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f2a3c"
+  ]
+ },
+ {
+  "id": "01aba0",
+  "jp": "でも大丈夫。私が全部やってるから、[n]安心して。私の名前はジーナ、この店の踊り子兼店長代理よ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "女の人",
+  "slots": [
+   "w:0f2a44"
+  ]
+ }
+]

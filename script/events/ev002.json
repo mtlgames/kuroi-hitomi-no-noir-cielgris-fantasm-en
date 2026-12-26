@@ -1,0 +1,1823 @@
+[
+ {
+  "id": "010d84",
+  "jp": "…ノア…ノア…聞こえますか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "女の声",
+  "slots": [
+   "w:0ee15c"
+  ]
+ },
+ {
+  "id": "010d74",
+  "jp": "ニ、ニル様！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee164"
+  ]
+ },
+ {
+  "id": "010d14",
+  "jp": "ノア…まずはデュランという神官を探しなさい。その神官があなたの行くべき道を示してくれるはずです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0ee16c"
+  ]
+ },
+ {
+  "id": "010cfc",
+  "jp": "は、はい。わかりました",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee174"
+  ]
+ },
+ {
+  "id": "010cd8",
+  "jp": "それからあなたに授けた魔法の力…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0ee17c"
+  ]
+ },
+ {
+  "id": "010ca8",
+  "jp": "魔法を使うだけでなく魔獣を従える事もできます",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0ee184"
+  ]
+ },
+ {
+  "id": "010c84",
+  "jp": "これからの戦いに役立てて下さい…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大地の女神ニル",
+  "slots": [
+   "w:0ee18c"
+  ]
+ },
+ {
+  "id": "010c74",
+  "jp": "お帰り、ノア",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee19c"
+  ]
+ },
+ {
+  "id": "010c30",
+  "jp": "あれ？今日はディスティーンと遊びに[n]行ったんじゃなかったのかい？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee1a4"
+  ]
+ },
+ {
+  "id": "010c0c",
+  "jp": "その割には帰りが早いじゃないか…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee1ac"
+  ]
+ },
+ {
+  "id": "010bd4",
+  "jp": "はは～ん、途中でケンカでもして帰って来ちゃったんだろ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee1bc"
+  ]
+ },
+ {
+  "id": "010bc8",
+  "jp": "……ぐすっ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee1c4"
+  ]
+ },
+ {
+  "id": "010bb8",
+  "jp": "ノ、ノア！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee1cc"
+  ]
+ },
+ {
+  "id": "010ba8",
+  "jp": "…お父さん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee1d4"
+  ]
+ },
+ {
+  "id": "010b88",
+  "jp": "お、おいおい。どうしたんだ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee1dc"
+  ]
+ },
+ {
+  "id": "010b74",
+  "jp": "訳を聞かせてごらん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee1e4"
+  ]
+ },
+ {
+  "id": "010b54",
+  "jp": "…うぅ…デ、ディスティーンが…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee1ec"
+  ]
+ },
+ {
+  "id": "010b10",
+  "jp": "ディスティーンが石に…。それは、その魔神という者がやったのか！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee1f4"
+  ]
+ },
+ {
+  "id": "11a610",
+  "jp": "…うん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee1fc",
+   "w:0ee23c",
+   "w:0ee464",
+   "w:0ee5cc"
+  ]
+ },
+ {
+  "id": "010acc",
+  "jp": "…魔神……太古の存在なのだろうか…？…ノア、その話…本当なんだね？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee204"
+  ]
+ },
+ {
+  "id": "010a98",
+  "jp": "本当よ！嘘なんて言わない！！[n]…信じて…お父さん…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee20c"
+  ]
+ },
+ {
+  "id": "010a80",
+  "jp": "…わかった。信じよう",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee224"
+  ]
+ },
+ {
+  "id": "010a70",
+  "jp": "…お父さん……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee22c"
+  ]
+ },
+ {
+  "id": "010a1c",
+  "jp": "ノア、この事は村の人達には言っては[n]ならないよ。村中が大騒ぎになって[n]しまうからね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee234"
+  ]
+ },
+ {
+  "id": "0109b8",
+  "jp": "父さん、これからその魔神について色々調べようと思う。たまには本業の考古[n]学者らしい事をしないとね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee244"
+  ]
+ },
+ {
+  "id": "01099c",
+  "jp": "ノアも、手伝ってくれるね？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee24c"
+  ]
+ },
+ {
+  "id": "010958",
+  "jp": "…お父さん、私…旅に出たいの…。[n]ディスティーンを…助ける…旅に…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee25c"
+  ]
+ },
+ {
+  "id": "010940",
+  "jp": "ノア…冷静になりなさい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee264"
+  ]
+ },
+ {
+  "id": "010900",
+  "jp": "おまえがどうこうできる問題じゃないんだぞ。わかっているのか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee26c"
+  ]
+ },
+ {
+  "id": "0108d8",
+  "jp": "わかってる！[n]そんな事…わかってるもん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee274"
+  ]
+ },
+ {
+  "id": "0108a4",
+  "jp": "…でも私…決めたの…ディスティーンを助けるって…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee27c"
+  ]
+ },
+ {
+  "id": "11a608",
+  "jp": "………",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee284",
+   "w:0ee4ac"
+  ]
+ },
+ {
+  "id": "010880",
+  "jp": "ノアの気持ちはわからなくもない…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee28c"
+  ]
+ },
+ {
+  "id": "01084c",
+  "jp": "だけど…ダメだ。おまえを旅に出すわけにはいかない…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee294"
+  ]
+ },
+ {
+  "id": "01082c",
+  "jp": "なぜっ！なぜなの、お父さん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee29c"
+  ]
+ },
+ {
+  "id": "0107e4",
+  "jp": "そんな危険な事をさせたら、父さん…[n]死んだ母さんに申し訳が立たない…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee2a4"
+  ]
+ },
+ {
+  "id": "11a600",
+  "jp": "！！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee2ac",
+   "w:0eedc4",
+   "w:0eef28",
+   "w:0eefb0"
+  ]
+ },
+ {
+  "id": "0107cc",
+  "jp": "お父さんのわからず屋！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee2b4"
+  ]
+ },
+ {
+  "id": "0107ac",
+  "jp": "（お父さんの…わからず屋…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee2c4"
+  ]
+ },
+ {
+  "id": "010798",
+  "jp": "……ヴィオレッタ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee2cc"
+  ]
+ },
+ {
+  "id": "01077c",
+  "jp": "…私達の娘が傷ついている…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee2dc"
+  ]
+ },
+ {
+  "id": "010764",
+  "jp": "…なぁヴィオレッタ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee2e4"
+  ]
+ },
+ {
+  "id": "010744",
+  "jp": "私は…私はどうすればいいんだ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee2ec"
+  ]
+ },
+ {
+  "id": "010714",
+  "jp": "…そうか…おまえがそう言うなら…[n]そうしよう…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee304"
+  ]
+ },
+ {
+  "id": "0106e0",
+  "jp": "…その代わりあの子を守ってやってくれヴィオレッタ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee30c"
+  ]
+ },
+ {
+  "id": "0106d4",
+  "jp": "…なぜ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee324"
+  ]
+ },
+ {
+  "id": "01068c",
+  "jp": "私は平凡に暮らしていただけなのに…。　ただ平凡に暮らしたいだけなのに…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee32c"
+  ]
+ },
+ {
+  "id": "01066c",
+  "jp": "何も変化なんか要らなかった…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee334"
+  ]
+ },
+ {
+  "id": "01062c",
+  "jp": "毎日毎日水くみをして…食事を作って…　お洗濯やお掃除をする…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee33c"
+  ]
+ },
+ {
+  "id": "010608",
+  "jp": "たまにはディスティーンと出かける…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee344"
+  ]
+ },
+ {
+  "id": "0105d8",
+  "jp": "それだけで幸せだったのに…。　　　　　なぜ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee34c"
+  ]
+ },
+ {
+  "id": "0105bc",
+  "jp": "なぜ私がこんな目に遭うの？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee354"
+  ]
+ },
+ {
+  "id": "010598",
+  "jp": "なぜディスティーンが私の犠牲に…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee35c"
+  ]
+ },
+ {
+  "id": "010584",
+  "jp": "ディスティーン…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee36c"
+  ]
+ },
+ {
+  "id": "010564",
+  "jp": "…泣いてなんて…いられない…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee374"
+  ]
+ },
+ {
+  "id": "01052c",
+  "jp": "私が…絶対…ディスティーンを助ける。　…また…一緒に…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee37c"
+  ]
+ },
+ {
+  "id": "0104ec",
+  "jp": "その為には…旅に…旅に出なきゃ。　　　何としても…出なきゃ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee384"
+  ]
+ },
+ {
+  "id": "11a5f8",
+  "jp": "ＸＸＸ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee394",
+   "w:0ee5d4",
+   "w:0ee5dc"
+  ]
+ },
+ {
+  "id": "0104cc",
+  "jp": "やっぱりここだったのかノア…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の声",
+  "slots": [
+   "w:0ee39c"
+  ]
+ },
+ {
+  "id": "0104bc",
+  "jp": "お、お父さん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee3a4"
+  ]
+ },
+ {
+  "id": "01047c",
+  "jp": "私、帰らないから！お父さんが許して[n]くれるまで帰らないからっ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee3ac"
+  ]
+ },
+ {
+  "id": "010444",
+  "jp": "ノアは悲しい事があると、必ずここに[n]来るんだよなぁ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee3bc"
+  ]
+ },
+ {
+  "id": "010420",
+  "jp": "小さな頃から何にも変わっていない…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee3c4"
+  ]
+ },
+ {
+  "id": "0103e4",
+  "jp": "何にも変わっていない…小さな頃のままだと思っていたのに…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee3d4"
+  ]
+ },
+ {
+  "id": "0103ac",
+  "jp": "…いつの間にか、こんなに大きくなっていたんだな…ノア…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee3dc"
+  ]
+ },
+ {
+  "id": "0103a0",
+  "jp": "お父さん…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee3e4"
+  ]
+ },
+ {
+  "id": "010394",
+  "jp": "ふ～……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee3ec"
+  ]
+ },
+ {
+  "id": "010364",
+  "jp": "…おまえは死んだ母さんに似て頑固だからなぁ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee3f4"
+  ]
+ },
+ {
+  "id": "010354",
+  "jp": "やってみなさい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee3fc"
+  ]
+ },
+ {
+  "id": "11a5f0",
+  "jp": "えっ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee404",
+   "w:0ef320"
+  ]
+ },
+ {
+  "id": "01031c",
+  "jp": "おまえが自分で決めたのなら、最後までやってみればいい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee40c"
+  ]
+ },
+ {
+  "id": "01030c",
+  "jp": "じ、じゃあ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee414"
+  ]
+ },
+ {
+  "id": "0102d8",
+  "jp": "それに父さんが止めても、おまえは出ていくだろう？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee41c"
+  ]
+ },
+ {
+  "id": "010290",
+  "jp": "どうせ出ていくのなら、父さんノアには嫌われたくないからなぁ。[n]はははっ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee424"
+  ]
+ },
+ {
+  "id": "010284",
+  "jp": "お父さん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee42c"
+  ]
+ },
+ {
+  "id": "010274",
+  "jp": "さぁ、帰ろう",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee434"
+  ]
+ },
+ {
+  "id": "010258",
+  "jp": "さてノア…わかっているね？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee43c"
+  ]
+ },
+ {
+  "id": "01024c",
+  "jp": "………うん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee444"
+  ]
+ },
+ {
+  "id": "010208",
+  "jp": "ディスティーンの事、彼のお母さん…[n]エルアーノさんに報告しなくちゃ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee44c"
+  ]
+ },
+ {
+  "id": "0101fc",
+  "jp": "……うん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee454"
+  ]
+ },
+ {
+  "id": "0101cc",
+  "jp": "大丈夫だノア…。父さんも一緒に行ってあげるから",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee45c"
+  ]
+ },
+ {
+  "id": "010194",
+  "jp": "おや、ノアちゃん。あらあら、それに[n]バロンさんまで…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee46c"
+  ]
+ },
+ {
+  "id": "010134",
+  "jp": "そういえばノアちゃん、今日はうちの[n]ディスティーンとコリンの滝に行ったんじゃなかったのかい？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee474"
+  ]
+ },
+ {
+  "id": "010120",
+  "jp": "……エルアーノさん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee47c"
+  ]
+ },
+ {
+  "id": "11a5e8",
+  "jp": "？？？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee484"
+  ]
+ },
+ {
+  "id": "010104",
+  "jp": "ノア…父さんから話そう…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee48c"
+  ]
+ },
+ {
+  "id": "0100d0",
+  "jp": "エルアーノさん、落ち着いて聞いて[n]下さい…実は…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee494"
+  ]
+ },
+ {
+  "id": "0100b4",
+  "jp": "…………あの子が…石に…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee4b4"
+  ]
+ },
+ {
+  "id": "0100a0",
+  "jp": "…エルアーノさん…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee4c4"
+  ]
+ },
+ {
+  "id": "010080",
+  "jp": "……石に…そんな…嘘でしょ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee4cc"
+  ]
+ },
+ {
+  "id": "01006c",
+  "jp": "……ごめんなさい…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee4d4"
+  ]
+ },
+ {
+  "id": "01005c",
+  "jp": "ノア…ちゃん…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee4dc"
+  ]
+ },
+ {
+  "id": "010044",
+  "jp": "……ごめんなさい……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee4e4"
+  ]
+ },
+ {
+  "id": "01002c",
+  "jp": "わ、私…見てきます！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee4f4"
+  ]
+ },
+ {
+  "id": "010014",
+  "jp": "あ！エルアーノさん！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee4fc"
+  ]
+ },
+ {
+  "id": "010000",
+  "jp": "エルアーノさん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee504",
+   "w:0ee814"
+  ]
+ },
+ {
+  "id": "00ffcc",
+  "jp": "だめです！行ったらおばさんまで石に[n]されちゃう！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee50c"
+  ]
+ },
+ {
+  "id": "00ff78",
+  "jp": "嘘よ、嘘！本当は大けがでもさせて[n]しまったから、私に見せまいとしてるんでしょ！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee514"
+  ]
+ },
+ {
+  "id": "00ff38",
+  "jp": "嘘じゃありません！本当なんです！[n]お願いです、信じてください！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee51c"
+  ]
+ },
+ {
+  "id": "00fef8",
+  "jp": "エルアーノさん…。ノアがこれだけ取り乱してしまっているんです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee524"
+  ]
+ },
+ {
+  "id": "00fea8",
+  "jp": "…人間…嘘でここまでは出来ません。[n]この子を…信じてやってもらえません[n]か？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee534"
+  ]
+ },
+ {
+  "id": "00fe94",
+  "jp": "でも…あの子が……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee53c"
+  ]
+ },
+ {
+  "id": "00fe7c",
+  "jp": "…ディスティーン…が…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee544"
+  ]
+ },
+ {
+  "id": "00fe4c",
+  "jp": "おばさん…私、必ずディスティーンを[n]助けます！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee54c"
+  ]
+ },
+ {
+  "id": "00fe2c",
+  "jp": "だから…待っていてください…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee554"
+  ]
+ },
+ {
+  "id": "00fdf8",
+  "jp": "何にしてもこの辺りは危険だ。[n]村まで帰りましょう",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee564"
+  ]
+ },
+ {
+  "id": "00fde0",
+  "jp": "…ディスティーン……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee56c"
+  ]
+ },
+ {
+  "id": "00fda8",
+  "jp": "ごめんなさい…。今日のところは[n]お引き取りください…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee574"
+  ]
+ },
+ {
+  "id": "00fd44",
+  "jp": "そうですか…。では、失礼します。[n]それと、この事は内密にお願いします。村人が不安になりますので…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee57c"
+  ]
+ },
+ {
+  "id": "00fd34",
+  "jp": "…ノアちゃん…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee584"
+  ]
+ },
+ {
+  "id": "00fd00",
+  "jp": "あなたが悪くない事はわかってる…。[n]でも…私……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee58c"
+  ]
+ },
+ {
+  "id": "00fcf0",
+  "jp": "うっ…うっ……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee594"
+  ]
+ },
+ {
+  "id": "00fcdc",
+  "jp": "さぁノア…帰ろう…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee5a4"
+  ]
+ },
+ {
+  "id": "00fcc8",
+  "jp": "……お父さん…私…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee5ac"
+  ]
+ },
+ {
+  "id": "00fc94",
+  "jp": "ノア…。大丈夫、エルアーノさんはわかってくれるさ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee5b4"
+  ]
+ },
+ {
+  "id": "00fc64",
+  "jp": "今日はいろいろあって疲れたろ…。もう休みなさい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee5c4"
+  ]
+ },
+ {
+  "id": "00fc44",
+  "jp": "おはようノア。よく眠れたかい？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee5e4"
+  ]
+ },
+ {
+  "id": "00fc0c",
+  "jp": "その様子だと眠れなかったみたいだね。まぁ、無理もないか",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee5f4"
+  ]
+ },
+ {
+  "id": "00fbfc",
+  "jp": "お父さん、私…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee5fc"
+  ]
+ },
+ {
+  "id": "00fbcc",
+  "jp": "わかってる。[n]一時も早く旅に出たいんだろう？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee604"
+  ]
+ },
+ {
+  "id": "00fbc0",
+  "jp": "う、うん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee60c"
+  ]
+ },
+ {
+  "id": "00fb94",
+  "jp": "そうか。じゃあ、まず酒場に行ってみなさい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee614"
+  ]
+ },
+ {
+  "id": "00fb70",
+  "jp": "酒場には色々な情報が集まるからね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee61c"
+  ]
+ },
+ {
+  "id": "00fb28",
+  "jp": "ニル様が言っていたそのデュランという神官の事もわかるかもしれないし…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee624"
+  ]
+ },
+ {
+  "id": "00fae4",
+  "jp": "それに旅に詳しい冒険者がいるから、[n]冒険者の旅の仕方を聞けばいい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee62c"
+  ]
+ },
+ {
+  "id": "00fab0",
+  "jp": "…うん。ありがとう、お父さん。[n]じゃあもう行くね…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee634"
+  ]
+ },
+ {
+  "id": "00fa4c",
+  "jp": "そんな顔しない。二度と帰って来ちゃ[n]いけないって訳じゃないんだから。[n]いつでも帰ってきなさいノア",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee63c"
+  ]
+ },
+ {
+  "id": "11a5e0",
+  "jp": "うん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee644"
+  ]
+ },
+ {
+  "id": "00fa34",
+  "jp": "気を付けるんだよ…ノア",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バロン",
+  "slots": [
+   "w:0ee64c"
+  ]
+ },
+ {
+  "id": "00fa0c",
+  "jp": "（どこかに冒険者さん…いないかな？）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee654"
+  ]
+ },
+ {
+  "id": "00f9f8",
+  "jp": "よお、ねぇちゃん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酔っ払い",
+  "slots": [
+   "w:0ee65c"
+  ]
+ },
+ {
+  "id": "00f9dc",
+  "jp": "一緒に飲もうぜ～。ヒック",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酔っ払い",
+  "slots": [
+   "w:0ee66c"
+  ]
+ },
+ {
+  "id": "00f9cc",
+  "jp": "ち、ちょっと…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee674"
+  ]
+ },
+ {
+  "id": "00f9b0",
+  "jp": "な？いいだろ、まぁ座れよぉ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酔っ払い",
+  "slots": [
+   "w:0ee67c"
+  ]
+ },
+ {
+  "id": "00f998",
+  "jp": "や、やめてください！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee684"
+  ]
+ },
+ {
+  "id": "00f97c",
+  "jp": "おい、いい加減にしとけよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の声",
+  "slots": [
+   "w:0ee68c"
+  ]
+ },
+ {
+  "id": "00f96c",
+  "jp": "な、なんだ～",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酔っ払い",
+  "slots": [
+   "w:0ee694"
+  ]
+ },
+ {
+  "id": "00f95c",
+  "jp": "嫌がってるだろ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0ee69c"
+  ]
+ },
+ {
+  "id": "00f930",
+  "jp": "な、なに～。おまえには関係ないだろ～ヒック",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酔っ払い",
+  "slots": [
+   "w:0ee6a4"
+  ]
+ },
+ {
+  "id": "00f8f4",
+  "jp": "関係はないが…あんたみたいの見てると酒がまずくなるからな…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0ee6ac"
+  ]
+ },
+ {
+  "id": "00f8e0",
+  "jp": "なっ！なんだとぉ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酔っ払い",
+  "slots": [
+   "w:0ee6b4"
+  ]
+ },
+ {
+  "id": "00f8bc",
+  "jp": "貴様、俺にケンカ売ってるのか～？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酔っ払い",
+  "slots": [
+   "w:0ee6bc"
+  ]
+ },
+ {
+  "id": "00f8b0",
+  "jp": "さぁな…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0ee6c4"
+  ]
+ },
+ {
+  "id": "00f894",
+  "jp": "いい度胸だ、表に出ろぉ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酔っ払い",
+  "slots": [
+   "w:0ee6cc"
+  ]
+ },
+ {
+  "id": "00f874",
+  "jp": "ふぅ…お手柔らかに頼みますよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0ee6d4"
+  ]
+ },
+ {
+  "id": "00f850",
+  "jp": "ちっくしょう～、おぼえてやがれ～",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酔っ払い",
+  "slots": [
+   "w:0ee6dc"
+  ]
+ },
+ {
+  "id": "00f838",
+  "jp": "大丈夫か、ちびちゃん？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0ee6e4"
+  ]
+ },
+ {
+  "id": "00f814",
+  "jp": "あ、あの。ありがとうございました！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee6f4"
+  ]
+ },
+ {
+  "id": "00f7b0",
+  "jp": "いいってことよ。それよりちびちゃん[n]みたいな女の子がこんな所に出入りするのは、どうかと思うんだが…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0ee6fc"
+  ]
+ },
+ {
+  "id": "00f780",
+  "jp": "は、はい。でも…酒場なら冒険者さんがいるって…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee704"
+  ]
+ },
+ {
+  "id": "00f760",
+  "jp": "ちびちゃん冒険者探してるのか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0ee70c"
+  ]
+ },
+ {
+  "id": "00f72c",
+  "jp": "だったら俺でもいいのかな？[n]俺は冒険者のベルナール",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の人",
+  "slots": [
+   "w:0ee71c"
+  ]
+ },
+ {
+  "id": "00f718",
+  "jp": "ベルナール…さん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee724"
+  ]
+ },
+ {
+  "id": "00f6d4",
+  "jp": "そ。…で、ちびちゃん冒険者探してるんだろ？何か仕事が頼みたいのか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee72c"
+  ]
+ },
+ {
+  "id": "00f6b0",
+  "jp": "いえ、そうじゃないんです。…あの…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee734"
+  ]
+ },
+ {
+  "id": "11a5d8",
+  "jp": "ん？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee73c"
+  ]
+ },
+ {
+  "id": "00f674",
+  "jp": "どうやったら強くなれるんですか？[n]魔獣とか倒せるくらいに…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee744"
+  ]
+ },
+ {
+  "id": "00f660",
+  "jp": "強くなる…誰が？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee74c"
+  ]
+ },
+ {
+  "id": "00f650",
+  "jp": "わ、私です…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee754"
+  ]
+ },
+ {
+  "id": "00f634",
+  "jp": "ちびちゃんが？魔獣を倒す？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee75c"
+  ]
+ },
+ {
+  "id": "00f5f8",
+  "jp": "はっはっはっ！こいつはおもしれぇ。[n]ちびちゃんが…魔獣を…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee764"
+  ]
+ },
+ {
+  "id": "00f5e8",
+  "jp": "はっはっはっ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee76c"
+  ]
+ },
+ {
+  "id": "00f5bc",
+  "jp": "わ、笑わないで下さいっ！私…本気なんです！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee774"
+  ]
+ },
+ {
+  "id": "00f5a0",
+  "jp": "わたし…本気…なんです…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee77c"
+  ]
+ },
+ {
+  "id": "00f560",
+  "jp": "お、おい。泣くなよ、ちびちゃん。[n]わ、悪かったよ笑ったりして…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee784"
+  ]
+ },
+ {
+  "id": "00f530",
+  "jp": "で、でも、どうしてそんなに強くなりたいんだ？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee78c"
+  ]
+ },
+ {
+  "id": "00f524",
+  "jp": "……実は…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee794"
+  ]
+ },
+ {
+  "id": "00f504",
+  "jp": "そうか…そんな事があったのか…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee79c"
+  ]
+ },
+ {
+  "id": "00f4e4",
+  "jp": "だから私、強くなりたいんです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee7a4"
+  ]
+ },
+ {
+  "id": "00f4a8",
+  "jp": "う～ん。よし！じゃあ俺が冒険者のなんたるかを教えてやるよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee7ac"
+  ]
+ },
+ {
+  "id": "00f488",
+  "jp": "ほ、本当ですか？お願いします",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0ee7b4"
+  ]
+ },
+ {
+  "id": "00f440",
+  "jp": "そうだな、まずは仕事探しだ。[n]冒険者は自由な職業だが決まった収入がない",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee7bc"
+  ]
+ },
+ {
+  "id": "00f414",
+  "jp": "そこでこうした酒場なんかで仕事を探すわけだ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee7c4"
+  ]
+ },
+ {
+  "id": "00f3cc",
+  "jp": "まぁ、仕事の内容なんて他の街に荷物を運んだり商人や旅人の護衛だったり…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee7cc"
+  ]
+ },
+ {
+  "id": "00f384",
+  "jp": "それから魔獣が近くに出没する街では[n]魔獣を退治してくれ…なんてのもある",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee7d4"
+  ]
+ },
+ {
+  "id": "00f318",
+  "jp": "特に退治は報酬が高いが危険が伴う。[n]魔獣が強いか数が多いか…どちらにしろやばそうなら受けない方が無難だな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee7dc"
+  ]
+ },
+ {
+  "id": "00f2e0",
+  "jp": "出来ない依頼はキャンセル料を支払わなきゃいけないからな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee7e4"
+  ]
+ },
+ {
+  "id": "00f298",
+  "jp": "初めは酒場の手伝いとか配達とか…。[n]そういう簡単なものを選んだ方がいい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee7ec"
+  ]
+ },
+ {
+  "id": "00f250",
+  "jp": "簡単といっても期限に間に合わなければ報酬も引かれるし、気は抜けないな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee7f4"
+  ]
+ },
+ {
+  "id": "00f224",
+  "jp": "まぁ、とにかく一度依頼を受けてみる[n]事だな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ベルナール",
+  "slots": [
+   "w:0ee7fc"
+  ]
+ },
+ {
+  "id": "00f208",
+  "jp": "ディスティーン！今助けに！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "エルアーノ",
+  "slots": [
+   "w:0ee80c"
+  ]
+ }
+]

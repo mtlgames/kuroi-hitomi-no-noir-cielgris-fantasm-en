@@ -1,0 +1,259 @@
+[
+ {
+  "id": "026450",
+  "jp": "（ここがゴブリンのいる洞窟かぁ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7c1c"
+  ]
+ },
+ {
+  "id": "02641c",
+  "jp": "おかしいなぁ、どこにもゴブリンなんていないじゃ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7c3c"
+  ]
+ },
+ {
+  "id": "026410",
+  "jp": "キャー！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7c4c"
+  ]
+ },
+ {
+  "id": "026404",
+  "jp": "どっしーん",
+  "en": "",
+  "box": "dialogue",
+  "slots": [
+   "w:0f7c54"
+  ]
+ },
+ {
+  "id": "0263f4",
+  "jp": "あいたたた…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7c5c"
+  ]
+ },
+ {
+  "id": "0263d4",
+  "jp": "お、落とし穴に落ちたみたい…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7c64"
+  ]
+ },
+ {
+  "id": "0263c8",
+  "jp": "ここは…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7c6c"
+  ]
+ },
+ {
+  "id": "0263bc",
+  "jp": "う、うそ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7c74"
+  ]
+ },
+ {
+  "id": "0263a0",
+  "jp": "ゴ、ゴブリンがこんなに！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7c7c"
+  ]
+ },
+ {
+  "id": "11a8e8",
+  "jp": "ひぇ～",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7c84"
+  ]
+ },
+ {
+  "id": "026380",
+  "jp": "ネ、ネーチャン、無事だったのか",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酒場の主人",
+  "slots": [
+   "w:0f7c8c"
+  ]
+ },
+ {
+  "id": "02636c",
+  "jp": "お～じ～さ～ん！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7c94"
+  ]
+ },
+ {
+  "id": "026334",
+  "jp": "何が『ちょっと多い』ですかっ！[n]仕事は信頼関係ですよ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7c9c"
+  ]
+ },
+ {
+  "id": "026314",
+  "jp": "わりぃ、この通り！許してくれ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酒場の主人",
+  "slots": [
+   "w:0f7ca4"
+  ]
+ },
+ {
+  "id": "0262d4",
+  "jp": "正直に言ったら誰も引き受けてくれなくてよぉ…。それでな、つい…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酒場の主人",
+  "slots": [
+   "w:0f7cac"
+  ]
+ },
+ {
+  "id": "0262ac",
+  "jp": "「『つい…』じゃないですよ、もう！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7cb4"
+  ]
+ },
+ {
+  "id": "026278",
+  "jp": "そ、そうだ、こいつは特別報酬だ。[n]とっといてくれ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酒場の主人",
+  "slots": [
+   "w:0f7cbc"
+  ]
+ },
+ {
+  "id": "02625c",
+  "jp": "銀貨５０００枚を手に入れた",
+  "en": "",
+  "box": "dialogue",
+  "slots": [
+   "w:0f7cc4"
+  ]
+ },
+ {
+  "id": "026220",
+  "jp": "今回はこっちの手落ちだから報酬は[n]出すよ。とっといてくれ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酒場の主人",
+  "slots": [
+   "w:0f7ccc"
+  ]
+ },
+ {
+  "id": "026204",
+  "jp": "銀貨１０００枚を手に入れた",
+  "en": "",
+  "box": "dialogue",
+  "slots": [
+   "w:0f7cd4"
+  ]
+ },
+ {
+  "id": "0261f0",
+  "jp": "いやぁ、あはははっ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "酒場の主人",
+  "slots": [
+   "w:0f7cdc"
+  ]
+ },
+ {
+  "id": "0261d0",
+  "jp": "笑いごとじゃないですよ、もう！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7ce4"
+  ]
+ },
+ {
+  "id": "0261c0",
+  "jp": "うひゃ～っ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7cec"
+  ]
+ },
+ {
+  "id": "0261ac",
+  "jp": "うひゃ～～～っ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7cf4"
+  ]
+ },
+ {
+  "id": "026198",
+  "jp": "うひゃ～～～～っ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7cfc"
+  ]
+ },
+ {
+  "id": "026180",
+  "jp": "うひゃ～～～～～っ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7d04"
+  ]
+ }
+]

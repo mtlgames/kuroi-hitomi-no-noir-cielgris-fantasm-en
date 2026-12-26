@@ -1,0 +1,233 @@
+[
+ {
+  "id": "01cb1c",
+  "jp": "（そういえば依頼で燃える土っていうのを欲しがってたっけ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f36b4"
+  ]
+ },
+ {
+  "id": "01caf8",
+  "jp": "（多分この辺だと思うんだけど…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f36bc"
+  ]
+ },
+ {
+  "id": "11a7b8",
+  "jp": "…",
+  "en": "",
+  "box": "dialogue",
+  "slots": [
+   "w:0f36c4",
+   "w:0f38dc",
+   "w:0f3cfc",
+   "w:0f3fa4"
+  ]
+ },
+ {
+  "id": "11a7b0",
+  "jp": "……",
+  "en": "",
+  "box": "dialogue",
+  "slots": [
+   "w:0f36cc",
+   "w:0f38e4",
+   "w:0f38f4",
+   "w:0f3974",
+   "w:0f397c",
+   "w:0f3c8c",
+   "w:0f3ca4",
+   "w:0f3d04",
+   "w:0f3fac",
+   "w:0f3fbc",
+   "w:0f4154",
+   "w:0f4164"
+  ]
+ },
+ {
+  "id": "01cac8",
+  "jp": "（無いなぁ…赤い土…[n]この辺じゃないのかな…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f36d4"
+  ]
+ },
+ {
+  "id": "01caa4",
+  "jp": "（もう少し奥へ行ってみようかな…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f36dc"
+  ]
+ },
+ {
+  "id": "01ca88",
+  "jp": "（うっ！！ク…クサイ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f36e4"
+  ]
+ },
+ {
+  "id": "01ca7c",
+  "jp": "みぅ……",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0f36ec"
+  ]
+ },
+ {
+  "id": "01ca38",
+  "jp": "トト、大丈夫？この辺の土が燃える土[n]なのかな…。赤い色してるし…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f36f4"
+  ]
+ },
+ {
+  "id": "01ca2c",
+  "jp": "ごそごそ…",
+  "en": "",
+  "box": "dialogue",
+  "slots": [
+   "w:0f36fc",
+   "w:0f375c"
+  ]
+ },
+ {
+  "id": "11a7a8",
+  "jp": "！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f3704"
+  ]
+ },
+ {
+  "id": "01ca20",
+  "jp": "ふーっ！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0f370c"
+  ]
+ },
+ {
+  "id": "01c9fc",
+  "jp": "な、何？土の中から何か出てくる…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f3714"
+  ]
+ },
+ {
+  "id": "01c9ec",
+  "jp": "こ、これは…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f371c"
+  ]
+ },
+ {
+  "id": "01c9c0",
+  "jp": "ふぅ…何とか勝ったけど…[n]体中泥だらけ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f3724"
+  ]
+ },
+ {
+  "id": "11a7a0",
+  "jp": "みぅ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "トト",
+  "slots": [
+   "w:0f372c"
+  ]
+ },
+ {
+  "id": "01c984",
+  "jp": "（それにしてもクサイなぁ…[n]とにかく、早くセルへ戻ろう…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f3734"
+  ]
+ },
+ {
+  "id": "01c96c",
+  "jp": "燃える土を手に入れた",
+  "en": "",
+  "box": "dialogue",
+  "slots": [
+   "w:0f373c"
+  ]
+ },
+ {
+  "id": "01c94c",
+  "jp": "（ダメだ…、今日は諦めよう…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f3744"
+  ]
+ },
+ {
+  "id": "01c908",
+  "jp": "（今度こそ、燃える土を取ってこないと…　魔獣がでませんように…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f374c"
+  ]
+ },
+ {
+  "id": "01c8f0",
+  "jp": "（出ませんように…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f3754"
+  ]
+ },
+ {
+  "id": "01c8e0",
+  "jp": "（で…出た…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f3764"
+  ]
+ }
+]

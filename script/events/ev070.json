@@ -1,0 +1,42 @@
+[
+ {
+  "id": "024c3c",
+  "jp": "（……）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7250"
+  ]
+ },
+ {
+  "id": "024c30",
+  "jp": "（………）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7258"
+  ]
+ },
+ {
+  "id": "024c18",
+  "jp": "（…ディスティーン…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7260"
+  ]
+ },
+ {
+  "id": "024c00",
+  "jp": "（絶対…助けるから…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0f7268"
+  ]
+ }
+]

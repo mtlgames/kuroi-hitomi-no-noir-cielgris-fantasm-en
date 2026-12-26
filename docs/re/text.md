@@ -24,8 +24,27 @@ sound only (`compression.md`, `graphics.md`). Re-checked by `tests/test_recon.py
 code by `lui` + `addiu`. Redirecting the 5099 table words that point into 0x5840-0x3d204 to one other string changed
 the dialogue on screen to that string (`ptrall` run, New Game).
 
-Script tables are {u32 command, u32 string pointer} pairs, e.g. at 0xf265c. **guess:** command low byte = opcode,
-next byte = speaker or portrait.
+Script tables are {u32 command, u32 string pointer} pairs, e.g. at 0xf265c. **verified** (names match what the lines
+say): the command's low byte is the speaker id, an index into the name pointers at file 0xe7aa0 (RAM 0x800f72a0, ids
+1-82; 1 = ？？？, 3 = ノア). **guess:** the next byte picks the window.
+
+The short strings (0x119cac) sit among variables in the small-data area (`$gp` = 0x801294a4, set at file 0x9a7dc);
+no string address is built from `$gp`. 214 strings have no pointer word: code reaches them by `lui` + `addiu`. The two
+closing brackets 」 ） at 0x119f44/8 are not drawn from there: code at 0x43938 compares characters with them
+(**guess**: the line-end or bracket handling, to check in phase 5).
+
+## Extraction (`tools/gametext.py dump` -> `script/`, `tests/test_text.py`)
+
+**verified** (every entry encodes back to the dump's bytes; no run of two kana is left outside the list). 6153
+strings: event lines in `script/events/evNNN.json` in story order with their speaker, speaker names, system messages,
+names and descriptions (`data.json`), short strings, the name grid and the memory card title. A string used by several
+events is listed once, under the first. Shift-JIS needs no table: `[n]` is ↓.
+
+`slots` says how each string is reached: `w:` pointer word, `li:` `lui` + `addiu`, `gp:` `$gp` relative, `load:`
+**its bytes are loaded by value** (the code copies the literal with `lw`/`lwl`, a fixed number of bytes). A `load:`
+string cannot be moved or made longer without patching that code: about 50 strings, mostly the save screen and the
+minigame result messages. **guess:** the `li:`/`load:` scan is a linear register tracker, so it can miss a reference
+whose `lui` is in another branch; the marker build (phase 5) is the check.
 
 ## Text ranges
 

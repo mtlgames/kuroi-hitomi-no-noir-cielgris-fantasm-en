@@ -1,0 +1,102 @@
+[
+ {
+  "id": "02ed5c",
+  "jp": "こんにちはカレン様",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fba14"
+  ]
+ },
+ {
+  "id": "02ed44",
+  "jp": "いらっしゃいノアさん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fba1c"
+  ]
+ },
+ {
+  "id": "02ece0",
+  "jp": "ちょうど良かったわ。今からお茶にしようと思っていたところなんです。ノアさんも御一緒にどうかしら？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fba24"
+  ]
+ },
+ {
+  "id": "02ecd0",
+  "jp": "はい、喜んで！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fba2c"
+  ]
+ },
+ {
+  "id": "02ecc4",
+  "jp": "このお茶…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fba34"
+  ]
+ },
+ {
+  "id": "02ecb0",
+  "jp": "う～ん、いい香り～",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fba3c"
+  ]
+ },
+ {
+  "id": "02ec64",
+  "jp": "そうですか？よかった。実はこのお茶に使ってるハーブは私が育てたものなんです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fba44"
+  ]
+ },
+ {
+  "id": "02ec48",
+  "jp": "それにこのケーキも私が…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fba4c"
+  ]
+ },
+ {
+  "id": "02ec0c",
+  "jp": "すごいじゃないですか、カレン様。[n]とってもおいしいですよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fba54"
+  ]
+ },
+ {
+  "id": "02ebc4",
+  "jp": "ふふふ、ノアさんに喜んでいただけるなんて…お出しした甲斐がありましたわ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fba5c"
+  ]
+ }
+]

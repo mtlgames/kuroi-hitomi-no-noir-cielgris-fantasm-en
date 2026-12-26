@@ -1,0 +1,1005 @@
+[
+ {
+  "id": "02e4b0",
+  "jp": "まぁノアさん、ちょうど良かったわ。今からお茶にするところなの。ノアさんもご一緒にどうかしら",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0faed0"
+  ]
+ },
+ {
+  "id": "02e4a0",
+  "jp": "はい、喜んで",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0faed8"
+  ]
+ },
+ {
+  "id": "02e47c",
+  "jp": "…どうかしら今日の桃のタルトは？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0faee0"
+  ]
+ },
+ {
+  "id": "02e464",
+  "jp": "すっごく美味しいです！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0faee8"
+  ]
+ },
+ {
+  "id": "02e440",
+  "jp": "そう、よかった！それじゃこの次は…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0faef0"
+  ]
+ },
+ {
+  "id": "02e434",
+  "jp": "……うぅ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0faef8"
+  ]
+ },
+ {
+  "id": "02e424",
+  "jp": "カレン様！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0faf00"
+  ]
+ },
+ {
+  "id": "02e3e0",
+  "jp": "…はぁはぁ[n]大丈夫…よ。何でもないわ…。ちょっと疲れただけだから…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0faf08"
+  ]
+ },
+ {
+  "id": "02e3cc",
+  "jp": "ほ、本当ですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0faf10"
+  ]
+ },
+ {
+  "id": "02e3a0",
+  "jp": "…もう大丈夫よ。心配かけてごめんなさい…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0faf18"
+  ]
+ },
+ {
+  "id": "02e374",
+  "jp": "それよりノアさん今日は泊まっていって下さい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0faf20"
+  ]
+ },
+ {
+  "id": "02e33c",
+  "jp": "ノアさんの冒険のお話が聞きたいわ。[n]ねぇダメかしら…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0faf28"
+  ]
+ },
+ {
+  "id": "02e324",
+  "jp": "えっと…あの…喜んで…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0faf30"
+  ]
+ },
+ {
+  "id": "02e300",
+  "jp": "そう！じゃあたくさんお話聞かせてね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0faf38"
+  ]
+ },
+ {
+  "id": "02e2e4",
+  "jp": "あははっ。い、いいですよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0faf40"
+  ]
+ },
+ {
+  "id": "02e2bc",
+  "jp": "（カレン様…。本当に大丈夫かなぁ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0faf48"
+  ]
+ },
+ {
+  "id": "02e284",
+  "jp": "（…ふぅ、さすがに３時間も話し続けると　疲れるなぁ）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0faf68"
+  ]
+ },
+ {
+  "id": "02e270",
+  "jp": "（あっ！流れ星）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0faf70"
+  ]
+ },
+ {
+  "id": "02e250",
+  "jp": "（なんだろう…胸騒ぎがする…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0faf78"
+  ]
+ },
+ {
+  "id": "02e208",
+  "jp": "おはようございます、ブランドル様。[n]どうしたんですか、そんなにあわてて",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0faf80"
+  ]
+ },
+ {
+  "id": "02e1a4",
+  "jp": "おお、ノアさん。おはようございます。実はカレン王女が倒れられたものでな…かなり危険な状態なのです",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ブランドル",
+  "slots": [
+   "w:0faf88"
+  ]
+ },
+ {
+  "id": "02e198",
+  "jp": "ええっ！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0faf90"
+  ]
+ },
+ {
+  "id": "02e160",
+  "jp": "ノアさん、このことは秘密にしておいて下さい。それでは…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ブランドル",
+  "slots": [
+   "w:0faf98"
+  ]
+ },
+ {
+  "id": "02e150",
+  "jp": "（カレン様…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fafa0"
+  ]
+ },
+ {
+  "id": "02e130",
+  "jp": "（…カレン様、大丈夫かな？）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fafb8"
+  ]
+ },
+ {
+  "id": "02e110",
+  "jp": "ずいぶんと困っているようじゃな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "おばあさん",
+  "slots": [
+   "w:0fafc0"
+  ]
+ },
+ {
+  "id": "02e0ec",
+  "jp": "（な、なに！？このおばあちゃん…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fafd0"
+  ]
+ },
+ {
+  "id": "02e080",
+  "jp": "フォフォフォ、心配せんでいい。わしはただの占い師じゃ。それより嬢ちゃん、カレン王女を助けたくはないかい？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "おばあさん",
+  "slots": [
+   "w:0fafd8"
+  ]
+ },
+ {
+  "id": "02e04c",
+  "jp": "な、なんでそれを！王宮の人しか知らないはずなのに…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fafe0"
+  ]
+ },
+ {
+  "id": "02e030",
+  "jp": "星が教えてくれるのじゃ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "おばあさん",
+  "slots": [
+   "w:0fafe8"
+  ]
+ },
+ {
+  "id": "02dfec",
+  "jp": "そんな事より王女はまだ死すべき定めではない。だがこのままじゃと…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "おばあさん",
+  "slots": [
+   "w:0faff0"
+  ]
+ },
+ {
+  "id": "02dfdc",
+  "jp": "そ、そんな！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0faff8"
+  ]
+ },
+ {
+  "id": "02df94",
+  "jp": "おばあさん、カレン様を助けるにはどうしたら…どうしたらいいんですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb000"
+  ]
+ },
+ {
+  "id": "02df58",
+  "jp": "ああ。嬢ちゃん昨日の晩に流れ星が落ちたのを知っておるか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "おばあさん",
+  "slots": [
+   "w:0fb008"
+  ]
+ },
+ {
+  "id": "02df4c",
+  "jp": "え、ええ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb010"
+  ]
+ },
+ {
+  "id": "02def0",
+  "jp": "その流れ星がカレン王女の命星じゃ。[n]本来命星が落ちるということは、[n]その人の死を意味する",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "おばあさん",
+  "slots": [
+   "w:0fb018"
+  ]
+ },
+ {
+  "id": "02de9c",
+  "jp": "じゃがわしの見立てではまだ王女の命星が落ちるには早すぎる。そこで嬢ちゃんの出番じゃ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "おばあさん",
+  "slots": [
+   "w:0fb020"
+  ]
+ },
+ {
+  "id": "02de44",
+  "jp": "街の外れの塔に落ちた命星を再び夜空に帰すのじゃ。さすればカレン王女の命は助かるじゃろう",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "おばあさん",
+  "slots": [
+   "w:0fb028"
+  ]
+ },
+ {
+  "id": "02de24",
+  "jp": "夜空って…どうやるんですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb030"
+  ]
+ },
+ {
+  "id": "02ddf8",
+  "jp": "フォフォフォ、それは嬢ちゃんが考えるんだよ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "おばあさん",
+  "slots": [
+   "w:0fb038"
+  ]
+ },
+ {
+  "id": "02ddd8",
+  "jp": "（考えるって…どうすれば…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb040"
+  ]
+ },
+ {
+  "id": "02dda4",
+  "jp": "（ううん、今はとにかくその塔に行かな[n]　くちゃ！）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb048"
+  ]
+ },
+ {
+  "id": "02dd94",
+  "jp": "（ここだ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb070"
+  ]
+ },
+ {
+  "id": "11aa1c",
+  "jp": "魔獣！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb078"
+  ]
+ },
+ {
+  "id": "02dd80",
+  "jp": "邪魔しないでっ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb080"
+  ]
+ },
+ {
+  "id": "02dd74",
+  "jp": "まだまだ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb088"
+  ]
+ },
+ {
+  "id": "02dd60",
+  "jp": "私…急いでるのっ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb090"
+  ]
+ },
+ {
+  "id": "02dd40",
+  "jp": "はぁはぁ…。もう日が暮れるわ…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb098"
+  ]
+ },
+ {
+  "id": "02dd28",
+  "jp": "魔獣は…もういないわね",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb0a0"
+  ]
+ },
+ {
+  "id": "02dcf8",
+  "jp": "（ここが…最上階みたい。[n]えっと流れ星は…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb0a8"
+  ]
+ },
+ {
+  "id": "02dce0",
+  "jp": "あ、あった、流れ星！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb0b0"
+  ]
+ },
+ {
+  "id": "02dcbc",
+  "jp": "（…う～ん、でも、どうやって…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb0b8"
+  ]
+ },
+ {
+  "id": "02dc98",
+  "jp": "（あそこに帰したらいいんだろう…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb0c0"
+  ]
+ },
+ {
+  "id": "02dc80",
+  "jp": "（どうしようかな？）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb0d8"
+  ]
+ },
+ {
+  "id": "02dc5c",
+  "jp": "（魔法の力を使えば…出来るかも！）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb0e0"
+  ]
+ },
+ {
+  "id": "02dc10",
+  "jp": "（そういえば転送の魔法っていうのが[n]　あったような…。私にもできるかも！）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb0e8"
+  ]
+ },
+ {
+  "id": "02dba8",
+  "jp": "（…転送の魔法は莫大な量の魔法力が[n]　必要だって聞いたけど…。今の私の[n]　魔法力で足りるかどうか…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb0f0"
+  ]
+ },
+ {
+  "id": "02db80",
+  "jp": "（ううん……私ならできる……きっと！）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb0f8"
+  ]
+ },
+ {
+  "id": "02db58",
+  "jp": "『…光と闇の境界に住みし時の精霊よ…』",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb108"
+  ]
+ },
+ {
+  "id": "02db30",
+  "jp": "『流るる時を止め我が願いを聞き入れよ』",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb110"
+  ]
+ },
+ {
+  "id": "02db10",
+  "jp": "『ディメンジョン・ゲート！』",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb118"
+  ]
+ },
+ {
+  "id": "02daec",
+  "jp": "はぁはぁはぁ…。ど、どうなったの？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb128"
+  ]
+ },
+ {
+  "id": "11aa14",
+  "jp": "！！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb130"
+  ]
+ },
+ {
+  "id": "02dacc",
+  "jp": "や、やった！上手くいったんだ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb138"
+  ]
+ },
+ {
+  "id": "02dab8",
+  "jp": "急いで戻らなきゃ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb140"
+  ]
+ },
+ {
+  "id": "02da88",
+  "jp": "フォフォフォ。どうやら上手くいったみたいじゃな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "slots": [
+   "w:0fb148"
+  ]
+ },
+ {
+  "id": "02da64",
+  "jp": "あっ、おばあさん！どうしてここに？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb150"
+  ]
+ },
+ {
+  "id": "02da44",
+  "jp": "お前さんの事が気になってな…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "おばあさん",
+  "slots": [
+   "w:0fb158"
+  ]
+ },
+ {
+  "id": "02d9fc",
+  "jp": "まぁお前さんなら上手くやるじゃろうと思っておったが…なかなか早かったな",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "おばあさん",
+  "slots": [
+   "w:0fb160"
+  ]
+ },
+ {
+  "id": "02d9e0",
+  "jp": "早く王女の所に行くがいい",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "おばあさん",
+  "slots": [
+   "w:0fb168"
+  ]
+ },
+ {
+  "id": "02d9d4",
+  "jp": "は、はい！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb170"
+  ]
+ },
+ {
+  "id": "02d9b4",
+  "jp": "ブランドル様！カ、カレン様は？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb190",
+   "w:0fb268"
+  ]
+ },
+ {
+  "id": "02d9a4",
+  "jp": "おお、ノアさん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ブランドル",
+  "slots": [
+   "w:0fb198",
+   "w:0fb270"
+  ]
+ },
+ {
+  "id": "02d95c",
+  "jp": "カレン様なら大丈夫です。もうしばらくは安静にしてなければなりませんが",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ブランドル",
+  "slots": [
+   "w:0fb1a0"
+  ]
+ },
+ {
+  "id": "02d94c",
+  "jp": "よ、よかった",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb1a8",
+   "w:0fb288"
+  ]
+ },
+ {
+  "id": "02d910",
+  "jp": "そうそう、カレン様がノアさんが来たらお通しするようにと…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ブランドル",
+  "slots": [
+   "w:0fb1b0"
+  ]
+ },
+ {
+  "id": "02d904",
+  "jp": "カレン様？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb1c0"
+  ]
+ },
+ {
+  "id": "02d8e0",
+  "jp": "まぁノアさん！来て下さったの！？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fb1c8"
+  ]
+ },
+ {
+  "id": "02d8c8",
+  "jp": "具合は…どうですか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb1d0"
+  ]
+ },
+ {
+  "id": "02d8a8",
+  "jp": "ええ、もう大丈夫よ。それより…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fb1d8"
+  ]
+ },
+ {
+  "id": "02d868",
+  "jp": "ノアさんのお話を聞いた夜、また胸が[n]痛くなって、気を失ったの",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fb1e8"
+  ]
+ },
+ {
+  "id": "02d804",
+  "jp": "気づいたら、真っ暗な闇の中にいたわ。とても心細くて…。このまま消えてしまうんじゃないかって思った…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fb1f0"
+  ]
+ },
+ {
+  "id": "02d7d4",
+  "jp": "そうしたら闇の奥からノアさんの声が[n]聞こえたの",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fb1f8"
+  ]
+ },
+ {
+  "id": "02d78c",
+  "jp": "「『カレン様、死なないで』って…。[n]それを聞いて私はとても安心したの」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fb200"
+  ]
+ },
+ {
+  "id": "02d768",
+  "jp": "次に気づいたらベットの上だったわ",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fb208"
+  ]
+ },
+ {
+  "id": "02d738",
+  "jp": "だから私が助かったのはノアさんの[n]おかげなの",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fb210"
+  ]
+ },
+ {
+  "id": "02d72c",
+  "jp": "カレン様…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb218"
+  ]
+ },
+ {
+  "id": "02d714",
+  "jp": "ありがとう、ノアさん…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fb220"
+  ]
+ },
+ {
+  "id": "02d6c8",
+  "jp": "（確かフォルケンさん…星まで飛ばせる[n]大砲を造っているって言ってたっけ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb228"
+  ]
+ },
+ {
+  "id": "02d6b8",
+  "jp": "（それなら…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb230"
+  ]
+ },
+ {
+  "id": "02d69c",
+  "jp": "（セルに行ってみよう！）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb238"
+  ]
+ },
+ {
+  "id": "02d67c",
+  "jp": "（私にはやっぱり無理だわ…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb240"
+  ]
+ },
+ {
+  "id": "02d658",
+  "jp": "（とにかく王宮に行ってみよう…）",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb248"
+  ]
+ },
+ {
+  "id": "02d628",
+  "jp": "もうしばらくは安静にしてなければなりませんが…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ブランドル",
+  "slots": [
+   "w:0fb278"
+  ]
+ },
+ {
+  "id": "02d5e4",
+  "jp": "カレン様なら大丈夫です。王宮お抱えの医者が言うには薬が効いたので",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ブランドル",
+  "slots": [
+   "w:0fb280"
+  ]
+ },
+ {
+  "id": "02d5ac",
+  "jp": "というわけでカレン様とは面会できま[n]せんよ、ノアさん",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ブランドル",
+  "slots": [
+   "w:0fb290"
+  ]
+ },
+ {
+  "id": "02d574",
+  "jp": "すいませんカレン様…。今日はちょっと都合が悪いので…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb2a0"
+  ]
+ },
+ {
+  "id": "02d530",
+  "jp": "あっ、気にしないで下さいねノアさん。別に今日でなくてもいいから…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "カレン",
+  "slots": [
+   "w:0fb2a8"
+  ]
+ },
+ {
+  "id": "02d524",
+  "jp": "は、はい…",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ノア",
+  "slots": [
+   "w:0fb2b0"
+  ]
+ },
+ {
+  "id": "02e51c",
+  "jp": "フォルケンさんの大砲だ！",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "男の声",
+  "slots": [
+   "w:0fb2b8"
+  ]
+ }
+]
