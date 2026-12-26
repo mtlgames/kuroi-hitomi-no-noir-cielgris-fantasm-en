@@ -3,7 +3,8 @@
 Minor review findings. A ticked line is done, or declined with the reason.
 
 - [x] All Minors with a suggested line from the batch, table and story reviews of phase 6 were applied, except the ones below.
-- [x] 00bd7c, 00be4c, 00be8c, 00bed4, 00bf3c, 02f368 (Michelle says her own name in one-line talks) - declined, D17. Her speech in 03b0ec and Aile's 02d270 are not covered by D17: open below
+- [x] 00bd7c, 00be4c, 00be8c, 00bed4, 00bf3c (Michelle says her own name in five one-line talks) - declined, D17. Her speech in 03b0ec and Aile's 02d270 are not covered by D17: open below
+- [x] 02f368 (Michelle says her own name to Noir in ev117) - declined: the only time in that ten-line talk, which the style guide allows ("except once for charm")
 - [x] 0059f0, 0059e4 ("Middle-Aged Man", "Middle-Aged Woman" on the name plate) - declined: "Man" and "Woman" read like a plate
 - [x] 032624 (Durand at the tavern) - declined: the Japanese says "might be able to meet him"
 - [x] 026de4 (the spells kept apart) - declined: the suggestion loses "so that no two can ever come together"

@@ -412,7 +412,8 @@ def split(size):
     taken = {r[0] for p in existing() for r in read_tsv(p)}
     n = max((int(p.stem[1:]) for p in existing()), default=0)
     synopsis = ROOT / "docs/synopsis.md"  # chapters in story order first, then the rest; no batch crosses a chapter
-    parts = [entries for _, entries in story(synopsis)] if synopsis.exists() else []
+    # story() puts notes for the reviewer (plain text) between the entries
+    parts = [[e for e in part if not isinstance(e, str)] for _, part in story(synopsis)] if synopsis.exists() else []
     parts += [[e for _, _, entries in docs() for e in entries]]
     batches = []
     for entries in parts:

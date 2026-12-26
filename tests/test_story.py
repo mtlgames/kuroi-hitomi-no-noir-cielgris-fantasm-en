@@ -59,6 +59,33 @@ def test_a_missing_line_fails(repo, name, start):
     assert write(repo)[0] == 1
 
 
+def test_split_batches_pending_lines_once(repo, monkeypatch):
+    """story() puts notes between the entries: split must pass over the one before an event's choices and the one before
+    a group of a shared table, and still batch the lines behind them, once"""
+    monkeypatch.setattr(batches, "TL", repo / "work/tl")
+    parts = [part for _, part in batches.story(repo / "docs/synopsis.md")]
+    choice = next(part[n + 1] for part in parts for n, e in enumerate(part) if isinstance(e, str) and "choices" in e)
+    assert "event" in choice
+    pending = {choice["id"], "00ca3c"}  # 00ca3c: a talk at home, from the shared table system.json
+
+    for path in (repo / "script").glob("*.json"):
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        hit = [e for e in (doc[batches.ENTRIES] if isinstance(doc, dict) else doc)
+               if isinstance(e, dict) and e.get("id") in pending]
+        for e in hit:
+            e["en"] = ""
+        if hit:
+            path.write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+
+    def batched():
+        return [row[0] for p in batches.existing() for row in batches.read_tsv(p)]
+    assert not batches.main(["split"])
+    assert sorted(batched()) == sorted(pending)
+    made = batches.existing()
+    assert not batches.main(["split"])
+    assert batches.existing() == made and sorted(batched()) == sorted(pending)
+
+
 def test_phase6_sees_edits_and_missing_files(repo, monkeypatch):
     def run(args):
         return batches.chapters(repo / "docs/synopsis.md", Path(args[-1])), "output"
