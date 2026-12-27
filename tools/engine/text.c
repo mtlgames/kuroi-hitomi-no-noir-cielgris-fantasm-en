@@ -342,6 +342,8 @@ SECTION(".text.b") KEEP int t_columns(const u8 *str) {       /* 800534a4: width 
   return (widest + 11) / 12;
 }
 
+extern void SetMode(void *prim);
+
 /* full-screen narration: state at 0x80129d68 (u16 id, frames to run, frame; u8 x of each line; u8 y at 0x12) */
 #define NARRATION (*(u16 **)0x80129D68)
 #define NARRATION_PRIMS (*(u8 **)0x80129D6C)
@@ -367,7 +369,6 @@ SECTION(".text.c") KEEP void n_open(int id) {                /* 80097a98 */
   ((u8 *)n)[0x12] = (216 - lines * 15) >> 1;
   n[1] = (px / 14 + 1) * 4;                                 /* one JP character (14 px) every 4 frames */
   for (i = 0; i < 2; i++, prims += 0x1420) {
-    extern void SetMode(void *prim);
     SetMode(prims);
     layout(str, (Sprt *)(prims + 12), 256);
   }
@@ -376,6 +377,93 @@ SECTION(".text.c") KEEP void n_open(int id) {                /* 80097a98 */
 SECTION(".text.d") KEEP void n_draw(const u8 *str, Sprt *p, void *ot, int n) {  /* 80097de8 */
   const u8 *state = (const u8 *)NARRATION;
   place(str, p, ot, 0, state[0x12], 15, n < 0 ? -1 : n * 14, state + 6);
+}
+
+/* subtitles of voice whose words are not on screen: the opening and the endings (docs/re/boot.md). SUBS, all u16: per
+   track {low half of its record's address, offset of its lines}, then 0, 0; a track's lines are {first, last vblank
+   after the track was started, offset of the text}, then 0, 0, 0. SUB_PRIMS: the line on screen (u16, its offset, 0 =
+   none), then per frame buffer a draw mode and the sprites. */
+extern const u16 SUBS[];
+extern u8 SUB_PRIMS[];
+extern void StartFrame(void);
+extern void ClearOTag(u32 *ot, int n);
+extern int VSync(int mode);
+extern void GameFrame(void);
+extern void RollFrame(void);
+#define SUB_SPRITES 40                      /* engine.SUB_SPRITES */
+#define SUB_COPIES 5                        /* engine.SUB_COPIES */
+#define SUB_SIZE (12 + SUB_COPIES * SUB_SPRITES * 20)
+#define VOICE_ON (*(volatile s16 *)0x80129C34)
+#define VOICE_START (*(volatile int *)0x80129C30)
+#define VOICE_TRACK (*(volatile u16 *)0x8012A54C)  /* address of its record, low half */
+
+/* adds the line being spoken to this frame. Called before anything else is added, so it is drawn over the rest */
+POOL static void subtitle(void) {
+  u16 *now = (u16 *)(((u32)SUB_PRIMS + 3) & ~3);
+  u8 *prims = (u8 *)(now + 2), xs[4];
+  const u8 *str;
+  const u16 *s = SUBS;
+  int t, k, i, more = 1, lines = 0;
+  It at;
+  if (!VOICE_ON) return;
+  while (s[0] != VOICE_TRACK) {
+    if (!s[0]) return;
+    s += 2;
+  }
+  s = SUBS + (s[1] >> 1);
+  t = VSync(-1) - VOICE_START;
+  while (s[1] && t >= s[1]) s += 3;
+  if (!s[1] || t < s[0]) return;
+  str = (const u8 *)SUBS + s[2];
+  if (*now != s[2]) {
+    *now = s[2];
+    for (k = 0; k < 2; k++) {
+      Sprt *p = (Sprt *)(prims + k * SUB_SIZE + 12);
+      SetMode(prims + k * SUB_SIZE);
+      for (t = 0; t < SUB_COPIES; t++, p += SUB_SPRITES) {
+        layout(str, p, SUB_SPRITES);
+        if (t)
+          for (i = 0; i < SUB_SPRITES; i++) p[i].r = p[i].g = p[i].b = 0;
+      }
+    }
+  }
+  at.p = str;
+  at.d = 0;
+  xs[1] = 0;
+  while (more && lines < 2) xs[lines++] = (320 - line(&at, 0, &more)) >> 1;
+  prims += BUFFER * SUB_SIZE;
+  /* the text, then black copies one pixel off to each corner under it: with the glyphs' own outline, 2 px of dark */
+  for (k = 0; k < SUB_COPIES; k++) {
+    int dx = !k ? 0 : k & 1 ? 1 : -1, y = 200 - lines * 15 + (!k ? 0 : k > 2 ? 1 : -1);
+    u8 at_x[4];
+    at_x[0] = xs[0] + dx;
+    at_x[1] = xs[1] + dx;
+    place(str, (Sprt *)(prims + 12) + k * SUB_SPRITES, OT, 0, y, 15, -1, at_x);
+  }
+  AddPrim(OT, prims);
+}
+
+/* the first call of the opening's (800a7424) and of the staff roll's (800a9a00) frame routine */
+POOL KEEP void v_start(void) {
+  StartFrame();
+  subtitle();
+}
+
+/* the last list cleared by the game's usual frame routine (8005e758) */
+POOL KEEP void v_clear(u32 *ot, int n) {
+  ClearOTag(ot, n);
+  subtitle();
+}
+
+/* the ending's still waits (VSync(n) in 800a9524) and the one after the roll: keep drawing frames */
+POOL KEEP void v_wait(int n) {
+  int end = VSync(-1) + n;
+  do GameFrame(); while (VSync(-1) - end < 0);
+}
+
+POOL KEEP void v_roll_wait(int n) {
+  int end = VSync(-1) + n;
+  do RollFrame(); while (VSync(-1) - end < 0);
 }
 
 /* one row of the priced list (80095e0c): draws it, dimmed when its flag is 0 */

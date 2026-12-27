@@ -37,7 +37,8 @@ After patching, Track 1 is:
 ## What is translated
 
 Story and town dialogue, menus, item, spell and monster descriptions, system messages, name entry (Latin letters),
-text drawn as graphics, and the staff roll. The game's logo stays Japanese, and the audio is untouched.
+text drawn as graphics, and the staff roll. The voice in the opening and the endings, which had no text on screen, now
+has English subtitles. The game's logo stays Japanese, and the audio is untouched.
 
 ## Testing
 
@@ -54,6 +55,7 @@ reads the disc; the patch does not change the game's loading code.
   save over it.
 - The Namama Nut's note says it restores 30 MP and its effect text says 40 MP. The Japanese game says the same.
 - The staff names in the credits are the usual readings of the kanji and may be wrong.
+- The subtitles were written from speech-recognition transcripts; nobody who speaks Japanese has checked them by ear.
 
 Bug reports are welcome: https://github.com/mtlgames/kuroi-hitomi-no-noir-cielgris-fantasm-en/issues
 

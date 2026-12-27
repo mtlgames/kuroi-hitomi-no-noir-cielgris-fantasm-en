@@ -18,6 +18,7 @@ helps most.
 | Graphics with text (title menu, banners, cards, maps) | Translated; the game's logo stays Japanese |
 | Name entry | Latin letters |
 | Staff roll | Translated |
+| Voice without text on screen (opening, 17 endings) | English subtitles |
 | Songs and other audio | Unchanged |
 
 Tested in PCSX-Redux only, by automated runs and agent playtesters; no full playthrough by a person, no real hardware.
@@ -36,6 +37,7 @@ Known issues: see [Issues](../../issues). The Namama Nut's two descriptions disa
 | Path | What it is |
 |---|---|
 | `script/` | Every text block: original Japanese and English. Translation fixes go here. |
+| `tbl/voice_subs.tsv` | Subtitles of the opening and the endings, with their times. The Japanese is a speech-recognition transcript. |
 | `glossary.md` | Binding names, terms and style rules. |
 | `tools/` | Python build chain: extract, insert, lint, release. |
 | `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |

@@ -261,7 +261,8 @@ def build(mode="en", lines=(), name="noir_en"):
         if kind == "monster":
             assert len(encoded.get(o, b"")) <= MONSTER_FIELD, f"monster name {o:06x} is over {MONSTER_FIELD} bytes"
     w = Writes(exe)
-    tables = {**font.tables(), **words.tables(), **small.tables(), **engine.grid_table()}
+    tables = {**font.tables(), **words.tables(), **small.tables(), **engine.grid_table(),
+              **engine.subtitle_tables(font, words)}
     at, stats = insert_text(w, encoded, tables, original)
     symbols = engine.install(exe, w.put, at)
     files = {"SYSTEM.DAT": small_font_block((TREE / "SYSTEM.DAT").read_bytes(), small)}

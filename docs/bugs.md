@@ -1,5 +1,9 @@
 # Bugs
 
+## Human QA, from 2026-12-27
+
+- [x] (fixed) the voice at the start of the game has no subtitles: `tbl/voice_subs.tsv`, D26
+- [x] (fixed) the letters read aloud in the 17 voiced endings have no subtitles: `tbl/voice_subs.tsv`, D27
 ## Agent playtest, 2026-12-27 (build before the fixes below; 9 playtesters, sessions in `work/playtest/p1`..`p9`)
 
 Covered: cold boot to Cel, scenes of every story chapter and the ending, towns, taverns, palace, shops, menus, battles,

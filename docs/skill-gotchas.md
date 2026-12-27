@@ -28,3 +28,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - `scripts/vqa.py` waits for a whole chunk before it writes a verdict file; watch `work/qa/vqa_raw/` for progress.
 - PCSX-Redux Lua: key presses queued by two loops run one after the other, so a walk through a list and a separate "wait, then press" cannot overlap. Put both in one list of keys.
 - `assets/release.py`: mkpsxiso writes one .bin for all tracks, the dump of a CD-audio game is one per track. Cut Track 1 out as `finalize` (here `release.py --cut-track1`) and let `tour()`'s manifest record check accept the toured image as well as BUILT.
+- `scripts/humanqa.py` (fixed in the skill): with `--hook` it ran PCSX-Redux on the interpreter even on the QA fork, 26-36 fps; now the dynarec as in emu.py, 59 fps.
+- `references/graphics.md` §Survey / `references/translation.md` §Voiced FMV: survey the audio too. Transcribe every XA channel in phase 1: this game speaks over a still and in its endings, with no text on screen, and only a player noticed.

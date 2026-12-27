@@ -34,11 +34,13 @@ DICT_CODES = [*range(1, 10), *range(11, 0x20), *range(0xA0, 0xE0)]  # one byte e
 REGIONS = {".text": (0x80052870, 0x8005344C - 0x80052870), ".text.b": (0x800534A4, 0x800535C0 - 0x800534A4),
            ".text.s": (0x800634A8, 380), ".text.c": (0x80097A98, 512), ".text.d": (0x80097DE8, 276),
            ".text.e": (0x80074480, 1420), ".text.f": (0x800740D4, 940)}
-POOL_CODE = 2600  # bytes of code (.text.p) that go into the text pool instead
+POOL_CODE = 3600  # bytes of code (.text.p) that go into the text pool instead
 GAME = {"LoadImage": 0x800BDA00, "DrawSync": 0x800BD754, "AddPrim": 0x800C05C8, "SetSprt": 0x800C0728,
         "Malloc": 0x80050974, "SetMode": 0x8005344C, "Animate": 0x800975B0, "DrawWindow": 0x80072C9C,
         "DrawCursor": 0x80082780, "SetSmall": 0x80064000, "EntryOpen": 0x80073E18, "Config": 0x800507AC,
-        "Sound": 0x80080BAC, "Hand": 0x80082A08, "Free": 0x80050994}
+        "Sound": 0x80080BAC, "Hand": 0x80082A08, "Free": 0x80050994,
+        "StartFrame": 0x8005E824, "VSync": 0x800B6C88, "ClearOTag": 0x800BDB78, "GameFrame": 0x8005E6F0,
+        "RollFrame": 0x800A99CC}
 REPLACED = {0x80052870: "t_register", 0x80052A74: "t_layout", 0x80053004: "t_reset", 0x8005306C: "t_unregister",
             0x800530A4: "t_draw", 0x80053268: "t_reveal", 0x800534A4: "t_columns", 0x80097A98: "n_open",
             0x80097DE8: "n_draw", 0x800634A8: "s_text", 0x800760D8: "t_append", 0x800740D4: "e_draw",
@@ -379,6 +381,49 @@ def grid_table():
                              for i, r in enumerate(GRID))}
 
 
+# ---- subtitles of voice whose words are not on screen (subtitle in text.c) ----
+
+SUB_FILE = ROOT / "tbl/voice_subs.tsv"  # track, start, end (seconds into the track), jp, en
+SUB_SPRITES, SUB_COPIES, SUB_WIDTH = 40, 5, 256  # text.c has the same two counts
+# track -> address of its record {channel, 0, first sector, sectors}: the opening, and 0x59-0x69 of the endings
+SUB_TRACKS = {"open": 0x800F8710, **{f"{n:x}": 0x800F876E + 6 * n for n in range(0x59, 0x6A)}}
+
+
+def subtitles():
+    """{track: [(first vblank, last vblank, English with "\\n")]}"""
+    out = {}
+    for x in SUB_FILE.read_text(encoding="utf-8").splitlines()[1:]:
+        assert x.count("\t") == 4, f"voice_subs.tsv: 5 columns: {x}"
+        track, a, b, _, en = x.split("\t")
+        assert track in SUB_TRACKS, f"voice_subs.tsv: no track {track}"
+        out.setdefault(track, []).append((round(float(a) * 60), round(float(b) * 60), en.replace("[n]", "\n")))
+    return out
+
+
+def subtitle_tables(font, words, subs=None):
+    subs = subtitles() if subs is None else subs
+    at = 4 * (len(subs) + 1)
+    text_at = at + sum(6 * (len(lines) + 1) for lines in subs.values())
+    head, cues, blob, known = b"", b"", b"", {}
+    for track, lines in subs.items():
+        head += struct.pack("<HH", SUB_TRACKS[track] & 0xFFFF, at + len(cues))
+        last = 0
+        for a, b, text in lines:
+            rows = text.split("\n")
+            assert last <= a < b < 1 << 16, f"track {track}: subtitle times out of order: {text}"
+            assert len(rows) <= 2 and all(font.px(x) <= SUB_WIDTH for x in rows), f"track {track}: too long: {text}"
+            assert sum(-(-font.px(x) // 16) for x in rows) <= SUB_SPRITES, f"track {track}: too many sprites: {text}"
+            if text not in known:
+                known[text] = text_at + len(blob)
+                blob += words.encode(text) + b"\0"
+            cues += struct.pack("<3H", a, b, known[text])
+            last = b
+        cues += bytes(6)
+    table = head + bytes(4) + cues + blob
+    assert len(table) < 1 << 16, f"voice subtitles: {len(table)} bytes, 65535 can be addressed"
+    return {"SUBS": table, "SUB_PRIMS": bytes(8 + 2 * (12 + 20 * SUB_COPIES * SUB_SPRITES))}
+
+
 def target(a, w):
     """Where the MIPS branch or jump w at address a goes; None for any other instruction (jr/jalr included: their
     target is in a register)."""
@@ -492,6 +537,16 @@ def install(exe, put, symbols):
         if w >> 26 in (40, 42, 46):
             assert 0x11A0 <= w & 0xFFFF <= 0x11B1
             patch(a, w, w + 1, "load list date")
+    # subtitles: the opening's frame routine, the staff roll's, and the usual one
+    for a in (0x800A7424, 0x800A9A00):
+        patch(a, jal(GAME["StartFrame"]), jal(names["v_start"]), "voice subtitles")
+    patch(0x8005E758, jal(GAME["ClearOTag"]), jal(names["v_clear"]), "voice subtitles")
+    # the ending stands still in VSync(n) while its letter is read: draw frames instead. After the roll its own routine
+    # does, so its block is not freed (the ending never returns: it starts the EXE again)
+    for a in (0x800A97CC, 0x800A97F0, 0x800A9834, 0x800A985C):
+        patch(a, jal(GAME["VSync"]), jal(names["v_wait"]), "voice subtitles")
+    patch(0x800A9930, jal(GAME["VSync"]), jal(names["v_roll_wait"]), "voice subtitles")
+    patch(0x800A9EAC, jal(GAME["Free"]), NOP, "voice subtitles")
     # monster names are padded to 16 bytes: with 1-byte blanks
     patch(0x8004E89C, 0x24034081, 0x24032020, "monster name padding")
     bad = hook_entries(exe, hooks, inside, redirected)

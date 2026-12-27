@@ -14,7 +14,7 @@ D1-D7 are the owner's standing answers from the harness prompt. "Agent" marks a 
 | D4 | 2026-12-26 | Graphics text left in Japanese | none (default), list | None: titles, menus, banners and cards are all translated. The Japanese logo stays only if there is no official English version |
 | D5 | 2026-12-26 | Specs and plans | need approval, pre-approved | Pre-approved; go through every checkpoint without asking |
 | D6 | 2026-12-26 | Review agent | claude, codex, opencode, antigravity | codex |
-| D7 | 2026-12-26 | Publishing | - | Never run `gh release create` or change the repo's visibility; stop at a built, verified release zip |
+| D7 | 2026-12-26 | Publishing | - | Never run `gh release create` or change the repo's visibility; stop at a built, verified release zip (v1.0: replaced by D28) |
 | D8 | 2026-12-26 | Abbreviations | engine work first (default), abbreviate | Agent: engine work first, the skill's default |
 | D9 | 2026-12-26 | Black boot in PCSX-Redux (`docs/re/boot.md`) | fix in emulator runs only, or carry the fix in the patch | Agent: emulator runs only, so the patch changes no loader code. Revisit at release: carrying it would let players on PCSX-Redux boot the game |
 | D10 | 2026-12-26 | Text engine | fixed-width letters, sprite per letter, compose lines into the old glyph cache | Agent: compose. Proportional text with word wrap in the same video memory; each game buffer keeps its size (`docs/re/font.md`) |
@@ -33,3 +33,6 @@ D1-D7 are the owner's standing answers from the harness prompt. "Agent" marks a 
 | D23 | 2026-12-27 | What the patch applies to | both tracks joined, or Track 1 only | Agent: Track 1 of the two-track dump; players keep their .cue and Track 2 |
 | D24 | 2026-12-27 | D9 at release: carry the black-boot fix in the patch? | carry it, or leave the loader alone | Agent: leave it (D9 stands). Only PCSX-Redux is known to need it; the README says so |
 | D25 | 2026-12-27 | Load list of a save made on the Japanese game keeps 年目/月/日 | hook the load list, or document it | Agent: document. It lasts until the next save, and the engine's code spaces are nearly full |
+| D26 | 2026-12-27 | Voice over the opening picture | - | User: subtitle it. Agent: drawn by the text engine at run time, no re-encoded footage; white text, dark outline, no box; times and text in `tbl/voice_subs.tsv` |
+| D27 | 2026-12-27 | Other voice without text | - | User: subtitle all. Agent: the 17 ending letters, same style; the battle cry "Ei! Ei! Oh!" has nothing to translate and stays as it is |
+| D28 | 2026-12-27 | Publish v1.0 | - | User: prepare the release, publish it, clean up. Public repo and GitHub release, as for the other games. The version stays 1.0, with the subtitles: the first 1.0 zip never left the build machine. Later releases still need the user's word |

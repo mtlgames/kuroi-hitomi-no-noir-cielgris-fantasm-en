@@ -196,6 +196,14 @@ def scenes(text):
     for i, card in enumerate((12, 13)):  # the two bad endings: a card of narration, then the credits
         add(f"badend{i}", 3400, [(0x800A9524, card)], AUTO=0, WALK="{at=600,n=8,wait=330,key='-'}")
     add("staffroll", 9100, [(0x800A9524, 13)], AUTO=0, WALK="{at=5700,n=14,wait=226,key='-'}")  # all of it, to "Fin"
+    # the endings, by voice track: a picture and the staff roll while Noir reads a letter, with subtitles
+    # (tbl/voice_subs.tsv). 1: the letter goes to the friend who likes her best (0x8012a99a + 1..6)
+    friends = {0x5A: 1, 0x5B: 2, 0x5C: 4, 0x5D: 3, 0x5E: 5, 0x5F: 6}
+    for track in range(0x59, 0x6A):
+        likes = bytes(100 if i == friends.get(track) else 0 for i in range(1, 7))
+        which = 0 if track == 0x59 else 1 if track in friends else track - 0x5E
+        add(f"ending{track:x}", 9800, [(0x800A9524, which, {0x8012A99B: likes})], AUTO=0,
+            WALK="{at=800,n=36,wait=250,key='-'}")
     for i in range(5):  # FIRST BATTLE ... LAST BATTLE
         add(f"banner{i}", 700, [(0x80098ABC, i), (WAIT, 0x8005E6F0)], AUTO=0)
     add("arcade", 12000, [(0x8009B3C4,)])

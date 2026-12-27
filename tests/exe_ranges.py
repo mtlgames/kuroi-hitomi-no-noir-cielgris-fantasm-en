@@ -19,6 +19,8 @@ HOOKS = {
     "name entry block size": [(0x80073E1C, 1)],
     "load list date": [(0x800944E8, 12)],
     "monster name padding": [(0x8004E89C, 1)],
+    "voice subtitles": [(a, 1) for a in (0x800A7424, 0x800A9A00, 0x8005E758, 0x800A97CC, 0x800A97F0, 0x800A9834,
+                                         0x800A985C, 0x800A9930, 0x800A9EAC)],
     "name position": [(a, 1) for a in (0x8005C458, 0x8005D32C, 0x80074D60, 0x80090C00, 0x80090EA4, 0x80091DAC,
                                        0x8009382C)],
 }

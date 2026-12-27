@@ -166,6 +166,51 @@ def test_engine_survives_no_text_and_a_full_cache(marker, cpu):
     assert len(owned) == sum(x != 0 for x in links)  # no cell leaks
 
 
+def test_voice_subtitles_follow_the_voice(marker, cpu):
+    """Each line of tbl/voice_subs.tsv is drawn in its time on its own track, and nothing between lines, without the
+    voice or on another track."""
+    mu, call = cpu
+    *_, symbols, _, words = marker
+    subs = engine.subtitles()
+    table = engine.subtitle_tables(engine.Font(), words, subs)["SUBS"]
+    assert mu.mem_read(symbols["SUBS"], len(table)) == table
+    # stubs, written once: unicorn keeps running the old code when code it ran is written again
+    now, clock = 0x801F8000, 0x8012E220  # the vblank count the stub returns; the engine's count of strings drawn
+    mu.mem_write(engine.GAME["VSync"], struct.pack("<4I", 0x3C028020, 0x8C428000, 0x03E00008, 0))  # v0 = *now
+    for f in ("StartFrame", "ClearOTag"):
+        mu.mem_write(engine.GAME[f], struct.pack("<II", 0x03E00008, 0))
+    tick = struct.pack("<6I", 0x3C088020, 0x8D098000, 0x25290002, 0xAD098000, 0x03E00008, 0)  # a frame: *now += 2
+    for f in ("GameFrame", "RollFrame"):
+        mu.mem_write(engine.GAME[f], tick)
+
+    def frame(track, t, voice=1, hook="v_start"):
+        """the English drawn at vblank t of the track, None = nothing"""
+        mu.mem_write(now, struct.pack("<I", 100 + t))
+        mu.mem_write(0x80129C30, struct.pack("<IH", 100, voice))
+        mu.mem_write(0x8012A54C, struct.pack("<I", track))
+        before = mu.mem_read(clock, 4)
+        call(hook)
+        if mu.mem_read(clock, 4) == before:
+            return None
+        at, = struct.unpack("<H", mu.mem_read(symbols["SUB_PRIMS"] + 3 & ~3, 2))
+        return table[at:table.index(b"\0", at)]
+    call("t_reset")
+    assert len(subs) == 18 and len(subs["open"]) == 6  # the opening and the 17 letters: no voice of either is left out
+    for track, lines in subs.items():
+        record = engine.SUB_TRACKS[track]
+        for i, (a, b, text) in enumerate(lines):
+            en = words.encode(text)
+            joined = i and lines[i - 1][1] == a
+            assert frame(record, a) == frame(record, b - 1, hook="v_clear") == en
+            assert joined or frame(record, a - 1) is None
+        assert frame(record, lines[-1][1]) is None and frame(record, lines[0][0], voice=0) is None
+        assert frame(0x800F8716, lines[0][0]) is None
+    for wait in ("v_wait", "v_roll_wait"):  # the still pictures last as long as before
+        mu.mem_write(now, struct.pack("<I", 1000))
+        call(wait, 0xB4)
+        assert struct.unpack("<I", mu.mem_read(now, 4)) == (1000 + 0xB4,)
+
+
 def test_append(marker, cpu):
     mu, call = cpu
     mu.mem_write(0x801F0000, b"Imp obtained\0")

@@ -11,6 +11,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Reviews:  `python -X utf8 tools/review.py batch bNNN...|story CHAPTER.txt...` (codex); all text checks: `python -X utf8 tools/phase6.py`
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/run_emu.py build/noir_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
+- Human QA: `python -X utf8 tools/skill.py humanqa.py serve --orca --rom build/noir_en.cue --play-arg=--strings=build/strings.tsv --play-arg=--hook=tools/lua/seekfix.lua --play-arg=--hook=tools/lua/humanqa_text.lua` (background; plus `humanqa.py watch`): the user plays, Page Down files a report
 - QA tour:  `python -X utf8 tools/tour.py run|check|sheets [SCENE...]` (~8 min in the background; skips what is up to date), then `tools/phase8.py init`, the skill's `vqa.py codex work/qa/chunks/*.txt ...`, and `tools/phase8.py` (the whole phase 8 check)
 - Release:  `python -X utf8 tools/release.py --version 1.0`  (not written yet: phase 9; patch + verify, never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py`  (published projects: lists rebuildable/downloadable files; `--yes` deletes)

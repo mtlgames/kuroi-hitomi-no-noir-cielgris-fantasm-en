@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: done (2026-12-27); all phases pass. v1.0 is built and verified, not published (D7).
+- **Phase:** 9. Release: done; all phases pass. v1.0, with subtitles for the opening and the endings, was published on
+  2026-12-27 (D28): https://github.com/mtlgames/kuroi-hitomi-no-noir-cielgris-fantasm-en/releases/tag/v1.0
   `tools/build.py` makes the English build from `script/*.json` and redraws the graphics; `--identity` must keep
   passing: never edit `work/disc/tree/`.
 - **Check (phase 9):** `python -X utf8 tools/release.py --version 1.0 --force` = build, check, smoke, leftover scan, QA
@@ -46,12 +47,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Width gate:** `tbl/groups.tsv` (box of each string), `docs/boxes.tsv` (what fits, with a shot), `tools/fit.py`; the
   build refuses a line that does not fit. Keep the third line of a message to 256 px: a fox sits at its end. Group
   `part` strings are glued together at run time and may use no more bytes than the Japanese.
-- **Next:** nothing planned. Publishing is the owner's call (skill `references/pipeline.md` Publish). After a text
-  change: the phase 8 steps above, then the release check with a new version number (and the README's status).
+- **Next:** player reports (GitHub issues). A fix needs the phase 8 steps above, then `release.py` with a new version
+  number; publishing it is the owner's call.
+- **After the clean-up of 2026-12-27** `build/`, the emulator, armips, xdelta3 and most of `work/` are gone: fetch the
+  tools (`python tools/skill.py fetch_emu.py pcsx`, `armips`, `xdelta3`), then `tools/build.py` unpacks and builds again. The QA
+  tour must run once more before the phase 8 and phase 9 checks can pass.
 - **Not a bug:** "(...Only N days left..." (006d9c/006da8) never says "1 days": 8007f2f8 shows it only from 2 days up.
+- **Human QA (2026-12-27):** the tab was tried, no session played yet. Phase 8 was run again on the subtitled build: 389
+  runs, 8,016 lines, 0 findings; the 161 sheets that changed passed.
+- **Voice (2026-12-27):** the 17 letters read aloud in the endings are subtitled too (`tbl/voice_subs.tsv`); no other
+  voice lacks its words on screen (`docs/re/boot.md`). A listener who knows Japanese should check the transcripts.
 - **Unsettled:** Namama Nut (003628, 003694): note says 30 MP, effect says 40 MP, in Japanese too; the real number was
   not found in the code. Using one in the game would settle it.
-- **Later:** `DUNDAT.DAT` not surveyed for graphics text; nobody has listened to the opening movie for speech.
+- **Later:** `DUNDAT.DAT` not surveyed for graphics text. The logo movie has no speech (transcribed 2026-12-27).
 - **Open bugs:** none open; one waived for v1.0: a save made on the Japanese game shows 年目/月/日 in the load list
   until saved over (D25). The original game needs `tools/lua/seekfix.lua` to boot in PCSX-Redux.
 - **Not checked:** keyboard input in the emulator's window (unattended session), and real hardware or other emulators.
